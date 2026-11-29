@@ -28,6 +28,11 @@ SITE = {
     "pinterest_verify": "",   # Meta-Tag-Code von Pinterest zur Domain-Bestätigung
     "year": 2026,
     "updated": "Oktober 2026",
+    # Vorschau-Modus: Passwortabfrage auf jeder Seite + für Suchmaschinen gesperrt (noindex).
+    # Nur ein Sichtschutz, KEIN echter Schutz (Inhalte stehen im öffentlichen Repo).
+    # Zum Freischalten: "private": False, bauen, pushen.
+    "private": True,
+    "password_sha256": "9bfc806be3be0739d914cfd34ca7e18e1ac8a0faaa7bcd526034322fb211816a",  # SHA-256 des Passworts
 }
 
 MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli",

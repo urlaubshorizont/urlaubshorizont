@@ -86,9 +86,37 @@ def nav_link(href, label, active):
     return f'<a href="{href}"{cur}>{label}</a>'
 
 
+# Passwortabfrage im Vorschau-Modus (SITE["private"]). Merkt sich die Freigabe im Browser
+# (localStorage), damit man das Passwort nur einmal eingibt. Kein Cookie, nichts wird gesendet.
+GATE = """
+<style>html.gate body>*:not(#gate){display:none!important}
+#gate{max-width:22rem;margin:18vh auto;padding:0 1rem;font-family:"Atkinson Hyperlegible",system-ui,sans-serif;color:#0F2D3F}
+#gate h1{font-family:"Brygada 1918",Georgia,serif;font-size:1.6rem;margin:0 0 .5rem}
+#gate input{width:100%;box-sizing:border-box;font:inherit;padding:.7rem;border:1px solid #CDDBDF;border-radius:6px;margin:.8rem 0}
+#gate button{font:inherit;font-weight:700;padding:.7rem 1.2rem;border:0;border-radius:6px;background:#0F2D3F;color:#F4F7F6;cursor:pointer}
+#gate .err{color:#A8235F;min-height:1.4em;margin:.5rem 0 0}</style>
+<script>(function(){var H="__HASH__",K="uh_gate";
+function ok(){try{return localStorage.getItem(K)===H}catch(e){return false}}
+if(ok())return;var d=document.documentElement;d.classList.add("gate");
+document.addEventListener("DOMContentLoaded",function(){
+var f=document.createElement("form");f.id="gate";
+f.innerHTML='<h1>Urlaubshorizont</h1><p>Diese Seite ist noch in Vorbereitung.</p>'+
+'<label for="gate-pw">Passwort</label><input id="gate-pw" type="password" autocomplete="current-password" required>'+
+'<button type="submit">Weiter</button><p class="err" role="alert"></p>';
+document.body.prepend(f);var i=f.querySelector("input");i.focus();
+f.addEventListener("submit",function(ev){ev.preventDefault();
+crypto.subtle.digest("SHA-256",new TextEncoder().encode(i.value)).then(function(b){
+var x=Array.from(new Uint8Array(b)).map(function(n){return n.toString(16).padStart(2,"0")}).join("");
+if(x===H){try{localStorage.setItem(K,H)}catch(e){}d.classList.remove("gate");f.remove();}
+else{f.querySelector(".err").textContent="Falsches Passwort.";i.select();}});});});})();</script>""".replace("__HASH__", SITE.get("password_sha256", ""))
+
+
 def page(path, title, desc, body, active="", og_image="", index=True):
     depth = path.count("/")
-    robots = "" if index else '<meta name="robots" content="noindex, follow">'
+    if SITE.get("private"):
+        robots = '<meta name="robots" content="noindex, nofollow">' + GATE
+    else:
+        robots = "" if index else '<meta name="robots" content="noindex, follow">'
     root = "../" * depth
     canonical = SITE["url"] + "/" + (path[:-len("index.html")] if path.endswith("index.html") else path)
     verify = (f'<meta name="p:domain_verify" content="{E(SITE["pinterest_verify"])}">'
@@ -720,7 +748,9 @@ def build_static():
 def build_tech():
     # favicon.svg, apple-touch-icon.png und logo/ erzeugt _src/make_logo.py
     write("CNAME", SITE["domain"] + "\n")
-    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE['url']}/sitemap.xml\n")
+    # Im Vorschau-Modus kein Sitemap-Hinweis. Crawlen bleibt erlaubt, damit Google das noindex sieht.
+    sitemap_line = "" if SITE.get("private") else f"\nSitemap: {SITE['url']}/sitemap.xml\n"
+    write("robots.txt", f"User-agent: *\nAllow: /\n{sitemap_line}")
     urls = ["", "reisekalender/", "ueber-uns/", "impressum/", "datenschutz/"] + \
            [f"reiseziele/{d['slug']}/" for d in DESTINATIONS] + \
            [f"reiseziele/{d['slug']}/{h['id']}/" for d in DESTINATIONS for h in d["hotels"] if h.get("index")] +            ["ratgeber/"] + [f"ratgeber/{a['slug']}/" for a in ARTICLES] +            [f"reisekalender/{m}/" for m in MONTH_SLUGS]
