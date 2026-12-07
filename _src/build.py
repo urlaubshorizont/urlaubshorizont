@@ -20,6 +20,7 @@ sys.path.insert(0, os.path.join(HERE, "config"))
 from seite import SITE  # noqa: E402
 from nischen import NISCHEN, ANKER, SCHWELLEN, WEGE  # noqa: E402
 import texte  # noqa: E402
+from ratgeber import RATGEBER  # noqa: E402
 
 E = html.escape
 CSS = open(os.path.join(HERE, "style.css"), encoding="utf-8").read()
@@ -261,7 +262,7 @@ PEXELS = (' Fotos bereitgestellt von <a href="https://www.pexels.com" rel="noope
           if any(b.get("quelle") == "Pexels" for b in BILDER.values()) else "")
 
 
-def page(path, title, desc, body, active="", index=True, jsonld=None):
+def page(path, title, desc, body, active="", index=True, jsonld=None, farbe=None):
     depth = path.count("/")
     root = "../" * depth
     gtag = SITE.get("google_tag")
@@ -275,8 +276,8 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
               if SITE.get("pinterest_verify") else "")
     ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>'
                  for x in (jsonld or []))
-    nav = "".join(nav_link(f"{root}{n['slug']}/", NAV_LABEL.get(k, n["titel"]), active == k) for k, n in kern_nischen())
-    nav += nav_link(f"{root}ueber-mich/", "Über mich", active == "about")
+    bereich = "anlass" if active in NISCHEN else active
+    nav = "".join(nav_link(f"{root}{href}", label, bereich == key) for key, href, label in HAUPTNAV)
     foot_nischen = "".join(f'<a href="{root}{n["slug"]}/">{E(n["titel"])}</a>' for k, n in kern_nischen())
     pin = (f'<a href="{E(SITE["pinterest"])}" rel="noopener" target="_blank">Pinterest</a>'
            if SITE.get("pinterest") else "")
@@ -306,7 +307,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
 </style>
 {ld}
 </head>
-<body class="n-{active or 'none'}">
+<body class="n-{farbe or active or 'none'}">
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <div class="kopfleiste"><header class="site">
   <a class="brand" href="{root}"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="190" height="35"></a>
@@ -324,6 +325,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
     </div>
     <nav aria-label="Anlässe">{foot_nischen}</nav>
     <nav aria-label="Rechtliches">
+      <a href="{root}ratgeber/">Ratgeber</a>
       <a href="{root}ueber-mich/">Über mich</a>
       <a href="{root}impressum/">Impressum</a>{f'<a href="{root}impressum/#bildnachweise">Bildnachweise</a>' if BILDER else ""}
       <a href="{root}datenschutz/">Datenschutz</a>
@@ -341,6 +343,8 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
 
 
 NAV_LABEL = {"flughafen": "Flughafen", "kreuzfahrt": "Kreuzfahrt", "event": "Konzerte & Messen"}
+HAUPTNAV = [("reiseziele", "reiseziele/", "Reiseziele"), ("anlass", "hotels-nach-anlass/", "Hotels nach Anlass"),
+            ("ratgeber", "ratgeber/", "Ratgeber"), ("about", "ueber-mich/", "Über mich")]
 
 
 def write(path, content):
@@ -550,6 +554,10 @@ def baue_finder(o, alle):
     verwandt.sort(key=lambda x: (x["a"]["ort"] != a["ort"], x["a"]["name"]))
     verw_html = "".join(f'<li><a href="../../{x["url"]}">{E(x["a"]["name"])}{"" if x["a"]["nische"] == a["nische"] else " (" + E(NAV_LABEL[x["a"]["nische"]]) + ")"}</a></li>'
                         for x in verwandt[:10])
+    if len(REISEZIELE.get(a["ort"], [])) >= 2:
+        verw_html = f'<li><a href="../../reiseziele/{ort_slug(a["ort"])}/">Alle Seiten zu {E(a["ort"])}</a></li>' + verw_html
+    verw_html += "".join(f'<li><a href="../../ratgeber/{g["slug"]}/">{E(g["titel"])}</a></li>'
+                         for g in RATGEBER if g["nische"] in (a["nische"], None))
 
     methode = texte.METHODE_KURZ.format(verkehr="Fußweg und Autofahrt")
     titel_h1 = n["h1"].format(name=a["name"], ort=a["ort"])
@@ -633,26 +641,42 @@ def orts_zeile(o, pfad):
             f'<span class="mono">{E(weg_kurz(bester_weg(o["hotels"][0], v), v))}</span></li>')
 
 
-def baue_start(orte, aktive):
-    st = texte.STARTSEITE
+def anlass_boxen(orte, aktive, root=""):
     teile = ""
     for k, n in NISCHEN.items():
         eigene = sorted([o for o in orte if o["ok"] and o["a"]["nische"] == k], key=lambda o: o["a"]["name"])
         if k in aktive and eigene:
-            teile += (f'<li class="anlass n-{k}"><div class="anlass-kopf">{symbol(k)}<h2><a href="{n["slug"]}/">{E(n["titel"])}</a></h2></div>'
-                      f'<p>{E(n["kurz"])}</p><ul class="orte">{"".join(orts_zeile(o, n["slug"] + "/") for o in eigene)}</ul>'
-                      f'<a class="alle" href="{n["slug"]}/">Alle Orte ansehen</a></li>')
-        elif n.get("linie") == "zweite" or k not in aktive:
+            pf = f'{root}{n["slug"]}/'
+            teile += (f'<li class="anlass n-{k}"><div class="anlass-kopf">{symbol(k)}<h2><a href="{pf}">{E(n["titel"])}</a></h2></div>'
+                      f'<p>{E(n["kurz"])}</p><ul class="orte">{"".join(orts_zeile(o, pf) for o in eigene[:5])}</ul>'
+                      f'<a class="alle" href="{pf}">Alle Orte ansehen</a></li>')
+        else:
             teile += (f'<li class="anlass leise n-{k}"><div class="anlass-kopf">{symbol(k)}<h2>{E(n["titel"])}</h2></div>'
                       f'<p>{E(n["kurz"])}</p><p class="bald">Seiten in Arbeit</p></li>')
+    return f'<ul class="anlaesse">{teile}</ul>'
+
+
+def ratgeber_liste(root, nur=None, ohne=None):
+    return "".join(f'<li><div><a href="{root}ratgeber/{g["slug"]}/">{E(g["titel"])}</a><small>{E(g["kurz"])}</small></div></li>'
+                   for g in RATGEBER if (nur is None or g["nische"] in nur) and g["slug"] != ohne)
+
+
+def baue_start(orte, aktive):
+    st = texte.STARTSEITE
+    teile = anlass_boxen(orte, aktive)
+    ziele = "".join(f'<li><a href="{reiseziel_link(ort, "")}">{E(ort)}</a></li>' for ort in sorted(REISEZIELE))
     body = f"""
 {kopf_band("hero", f"""
   <h1>{E(st['titel'])}</h1>
   <p class="lead">{E(st['lead'])}</p>
 """, bild("start"), "")}
 <section class="start">
-  <ul class="anlaesse">{teile}</ul>
+  {teile}
   <p class="note">{E(st['methode'])} <a href="ueber-mich/">Mehr zur Methode</a></p>
+</section>
+<section class="zweispaltig">
+  <div><h2>Reiseziele</h2><ul class="verwandt">{ziele}</ul><p><a href="reiseziele/">Alle Reiseziele</a></p></div>
+  <div><h2>Ratgeber</h2><ul class="orte">{ratgeber_liste("")}</ul></div>
 </section>"""
     write("index.html", page("index.html", f"{SITE['name']}: {SITE['claim']}",
                              "Hotels in der Nähe von Flughäfen, Kreuzfahrtterminals, Arenen und Messen, "
@@ -726,6 +750,123 @@ def baue_textseiten():
     write("404.html", page("404.html", f"Seite nicht gefunden | {SITE['name']}", "Seite nicht gefunden", notfound))
 
 
+# ---------------------------------------------------------------- Ratgeber, Reiseziele, Hotels nach Anlass
+REISEZIELE = {}   # Ort -> veröffentlichte Finder-Seiten (wird in main gesetzt)
+_UML = str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss", "Ä": "ae", "Ö": "oe", "Ü": "ue"})
+
+
+def ort_slug(ort):
+    return "".join(c if c.isalnum() else "-" for c in ort.translate(_UML).lower()).strip("-").replace("--", "-")
+
+
+def reiseziel_link(ort, root):
+    """Ab zwei Seiten gibt es eine eigene Ortsseite, sonst geht der Link direkt zur einzigen Finder-Seite."""
+    seiten = REISEZIELE[ort]
+    return f"{root}reiseziele/{ort_slug(ort)}/" if len(seiten) >= 2 else f"{root}{seiten[0]['url']}"
+
+
+def baue_ratgeber(orte):
+    urls = ["ratgeber/"]
+    for g in RATGEBER:
+        nk = g["nische"]
+        pfad = f"ratgeber/{g['slug']}/index.html"
+        titel = f'<div class="titel">{symbol(nk)}<h1>{E(g["titel"])}</h1></div>' if nk else f'<h1>{E(g["titel"])}</h1>'
+        passend = sorted([o for o in orte if o["ok"] and (nk is None or o["a"]["nische"] == nk)], key=lambda o: o["a"]["name"])
+        seiten = "".join(orts_zeile(o, f'../../{o["n"]["slug"]}/') for o in passend[:12])
+        andere = ratgeber_liste("../../", ohne=g["slug"])
+        quellen = ("<h2>Quellen</h2><ul>" + "".join(f'<li><a href="{E(u)}" rel="noopener">{E(q)}</a></li>' for q, u in g["quellen"])
+                   + "</ul>") if g["quellen"] else ""
+        body = f"""
+{kopf_band("kopf", f'''
+  <p class="crumbs"><a href="../../">Start</a> / <a href="../">Ratgeber</a></p>
+  {titel}
+  <p class="stand">Stand: {E(g["stand"])}</p>
+''', None, "../../")}
+<section class="plain prose">
+{g["html"]}
+{quellen}
+</section>
+{f'<section><h2>Passende Seiten</h2><ul class="orte">{seiten}</ul></section>' if seiten else ""}
+<section><h2>Weitere Ratgeber</h2><ul class="orte">{andere}</ul></section>"""
+        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g["titel"], "description": g["kurz"],
+               "inLanguage": "de", "author": {"@type": "Person", "name": "Steffen", "url": f"{SITE['url']}/ueber-mich/"},
+               "publisher": {"@type": "Organization", "name": SITE["name"], "url": SITE["url"]}}]
+        write(pfad, page(pfad, f"{g['titel']} | {SITE['name']}", g["kurz"], body, "ratgeber", jsonld=ld, farbe=nk))
+        urls.append(f"ratgeber/{g['slug']}/")
+    body = f"""
+{kopf_band("kopf", '''
+  <p class="crumbs"><a href="../">Start</a></p>
+  <h1>Ratgeber</h1>
+  <p class="lead">Grundlagen rund um Hotels am Flughafen, vor der Kreuzfahrt und bei Konzerten und Messen.</p>
+''', None, "../")}
+<section class="plain"><ul class="orte">{ratgeber_liste("../")}</ul></section>"""
+    write("ratgeber/index.html", page("ratgeber/index.html", f"Ratgeber | {SITE['name']}",
+          "Grundlagen zu Park, Sleep & Fly, Hotels vor der Kreuzfahrt und Hotels bei Konzerten und Messen.", body, "ratgeber"))
+    return urls
+
+
+def baue_reiseziele():
+    urls = ["reiseziele/"]
+    zeilen = ""
+    gueltig = set()
+    for ort in sorted(REISEZIELE):
+        seiten = sorted(REISEZIELE[ort], key=lambda o: (list(NISCHEN).index(o["a"]["nische"]), o["a"]["name"]))
+        namen = ", ".join(o["a"]["name"] for o in seiten)
+        zeilen += (f'<li><div><a href="{reiseziel_link(ort, "../")}">{E(ort)}</a><small>{E(namen)}</small></div>'
+                   f'<span class="mono">{len(seiten)} {"Seite" if len(seiten) == 1 else "Seiten"}</span></li>')
+        if len(seiten) < 2:
+            continue
+        slug = ort_slug(ort)
+        gueltig.add(slug)
+        boxen = ""
+        for k in dict.fromkeys(o["a"]["nische"] for o in seiten):
+            n = NISCHEN[k]
+            eigene = [o for o in seiten if o["a"]["nische"] == k]
+            boxen += (f'<li class="anlass n-{k}"><div class="anlass-kopf">{symbol(k)}<h2>{E(n["titel"])}</h2></div>'
+                      f'<ul class="orte">{"".join(orts_zeile(o, f"../../{n["slug"]}/") for o in eigene)}</ul></li>')
+        tipps_rg = ratgeber_liste("../../", nur={o["a"]["nische"] for o in seiten})
+        body = f"""
+{kopf_band("kopf", f'''
+  <p class="crumbs"><a href="../../">Start</a> / <a href="../">Reiseziele</a></p>
+  <h1>Hotels in {E(ort)}</h1>
+  <p class="lead">Unterkünfte nahe {E(namen)}, mit berechnetem Fußweg und Fahrzeit.</p>
+''', bild(f"ort:{ort}"), "../../")}
+<section class="start nah"><ul class="anlaesse">{boxen}</ul></section>
+{f'<section><h2>Ratgeber</h2><ul class="orte">{tipps_rg}</ul></section>' if tipps_rg else ""}"""
+        pfad = f"reiseziele/{slug}/index.html"
+        write(pfad, page(pfad, f"Hotels in {ort}: Flughafen, Hafen, Arena und Messe | {SITE['name']}",
+                         f"Hotels in {ort} nahe {namen}, mit berechneten Wegen.", body, "reiseziele"))
+        urls.append(f"reiseziele/{slug}/")
+    base = os.path.join(OUT, "reiseziele")
+    for name in os.listdir(base) if os.path.isdir(base) else []:
+        if os.path.isdir(os.path.join(base, name)) and name not in gueltig:
+            shutil.rmtree(os.path.join(base, name))
+            print(f"Entfernt: reiseziele/{name}/")
+    body = f"""
+{kopf_band("kopf", '''
+  <p class="crumbs"><a href="../">Start</a></p>
+  <h1>Reiseziele</h1>
+  <p class="lead">Alle Orte mit Hotelvergleich nach Flughafen, Kreuzfahrtterminal, Arena oder Messe.</p>
+''', None, "../")}
+<section class="plain"><ul class="orte">{zeilen}</ul></section>"""
+    write("reiseziele/index.html", page("reiseziele/index.html", f"Reiseziele | {SITE['name']}",
+          "Orte mit Hotelvergleich nahe Flughafen, Kreuzfahrtterminal, Arena oder Messe.", body, "reiseziele"))
+    return urls
+
+
+def baue_anlass(orte, aktive):
+    body = f"""
+{kopf_band("kopf", '''
+  <p class="crumbs"><a href="../">Start</a></p>
+  <h1>Hotels nach Anlass</h1>
+  <p class="lead">Hotels mit kurzen Wegen zum Flughafen, zum Kreuzfahrtterminal, zur Arena oder zur Messe.</p>
+''', None, "../")}
+<section class="start nah">{anlass_boxen(orte, aktive, "../")}</section>"""
+    write("hotels-nach-anlass/index.html", page("hotels-nach-anlass/index.html", f"Hotels nach Anlass | {SITE['name']}",
+          "Hotels nahe Flughafen, Kreuzfahrtterminal, Arena und Messe im Vergleich.", body, "anlass"))
+    return ["hotels-nach-anlass/"]
+
+
 def baue_technik(urls):
     write("CNAME", SITE["domain"] + "\n")
     sitemap_line = "" if SITE.get("private") else f"\nSitemap: {SITE['url']}/sitemap.xml\n"
@@ -751,6 +892,9 @@ def aufraeumen(gueltig):
 if __name__ == "__main__":
     orte = lade_orte()
     AKTIVE.update(o["a"]["nische"] for o in orte if o["ok"])
+    for o in orte:
+        if o["ok"]:
+            REISEZIELE.setdefault(o["a"]["ort"], []).append(o)
     urls = ["", "ueber-mich/", "impressum/", "datenschutz/"]
     gueltig = set()
     for o in orte:
@@ -771,5 +915,6 @@ if __name__ == "__main__":
     aufraeumen(gueltig)
     baue_start(orte, aktive)
     baue_textseiten()
+    urls += baue_anlass(orte, aktive) + baue_reiseziele() + baue_ratgeber(orte)
     baue_technik(urls)
     print(f"Fertig: {sum(o['ok'] for o in orte)} Finder-Seiten, {len(aktive)} Übersichten.")

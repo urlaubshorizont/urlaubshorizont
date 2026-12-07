@@ -126,6 +126,9 @@ main > section.band:first-child { margin-top: 0; }
 
 /* Startseite: Anlass-Boxen, ragen in den blauen Kopf hinein */
 main > section.start { margin-top: -3.5rem; position: relative; z-index: 5; }
+main > section.start.nah { margin-top: 1.75rem; }
+.zweispaltig { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 0 2.5rem; }
+.zweispaltig h2 { margin-top: 0; }
 .anlaesse { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 1.25rem; }
 .anlass { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1.25rem 1.35rem 1.1rem; box-shadow: 0 1px 2px rgba(15,45,63,.06), 0 4px 14px rgba(15,45,63,.07); }
 .anlass-kopf { display: flex; align-items: center; gap: .75rem; margin-bottom: .6rem; }
@@ -253,7 +256,7 @@ footer.site .note { color: #a9bcc7; }
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <div class="kopfleiste"><header class="site">
   <a class="brand" href="../"><img src="../logo/logo-hell.svg" alt="Urlaubshorizont" width="190" height="35"></a>
-  <nav aria-label="Hauptnavigation"><a href="../hotels-am-flughafen/">Flughafen</a><a href="../hotel-vor-der-kreuzfahrt/">Kreuzfahrt</a><a href="../hotels-fuer-konzerte-und-messen/">Konzerte & Messen</a><a href="../ueber-mich/" aria-current="page">Über mich</a></nav>
+  <nav aria-label="Hauptnavigation"><a href="../reiseziele/">Reiseziele</a><a href="../hotels-nach-anlass/">Hotels nach Anlass</a><a href="../ratgeber/">Ratgeber</a><a href="../ueber-mich/" aria-current="page">Über mich</a></nav>
 </header></div>
 <main id="inhalt">
 <section class="plain prose"><h1>Über mich</h1>
@@ -288,6 +291,7 @@ Für dich ändert sich am Preis nichts, und die Provision entscheidet nicht dar�
     </div>
     <nav aria-label="Anlässe"><a href="../hotels-am-flughafen/">Hotels am Flughafen</a><a href="../hotel-vor-der-kreuzfahrt/">Hotel vor der Kreuzfahrt</a><a href="../hotels-fuer-konzerte-und-messen/">Hotels für Konzerte und Messen</a></nav>
     <nav aria-label="Rechtliches">
+      <a href="../ratgeber/">Ratgeber</a>
       <a href="../ueber-mich/">Über mich</a>
       <a href="../impressum/">Impressum</a><a href="../impressum/#bildnachweise">Bildnachweise</a>
       <a href="../datenschutz/">Datenschutz</a>
