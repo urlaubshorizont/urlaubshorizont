@@ -6,17 +6,12 @@ Stimme (Briefing): Tabellen und Fakten neutral. Einleitungen, Kriterien, Empfehl
 """
 
 STARTSEITE = {
-    "titel": "Das passende Hotel für den Anlass",
-    "lead": ("Vor dem Abflug, vor der Kreuzfahrt, nach dem Konzert: Ich vergleiche Hotels danach, "
-             "wie nah sie am Terminal, am Hafen oder an der Arena liegen, mit berechneten Wegen statt Werbetexten."),
-    "methode": [
-        ("Feste Ankerpunkte", "Jede Seite dreht sich um einen Ort: Terminal, Kreuzfahrthafen, Arena oder Messe. "
-                              "Gezeigt werden alle Hotels im Umkreis, nicht nur eine Auswahl."),
-        ("Berechnete Wege", "Gehzeit oder Fahrzeit zum Ziel kommen aus Kartendaten und einer Routenberechnung, "
-                            "nicht aus Hotelbeschreibungen."),
-        ("Offene Quellen", "Grundlage sind die frei verfügbaren Daten von OpenStreetMap. "
-                           "Jede Seite nennt den Stand der Daten."),
-    ],
+    "titel": "Hotels in der Nähe von Flughafen, Kreuzfahrtterminal, Arena und Messe",
+    "lead": ("Ich vergleiche Hotels danach, wie weit sie vom Terminal, vom Hafen oder von der Halle entfernt sind. "
+             "Fußweg und Fahrzeit sind aus Kartendaten berechnet, nicht aus Angaben der Hotels übernommen."),
+    "spaeter": "Seiten zu {liste} sind in Arbeit.",
+    "methode": ("Alle Hotels stammen aus OpenStreetMap, jede Seite nennt ihren Datenstand. "
+                "Gezeigt werden alle Unterkünfte im Umkreis, nicht nur eine Auswahl."),
 }
 
 # Einleitung je Nische. Verfügbare Platzhalter: {name} {ort} {anzahl} {radius_km} {naechstes}
@@ -25,8 +20,8 @@ INTRO = {
     "flughafen": [
         "Rund um den {name} habe ich {anzahl} Hotels und Pensionen im Umkreis von {radius_km} km gefunden. "
         "Am nächsten liegt {naechstes} ({naechstes_weg}). {in_reichweite} Unterkünfte erreichst du in höchstens "
-        "{reichweite_min} Minuten mit dem Auto.",
-        "Die Tabelle sortiert nach Fahrzeit zum Terminal. Für frühe Flüge zählt vor allem der kurze Weg; "
+        "{reichweite_min} Minuten zu Fuß oder mit dem Auto.",
+        "Liegt ein Hotel in Laufweite, zeige ich zuerst den Fußweg, sonst die Fahrzeit zum Terminal. Für frühe Flüge zählt vor allem der kurze Weg; "
         "ob ein Hotel Parken für die Urlaubsdauer oder einen Shuttle anbietet, steht beim jeweiligen Angebot.",
     ],
     "kreuzfahrt": [
@@ -50,8 +45,8 @@ METHODE_KURZ = ("So habe ich verglichen: Alle Unterkünfte stammen aus OpenStree
                 "eingetragen sind. Preise folgen, sobald die Partnerdaten angebunden sind.")
 
 UEBER_MICH = """
-<p class="lead">Ich bin Steffen und betreibe Urlaubshorizont nebenbei. Die Idee: Hotels nicht nach Werbetexten
-auswählen, sondern danach, wie gut sie zum Anlass passen.</p>
+<p class="lead">Ich bin Steffen und betreibe Urlaubshorizont nebenbei. Wenn ich vor einem Flug, einer Kreuzfahrt
+oder einem Konzert ein Hotel suche, will ich vor allem wissen, wie weit es bis zum Ziel ist. Genau das zeigt diese Seite.</p>
 <h2>Wie ich vergleiche</h2>
 <p>Jede Seite gehört zu einem festen Ort: einem Flughafen, einem Kreuzfahrtterminal, einer Arena oder einem Messegelände.
 Für diesen Ort sammle ich alle Hotels und Pensionen im Umkreis und berechne den Weg dorthin, zu Fuß oder mit dem Auto.</p>

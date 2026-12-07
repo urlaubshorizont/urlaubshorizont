@@ -18,7 +18,7 @@ OUT = os.path.dirname(HERE)
 DATEN = os.path.join(OUT, "_daten", "orte")
 sys.path.insert(0, os.path.join(HERE, "config"))
 from seite import SITE  # noqa: E402
-from nischen import NISCHEN, ANKER, SCHWELLEN  # noqa: E402
+from nischen import NISCHEN, ANKER, SCHWELLEN, WEGE  # noqa: E402
 import texte  # noqa: E402
 
 E = html.escape
@@ -46,30 +46,77 @@ def modus(verkehr):
     return "zu Fuß" if verkehr == "fuss" else "mit dem Auto"
 
 
-def weg_kurz(w, verkehr):
+def weg(w, standard):
+    """Angezeigter Weg nach der Regel WEGE (nischen.py): Fußweg vorn, wenn er kürzer ist als die Autostrecke und
+    höchstens fuss_vorrang_max_min dauert; in Fuß-Nischen immer, sofern vorhanden.
+    Ergebnis: {verkehr, m, min, luft, alt} (verkehr None = nur Luftlinie)."""
     if not w:
-        return "–"
-    if w.get("minuten"):
-        return f"{w['minuten']} Min. {modus(verkehr)}"
-    return f"{km(w['luftlinie_m'])} Luftlinie"
+        return None
+    if "fuss" not in w and "auto" not in w:  # älteres Datenformat: ein Weg je Punkt
+        if w.get("minuten"):
+            return {"verkehr": w.get("verkehr", standard), "m": w["weg_m"], "min": w["minuten"],
+                    "luft": w["luftlinie_m"], "alt": None}
+        return {"verkehr": None, "m": None, "min": None, "luft": w["luftlinie_m"], "alt": None}
+    f, a = w.get("fuss"), w.get("auto")
+    if f and (standard == "fuss" or not a or (f["m"] <= a["m"] and f["min"] <= WEGE["fuss_vorrang_max_min"])):
+        return {"verkehr": "fuss", "m": f["m"], "min": f["min"], "luft": w["luftlinie_m"],
+                "alt": {"verkehr": "auto", **a} if a else None}
+    if a:
+        return {"verkehr": "auto", "m": a["m"], "min": a["min"], "luft": w["luftlinie_m"],
+                "alt": {"verkehr": "fuss", **f} if f else None}
+    return {"verkehr": None, "m": None, "min": None, "luft": w["luftlinie_m"], "alt": None}
 
 
-def weg_html(w, verkehr):
-    if not w:
-        return "–"
-    if w.get("minuten"):
-        return f"{w['minuten']} Min.<small>{km(w['weg_m'])} {modus(verkehr)}</small>"
-    return f"{km(w['luftlinie_m'])}<small>Luftlinie</small>"
+def weg_laenge(w, standard):
+    """Sortierschlüssel: Länge des angezeigten Wegs, sonst Luftlinie."""
+    r = weg(w, standard)
+    return (r["m"] or r["luft"]) if r else 10 ** 9
 
 
-def bester_weg(h):
+def weg_kurz(w, standard):
+    r = weg(w, standard)
+    if not r:
+        return "keine Angabe"
+    if r["min"]:
+        return f"{r['min']} Min. {modus(r['verkehr'])}"
+    return f"{km(r['luft'])} Luftlinie"
+
+
+def weg_html(w, standard):
+    r = weg(w, standard)
+    if not r:
+        return "keine Angabe"
+    if not r["min"]:
+        return f"{km(r['luft'])}<small>Luftlinie</small>"
+    out = f"{r['min']} Min.<small>{km(r['m'])} {modus(r['verkehr'])}</small>"
+    if standard == "auto" and r["verkehr"] == "fuss" and r["alt"]:
+        out += f"<small>Auto: {r['alt']['min']} Min.</small>"
+    return out
+
+
+def bester_weg(h, standard="auto"):
     ws = [w for w in h["wege"] if w]
-    return min(ws, key=lambda w: (w.get("minuten", 999), w["luftlinie_m"])) if ws else None
+    return min(ws, key=lambda w: weg_laenge(w, standard)) if ws else None
 
 
-def minuten(h):
-    w = bester_weg(h)
-    return w.get("minuten") if w else None
+def minuten(h, standard):
+    """Minuten für die Reichweite: in Fuß-Nischen nur Fußwege, sonst der angezeigte Weg."""
+    werte = []
+    for w in h["wege"]:
+        if not w:
+            continue
+        if standard == "fuss" and ("fuss" in w or "auto" in w):
+            if w.get("fuss"):
+                werte.append(w["fuss"]["min"])
+        else:
+            r = weg(w, standard)
+            if r and r["min"]:
+                werte.append(r["min"])
+    return min(werte) if werte else None
+
+
+def erreichbar(standard):
+    return "zu Fuß" if standard == "fuss" else "zu Fuß oder mit dem Auto"
 
 
 def sterne(h):
@@ -190,8 +237,6 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
 {verify}
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{root}apple-touch-icon.png">
-<link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/brygada-1918-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#0F2D3F">
 <style>
 {CSS}
@@ -200,14 +245,14 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
-<header class="site">
-  <a class="brand" href="{root}"><img src="{root}logo/zeichen.svg" alt="" width="38" height="38">{SITE['name']}</a>
+<div class="kopfleiste"><header class="site">
+  <a class="brand" href="{root}"><img src="{root}logo/zeichen.svg" alt="" width="30" height="30">{SITE['name']}</a>
   <nav aria-label="Hauptnavigation">{nav}</nav>
-</header>
+</header></div>
 <main id="inhalt">
 {body}
 </main>
-<footer class="site">
+<footer class="site"><div class="innen">
   <div class="foot-grid">
     <div>
       <p class="foot-brand">{SITE['name']}</p>
@@ -225,7 +270,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
   </div>
   <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Buchst du darüber, erhalte ich eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
   <p class="copy">© {SITE['year']} {SITE['name']}</p>
-</footer>
+</div></footer>
 {CONSENT_HTML if gtag else ""}
 </body>
 </html>
@@ -266,6 +311,7 @@ def lade_orte():
             d = json.load(f)
         punkte = [x for x in d["punkte"] if x.get("gefunden")]
         hotels = [h for h in d["hotels"] if bester_weg(h)]
+        hotels.sort(key=lambda h: weg_laenge(bester_weg(h, d["verkehr"]), d["verkehr"]))
         ok = len(punkte) > 0 and len(hotels) >= SCHWELLEN["min_hotels"]
         orte.append({"a": a, "n": n, "d": d, "punkte": d["punkte"], "hotels": hotels,
                      "url": f"{n['slug']}/{a['id']}/", "ok": ok})
@@ -334,20 +380,20 @@ def tipps(o, hotels, verkehr):
     gefunden = [i for i, p in enumerate(pts) if p.get("gefunden")]
     if len(gefunden) > 1:
         for i in gefunden:
-            h = min(hotels, key=lambda h: (h["wege"][i] or {}).get("minuten", 999))
+            h = min(hotels, key=lambda h: weg_laenge(h["wege"][i], verkehr))
             out.append((f"Am nächsten zu {pts[i]['name']}", h, weg_kurz(h["wege"][i], verkehr)))
             gesehen.add(h["id"])
     else:
-        out.append(("Kürzester Weg", hotels[0], weg_kurz(bester_weg(hotels[0]), verkehr)))
+        out.append(("Kürzester Weg", hotels[0], weg_kurz(bester_weg(hotels[0], verkehr), verkehr)))
         gesehen.add(hotels[0]["id"])
     vier = next((h for h in hotels if (h.get("sterne") or 0) >= 4 and h["id"] not in gesehen), None)
     if vier:
-        out.append(("Nächstes Haus mit 4+ Sternen", vier, weg_kurz(bester_weg(vier), verkehr)))
+        out.append(("Nächstes Haus mit 4+ Sternen", vier, weg_kurz(bester_weg(vier, verkehr), verkehr)))
         gesehen.add(vier["id"])
     kette = next((h for h in hotels if h.get("marke") and h["id"] not in gesehen), None)
     if kette:
-        out.append(("Nächstes Markenhotel", kette, f"{kette['marke']} · {weg_kurz(bester_weg(kette), verkehr)}"))
-    return "".join(f'<li><p class="label">{E(l)}</p><strong>{E(h["name"])}</strong><span>{E(t)}</span></li>' for l, h, t in out)
+        out.append(("Nächstes Markenhotel", kette, f"{weg_kurz(bester_weg(kette, verkehr), verkehr)}, {kette['marke']}"))
+    return "".join(f'<div><dt>{E(l)}</dt><dd>{E(h["name"])}<span>{E(t)}</span></dd></div>' for l, h, t in out)
 
 
 def faq(o, hotels, verkehr, reich_min, n_reich):
@@ -358,17 +404,17 @@ def faq(o, hotels, verkehr, reich_min, n_reich):
     if len(gef) > 1:
         teile = []
         for i in gef:
-            h = min(hotels, key=lambda h: (h["wege"][i] or {}).get("minuten", 999))
+            h = min(hotels, key=lambda h: weg_laenge(h["wege"][i], verkehr))
             teile.append(f"{pts[i]['name']}: {h['name']} ({weg_kurz(h['wege'][i], verkehr)})")
         qa.append((f"Welche Hotels liegen am nächsten an den Kreuzfahrtterminals in {a['ort']}?", "; ".join(teile) + "."))
     else:
         h = hotels[0]
         ziel = {"flughafen": f"am {a['name']}", "event": f"an {a['name']}"}.get(nische, f"an {a['name']}")
         qa.append((f"Welches Hotel liegt am nächsten {ziel}?",
-                   f"{h['name']}, {weg_kurz(bester_weg(h), verkehr)} entfernt (berechnet)."))
+                   f"{h['name']}, {weg_kurz(bester_weg(h, verkehr), verkehr)} entfernt (berechnet)."))
     qa.append(("Wie viele Hotels gibt es in der Nähe?",
                f"Im Umkreis von {km(o['d']['radius_m'])} liegen {len(hotels)} Unterkünfte mit Namen in den Kartendaten, "
-               f"davon {n_reich} in höchstens {reich_min} Minuten {modus(verkehr)}."))
+               f"davon {n_reich} in höchstens {reich_min} Minuten {erreichbar(verkehr)}."))
     if nische == "flughafen":
         nah = [h for h in hotels if bester_weg(h)["luftlinie_m"] <= 1000]
         qa.append(("Gibt es Hotels direkt am Terminal?",
@@ -383,7 +429,7 @@ def faq(o, hotels, verkehr, reich_min, n_reich):
                    "Das Terminal steht in den Reiseunterlagen der Reederei. Die Tabelle zeigt die Gehzeit zu jedem Terminal, "
                    "das ich in den Kartendaten gefunden habe."))
     elif nische == "event":
-        drei = ", ".join(f"{h['name']} ({weg_kurz(bester_weg(h), verkehr)})" for h in hotels[:3])
+        drei = ", ".join(f"{h['name']} ({weg_kurz(bester_weg(h, verkehr), verkehr)})" for h in hotels[:3])
         qa.append(("Komme ich nach der Veranstaltung zu Fuß zurück ins Hotel?",
                    f"Bei {n_reich} Unterkünften dauert der Fußweg höchstens {reich_min} Minuten. Am kürzesten: {drei}."))
     qa.append(("Wie aktuell sind die Angaben?",
@@ -398,10 +444,10 @@ def baue_finder(o, alle):
     pts = o["punkte"]
     gef = [i for i, p in enumerate(pts) if p.get("gefunden")]
     reich_min = texte.REICHWEITE_MIN[a["nische"]]
-    n_reich = sum(1 for h in o["hotels"] if (minuten(h) or 999) <= reich_min)
+    n_reich = sum(1 for h in o["hotels"] if (minuten(h, verkehr) or 999) <= reich_min)
     h0 = o["hotels"][0]
     werte = {"name": a["name"], "ort": a["ort"], "anzahl": len(o["hotels"]), "radius_km": km(d["radius_m"]).replace(" km", ""),
-             "naechstes": h0["name"], "naechstes_weg": weg_kurz(bester_weg(h0), verkehr),
+             "naechstes": h0["name"], "naechstes_weg": weg_kurz(bester_weg(h0, verkehr), verkehr),
              "in_reichweite": n_reich, "reichweite_min": reich_min,
              "terminals": " und ".join(", ".join(pts[i]["name"] for i in gef).rsplit(", ", 1))}
     intro = "".join(f"<p>{E(t.format(**werte))}</p>" for t in texte.INTRO[a["nische"]])
@@ -414,7 +460,7 @@ def baue_finder(o, alle):
         links = f'<a class="buchen" href="{E(link)}" {SPONSORED}>{E(label)}</a>'
         if h.get("website") and not ist_partner(h["website"]):
             links += f'<a href="{E(h["website"])}" rel="nofollow noopener" target="_blank">Website</a>'
-        info = " · ".join(x for x in (h["typ"], sterne(h), h.get("marke") or "") if x)
+        info = ", ".join(x for x in (h["typ"], sterne(h), h.get("marke") or "") if x)
         zellen = "".join(f'<td class="weg">{weg_html(h["wege"][i], verkehr)}</td>' for i in gef)
         zeilen += (f'<tr><td class="nr">{nr}</td><td class="hotel">{E(h["name"])}<small>{E(info)}</small>'
                    f'{"<small>" + E(h["adresse"]) + "</small>" if h.get("adresse") else ""}</td>{zellen}'
@@ -435,26 +481,27 @@ def baue_finder(o, alle):
 
     verwandt = [x for x in alle if x["ok"] and x is not o and (x["a"]["ort"] == a["ort"] or x["a"]["nische"] == a["nische"])]
     verwandt.sort(key=lambda x: (x["a"]["ort"] != a["ort"], x["a"]["name"]))
-    verw_html = "".join(f'<li><a href="../../{x["url"]}">{E(x["a"]["name"])}{"" if x["a"]["nische"] == a["nische"] else " · " + E(NAV_LABEL[x["a"]["nische"]])}</a></li>'
+    verw_html = "".join(f'<li><a href="../../{x["url"]}">{E(x["a"]["name"])}{"" if x["a"]["nische"] == a["nische"] else " (" + E(NAV_LABEL[x["a"]["nische"]]) + ")"}</a></li>'
                         for x in verwandt[:10])
 
-    methode = texte.METHODE_KURZ.format(verkehr="Fußweg" if verkehr == "fuss" else "Autofahrt")
-    titel_h1 = n["seitentitel"].format(name=a["name"], ort=a["ort"])
+    methode = texte.METHODE_KURZ.format(verkehr="Fußweg und Autofahrt")
+    titel_h1 = n["h1"].format(name=a["name"], ort=a["ort"])
+    titel_seo = n["seitentitel"].format(name=a["name"], ort=a["ort"])
     body = f"""
 <section class="finder-kopf">
   <p class="crumbs"><a href="../../">Start</a> / <a href="../">{E(n['titel'])}</a></p>
   <h1>{E(titel_h1)}</h1>
-  <p class="stand">Datenstand {datum(d['abruf'])} · {len(o['hotels'])} Unterkünfte · Umkreis {km(d['radius_m'])}</p>
+  <p class="stand">{len(o['hotels'])} Unterkünfte im Umkreis von {km(d['radius_m'])}, Datenstand {datum(d['abruf'])}</p>
   <div class="prose">{intro}</div>
   <div class="finder-grid">
     {karte(o, hotels)}
-    <div><ul class="tipps">{tipps(o, o['hotels'], verkehr)}</ul>{kriterien}{fakten}</div>
+    <div><h2 class="sr">Auf einen Blick</h2><dl class="kurz">{tipps(o, o['hotels'], verkehr)}</dl>{kriterien}{fakten}</div>
   </div>
 </section>
 
 <section aria-labelledby="h-vergleich">
   <div class="section-head"><h2 id="h-vergleich">Alle Unterkünfte im Vergleich</h2>
-  <p class="note">Sortiert nach {"Gehzeit" if verkehr == "fuss" else "Fahrzeit"}{"" if len(o["hotels"]) <= len(hotels) else f", die {len(hotels)} nächsten von {len(o['hotels'])}"}. Nummern wie in der Skizze.</p></div>
+  <p class="note">Sortiert nach Weglänge{", Fußweg zuerst, wenn er kürzer ist als die Autofahrt" if verkehr == "auto" else ""}{"" if len(o["hotels"]) <= len(hotels) else f", die {len(hotels)} nächsten von {len(o['hotels'])}"}. Nummern wie in der Skizze.</p></div>
   <div class="table-wrap"><table class="vergleich">
     <thead><tr><th scope="col">Nr.</th><th scope="col">Unterkunft</th>{kopf_wege}<th scope="col">Ansehen</th></tr></thead>
     <tbody>{zeilen}</tbody>
@@ -484,8 +531,8 @@ def baue_finder(o, alle):
              for i, h in enumerate(hotels, 1)]},
     ]
     desc = (f"{len(o['hotels'])} Unterkünfte nahe {a['name']} im Vergleich: berechnete "
-            f"{'Gehzeit' if verkehr == 'fuss' else 'Fahrzeit'}, Lage auf der Karte, nächstes Hotel: {h0['name']}.")
-    write(o["url"] + "index.html", page(o["url"] + "index.html", f"{titel_h1} | {SITE['name']}", desc, body,
+            f"{'Gehzeit' if verkehr == 'fuss' else 'Geh- und Fahrzeit'}, Lage auf der Karte, nächstes Hotel: {h0['name']}.")
+    write(o["url"] + "index.html", page(o["url"] + "index.html", f"{titel_seo} | {SITE['name']}", desc, body,
                                          a["nische"], jsonld=jsonld))
 
 
@@ -494,9 +541,7 @@ def baue_nische(key, n, orte):
     if not eigene:
         return False
     liste = "".join(
-        f'<li><a href="{o["a"]["id"]}/"><strong>{E(o["a"]["name"])}</strong>'
-        f'<small>{len(o["hotels"])} Unterkünfte · nächstes: {E(o["hotels"][0]["name"])}</small>'
-        f'<span class="mono">{E(weg_kurz(bester_weg(o["hotels"][0]), o["d"]["verkehr"]))}</span></a></li>' for o in eigene)
+        orts_zeile(o, "") for o in eigene)
     body = f"""
 <section class="plain">
   <p class="crumbs"><a href="../">Start</a></p>
@@ -510,35 +555,33 @@ def baue_nische(key, n, orte):
 
 
 # ---------------------------------------------------------------- Startseite und Textseiten
+def orts_zeile(o, pfad):
+    v = o["d"]["verkehr"]
+    return (f'<li><div><a href="{pfad}{o["a"]["id"]}/">{E(o["a"]["name"])}</a>'
+            f'<small>{len(o["hotels"])} Unterkünfte, am nächsten: {E(o["hotels"][0]["name"])}</small></div>'
+            f'<span class="mono">{E(weg_kurz(bester_weg(o["hotels"][0], v), v))}</span></li>')
+
+
 def baue_start(orte, aktive):
-    kacheln = ""
-    for k, n in NISCHEN.items():
-        anz = sum(1 for o in orte if o["ok"] and o["a"]["nische"] == k)
-        if k in aktive:
-            kacheln += (f'<li><a class="kachel" href="{n["slug"]}/"><h3>{E(n["titel"])}</h3><p>{E(n["kurz"])}</p>'
-                        f'<span class="mono">{anz} {"Ort" if anz == 1 else "Orte"} →</span></a></li>')
-        elif n.get("linie") == "zweite":
-            kacheln += (f'<li><div class="kachel leise"><h3>{E(n["titel"])}</h3><p>{E(n["kurz"])}</p>'
-                        f'<span class="mono">In Vorbereitung</span></div></li>')
     st = texte.STARTSEITE
-    methode = "".join(f"<div><h3>{E(t)}</h3><p>{E(x)}</p></div>" for t, x in st["methode"])
+    teile = ""
+    for k, n in NISCHEN.items():
+        eigene = sorted([o for o in orte if o["ok"] and o["a"]["nische"] == k], key=lambda o: o["a"]["name"])
+        if k in aktive and eigene:
+            teile += (f'<div class="anlass"><h2><a href="{n["slug"]}/">{E(n["titel"])}</a></h2><p>{E(n["kurz"])}</p>'
+                      f'<ul class="orte">{"".join(orts_zeile(o, n["slug"] + "/") for o in eigene)}</ul></div>')
+    spaeter = [n["titel"] for k, n in NISCHEN.items() if n.get("linie") == "zweite"]
     body = f"""
-<section class="hero">
+<section class="start">
   <h1>{E(st['titel'])}</h1>
   <p class="lead">{E(st['lead'])}</p>
-</section>
-<section aria-labelledby="h-anlass">
-  <div class="section-head"><h2 id="h-anlass">Wofür suchst du ein Hotel?</h2></div>
-  <ul class="kacheln">{kacheln}</ul>
-</section>
-<section class="method" aria-labelledby="h-methode">
-  <h2 id="h-methode">So vergleiche ich</h2>
-  <div class="method-grid">{methode}</div>
-  <p class="note" style="margin-top:1.5rem"><a href="ueber-mich/">Mehr über die Methode und die Datenquellen</a></p>
+  {teile}
+  <p class="spaeter">{E(st['spaeter'].format(liste=" und ".join(spaeter)))}</p>
+  <p class="note">{E(st['methode'])} <a href="ueber-mich/">Mehr zur Methode</a></p>
 </section>"""
     write("index.html", page("index.html", f"{SITE['name']}: {SITE['claim']}",
-                             "Hotels nach Anlass vergleichen: am Flughafen, vor der Kreuzfahrt, nahe Arenen und Messen. "
-                             "Mit berechneten Wegen und Lageskizze.", body, "home"))
+                             "Hotels in der Nähe von Flughäfen, Kreuzfahrtterminals, Arenen und Messen, "
+                             "mit berechnetem Fußweg und Fahrzeit.", body, "home"))
 
 
 def baue_textseiten():

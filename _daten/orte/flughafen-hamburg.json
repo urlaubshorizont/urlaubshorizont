@@ -4,7 +4,13 @@
   "nische": "flughafen",
   "name": "Flughafen Hamburg",
   "ort": "Hamburg",
-  "code": "HAM"
+  "code": "HAM",
+  "fakten": {
+   "html": "<p>Für Urlaubsparker empfiehlt der Flughafen die Parkhäuser P1 und P2 direkt an den Terminals sowie das Parkhaus P8-9 („Holiday“). Die Preise hängen von Reisezeit und Buchungszeitpunkt ab.</p>",
+   "quelle": "https://www.hamburg-airport.de/en/transport-parking/parking/long-stay",
+   "quelle_name": "Hamburg Airport",
+   "stand": "Dezember 2026"
+  }
  },
  "punkte": [
   {
@@ -13,21 +19,18 @@
    "lat": 53.6316,
    "lon": 9.9886,
    "gefunden": true,
-   "lat_osm": 53.629769,
-   "lon_osm": 10.001495,
+   "lat_osm": 53.63052,
+   "lon_osm": 10.001286,
    "osm_treffer": [
-    "",
-    "Geschäftsfliegerzentrum",
     "Terminal 1",
     "Terminal 2",
-    "",
     "Terminal 3"
    ]
   }
  ],
  "radius_m": 8000,
  "verkehr": "auto",
- "abruf": "2026-12-07T14:34Z",
+ "abruf": "2026-12-07T14:50Z",
  "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
  "hotels": [
   {
@@ -44,14 +47,19 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 536,
-     "weg_m": 970,
-     "minuten": 4,
-     "verkehr": "auto"
+     "luftlinie_m": 508,
+     "fuss": {
+      "m": 802,
+      "min": 11
+     },
+     "auto": {
+      "m": 970,
+      "min": 4
+     }
     }
    ]
   },
@@ -62,21 +70,26 @@
    "lat": 53.625006,
    "lon": 10.010875,
    "sterne": 3.0,
-   "marke": "Sunflower Management GmbH & Co. KG",
+   "marke": null,
    "website": "https://www.leonardo-hotels.com/leonardo-inn-hotel-hamburg-airport",
    "adresse": "Zeppelinstraße 12, 22335 Hamburg",
    "zimmer": "37",
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 814,
-     "weg_m": 1074,
-     "minuten": 4,
-     "verkehr": "auto"
+     "luftlinie_m": 881,
+     "fuss": {
+      "m": 932,
+      "min": 9
+     },
+     "auto": {
+      "m": 1074,
+      "min": 4
+     }
     }
    ]
   },
@@ -94,39 +107,19 @@
    "rollstuhl": "yes",
    "hunde": "yes",
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 950,
-     "weg_m": 1232,
-     "minuten": 4,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w115021340",
-   "name": "Airport Hostel Hamburg",
-   "typ": "Hostel",
-   "lat": 53.622114,
-   "lon": 10.010083,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.airport-hostel.de/",
-   "adresse": "Alsterkrugchaussee 439, 22335 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 1022,
-     "weg_m": 1400,
-     "minuten": 4,
-     "verkehr": "auto"
+     "luftlinie_m": 1025,
+     "fuss": {
+      "m": 1085,
+      "min": 10
+     },
+     "auto": {
+      "m": 1232,
+      "min": 4
+     }
     }
    ]
   },
@@ -144,64 +137,49 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 994,
-     "weg_m": 1449,
-     "minuten": 5,
-     "verkehr": "auto"
+     "luftlinie_m": 1071,
+     "fuss": {
+      "m": 1216,
+      "min": 12
+     },
+     "auto": {
+      "m": 1449,
+      "min": 5
+     }
     }
    ]
   },
   {
-   "id": "osm-w89615757",
-   "name": "Hotel Denbu",
-   "typ": "Hotel",
-   "lat": 53.617931,
-   "lon": 10.004302,
-   "sterne": 3.0,
-   "marke": "DTN Hotel GmbH",
-   "website": "https://www.hotel-denbu.de/",
-   "adresse": "Traute-Lafrenz-Straße 171, 22297 Hamburg",
-   "zimmer": "37",
+   "id": "osm-w115021340",
+   "name": "Airport Hostel Hamburg",
+   "typ": "Hostel",
+   "lat": 53.622114,
+   "lon": 10.010083,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.airport-hostel.de/",
+   "adresse": "Alsterkrugchaussee 439, 22335 Hamburg",
+   "zimmer": null,
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1329,
-     "weg_m": 2115,
-     "minuten": 5,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w606832095",
-   "name": "Courtyard by Marriott Hamburg Airport",
-   "typ": "Hotel",
-   "lat": 53.640209,
-   "lon": 10.012032,
-   "sterne": null,
-   "marke": "Courtyard",
-   "website": "https://www.marriott.de/hotels/travel/hamcy-courtyard-hamburg-airport/",
-   "adresse": "Flughafenstraße 47, 22415 Hamburg",
-   "zimmer": "159",
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 1353,
-     "weg_m": 1821,
-     "minuten": 5,
-     "verkehr": "auto"
+     "luftlinie_m": 1100,
+     "fuss": {
+      "m": 1303,
+      "min": 12
+     },
+     "auto": {
+      "m": 1400,
+      "min": 4
+     }
     }
    ]
   },
@@ -219,14 +197,49 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1355,
-     "weg_m": 1815,
-     "minuten": 5,
-     "verkehr": "auto"
+     "luftlinie_m": 1293,
+     "fuss": {
+      "m": 1639,
+      "min": 22
+     },
+     "auto": {
+      "m": 1815,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w606832095",
+   "name": "Courtyard by Marriott Hamburg Airport",
+   "typ": "Hotel",
+   "lat": 53.640209,
+   "lon": 10.012032,
+   "sterne": null,
+   "marke": "Courtyard",
+   "website": "https://www.marriott.de/hotels/travel/hamcy-courtyard-hamburg-airport/",
+   "adresse": "Flughafenstraße 47, 22415 Hamburg",
+   "zimmer": "159",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1289,
+     "fuss": {
+      "m": 1678,
+      "min": 22
+     },
+     "auto": {
+      "m": 1821,
+      "min": 5
+     }
     }
    ]
   },
@@ -237,21 +250,56 @@
    "lat": 53.641347,
    "lon": 10.012035,
    "sterne": null,
-   "marke": "meinHotel GmbH",
+   "marke": null,
    "website": "https://www.meinhotelinhamburg.de/",
    "adresse": "Langenhorner Chaussee 99, 22415 Hamburg",
    "zimmer": null,
    "rollstuhl": "limited",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1463,
-     "weg_m": 2009,
-     "minuten": 6,
-     "verkehr": "auto"
+     "luftlinie_m": 1397,
+     "fuss": {
+      "m": 1818,
+      "min": 24
+     },
+     "auto": {
+      "m": 2009,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w89615757",
+   "name": "Hotel Denbu",
+   "typ": "Hotel",
+   "lat": 53.617931,
+   "lon": 10.004302,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-denbu.de/",
+   "adresse": "Traute-Lafrenz-Straße 171, 22297 Hamburg",
+   "zimmer": "37",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1414,
+     "fuss": {
+      "m": 1913,
+      "min": 21
+     },
+     "auto": {
+      "m": 2115,
+      "min": 5
+     }
     }
    ]
   },
@@ -262,46 +310,26 @@
    "lat": 53.643218,
    "lon": 10.012512,
    "sterne": null,
-   "marke": "INA Hotel GmbH",
+   "marke": null,
    "website": "https://www.centro-hotels.de/de/standorte/hamburg/",
    "adresse": "Langenhorner Chaussee 125, 22415 Hamburg",
    "zimmer": "71",
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1663,
-     "weg_m": 2217,
-     "minuten": 6,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w302506463",
-   "name": "Appartello",
-   "typ": "Hotel",
-   "lat": 53.614455,
-   "lon": 10.000608,
-   "sterne": 3.0,
-   "marke": null,
-   "website": "https://www.appartello.de",
-   "adresse": "Sportallee 4, 22335 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 1704,
-     "weg_m": 2663,
-     "minuten": 6,
-     "verkehr": "auto"
+     "luftlinie_m": 1594,
+     "fuss": {
+      "m": 2029,
+      "min": 27
+     },
+     "auto": {
+      "m": 2217,
+      "min": 6
+     }
     }
    ]
   },
@@ -312,21 +340,26 @@
    "lat": 53.646041,
    "lon": 10.012088,
    "sterne": null,
-   "marke": "KOCKS Hotel garni GmbH",
+   "marke": null,
    "website": "https://www.cockpithotel.de/",
    "adresse": null,
    "zimmer": "40",
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1939,
-     "weg_m": 2705,
-     "minuten": 7,
-     "verkehr": "auto"
+     "luftlinie_m": 1867,
+     "fuss": {
+      "m": 2516,
+      "min": 34
+     },
+     "auto": {
+      "m": 2705,
+      "min": 7
+     }
     }
    ]
   },
@@ -344,164 +377,49 @@
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 2030,
-     "weg_m": 2749,
-     "minuten": 7,
-     "verkehr": "auto"
+     "luftlinie_m": 1955,
+     "fuss": {
+      "m": 2580,
+      "min": 35
+     },
+     "auto": {
+      "m": 2749,
+      "min": 7
+     }
     }
    ]
   },
   {
-   "id": "osm-n766850284",
-   "name": "PLAZA INN Hamburg City Nord",
+   "id": "osm-w302506463",
+   "name": "Appartello",
    "typ": "Hotel",
-   "lat": 53.620415,
-   "lon": 10.032586,
-   "sterne": null,
-   "marke": "PLAZA INN",
-   "website": "https://plazahotels.de/de/hotels/hotel-hamburg-ohlsdorf",
-   "adresse": "Alsterdorfer Straße 575a",
-   "zimmer": null,
-   "rollstuhl": "limited",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 2299,
-     "weg_m": 3547,
-     "minuten": 7,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n1297455013",
-   "name": "Drei Eichen",
-   "typ": "Pension",
-   "lat": 53.613389,
-   "lon": 9.978456,
-   "sterne": null,
+   "lat": 53.614455,
+   "lon": 10.000608,
+   "sterne": 3.0,
    "marke": null,
-   "website": null,
-   "adresse": null,
+   "website": "https://www.appartello.de",
+   "adresse": "Sportallee 4, 22335 Hamburg",
    "zimmer": null,
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 2372,
-     "weg_m": 3615,
-     "minuten": 7,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w26933848",
-   "name": "Fore",
-   "typ": "Hotel",
-   "lat": 53.602195,
-   "lon": 10.027396,
-   "sterne": null,
-   "marke": "numa",
-   "website": "https://numastays.com/locations/fore",
-   "adresse": "Kapstadtring 1, 22297 Hamburg",
-   "zimmer": "143",
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 3510,
-     "weg_m": 4034,
-     "minuten": 7,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w993680643",
-   "name": "Holiday Inn Hamburg - City Nord",
-   "typ": "Hotel",
-   "lat": 53.601256,
-   "lon": 10.027921,
-   "sterne": null,
-   "marke": "Holiday Inn",
-   "website": "https://www.ihg.com/holidayinn/hotels/de/de/hamburg/hamci/hoteldetail",
-   "adresse": "Kapstadtring 2a, 22297 Hamburg",
-   "zimmer": "297",
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 3618,
-     "weg_m": 4090,
-     "minuten": 7,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n6543390563",
-   "name": "Pension Just Sleep",
-   "typ": "Hotel",
-   "lat": 53.601761,
-   "lon": 10.023089,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.booking.com/hotel/de/hostel-city-nord.html",
-   "adresse": "Mexikoring 7, 22297 Hamburg",
-   "zimmer": "16",
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 3425,
-     "weg_m": 4099,
-     "minuten": 8,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w999617029",
-   "name": "Leonardo Hotel Hamburg City Nord",
-   "typ": "Hotel",
-   "lat": 53.601351,
-   "lon": 10.023658,
-   "sterne": null,
-   "marke": "Leonardo Boutique",
-   "website": "https://www.leonardo-hotels.de/leonardo-hotel-hamburg-city-nord",
-   "adresse": "Mexikoring 1, 22297 Hamburg",
-   "zimmer": "182",
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 3482,
-     "weg_m": 4099,
-     "minuten": 8,
-     "verkehr": "auto"
+     "luftlinie_m": 1787,
+     "fuss": {
+      "m": 2678,
+      "min": 36
+     },
+     "auto": {
+      "m": 2663,
+      "min": 6
+     }
     }
    ]
   },
@@ -519,39 +437,199 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1871,
-     "weg_m": 4208,
-     "minuten": 9,
-     "verkehr": "auto"
+     "luftlinie_m": 1953,
+     "fuss": {
+      "m": 2883,
+      "min": 38
+     },
+     "auto": {
+      "m": 4208,
+      "min": 9
+     }
     }
    ]
   },
   {
-   "id": "osm-n6985127314",
-   "name": "Entrée Gross Borstel Garni Hotel",
+   "id": "osm-n766850284",
+   "name": "PLAZA INN Hamburg City Nord",
    "typ": "Hotel",
-   "lat": 53.609143,
-   "lon": 9.976173,
-   "sterne": 3.0,
-   "marke": "Hotel-mix.de",
-   "website": "https://entree-gross-borstel-garni-hotel-hamburg.hotel-mix.de/",
-   "adresse": "Borsteler Chaussee 168, 22453 Hamburg",
-   "zimmer": "20",
-   "rollstuhl": "no",
+   "lat": 53.620415,
+   "lon": 10.032586,
+   "sterne": null,
+   "marke": "PLAZA INN",
+   "website": "https://plazahotels.de/de/hotels/hotel-hamburg-ohlsdorf",
+   "adresse": "Alsterdorfer Straße 575a",
+   "zimmer": null,
+   "rollstuhl": "limited",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 2837,
-     "weg_m": 4425,
-     "minuten": 9,
-     "verkehr": "auto"
+     "luftlinie_m": 2350,
+     "fuss": {
+      "m": 3287,
+      "min": 42
+     },
+     "auto": {
+      "m": 3547,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1297455013",
+   "name": "Drei Eichen",
+   "typ": "Pension",
+   "lat": 53.613389,
+   "lon": 9.978456,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2428,
+     "fuss": {
+      "m": 3454,
+      "min": 46
+     },
+     "auto": {
+      "m": 3615,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6543390563",
+   "name": "Pension Just Sleep",
+   "typ": "Hotel",
+   "lat": 53.601761,
+   "lon": 10.023089,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.booking.com/hotel/de/hostel-city-nord.html",
+   "adresse": "Mexikoring 7, 22297 Hamburg",
+   "zimmer": "16",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3506,
+     "fuss": {
+      "m": 3945,
+      "min": 46
+     },
+     "auto": {
+      "m": 4099,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w999617029",
+   "name": "Leonardo Hotel Hamburg City Nord",
+   "typ": "Hotel",
+   "lat": 53.601351,
+   "lon": 10.023658,
+   "sterne": null,
+   "marke": "Leonardo Boutique",
+   "website": "https://www.leonardo-hotels.de/leonardo-hotel-hamburg-city-nord",
+   "adresse": "Mexikoring 1, 22297 Hamburg",
+   "zimmer": "182",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3563,
+     "fuss": {
+      "m": 4027,
+      "min": 47
+     },
+     "auto": {
+      "m": 4099,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w26933848",
+   "name": "Fore",
+   "typ": "Hotel",
+   "lat": 53.602195,
+   "lon": 10.027396,
+   "sterne": null,
+   "marke": null,
+   "website": "https://numastays.com/locations/fore",
+   "adresse": "Kapstadtring 1, 22297 Hamburg",
+   "zimmer": "143",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3590,
+     "fuss": {
+      "m": 4090,
+      "min": 47
+     },
+     "auto": {
+      "m": 4034,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w993680643",
+   "name": "Holiday Inn Hamburg - City Nord",
+   "typ": "Hotel",
+   "lat": 53.601256,
+   "lon": 10.027921,
+   "sterne": null,
+   "marke": "Holiday Inn",
+   "website": "https://www.ihg.com/holidayinn/hotels/de/de/hamburg/hamci/hoteldetail",
+   "adresse": "Kapstadtring 2a, 22297 Hamburg",
+   "zimmer": "297",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3698,
+     "fuss": {
+      "m": 4201,
+      "min": 49
+     },
+     "auto": {
+      "m": 4090,
+      "min": 7
+     }
     }
    ]
   },
@@ -569,14 +647,49 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 2862,
-     "weg_m": 4255,
-     "minuten": 9,
-     "verkehr": "auto"
+     "luftlinie_m": 2927,
+     "fuss": {
+      "m": 4098,
+      "min": 55
+     },
+     "auto": {
+      "m": 4255,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6985127314",
+   "name": "Entrée Gross Borstel Garni Hotel",
+   "typ": "Hotel",
+   "lat": 53.609143,
+   "lon": 9.976173,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://entree-gross-borstel-garni-hotel-hamburg.hotel-mix.de/",
+   "adresse": "Borsteler Chaussee 168, 22453 Hamburg",
+   "zimmer": "20",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2897,
+     "fuss": {
+      "m": 4140,
+      "min": 55
+     },
+     "auto": {
+      "m": 4425,
+      "min": 9
+     }
     }
    ]
   },
@@ -594,114 +707,19 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 2920,
-     "weg_m": 4672,
-     "minuten": 9,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w48548847",
-   "name": "Garner Hotel Hamburg Nord",
-   "typ": "Hotel",
-   "lat": 53.60889,
-   "lon": 10.050961,
-   "sterne": null,
-   "marke": "InterContinental Hotels Group PLC",
-   "website": "https://www.ihg.com/garner-hotels/hotels/de/de/hamburg/hamsh/hoteldetail",
-   "adresse": "Steilshooper Allee 53, 22309 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "limited",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 4004,
-     "weg_m": 5098,
-     "minuten": 9,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n501590157",
-   "name": "Heikotel Wiki",
-   "typ": "Hotel",
-   "lat": 53.599526,
-   "lon": 10.038898,
-   "sterne": 3.0,
-   "marke": null,
-   "website": null,
-   "adresse": "Lauensteinstraße 15, 22307 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 4171,
-     "weg_m": 5557,
-     "minuten": 10,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n684289023",
-   "name": "Das Nest Boardinghouse",
-   "typ": "Pension",
-   "lat": 53.641147,
-   "lon": 9.954439,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.das-nest-hamburg.de",
-   "adresse": "Emmy-Beckmann-Weg 28, 22455 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 3350,
-     "weg_m": 6639,
-     "minuten": 11,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w204456588",
-   "name": "Pension Langenhorn",
-   "typ": "Pension",
-   "lat": 53.660539,
-   "lon": 10.005489,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": "Oehleckerring 6, 22419 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 3432,
-     "weg_m": 5160,
-     "minuten": 11,
-     "verkehr": "auto"
+     "luftlinie_m": 2838,
+     "fuss": {
+      "m": 4143,
+      "min": 49
+     },
+     "auto": {
+      "m": 4672,
+      "min": 9
+     }
     }
    ]
   },
@@ -719,14 +737,139 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 3455,
-     "weg_m": 5108,
-     "minuten": 11,
-     "verkehr": "auto"
+     "luftlinie_m": 3429,
+     "fuss": {
+      "m": 4347,
+      "min": 58
+     },
+     "auto": {
+      "m": 5108,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w204456588",
+   "name": "Pension Langenhorn",
+   "typ": "Pension",
+   "lat": 53.660539,
+   "lon": 10.005489,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Oehleckerring 6, 22419 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3349,
+     "fuss": {
+      "m": 4425,
+      "min": 59
+     },
+     "auto": {
+      "m": 5160,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n501590157",
+   "name": "Heikotel Wiki",
+   "typ": "Hotel",
+   "lat": 53.599526,
+   "lon": 10.038898,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Lauensteinstraße 15, 22307 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4246,
+     "fuss": {
+      "m": 4964,
+      "min": 58
+     },
+     "auto": {
+      "m": 5557,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w48548847",
+   "name": "Garner Hotel Hamburg Nord",
+   "typ": "Hotel",
+   "lat": 53.60889,
+   "lon": 10.050961,
+   "sterne": null,
+   "marke": "InterContinental Hotels Group PLC",
+   "website": "https://www.ihg.com/garner-hotels/hotels/de/de/hamburg/hamsh/hoteldetail",
+   "adresse": "Steilshooper Allee 53, 22309 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4064,
+     "fuss": {
+      "m": 5184,
+      "min": 62
+     },
+     "auto": {
+      "m": 5098,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4691422118",
+   "name": "Hotel Richter",
+   "typ": "Hotel",
+   "lat": 53.60584,
+   "lon": 10.052107,
+   "sterne": null,
+   "marke": null,
+   "website": "https://wm-hotels.com/wm-hotel-richter-hamburg/",
+   "adresse": "Hermann-Buck-Weg 5, 22309 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4332,
+     "fuss": {
+      "m": 5438,
+      "min": 63
+     },
+     "auto": {
+      "m": 5975,
+      "min": 11
+     }
     }
    ]
   },
@@ -744,364 +887,19 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 3941,
-     "weg_m": 5553,
-     "minuten": 11,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w82534955",
-   "name": "Hotel Engel",
-   "typ": "Hotel",
-   "lat": 53.606328,
-   "lon": 9.955615,
-   "sterne": null,
-   "marke": "Hotel Engel GmbH & Co. KG",
-   "website": "https://www.hotel-engel-hamburg.de/",
-   "adresse": "Niendorfer Straße 55-59, 22529 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 3994,
-     "weg_m": 5874,
-     "minuten": 11,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n4691422118",
-   "name": "Hotel Richter",
-   "typ": "Hotel",
-   "lat": 53.60584,
-   "lon": 10.052107,
-   "sterne": null,
-   "marke": "Hotel Richter",
-   "website": "https://wm-hotels.com/wm-hotel-richter-hamburg/",
-   "adresse": "Hermann-Buck-Weg 5, 22309 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 4269,
-     "weg_m": 5975,
-     "minuten": 11,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w1515462701",
-   "name": "Hansa Residence",
-   "typ": "Hotel",
-   "lat": 53.606133,
-   "lon": 10.054781,
-   "sterne": null,
-   "marke": "Octillion Residence GmbH",
-   "website": "https://www.hansa-residence.com/",
-   "adresse": "Steilshooper Straße 301",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 4389,
-     "weg_m": 5896,
-     "minuten": 11,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n3088779943",
-   "name": "Heikotel - Hotel Am Stadtpark",
-   "typ": "Hotel",
-   "lat": 53.5858,
-   "lon": 10.031895,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": "Flüggestraße 5, 22303 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5284,
-     "weg_m": 6120,
-     "minuten": 11,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n1592197706",
-   "name": "Heikotel – Hotel Stadtpark Residenz",
-   "typ": "Hotel",
-   "lat": 53.585883,
-   "lon": 10.032286,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": "Flüggestraße 6, 22303 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5286,
-     "weg_m": 6114,
-     "minuten": 11,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n13293451623",
-   "name": "MüdeMöwe",
-   "typ": "Pension",
-   "lat": 53.632737,
-   "lon": 9.958652,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": "Sperberhorst 25, 22459 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 2844,
-     "weg_m": 6912,
-     "minuten": 12,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w134905717",
-   "name": "Dorint-Hotel",
-   "typ": "Hotel",
-   "lat": 53.588542,
-   "lon": 9.973581,
-   "sterne": null,
-   "marke": "Dorint",
-   "website": "https://hotel-hamburg-eppendorf.dorint.com/",
-   "adresse": "Martinistraße 72, 20251 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 4940,
-     "weg_m": 6349,
-     "minuten": 12,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w225806266",
-   "name": "Hood House",
-   "typ": "Hotel",
-   "lat": 53.585445,
-   "lon": 10.007818,
-   "sterne": null,
-   "marke": "Hood House",
-   "website": "https://www.hood-house.de/",
-   "adresse": "Poßmoorweg 6, 22301 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 4946,
-     "weg_m": 6708,
-     "minuten": 12,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w136062463",
-   "name": "Hotel Heuberg",
-   "typ": "Hotel",
-   "lat": 53.67197,
-   "lon": 9.96919,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.hotel-heuberg.de",
-   "adresse": "Kahlenkamp 2, 22848 Norderstedt",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5153,
-     "weg_m": 6989,
-     "minuten": 12,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n3463218673",
-   "name": "Zum Bramfelder Hof",
-   "typ": "Hotel",
-   "lat": 53.611456,
-   "lon": 10.073657,
-   "sterne": null,
-   "marke": "Martin Shala",
-   "website": "http://www.zumbramfelderhof.de/",
-   "adresse": "Bramfelder Chaussee 217, 22177 Hamburg",
-   "zimmer": "8",
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5177,
-     "weg_m": 6771,
-     "minuten": 12,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n7182204715",
-   "name": "IntercityHotel Hamburg-Barmbek",
-   "typ": "Hotel",
-   "lat": 53.588197,
-   "lon": 10.045616,
-   "sterne": null,
-   "marke": "IntercityHotel",
-   "website": "https://www.intercityhotel.com/hotels/alle-hotels/deutschland/hamburg/intercityhotel-hamburg-barmbek",
-   "adresse": "Fuhlsbüttler Straße 101, 22305 Hamburg",
-   "zimmer": "221",
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5463,
-     "weg_m": 6509,
-     "minuten": 12,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w262972709",
-   "name": "B&B Hotel Hamburg-Nord",
-   "typ": "Hotel",
-   "lat": 53.592004,
-   "lon": 10.055866,
-   "sterne": null,
-   "marke": "B&B Hotels",
-   "website": "https://www.hotel-bb.com/de/hotel/hamburg-nord",
-   "adresse": "Habichtstraße 62/64, 22305 Hamburg",
-   "zimmer": "160",
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5523,
-     "weg_m": 6522,
-     "minuten": 12,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w827085686",
-   "name": "ibis Styles Hamburg-Barmbek",
-   "typ": "Hotel",
-   "lat": 53.586244,
-   "lon": 10.046966,
-   "sterne": null,
-   "marke": "Ibis Styles",
-   "website": null,
-   "adresse": "Fuhlsbüttler Straße 24, 22305 Hamburg",
-   "zimmer": "188",
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5694,
-     "weg_m": 6846,
-     "minuten": 12,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n8155366174",
-   "name": "Studio Feuerfest",
-   "typ": "Pension",
-   "lat": 53.586532,
-   "lon": 10.048523,
-   "sterne": null,
-   "marke": null,
-   "website": "https://studiofeuerfest.de/",
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5722,
-     "weg_m": 6908,
-     "minuten": 12,
-     "verkehr": "auto"
+     "luftlinie_m": 4011,
+     "fuss": {
+      "m": 5693,
+      "min": 76
+     },
+     "auto": {
+      "m": 5553,
+      "min": 11
+     }
     }
    ]
   },
@@ -1119,39 +917,259 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 4272,
-     "weg_m": 6492,
-     "minuten": 13,
-     "verkehr": "auto"
+     "luftlinie_m": 4246,
+     "fuss": {
+      "m": 5594,
+      "min": 75
+     },
+     "auto": {
+      "m": 6492,
+      "min": 13
+     }
     }
    ]
   },
   {
-   "id": "osm-w56029609",
-   "name": "Hotel Cristobal",
+   "id": "osm-w82534955",
+   "name": "Hotel Engel",
    "typ": "Hotel",
-   "lat": 53.582545,
-   "lon": 10.00866,
-   "sterne": 3.0,
+   "lat": 53.606328,
+   "lon": 9.955615,
+   "sterne": null,
    "marke": null,
-   "website": null,
-   "adresse": "Dorotheenstraße 52, 22301 Hamburg",
+   "website": "https://www.hotel-engel-hamburg.de/",
+   "adresse": "Niendorfer Straße 55-59, 22529 Hamburg",
    "zimmer": null,
-   "rollstuhl": "limited",
+   "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 5272,
-     "weg_m": 7006,
-     "minuten": 13,
-     "verkehr": "auto"
+     "luftlinie_m": 4039,
+     "fuss": {
+      "m": 5646,
+      "min": 72
+     },
+     "auto": {
+      "m": 5874,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1515462701",
+   "name": "Hansa Residence",
+   "typ": "Hotel",
+   "lat": 53.606133,
+   "lon": 10.054781,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hansa-residence.com/",
+   "adresse": "Steilshooper Straße 301",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4450,
+     "fuss": {
+      "m": 6121,
+      "min": 79
+     },
+     "auto": {
+      "m": 5896,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1592197706",
+   "name": "Heikotel – Hotel Stadtpark Residenz",
+   "typ": "Hotel",
+   "lat": 53.585883,
+   "lon": 10.032286,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Flüggestraße 6, 22303 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5368,
+     "fuss": {
+      "m": 6284,
+      "min": 75
+     },
+     "auto": {
+      "m": 6114,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3088779943",
+   "name": "Heikotel - Hotel Am Stadtpark",
+   "typ": "Hotel",
+   "lat": 53.5858,
+   "lon": 10.031895,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Flüggestraße 5, 22303 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5367,
+     "fuss": {
+      "m": 6289,
+      "min": 75
+     },
+     "auto": {
+      "m": 6120,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w134905717",
+   "name": "Dorint-Hotel",
+   "typ": "Hotel",
+   "lat": 53.588542,
+   "lon": 9.973581,
+   "sterne": null,
+   "marke": "Dorint",
+   "website": "https://hotel-hamburg-eppendorf.dorint.com/",
+   "adresse": "Martinistraße 72, 20251 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5013,
+     "fuss": {
+      "m": 6871,
+      "min": 92
+     },
+     "auto": {
+      "m": 6349,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n684289023",
+   "name": "Das Nest Boardinghouse",
+   "typ": "Pension",
+   "lat": 53.641147,
+   "lon": 9.954439,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.das-nest-hamburg.de",
+   "adresse": "Emmy-Beckmann-Weg 28, 22455 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3307,
+     "fuss": {
+      "m": 6442,
+      "min": 70
+     },
+     "auto": {
+      "m": 6639,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7182204715",
+   "name": "IntercityHotel Hamburg-Barmbek",
+   "typ": "Hotel",
+   "lat": 53.588197,
+   "lon": 10.045616,
+   "sterne": null,
+   "marke": "IntercityHotel",
+   "website": "https://www.intercityhotel.com/hotels/alle-hotels/deutschland/hamburg/intercityhotel-hamburg-barmbek",
+   "adresse": "Fuhlsbüttler Straße 101, 22305 Hamburg",
+   "zimmer": "221",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5541,
+     "fuss": {
+      "m": 6451,
+      "min": 79
+     },
+     "auto": {
+      "m": 6509,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w262972709",
+   "name": "B&B Hotel Hamburg-Nord",
+   "typ": "Hotel",
+   "lat": 53.592004,
+   "lon": 10.055866,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/hamburg-nord",
+   "adresse": "Habichtstraße 62/64, 22305 Hamburg",
+   "zimmer": "160",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5595,
+     "fuss": {
+      "m": 6694,
+      "min": 82
+     },
+     "auto": {
+      "m": 6522,
+      "min": 12
+     }
     }
    ]
   },
@@ -1169,39 +1187,19 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 5277,
-     "weg_m": 6648,
-     "minuten": 13,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n13384442209",
-   "name": "Urban Heaven",
-   "typ": "Hotel",
-   "lat": 53.585566,
-   "lon": 9.967368,
-   "sterne": null,
-   "marke": "Urban Heaven Hospitality GmbH",
-   "website": "https://www.urban-heaven.com/",
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5406,
-     "weg_m": 7020,
-     "minuten": 13,
-     "verkehr": "auto"
+     "luftlinie_m": 5354,
+     "fuss": {
+      "m": 6902,
+      "min": 92
+     },
+     "auto": {
+      "m": 6648,
+      "min": 13
+     }
     }
    ]
   },
@@ -1219,39 +1217,199 @@
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 5517,
-     "weg_m": 6876,
-     "minuten": 13,
-     "verkehr": "auto"
+     "luftlinie_m": 5581,
+     "fuss": {
+      "m": 6672,
+      "min": 82
+     },
+     "auto": {
+      "m": 6876,
+      "min": 13
+     }
     }
    ]
   },
   {
-   "id": "osm-w61328420",
-   "name": "Reiterhof Ohlenhoff",
+   "id": "osm-w225806266",
+   "name": "Hood House",
    "typ": "Hotel",
-   "lat": 53.674842,
-   "lon": 9.965285,
+   "lat": 53.585445,
+   "lon": 10.007818,
    "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": "Ohlenhoff 18, 22848 Norderstedt",
+   "marke": "Hood House",
+   "website": "https://www.hood-house.de/",
+   "adresse": "Poßmoorweg 6, 22301 Hamburg",
    "zimmer": null,
-   "rollstuhl": "limited",
+   "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 5551,
-     "weg_m": 7588,
-     "minuten": 13,
-     "verkehr": "auto"
+     "luftlinie_m": 5031,
+     "fuss": {
+      "m": 6741,
+      "min": 90
+     },
+     "auto": {
+      "m": 6708,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3463218673",
+   "name": "Zum Bramfelder Hof",
+   "typ": "Hotel",
+   "lat": 53.611456,
+   "lon": 10.073657,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.zumbramfelderhof.de/",
+   "adresse": "Bramfelder Chaussee 217, 22177 Hamburg",
+   "zimmer": "8",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5223,
+     "fuss": {
+      "m": 6808,
+      "min": 89
+     },
+     "auto": {
+      "m": 6771,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8155366174",
+   "name": "Studio Feuerfest",
+   "typ": "Pension",
+   "lat": 53.586532,
+   "lon": 10.048523,
+   "sterne": null,
+   "marke": null,
+   "website": "https://studiofeuerfest.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5800,
+     "fuss": {
+      "m": 6785,
+      "min": 83
+     },
+     "auto": {
+      "m": 6908,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w827085686",
+   "name": "ibis Styles Hamburg-Barmbek",
+   "typ": "Hotel",
+   "lat": 53.586244,
+   "lon": 10.046966,
+   "sterne": null,
+   "marke": "Ibis Styles",
+   "website": null,
+   "adresse": "Fuhlsbüttler Straße 24, 22305 Hamburg",
+   "zimmer": "188",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5772,
+     "fuss": {
+      "m": 6818,
+      "min": 84
+     },
+     "auto": {
+      "m": 6846,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13293451623",
+   "name": "MüdeMöwe",
+   "typ": "Pension",
+   "lat": 53.632737,
+   "lon": 9.958652,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Sperberhorst 25, 22459 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2822,
+     "fuss": {
+      "m": 7729,
+      "min": 103
+     },
+     "auto": {
+      "m": 6912,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w48126110",
+   "name": "Heikotel – Hotel Windsor",
+   "typ": "Hotel",
+   "lat": 53.599923,
+   "lon": 10.069406,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Werner-Otto-Straße 10, 22179 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5636,
+     "fuss": {
+      "m": 6978,
+      "min": 86
+     },
+     "auto": {
+      "m": 7526,
+      "min": 14
+     }
     }
    ]
   },
@@ -1269,414 +1427,109 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 5741,
-     "weg_m": 6980,
-     "minuten": 13,
-     "verkehr": "auto"
+     "luftlinie_m": 5823,
+     "fuss": {
+      "m": 7352,
+      "min": 98
+     },
+     "auto": {
+      "m": 6980,
+      "min": 13
+     }
     }
    ]
   },
   {
-   "id": "osm-w52826478",
-   "name": "Zum Zeppelin",
+   "id": "osm-w136062463",
+   "name": "Hotel Heuberg",
    "typ": "Hotel",
-   "lat": 53.628581,
-   "lon": 9.932625,
+   "lat": 53.67197,
+   "lon": 9.96919,
    "sterne": null,
    "marke": null,
-   "website": "http://www.zumzeppelin.de/hotel/",
-   "adresse": "Frohmestraße 123, 22459 Hamburg",
+   "website": "http://www.hotel-heuberg.de",
+   "adresse": "Kahlenkamp 2, 22848 Norderstedt",
    "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 4543,
-     "weg_m": 7709,
-     "minuten": 14,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n2029129395",
-   "name": "Business & More",
-   "typ": "Hotel",
-   "lat": 53.628744,
-   "lon": 9.931043,
-   "sterne": 4.0,
-   "marke": "Hotel-Restaurant \"Zum Zeppelin\" GmbH",
-   "website": "https://bm-hotel.com/",
-   "adresse": "Frohmestraße 110-114, 22459 Hamburg",
-   "zimmer": "37",
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 4647,
-     "weg_m": 7822,
-     "minuten": 14,
-     "verkehr": "auto"
+     "luftlinie_m": 5071,
+     "fuss": {
+      "m": 7202,
+      "min": 78
+     },
+     "auto": {
+      "m": 6989,
+      "min": 12
+     }
     }
    ]
   },
   {
-   "id": "osm-w23760419",
-   "name": "New Living Home",
+   "id": "osm-w56029609",
+   "name": "Hotel Cristobal",
    "typ": "Hotel",
-   "lat": 53.594327,
-   "lon": 9.946132,
-   "sterne": null,
-   "marke": "RESIDENZHOTEL HAMBURG GmbH",
-   "website": "https://www.new-living-home.de/",
-   "adresse": "Julius-Vosseler-Straße 40, 22527 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5373,
-     "weg_m": 7448,
-     "minuten": 14,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w48126110",
-   "name": "Heikotel – Hotel Windsor",
-   "typ": "Hotel",
-   "lat": 53.599923,
-   "lon": 10.069406,
+   "lat": 53.582545,
+   "lon": 10.00866,
    "sterne": 3.0,
-   "marke": "Heikotel",
+   "marke": null,
    "website": null,
-   "adresse": "Werner-Otto-Straße 10, 22179 Hamburg",
+   "adresse": "Dorotheenstraße 52, 22301 Hamburg",
    "zimmer": null,
-   "rollstuhl": "yes",
+   "rollstuhl": "limited",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 5575,
-     "weg_m": 7526,
-     "minuten": 14,
-     "verkehr": "auto"
+     "luftlinie_m": 5357,
+     "fuss": {
+      "m": 7034,
+      "min": 93
+     },
+     "auto": {
+      "m": 7006,
+      "min": 13
+     }
     }
    ]
   },
   {
-   "id": "osm-w181655507",
-   "name": "Hotel Wilhelm-Busch",
+   "id": "osm-n13384442209",
+   "name": "Urban Heaven",
    "typ": "Hotel",
-   "lat": 53.683194,
-   "lon": 10.005979,
+   "lat": 53.585566,
+   "lon": 9.967368,
    "sterne": null,
    "marke": null,
-   "website": "https://hotel-wilhelm-busch.com/",
-   "adresse": "Segeberger Chaussee 45, 22850 Norderstedt",
-   "zimmer": "68",
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5948,
-     "weg_m": 7152,
-     "minuten": 14,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n3880659249",
-   "name": "Hotel Lore",
-   "typ": "Hotel",
-   "lat": 53.597974,
-   "lon": 10.074605,
-   "sterne": null,
-   "marke": null,
-   "website": null,
+   "website": "https://www.urban-heaven.com/",
    "adresse": null,
    "zimmer": null,
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 5980,
-     "weg_m": 7518,
-     "minuten": 14,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n2556853879",
-   "name": "Hotel du Nord",
-   "typ": "Hotel",
-   "lat": 53.575311,
-   "lon": 10.015106,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.hoteldunord-alster.de",
-   "adresse": "Hofweg 75, 22085 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6122,
-     "weg_m": 7399,
-     "minuten": 14,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n3380251565",
-   "name": "Boulevard Hotel",
-   "typ": "Hotel",
-   "lat": 53.575085,
-   "lon": 10.015203,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.boulevardhotel.de",
-   "adresse": "Hofweg 73, 22085 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6147,
-     "weg_m": 7425,
-     "minuten": 14,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n5403893482",
-   "name": "K&M Hostel",
-   "typ": "Hostel",
-   "lat": 53.5852,
-   "lon": 10.059406,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.kmhostel.de/",
-   "adresse": "Elsässer Straße 4, 22049 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6258,
-     "weg_m": 7749,
-     "minuten": 14,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n12915249804",
-   "name": "City Hostel Hamburg",
-   "typ": "Hostel",
-   "lat": 53.574359,
-   "lon": 10.026753,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": "Heinrich-Hertz-Straße 142, 22083 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6383,
-     "weg_m": 7707,
-     "minuten": 14,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n12797938208",
-   "name": "Hotel Milano",
-   "typ": "Hotel",
-   "lat": 53.572936,
-   "lon": 10.024256,
-   "sterne": null,
-   "marke": null,
-   "website": "https://milanohotel-hamburg.de",
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6496,
-     "weg_m": 7945,
-     "minuten": 14,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w35991163",
-   "name": "ibis Styles Hamburg Alster City",
-   "typ": "Hotel",
-   "lat": 53.575133,
-   "lon": 10.042755,
-   "sterne": 2.0,
-   "marke": "Ibis Styles",
-   "website": null,
-   "adresse": "Holsteinischer Kamp 59, 22081 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6657,
-     "weg_m": 7839,
-     "minuten": 14,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n411016978",
-   "name": "Davin City Appartments",
-   "typ": "Hotel",
-   "lat": 53.570443,
-   "lon": 10.028759,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6838,
-     "weg_m": 7989,
-     "minuten": 14,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w54358359",
-   "name": "Motel Hamburg",
-   "typ": "Motel",
-   "lat": 53.583119,
-   "lon": 9.969293,
-   "sterne": null,
-   "marke": "Hamburg Hotels",
-   "website": null,
-   "adresse": "Hoheluftchaussee 117-119, 20253 Hamburg",
-   "zimmer": "34",
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5605,
-     "weg_m": 7641,
-     "minuten": 15,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w146702828",
-   "name": "Park-Hotel Hagenbeck",
-   "typ": "Hotel",
-   "lat": 53.593574,
-   "lon": 9.940568,
-   "sterne": null,
-   "marke": null,
-   "website": "https://parkhotel-hagenbeck.de/",
-   "adresse": "Hagenbeckstraße 150, 22527",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5688,
-     "weg_m": 7950,
-     "minuten": 15,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w184788829",
-   "name": "Friesenhof",
-   "typ": "Hotel",
-   "lat": 53.683235,
-   "lon": 10.012867,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.hotel-norderstedt.de/",
-   "adresse": "Segeberger Chaussee 84a, 22850 Norderstedt",
-   "zimmer": "47",
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5992,
-     "weg_m": 7612,
-     "minuten": 15,
-     "verkehr": "auto"
+     "luftlinie_m": 5477,
+     "fuss": {
+      "m": 7323,
+      "min": 97
+     },
+     "auto": {
+      "m": 7020,
+      "min": 13
+     }
     }
    ]
   },
@@ -1694,164 +1547,19 @@
    "rollstuhl": "limited",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 6455,
-     "weg_m": 7477,
-     "minuten": 15,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n2597367049",
-   "name": "Hotel am Rothenbaum",
-   "typ": "Hotel",
-   "lat": 53.571532,
-   "lon": 9.988225,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.hotelamrothenbaum.de/",
-   "adresse": "Rothenbaumchaussee 107, 20148 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6535,
-     "weg_m": 7919,
-     "minuten": 15,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n6309333164",
-   "name": "Hadley's bed and breakfast",
-   "typ": "Pension",
-   "lat": 53.570274,
-   "lon": 9.977612,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.b-bhadleys.de/",
-   "adresse": "Beim Schlump 85, 20144 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6801,
-     "weg_m": 8059,
-     "minuten": 15,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n10857693752",
-   "name": "Hotel am Museum",
-   "typ": "Hotel",
-   "lat": 53.568938,
-   "lon": 9.988123,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.hotelammuseum.hamburg",
-   "adresse": "Rothenbaumchaussee 71, 20148 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6821,
-     "weg_m": 8205,
-     "minuten": 15,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w684310886",
-   "name": "the niu Keg",
-   "typ": "Hotel",
-   "lat": 53.573301,
-   "lon": 10.060058,
-   "sterne": null,
-   "marke": "the niu",
-   "website": "https://www.niu.de/niu-keg",
-   "adresse": "Brauhausstraße 44, 22041 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7373,
-     "weg_m": 8577,
-     "minuten": 15,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n1663067731",
-   "name": "DARZ GästeZimmer",
-   "typ": "Hotel",
-   "lat": 53.570858,
-   "lon": 10.055215,
-   "sterne": 3.0,
-   "marke": null,
-   "website": "http://www.darz.de/",
-   "adresse": "Schellingstraße 79, 22089 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7448,
-     "weg_m": 8853,
-     "minuten": 15,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w34386453",
-   "name": "B&B Hotel Hamburg-Wandsbek",
-   "typ": "Hotel",
-   "lat": 53.572282,
-   "lon": 10.06008,
-   "sterne": null,
-   "marke": "B&B Hotels",
-   "website": "http://hotelbb.com",
-   "adresse": "Brauhausstraße 24, 22041 Hamburg",
-   "zimmer": "114",
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7470,
-     "weg_m": 8698,
-     "minuten": 15,
-     "verkehr": "auto"
+     "luftlinie_m": 6381,
+     "fuss": {
+      "m": 7054,
+      "min": 93
+     },
+     "auto": {
+      "m": 7477,
+      "min": 15
+     }
     }
    ]
   },
@@ -1869,714 +1577,49 @@
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 5759,
-     "weg_m": 9236,
-     "minuten": 16,
-     "verkehr": "auto"
+     "luftlinie_m": 5771,
+     "fuss": {
+      "m": 7102,
+      "min": 93
+     },
+     "auto": {
+      "m": 9236,
+      "min": 16
+     }
     }
    ]
   },
   {
-   "id": "osm-w236819733",
-   "name": "Ökotel",
+   "id": "osm-w181655507",
+   "name": "Hotel Wilhelm-Busch",
    "typ": "Hotel",
-   "lat": 53.641861,
-   "lon": 9.909111,
+   "lat": 53.683194,
+   "lon": 10.005979,
    "sterne": null,
    "marke": null,
-   "website": "https://www.oekotel.de/",
-   "adresse": "Holsteiner Chaussee 347, 22457 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "limited",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6237,
-     "weg_m": 10078,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n5190678196",
-   "name": "Hotel Stadion Stadt",
-   "typ": "Hotel",
-   "lat": 53.59095,
-   "lon": 9.930731,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6358,
-     "weg_m": 8778,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w40478332",
-   "name": "Poppenbütteler Hof",
-   "typ": "Hotel",
-   "lat": 53.65807,
-   "lon": 10.085654,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.poppenbuetteler-hof.de/",
-   "adresse": "Poppenbütteler Weg 236, 22399 Hamburg",
-   "zimmer": null,
+   "website": "https://hotel-wilhelm-busch.com/",
+   "adresse": "Segeberger Chaussee 45, 22850 Norderstedt",
+   "zimmer": "68",
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 6378,
-     "weg_m": 8066,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w70464258",
-   "name": "Camping Buchholz",
-   "typ": "Pension",
-   "lat": 53.589967,
-   "lon": 9.931121,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": "Kieler Straße 374, 22525 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6414,
-     "weg_m": 8869,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w71194648",
-   "name": "Arcade Hostel",
-   "typ": "Hostel",
-   "lat": 53.590137,
-   "lon": 9.929708,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.arcade-hostel-hamburg.de/",
-   "adresse": "Kieler Straße 385, 22525 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6469,
-     "weg_m": 8868,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n445987039",
-   "name": "Park Hotel Hamburg Arena",
-   "typ": "Hotel",
-   "lat": 53.586182,
-   "lon": 9.932153,
-   "sterne": 3.0,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": "157",
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6665,
-     "weg_m": 9054,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n6491956225",
-   "name": "Basement Rotherbaum",
-   "typ": "Pension",
-   "lat": 53.570048,
-   "lon": 9.981346,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.basement-rotherbaum.de",
-   "adresse": "Rappstraße 8, 20146 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6772,
-     "weg_m": 8247,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n2101784623",
-   "name": "Bed & Breakfast Grindel",
-   "typ": "Pension",
-   "lat": 53.570207,
-   "lon": 9.978293,
-   "sterne": null,
-   "marke": "Michel Löwenherz",
-   "website": "https://www.airbnb.de/rooms/669462",
-   "adresse": "Grindelallee 145a, 20146 Hamburg",
-   "zimmer": "2",
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6798,
-     "weg_m": 8362,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n3797264122",
-   "name": "Hotel Garni Maromme ***",
-   "typ": "Hotel",
-   "lat": 53.690939,
-   "lon": 9.99441,
-   "sterne": 3.0,
-   "marke": "Hotel Maromme GbR - Klaus Kampe",
-   "website": "https://www.hotel-maromme.de/",
-   "adresse": "Marommer Straße 58, 22850 Norderstedt",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6818,
-     "weg_m": 8052,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n747887867",
-   "name": "Hotel Kampe ***",
-   "typ": "Hotel",
-   "lat": 53.691126,
-   "lon": 9.994836,
-   "sterne": 3.0,
-   "marke": "Hotel-Café Klaus Kampe GmbH",
-   "website": "https://www.hotel-kampe.de/",
-   "adresse": "Marommer Straße 60-62, 22850 Norderstedt",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6837,
-     "weg_m": 7992,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w54172826",
-   "name": "Norderstedter Hof",
-   "typ": "Hotel",
-   "lat": 53.687444,
-   "lon": 10.0383,
-   "sterne": 3.0,
-   "marke": "Centro Hotel Group",
-   "website": "http://www.centrohotels.de/norderstedter-hof/",
-   "adresse": "Mittelstraße 54, 22851 Norderstedt",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6856,
-     "weg_m": 8013,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n4046034827",
-   "name": "STAY",
-   "typ": "Hotel",
-   "lat": 53.571751,
-   "lon": 9.959939,
-   "sterne": null,
-   "marke": null,
-   "website": "https://stay-in-hamburg.de",
-   "adresse": "Weidenstieg 7, 20259 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7010,
-     "weg_m": 8395,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n3088912718",
-   "name": "YoHo - the young hotel",
-   "typ": "Hotel",
-   "lat": 53.569959,
-   "lon": 9.966594,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.yoho-hamburg.de/",
-   "adresse": "Moorkamp 5, 20357 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7038,
-     "weg_m": 8240,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w41473924",
-   "name": "Alsterblick",
-   "typ": "Hotel",
-   "lat": 53.566748,
-   "lon": 10.016962,
-   "sterne": 4.0,
-   "marke": null,
-   "website": "http://www.hotel-alsterblick.de/",
-   "adresse": "Schwanenwik 30, 22087 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7082,
-     "weg_m": 9133,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n5268657532",
-   "name": "Hotel Vorbach",
-   "typ": "Hotel",
-   "lat": 53.566061,
-   "lon": 9.988097,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.hotel-vorbach.de/",
-   "adresse": "Johnsallee 63, 20146 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7139,
-     "weg_m": 8545,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n11219603972",
-   "name": "Gästehaus an der Messe",
-   "typ": "Hostel",
-   "lat": 53.566418,
-   "lon": 9.981273,
-   "sterne": null,
-   "marke": "Kirsten Genrich",
-   "website": "https://www.genrichs-zimmer.com/",
-   "adresse": "Grindelallee 43, 20146 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7170,
-     "weg_m": 8498,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w44139774",
-   "name": "Miramar",
-   "typ": "Hotel",
-   "lat": 53.565092,
-   "lon": 10.020966,
-   "sterne": 3.0,
-   "marke": "Ute Tietz",
-   "website": "http://www.hotelmiramar.de/",
-   "adresse": "Armgartstraße 20, 22087 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7306,
-     "weg_m": 8982,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-r19881575",
-   "name": "Grand Elysee",
-   "typ": "Hotel",
-   "lat": 53.563389,
-   "lon": 9.99059,
-   "sterne": 5.0,
-   "marke": null,
-   "website": "http://www.grand-elysee.com",
-   "adresse": "Rothenbaumchaussee 10, 20148 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7416,
-     "weg_m": 8961,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n3652405400",
-   "name": "Hotel Marco Polo",
-   "typ": "Hotel",
-   "lat": 53.571182,
-   "lon": 10.058571,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.hotel-marcopolo-hamburg.de/",
-   "adresse": "Börnestraße 14, 22089 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7525,
-     "weg_m": 8875,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n293712228",
-   "name": "Crowne Plaza",
-   "typ": "Hotel",
-   "lat": 53.562829,
-   "lon": 10.019524,
-   "sterne": null,
-   "marke": "Crowne Plaza",
-   "website": "http://www.ihg.com/crowneplaza/hotels/de/de/hamburg/hamge/hoteldetail",
-   "adresse": "Graumannsweg 10, 22087 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7538,
-     "weg_m": 9313,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n11283601269",
-   "name": "Aparthotel Adagio access Hamburg",
-   "typ": "Hotel",
-   "lat": 53.562224,
-   "lon": 10.026107,
-   "sterne": 3.0,
-   "marke": "Accor",
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7684,
-     "weg_m": 9183,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w407311301",
-   "name": "Hostel Centrum",
-   "typ": "Hostel",
-   "lat": 53.562712,
-   "lon": 10.030523,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.hostel-centrum.de",
-   "adresse": "Hohenfelder Straße 20, 22087 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7699,
-     "weg_m": 9372,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n258526962",
-   "name": "Hotel Garner",
-   "typ": "Hotel",
-   "lat": 53.572905,
-   "lon": 10.068561,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": "limited",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7718,
-     "weg_m": 9096,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n11851348006",
-   "name": "Relexa Bellevue",
-   "typ": "Hotel",
-   "lat": 53.560467,
-   "lon": 10.012925,
-   "sterne": null,
-   "marke": "relexa hotel GmbH",
-   "website": "https://www.relexa-hotel-hamburg.de/",
-   "adresse": "An der Alster 14, 20099 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7743,
-     "weg_m": 9526,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w118738134",
-   "name": "Ibis",
-   "typ": "Hotel",
-   "lat": 53.568939,
-   "lon": 10.061255,
-   "sterne": null,
-   "marke": "Ibis",
-   "website": null,
-   "adresse": "Pappelallee 61, 22089 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7830,
-     "weg_m": 9144,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n309129883",
-   "name": "Villa Wandsbek Hotel Garni",
-   "typ": "Hotel",
-   "lat": 53.568955,
-   "lon": 10.062776,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.villa-wandsbek.de",
-   "adresse": "Bärenallee 6, 22041 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7879,
-     "weg_m": 9107,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n4548362787",
-   "name": "Hamburger Hostel",
-   "typ": "Hostel",
-   "lat": 53.567804,
-   "lon": 10.059517,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7882,
-     "weg_m": 9269,
-     "minuten": 16,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w98742242",
-   "name": "Sporthotel Racket Inn",
-   "typ": "Hotel",
-   "lat": 53.652818,
-   "lon": 9.920063,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 5948,
-     "weg_m": 9758,
-     "minuten": 17,
-     "verkehr": "auto"
+     "luftlinie_m": 5865,
+     "fuss": {
+      "m": 7209,
+      "min": 96
+     },
+     "auto": {
+      "m": 7152,
+      "min": 14
+     }
     }
    ]
   },
@@ -2594,14 +1637,829 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 6043,
-     "weg_m": 9216,
-     "minuten": 17,
-     "verkehr": "auto"
+     "luftlinie_m": 6031,
+     "fuss": {
+      "m": 7270,
+      "min": 94
+     },
+     "auto": {
+      "m": 9216,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w23760419",
+   "name": "New Living Home",
+   "typ": "Hotel",
+   "lat": 53.594327,
+   "lon": 9.946132,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.new-living-home.de/",
+   "adresse": "Julius-Vosseler-Straße 40, 22527 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5425,
+     "fuss": {
+      "m": 7380,
+      "min": 95
+     },
+     "auto": {
+      "m": 7448,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2556853879",
+   "name": "Hotel du Nord",
+   "typ": "Hotel",
+   "lat": 53.575311,
+   "lon": 10.015106,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hoteldunord-alster.de",
+   "adresse": "Hofweg 75, 22085 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6206,
+     "fuss": {
+      "m": 7481,
+      "min": 91
+     },
+     "auto": {
+      "m": 7399,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3380251565",
+   "name": "Boulevard Hotel",
+   "typ": "Hotel",
+   "lat": 53.575085,
+   "lon": 10.015203,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.boulevardhotel.de",
+   "adresse": "Hofweg 73, 22085 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6232,
+     "fuss": {
+      "m": 7507,
+      "min": 92
+     },
+     "auto": {
+      "m": 7425,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5403893482",
+   "name": "K&M Hostel",
+   "typ": "Hostel",
+   "lat": 53.5852,
+   "lon": 10.059406,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.kmhostel.de/",
+   "adresse": "Elsässer Straße 4, 22049 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6332,
+     "fuss": {
+      "m": 7447,
+      "min": 92
+     },
+     "auto": {
+      "m": 7749,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w52826478",
+   "name": "Zum Zeppelin",
+   "typ": "Hotel",
+   "lat": 53.628581,
+   "lon": 9.932625,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.zumzeppelin.de/hotel/",
+   "adresse": "Frohmestraße 123, 22459 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4533,
+     "fuss": {
+      "m": 7478,
+      "min": 100
+     },
+     "auto": {
+      "m": 7709,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3880659249",
+   "name": "Hotel Lore",
+   "typ": "Hotel",
+   "lat": 53.597974,
+   "lon": 10.074605,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6040,
+     "fuss": {
+      "m": 7496,
+      "min": 93
+     },
+     "auto": {
+      "m": 7518,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w54172826",
+   "name": "Norderstedter Hof",
+   "typ": "Hotel",
+   "lat": 53.687444,
+   "lon": 10.0383,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.centrohotels.de/norderstedter-hof/",
+   "adresse": "Mittelstraße 54, 22851 Norderstedt",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6783,
+     "fuss": {
+      "m": 7579,
+      "min": 100
+     },
+     "auto": {
+      "m": 8013,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2029129395",
+   "name": "Business & More",
+   "typ": "Hotel",
+   "lat": 53.628744,
+   "lon": 9.931043,
+   "sterne": 4.0,
+   "marke": "Hotel-Restaurant \"Zum Zeppelin\" GmbH",
+   "website": "https://bm-hotel.com/",
+   "adresse": "Frohmestraße 110-114, 22459 Hamburg",
+   "zimmer": "37",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4636,
+     "fuss": {
+      "m": 7587,
+      "min": 101
+     },
+     "auto": {
+      "m": 7822,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w61328420",
+   "name": "Reiterhof Ohlenhoff",
+   "typ": "Hotel",
+   "lat": 53.674842,
+   "lon": 9.965285,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ohlenhoff 18, 22848 Norderstedt",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5470,
+     "fuss": {
+      "m": 7668,
+      "min": 85
+     },
+     "auto": {
+      "m": 7588,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w54358359",
+   "name": "Motel Hamburg",
+   "typ": "Motel",
+   "lat": 53.583119,
+   "lon": 9.969293,
+   "sterne": null,
+   "marke": "Hamburg Hotels",
+   "website": null,
+   "adresse": "Hoheluftchaussee 117-119, 20253 Hamburg",
+   "zimmer": "34",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5678,
+     "fuss": {
+      "m": 7604,
+      "min": 101
+     },
+     "auto": {
+      "m": 7641,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w184788829",
+   "name": "Friesenhof",
+   "typ": "Hotel",
+   "lat": 53.683235,
+   "lon": 10.012867,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-norderstedt.de/",
+   "adresse": "Segeberger Chaussee 84a, 22850 Norderstedt",
+   "zimmer": "47",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5911,
+     "fuss": {
+      "m": 7694,
+      "min": 101
+     },
+     "auto": {
+      "m": 7612,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12915249804",
+   "name": "City Hostel Hamburg",
+   "typ": "Hostel",
+   "lat": 53.574359,
+   "lon": 10.026753,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Heinrich-Hertz-Straße 142, 22083 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6467,
+     "fuss": {
+      "m": 7707,
+      "min": 94
+     },
+     "auto": {
+      "m": 7707,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w146702828",
+   "name": "Park-Hotel Hagenbeck",
+   "typ": "Hotel",
+   "lat": 53.593574,
+   "lon": 9.940568,
+   "sterne": null,
+   "marke": null,
+   "website": "https://parkhotel-hagenbeck.de/",
+   "adresse": "Hagenbeckstraße 150, 22527",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5738,
+     "fuss": {
+      "m": 7735,
+      "min": 100
+     },
+     "auto": {
+      "m": 7950,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w40478332",
+   "name": "Poppenbütteler Hof",
+   "typ": "Hotel",
+   "lat": 53.65807,
+   "lon": 10.085654,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.poppenbuetteler-hof.de/",
+   "adresse": "Poppenbütteler Weg 236, 22399 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6349,
+     "fuss": {
+      "m": 7821,
+      "min": 104
+     },
+     "auto": {
+      "m": 8066,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w35991163",
+   "name": "ibis Styles Hamburg Alster City",
+   "typ": "Hotel",
+   "lat": 53.575133,
+   "lon": 10.042755,
+   "sterne": 2.0,
+   "marke": "Ibis Styles",
+   "website": null,
+   "adresse": "Holsteinischer Kamp 59, 22081 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6739,
+     "fuss": {
+      "m": 7982,
+      "min": 97
+     },
+     "auto": {
+      "m": 7839,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2597367049",
+   "name": "Hotel am Rothenbaum",
+   "typ": "Hotel",
+   "lat": 53.571532,
+   "lon": 9.988225,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelamrothenbaum.de/",
+   "adresse": "Rothenbaumchaussee 107, 20148 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6616,
+     "fuss": {
+      "m": 8112,
+      "min": 108
+     },
+     "auto": {
+      "m": 7919,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12797938208",
+   "name": "Hotel Milano",
+   "typ": "Hotel",
+   "lat": 53.572936,
+   "lon": 10.024256,
+   "sterne": null,
+   "marke": null,
+   "website": "https://milanohotel-hamburg.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6580,
+     "fuss": {
+      "m": 7945,
+      "min": 98
+     },
+     "auto": {
+      "m": 7945,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n411016978",
+   "name": "Davin City Appartments",
+   "typ": "Hotel",
+   "lat": 53.570443,
+   "lon": 10.028759,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6922,
+     "fuss": {
+      "m": 8277,
+      "min": 102
+     },
+     "auto": {
+      "m": 7989,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n747887867",
+   "name": "Hotel Kampe ***",
+   "typ": "Hotel",
+   "lat": 53.691126,
+   "lon": 9.994836,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-kampe.de/",
+   "adresse": "Marommer Straße 60-62, 22850 Norderstedt",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6752,
+     "fuss": {
+      "m": 8019,
+      "min": 106
+     },
+     "auto": {
+      "m": 7992,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3797264122",
+   "name": "Hotel Garni Maromme ***",
+   "typ": "Hotel",
+   "lat": 53.690939,
+   "lon": 9.99441,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-maromme.de/",
+   "adresse": "Marommer Straße 58, 22850 Norderstedt",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6734,
+     "fuss": {
+      "m": 8234,
+      "min": 108
+     },
+     "auto": {
+      "m": 8052,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6309333164",
+   "name": "Hadley's bed and breakfast",
+   "typ": "Pension",
+   "lat": 53.570274,
+   "lon": 9.977612,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.b-bhadleys.de/",
+   "adresse": "Beim Schlump 85, 20144 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6879,
+     "fuss": {
+      "m": 8587,
+      "min": 114
+     },
+     "auto": {
+      "m": 8059,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10857693752",
+   "name": "Hotel am Museum",
+   "typ": "Hotel",
+   "lat": 53.568938,
+   "lon": 9.988123,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelammuseum.hamburg",
+   "adresse": "Rothenbaumchaussee 71, 20148 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6902,
+     "fuss": {
+      "m": 8403,
+      "min": 111
+     },
+     "auto": {
+      "m": 8205,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3088912718",
+   "name": "YoHo - the young hotel",
+   "typ": "Hotel",
+   "lat": 53.569959,
+   "lon": 9.966594,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.yoho-hamburg.de/",
+   "adresse": "Moorkamp 5, 20357 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7113,
+     "fuss": {
+      "m": 8883,
+      "min": 117
+     },
+     "auto": {
+      "m": 8240,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6491956225",
+   "name": "Basement Rotherbaum",
+   "typ": "Pension",
+   "lat": 53.570048,
+   "lon": 9.981346,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.basement-rotherbaum.de",
+   "adresse": "Rappstraße 8, 20146 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6852,
+     "fuss": {
+      "m": 8549,
+      "min": 113
+     },
+     "auto": {
+      "m": 8247,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2101784623",
+   "name": "Bed & Breakfast Grindel",
+   "typ": "Pension",
+   "lat": 53.570207,
+   "lon": 9.978293,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.airbnb.de/rooms/669462",
+   "adresse": "Grindelallee 145a, 20146 Hamburg",
+   "zimmer": "2",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6876,
+     "fuss": {
+      "m": 8586,
+      "min": 113
+     },
+     "auto": {
+      "m": 8362,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4046034827",
+   "name": "STAY",
+   "typ": "Hotel",
+   "lat": 53.571751,
+   "lon": 9.959939,
+   "sterne": null,
+   "marke": null,
+   "website": "https://stay-in-hamburg.de",
+   "adresse": "Weidenstieg 7, 20259 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7081,
+     "fuss": {
+      "m": 9113,
+      "min": 120
+     },
+     "auto": {
+      "m": 8395,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11219603972",
+   "name": "Gästehaus an der Messe",
+   "typ": "Hostel",
+   "lat": 53.566418,
+   "lon": 9.981273,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.genrichs-zimmer.com/",
+   "adresse": "Grindelallee 43, 20146 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7249,
+     "fuss": {
+      "m": 8979,
+      "min": 119
+     },
+     "auto": {
+      "m": 8498,
+      "min": 16
+     }
     }
    ]
   },
@@ -2612,196 +2470,146 @@
    "lat": 53.59351,
    "lon": 9.927379,
    "sterne": null,
-   "marke": "Hansezimmer GmbH",
+   "marke": null,
    "website": "https://www.hansezimmer.de",
    "adresse": null,
    "zimmer": null,
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 6337,
-     "weg_m": 8839,
-     "minuten": 17,
-     "verkehr": "auto"
+     "luftlinie_m": 6380,
+     "fuss": {
+      "m": 8503,
+      "min": 109
+     },
+     "auto": {
+      "m": 8839,
+      "min": 17
+     }
     }
    ]
   },
   {
-   "id": "osm-w186967135",
-   "name": "Hotel Ausspann",
+   "id": "osm-n5268657532",
+   "name": "Hotel Vorbach",
    "typ": "Hotel",
-   "lat": 53.650659,
-   "lon": 9.907641,
+   "lat": 53.566061,
+   "lon": 9.988097,
    "sterne": null,
    "marke": null,
-   "website": "https://www.hotel-ausspann.de/",
-   "adresse": "Holsteiner Chaussee 428, 22457 Hamburg",
-   "zimmer": "30",
-   "rollstuhl": "limited",
+   "website": "https://www.hotel-vorbach.de/",
+   "adresse": "Johnsallee 63, 20146 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 6609,
-     "weg_m": 10835,
-     "minuten": 17,
-     "verkehr": "auto"
+     "luftlinie_m": 7220,
+     "fuss": {
+      "m": 8732,
+      "min": 116
+     },
+     "auto": {
+      "m": 8545,
+      "min": 16
+     }
     }
    ]
   },
   {
-   "id": "osm-n8955292425",
-   "name": "Hostel Margot",
-   "typ": "Hostel",
-   "lat": 53.58177,
-   "lon": 9.933073,
+   "id": "osm-w684310886",
+   "name": "the niu Keg",
+   "typ": "Hotel",
+   "lat": 53.573301,
+   "lon": 10.060058,
+   "sterne": null,
+   "marke": "the niu",
+   "website": "https://www.niu.de/niu-keg",
+   "adresse": "Brauhausstraße 44, 22041 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7451,
+     "fuss": {
+      "m": 8566,
+      "min": 107
+     },
+     "auto": {
+      "m": 8577,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5190678196",
+   "name": "Hotel Stadion Stadt",
+   "typ": "Hotel",
+   "lat": 53.59095,
+   "lon": 9.930731,
    "sterne": null,
    "marke": null,
    "website": null,
    "adresse": null,
    "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 6990,
-     "weg_m": 9558,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n2166005402",
-   "name": "bedpark",
-   "typ": "Hotel",
-   "lat": 53.590345,
-   "lon": 9.918519,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7013,
-     "weg_m": 9455,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n1946415214",
-   "name": "Das kleine Schwarze",
-   "typ": "Hotel",
-   "lat": 53.572507,
-   "lon": 9.956776,
-   "sterne": null,
-   "marke": "Bettina Merz",
-   "website": "https://www.das-kleine-schwarze.com/",
-   "adresse": "Tornquiststraße 25, 20259 Hamburg",
-   "zimmer": null,
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7018,
-     "weg_m": 8698,
-     "minuten": 17,
-     "verkehr": "auto"
+     "luftlinie_m": 6405,
+     "fuss": {
+      "m": 8622,
+      "min": 112
+     },
+     "auto": {
+      "m": 8778,
+      "min": 16
+     }
     }
    ]
   },
   {
-   "id": "osm-r17987264",
-   "name": "The Fontenay",
+   "id": "osm-w34386453",
+   "name": "B&B Hotel Hamburg-Wandsbek",
    "typ": "Hotel",
-   "lat": 53.565405,
-   "lon": 9.997981,
-   "sterne": 5.0,
-   "marke": null,
-   "website": "https://www.thefontenay.com/",
-   "adresse": "Fontenay 10, 20354 Hamburg",
-   "zimmer": "130",
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7161,
-     "weg_m": 8821,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w34369527",
-   "name": "NH Hamburg Mitte",
-   "typ": "Hotel",
-   "lat": 53.568968,
-   "lon": 9.96558,
-   "sterne": 4.0,
-   "marke": null,
-   "website": "http://www.nh-hotels.de/hotel/nh-hamburg-mitte/",
-   "adresse": "Schäferkampsallee 49, 20357 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7164,
-     "weg_m": 8949,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w44529341",
-   "name": "Hotel Boritzka",
-   "typ": "Hotel",
-   "lat": 53.569154,
-   "lon": 9.964387,
+   "lat": 53.572282,
+   "lon": 10.06008,
    "sterne": null,
-   "marke": null,
-   "website": "http://www.hotel-boritzka.de/",
-   "adresse": "Schäferkampsallee 67, 20357 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
+   "marke": "B&B Hotels",
+   "website": "http://hotelbb.com",
+   "adresse": "Brauhausstraße 24, 22041 Hamburg",
+   "zimmer": "114",
+   "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7171,
-     "weg_m": 8977,
-     "minuten": 17,
-     "verkehr": "auto"
+     "luftlinie_m": 7549,
+     "fuss": {
+      "m": 8659,
+      "min": 108
+     },
+     "auto": {
+      "m": 8698,
+      "min": 15
+     }
     }
    ]
   },
@@ -2819,14 +2627,49 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7206,
-     "weg_m": 8674,
-     "minuten": 17,
-     "verkehr": "auto"
+     "luftlinie_m": 7288,
+     "fuss": {
+      "m": 8964,
+      "min": 119
+     },
+     "auto": {
+      "m": 8674,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1946415214",
+   "name": "Das kleine Schwarze",
+   "typ": "Hotel",
+   "lat": 53.572507,
+   "lon": 9.956776,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.das-kleine-schwarze.com/",
+   "adresse": "Tornquiststraße 25, 20259 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7088,
+     "fuss": {
+      "m": 9037,
+      "min": 120
+     },
+     "auto": {
+      "m": 8698,
+      "min": 17
+     }
     }
    ]
   },
@@ -2837,546 +2680,26 @@
    "lat": 53.5649,
    "lon": 10.0199,
    "sterne": null,
-   "marke": "Ute Tietz",
+   "marke": null,
    "website": "http://www.hotel-mare.de/",
    "adresse": "Armgartstraße 14, 22087 Hamburg",
    "zimmer": null,
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7315,
-     "weg_m": 9247,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w34834634",
-   "name": "Hotel Am Dammtor",
-   "typ": "Hotel",
-   "lat": 53.564285,
-   "lon": 9.988077,
-   "sterne": 3.0,
-   "marke": null,
-   "website": "http://www.hotel-am-dammtor.de/",
-   "adresse": "Schlüterstraße 2, 20146 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7335,
-     "weg_m": 8922,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w52515053",
-   "name": "Zimmervermietung an der Messe",
-   "typ": "Pension",
-   "lat": 53.565297,
-   "lon": 9.977467,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.genrichs-zimmer.de/",
-   "adresse": "Rentzelstraße 48, 20146 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7342,
-     "weg_m": 8790,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n768132856",
-   "name": "Hotel Wagner",
-   "typ": "Hotel",
-   "lat": 53.564062,
-   "lon": 9.987377,
-   "sterne": 3.0,
-   "marke": null,
-   "website": "https://www.hotel-wagner-hamburg.de/",
-   "adresse": "Moorweidenstraße 34, 20146 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7365,
-     "weg_m": 8936,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n768132854",
-   "name": "Hotel Amsterdam",
-   "typ": "Hotel",
-   "lat": 53.564067,
-   "lon": 9.987269,
-   "sterne": 3.0,
-   "marke": null,
-   "website": "http://www.hotelamsterdam.de/",
-   "adresse": "Moorweidenstraße 34, 20146 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7366,
-     "weg_m": 8960,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n768132857",
-   "name": "Hotel Fresena",
-   "typ": "Hotel",
-   "lat": 53.564069,
-   "lon": 9.987164,
-   "sterne": 3.0,
-   "marke": null,
-   "website": "https://www.hotelfresena.de/",
-   "adresse": "Moorweidenstraße 34, 20146 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7366,
-     "weg_m": 8967,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n768132860",
-   "name": "Hotel Bellmoor",
-   "typ": "Hotel",
-   "lat": 53.564073,
-   "lon": 9.987048,
-   "sterne": 3.0,
-   "marke": null,
-   "website": "http://www.hotel-bellmoor.de/",
-   "adresse": "Moorweidenstraße 34, 20146 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7367,
-     "weg_m": 8975,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n731247831",
-   "name": "Hotel Preuß",
-   "typ": "Hotel",
-   "lat": 53.564078,
-   "lon": 9.986928,
-   "sterne": 3.0,
-   "marke": null,
-   "website": "http://www.hotelpreuss.de/",
-   "adresse": "Moorweidenstraße 34, 20146 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7367,
-     "weg_m": 8983,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n12155202801",
-   "name": "Schlaflounge",
-   "typ": "Hotel",
-   "lat": 53.567863,
-   "lon": 9.961094,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.schlaflounge.de",
-   "adresse": "Vereinsstraße 54b, 20357 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7382,
-     "weg_m": 8779,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w35001482",
-   "name": "Mercure Hotel Hamburg Mitte",
-   "typ": "Hotel",
-   "lat": 53.564645,
-   "lon": 9.977073,
-   "sterne": 4.0,
-   "marke": "Mercure",
-   "website": "http://www.mercure.com/de/hotel-5394-mercure-hotel-hamburg-mitte",
-   "adresse": "Schröderstiftstraße 3, 20146 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7419,
-     "weg_m": 9034,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n4127529392",
-   "name": "SMARTments business",
-   "typ": "Hotel",
-   "lat": 53.562725,
-   "lon": 10.021757,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.smartments-business.de/standorte/hamburg/",
-   "adresse": "Schottweg 9, 22087 Hamburg",
-   "zimmer": "60",
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7574,
-     "weg_m": 9479,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w37724057",
-   "name": "The George",
-   "typ": "Hotel",
-   "lat": 53.561052,
-   "lon": 10.014807,
-   "sterne": 4.0,
-   "marke": null,
-   "website": "https://www.thegeorge-hotel.de/",
-   "adresse": "Barcastraße 3, 22087 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "limited",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7691,
-     "weg_m": 9486,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n674159942",
-   "name": "Fritz im Pyjama",
-   "typ": "Hotel",
-   "lat": 53.564011,
-   "lon": 9.965219,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.fritz-im-pyjama.de/",
-   "adresse": "Schanzenstraße 101, 20357 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7694,
-     "weg_m": 9054,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n5339504976",
-   "name": "Homaris",
-   "typ": "Hostel",
-   "lat": 53.565358,
-   "lon": 9.95848,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": "Nagels Allee 8, 22769 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7704,
-     "weg_m": 9170,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w98480094",
-   "name": "Holiday Inn Express Hamburg City Centre",
-   "typ": "Hotel",
-   "lat": 53.562557,
-   "lon": 10.032128,
-   "sterne": null,
-   "marke": "Holiday Inn Express",
-   "website": "http://www.hiexpress.com/",
-   "adresse": "Lübecker Straße 109, 22087 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7742,
-     "weg_m": 9488,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n4732816924",
-   "name": "Premier Inn",
-   "typ": "Hotel",
-   "lat": 53.56254,
-   "lon": 10.032462,
-   "sterne": null,
-   "marke": "Premier Inn",
-   "website": "https://www.premierinn.com/de/de/hotels/deutschland/hamburg/hamburg/hamburg-city-ost.html",
-   "adresse": "Lübecker Straße 109, 22087 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7750,
-     "weg_m": 9405,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n297502646",
-   "name": "Ibis Budget Hamburg City Ost",
-   "typ": "Hotel",
-   "lat": 53.57539,
-   "lon": 10.074991,
-   "sterne": null,
-   "marke": "Ibis Budget",
-   "website": null,
-   "adresse": "Wandsbeker Zollstraße 25-29, 22041 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7751,
-     "weg_m": 9466,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w41504949",
-   "name": "Aussen Alster",
-   "typ": "Hotel",
-   "lat": 53.559525,
-   "lon": 10.012027,
-   "sterne": 4.0,
-   "marke": null,
-   "website": "https://www.aussenalsterhotel.de/",
-   "adresse": "Schmilinskystraße 11-13, 20099 Hamburg",
-   "zimmer": "27",
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7842,
-     "weg_m": 9867,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w305370742",
-   "name": "Hotel Zollhof",
-   "typ": "Hotel",
-   "lat": 53.576141,
-   "lon": 10.078736,
-   "sterne": null,
-   "marke": null,
-   "website": "https://hotelzollhof.de/",
-   "adresse": "Wandsbeker Zollstraße 71-73, 22041 Hamburg",
-   "zimmer": "40",
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7844,
-     "weg_m": 9304,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w315491783",
-   "name": "IntercityHotel Hamburg Dammtor-Messe",
-   "typ": "Hotel",
-   "lat": 53.560068,
-   "lon": 9.981055,
-   "sterne": null,
-   "marke": "IntercityHotel",
-   "website": "https://hrewards.com/de/intercityhotel-hamburg-dammtor-messe/",
-   "adresse": "St. Petersburger Straße 1, 20355 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7867,
-     "weg_m": 9380,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w41523879",
-   "name": "CVJM",
-   "typ": "Hotel",
-   "lat": 53.559034,
-   "lon": 10.009762,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.cvjm-hamburg.de/",
-   "adresse": "An der Alster 40, 20099 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7884,
-     "weg_m": 9883,
-     "minuten": 17,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w41573183",
-   "name": "Le Royal Méridien",
-   "typ": "Hotel",
-   "lat": 53.558352,
-   "lon": 10.007882,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.lemeridienhamburg.com/",
-   "adresse": "An der Alster 52, 20099 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7952,
-     "weg_m": 9948,
-     "minuten": 17,
-     "verkehr": "auto"
+     "luftlinie_m": 7399,
+     "fuss": {
+      "m": 8738,
+      "min": 108
+     },
+     "auto": {
+      "m": 9247,
+      "min": 17
+     }
     }
    ]
   },
@@ -3394,14 +2717,229 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 6555,
-     "weg_m": 9256,
-     "minuten": 18,
-     "verkehr": "auto"
+     "luftlinie_m": 6591,
+     "fuss": {
+      "m": 8748,
+      "min": 114
+     },
+     "auto": {
+      "m": 9256,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w71194648",
+   "name": "Arcade Hostel",
+   "typ": "Hostel",
+   "lat": 53.590137,
+   "lon": 9.929708,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.arcade-hostel-hamburg.de/",
+   "adresse": "Kieler Straße 385, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6516,
+     "fuss": {
+      "m": 8756,
+      "min": 114
+     },
+     "auto": {
+      "m": 8868,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1663067731",
+   "name": "DARZ GästeZimmer",
+   "typ": "Hotel",
+   "lat": 53.570858,
+   "lon": 10.055215,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.darz.de/",
+   "adresse": "Schellingstraße 79, 22089 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7528,
+     "fuss": {
+      "m": 8757,
+      "min": 109
+     },
+     "auto": {
+      "m": 8853,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w70464258",
+   "name": "Camping Buchholz",
+   "typ": "Pension",
+   "lat": 53.589967,
+   "lon": 9.931121,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kieler Straße 374, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6462,
+     "fuss": {
+      "m": 8758,
+      "min": 114
+     },
+     "auto": {
+      "m": 8869,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12155202801",
+   "name": "Schlaflounge",
+   "typ": "Hotel",
+   "lat": 53.567863,
+   "lon": 9.961094,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.schlaflounge.de",
+   "adresse": "Vereinsstraße 54b, 20357 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7455,
+     "fuss": {
+      "m": 9405,
+      "min": 124
+     },
+     "auto": {
+      "m": 8779,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w52515053",
+   "name": "Zimmervermietung an der Messe",
+   "typ": "Pension",
+   "lat": 53.565297,
+   "lon": 9.977467,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.genrichs-zimmer.de/",
+   "adresse": "Rentzelstraße 48, 20146 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7421,
+     "fuss": {
+      "m": 9226,
+      "min": 122
+     },
+     "auto": {
+      "m": 8790,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r17987264",
+   "name": "The Fontenay",
+   "typ": "Hotel",
+   "lat": 53.565405,
+   "lon": 9.997981,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.thefontenay.com/",
+   "adresse": "Fontenay 10, 20354 Hamburg",
+   "zimmer": "130",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7244,
+     "fuss": {
+      "m": 9102,
+      "min": 121
+     },
+     "auto": {
+      "m": 8821,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w44139774",
+   "name": "Miramar",
+   "typ": "Hotel",
+   "lat": 53.565092,
+   "lon": 10.020966,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.hotelmiramar.de/",
+   "adresse": "Armgartstraße 20, 22087 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7390,
+     "fuss": {
+      "m": 8849,
+      "min": 110
+     },
+     "auto": {
+      "m": 8982,
+      "min": 16
+     }
     }
    ]
   },
@@ -3419,298 +2957,658 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 6686,
-     "weg_m": 9751,
-     "minuten": 18,
-     "verkehr": "auto"
+     "luftlinie_m": 6711,
+     "fuss": {
+      "m": 8859,
+      "min": 110
+     },
+     "auto": {
+      "m": 9751,
+      "min": 18
+     }
     }
    ]
   },
   {
-   "id": "osm-w101103302",
-   "name": "Hotel SleepInn Volkspark",
+   "id": "osm-n3652405400",
+   "name": "Hotel Marco Polo",
    "typ": "Hotel",
-   "lat": 53.588237,
-   "lon": 9.919932,
+   "lat": 53.571182,
+   "lon": 10.058571,
    "sterne": null,
-   "marke": "Smart Merlin GmbH & Co. KG",
-   "website": "https://hotel-sleepinn-volkspark.de",
-   "adresse": "Försterweg 163, 22525 Hamburg",
+   "marke": null,
+   "website": "http://www.hotel-marcopolo-hamburg.de/",
+   "adresse": "Börnestraße 14, 22089 Hamburg",
    "zimmer": null,
-   "rollstuhl": "limited",
+   "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7091,
-     "weg_m": 9850,
-     "minuten": 18,
-     "verkehr": "auto"
+     "luftlinie_m": 7604,
+     "fuss": {
+      "m": 8974,
+      "min": 112
+     },
+     "auto": {
+      "m": 8875,
+      "min": 16
+     }
     }
    ]
   },
   {
-   "id": "osm-w368064192",
-   "name": "Hotel Helgoland",
+   "id": "osm-w41473924",
+   "name": "Alsterblick",
    "typ": "Hotel",
-   "lat": 53.575352,
-   "lon": 9.938426,
+   "lat": 53.566748,
+   "lon": 10.016962,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.hotel-alsterblick.de/",
+   "adresse": "Schwanenwik 30, 22087 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7166,
+     "fuss": {
+      "m": 8881,
+      "min": 118
+     },
+     "auto": {
+      "m": 9133,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34834634",
+   "name": "Hotel Am Dammtor",
+   "typ": "Hotel",
+   "lat": 53.564285,
+   "lon": 9.988077,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.hotel-am-dammtor.de/",
+   "adresse": "Schlüterstraße 2, 20146 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7416,
+     "fuss": {
+      "m": 9079,
+      "min": 120
+     },
+     "auto": {
+      "m": 8922,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n768132856",
+   "name": "Hotel Wagner",
+   "typ": "Hotel",
+   "lat": 53.564062,
+   "lon": 9.987377,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-wagner-hamburg.de/",
+   "adresse": "Moorweidenstraße 34, 20146 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7447,
+     "fuss": {
+      "m": 9093,
+      "min": 121
+     },
+     "auto": {
+      "m": 8936,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34369527",
+   "name": "NH Hamburg Mitte",
+   "typ": "Hotel",
+   "lat": 53.568968,
+   "lon": 9.96558,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.nh-hotels.de/hotel/nh-hamburg-mitte/",
+   "adresse": "Schäferkampsallee 49, 20357 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7238,
+     "fuss": {
+      "m": 9037,
+      "min": 119
+     },
+     "auto": {
+      "m": 8949,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n768132854",
+   "name": "Hotel Amsterdam",
+   "typ": "Hotel",
+   "lat": 53.564067,
+   "lon": 9.987269,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.hotelamsterdam.de/",
+   "adresse": "Moorweidenstraße 34, 20146 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7447,
+     "fuss": {
+      "m": 9118,
+      "min": 121
+     },
+     "auto": {
+      "m": 8960,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r19881575",
+   "name": "Grand Elysee",
+   "typ": "Hotel",
+   "lat": 53.563389,
+   "lon": 9.99059,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "http://www.grand-elysee.com",
+   "adresse": "Rothenbaumchaussee 10, 20148 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7498,
+     "fuss": {
+      "m": 9153,
+      "min": 121
+     },
+     "auto": {
+      "m": 8961,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n768132857",
+   "name": "Hotel Fresena",
+   "typ": "Hotel",
+   "lat": 53.564069,
+   "lon": 9.987164,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotelfresena.de/",
+   "adresse": "Moorweidenstraße 34, 20146 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7448,
+     "fuss": {
+      "m": 9125,
+      "min": 121
+     },
+     "auto": {
+      "m": 8967,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n768132860",
+   "name": "Hotel Bellmoor",
+   "typ": "Hotel",
+   "lat": 53.564073,
+   "lon": 9.987048,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.hotel-bellmoor.de/",
+   "adresse": "Moorweidenstraße 34, 20146 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7448,
+     "fuss": {
+      "m": 9132,
+      "min": 121
+     },
+     "auto": {
+      "m": 8975,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w44529341",
+   "name": "Hotel Boritzka",
+   "typ": "Hotel",
+   "lat": 53.569154,
+   "lon": 9.964387,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-boritzka.de/",
+   "adresse": "Schäferkampsallee 67, 20357 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7245,
+     "fuss": {
+      "m": 9132,
+      "min": 121
+     },
+     "auto": {
+      "m": 8977,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n445987039",
+   "name": "Park Hotel Hamburg Arena",
+   "typ": "Hotel",
+   "lat": 53.586182,
+   "lon": 9.932153,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "157",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6716,
+     "fuss": {
+      "m": 8979,
+      "min": 117
+     },
+     "auto": {
+      "m": 9054,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n731247831",
+   "name": "Hotel Preuß",
+   "typ": "Hotel",
+   "lat": 53.564078,
+   "lon": 9.986928,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.hotelpreuss.de/",
+   "adresse": "Moorweidenstraße 34, 20146 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7449,
+     "fuss": {
+      "m": 9140,
+      "min": 121
+     },
+     "auto": {
+      "m": 8983,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w35001482",
+   "name": "Mercure Hotel Hamburg Mitte",
+   "typ": "Hotel",
+   "lat": 53.564645,
+   "lon": 9.977073,
+   "sterne": 4.0,
+   "marke": "Mercure",
+   "website": "http://www.mercure.com/de/hotel-5394-mercure-hotel-hamburg-mitte",
+   "adresse": "Schröderstiftstraße 3, 20146 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7497,
+     "fuss": {
+      "m": 9300,
+      "min": 123
+     },
+     "auto": {
+      "m": 9034,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n674159942",
+   "name": "Fritz im Pyjama",
+   "typ": "Hotel",
+   "lat": 53.564011,
+   "lon": 9.965219,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.fritz-im-pyjama.de/",
+   "adresse": "Schanzenstraße 101, 20357 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7769,
+     "fuss": {
+      "m": 9637,
+      "min": 127
+     },
+     "auto": {
+      "m": 9054,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n258526962",
+   "name": "Hotel Garner",
+   "typ": "Hotel",
+   "lat": 53.572905,
+   "lon": 10.068561,
    "sterne": null,
    "marke": null,
    "website": null,
-   "adresse": "Kieler Straße 173-177, 22525 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7344,
-     "weg_m": 9707,
-     "minuten": 18,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w34328316",
-   "name": "Motel One Hamburg-Altona",
-   "typ": "Hotel",
-   "lat": 53.574917,
-   "lon": 9.93886,
-   "sterne": null,
-   "marke": "Motel One",
-   "website": "http://www.motel-one.com/de/hotels/hamburg/hotel-hamburg-altona",
-   "adresse": "Kieler Straße 171, 22525 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": "yes",
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7368,
-     "weg_m": 9649,
-     "minuten": 18,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w245433227",
-   "name": "ibis budget Hamburg Altona",
-   "typ": "Hotel",
-   "lat": 53.573024,
-   "lon": 9.939853,
-   "sterne": null,
-   "marke": "Ibis Budget",
-   "website": "http://ibisbudgethotel.ibis.com/de/hotel-2711-ibis-budget-hamburg-altona-ex-etap-hotel/index.shtml",
-   "adresse": "Holstenkamp 3, 22525 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7507,
-     "weg_m": 9506,
-     "minuten": 18,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n12390111676",
-   "name": "Mövenpick",
-   "typ": "Hotel",
-   "lat": 53.564086,
-   "lon": 9.971084,
-   "sterne": null,
-   "marke": "Mövenpick",
-   "website": "https://movenpick.accor.com/de/europe/germany/hamburg/hotel-hamburg.html",
-   "adresse": "Sternschanze 6, 20357 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7574,
-     "weg_m": 9421,
-     "minuten": 18,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n4131449963",
-   "name": "City Apartment Hotel Hamburg",
-   "typ": "Hotel",
-   "lat": 53.560688,
-   "lon": 10.023999,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.cityhotel-hamburg.de/",
-   "adresse": "Schröderstraße 35-35a, 22087 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7824,
-     "weg_m": 9694,
-     "minuten": 18,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n410976985",
-   "name": "Instant Sleep",
-   "typ": "Hostel",
-   "lat": 53.563685,
-   "lon": 9.959491,
-   "sterne": null,
-   "marke": null,
-   "website": "http://www.instantsleep.de/",
-   "adresse": "Max-Brauer-Allee 277, 22769 Hamburg",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7854,
-     "weg_m": 9479,
-     "minuten": 18,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n6281594183",
-   "name": "Pyjama Park Schanzenviertel",
-   "typ": "Hotel",
-   "lat": 53.56203,
-   "lon": 9.964948,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.pyjama-park.de/",
-   "adresse": "Bartelsstraße 12, 20357 Hamburg",
+   "adresse": null,
    "zimmer": null,
    "rollstuhl": "limited",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7794,
+     "fuss": {
+      "m": 9141,
+      "min": 115
+     },
+     "auto": {
+      "m": 9096,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n309129883",
+   "name": "Villa Wandsbek Hotel Garni",
+   "typ": "Hotel",
+   "lat": 53.568955,
+   "lon": 10.062776,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.villa-wandsbek.de",
+   "adresse": "Bärenallee 6, 22041 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7958,
+     "fuss": {
+      "m": 9117,
+      "min": 114
+     },
+     "auto": {
+      "m": 9107,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w118738134",
+   "name": "Ibis",
+   "typ": "Hotel",
+   "lat": 53.568939,
+   "lon": 10.061255,
+   "sterne": null,
+   "marke": "Ibis",
+   "website": null,
+   "adresse": "Pappelallee 61, 22089 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
      "luftlinie_m": 7909,
-     "weg_m": 9442,
-     "minuten": 18,
-     "verkehr": "auto"
+     "fuss": {
+      "m": 9171,
+      "min": 115
+     },
+     "auto": {
+      "m": 9144,
+      "min": 16
+     }
     }
    ]
   },
   {
-   "id": "osm-w41570211",
-   "name": "Wedina",
-   "typ": "Hotel",
-   "lat": 53.558311,
-   "lon": 10.00963,
+   "id": "osm-n5339504976",
+   "name": "Homaris",
+   "typ": "Hostel",
+   "lat": 53.565358,
+   "lon": 9.95848,
    "sterne": null,
    "marke": null,
-   "website": "http://www.wedinapost.de/",
-   "adresse": "Gurlittstraße 21, 20099 Hamburg",
+   "website": null,
+   "adresse": "Nagels Allee 8, 22769 Hamburg",
    "zimmer": null,
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7964,
-     "weg_m": 10124,
-     "minuten": 18,
-     "verkehr": "auto"
+     "luftlinie_m": 7777,
+     "fuss": {
+      "m": 9847,
+      "min": 130
+     },
+     "auto": {
+      "m": 9170,
+      "min": 17
+     }
     }
    ]
   },
   {
-   "id": "osm-w98480080",
-   "name": "Novotel Hamburg City Alster",
+   "id": "osm-n11283601269",
+   "name": "Aparthotel Adagio access Hamburg",
    "typ": "Hotel",
-   "lat": 53.55909,
-   "lon": 10.02489,
-   "sterne": 4.0,
-   "marke": "Novotel",
-   "website": "http://www.novotel.com/gb/hotel-3737-novotel-hamburg-city-alster/",
-   "adresse": "Lübecker Straße 3, 22087 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 8009,
-     "weg_m": 9985,
-     "minuten": 18,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-n2965205404",
-   "name": "Arena Hostel Hamburg",
-   "typ": "Hostel",
-   "lat": 53.595884,
-   "lon": 9.903498,
-   "sterne": null,
+   "lat": 53.562224,
+   "lon": 10.026107,
+   "sterne": 3.0,
    "marke": null,
-   "website": "https://www.arena-hostel-hamburg.de",
+   "website": null,
    "adresse": null,
    "zimmer": null,
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7482,
-     "weg_m": 10822,
-     "minuten": 19,
-     "verkehr": "auto"
+     "luftlinie_m": 7769,
+     "fuss": {
+      "m": 9250,
+      "min": 115
+     },
+     "auto": {
+      "m": 9183,
+      "min": 16
+     }
     }
    ]
   },
   {
-   "id": "osm-n9290782643",
-   "name": "Gästhaus Picklapp",
-   "typ": "Pension",
-   "lat": 53.604454,
-   "lon": 9.89632,
+   "id": "osm-n4127529392",
+   "name": "SMARTments business",
+   "typ": "Hotel",
+   "lat": 53.562725,
+   "lon": 10.021757,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.smartments-business.de/standorte/hamburg/",
+   "adresse": "Schottweg 9, 22087 Hamburg",
+   "zimmer": "60",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7659,
+     "fuss": {
+      "m": 9239,
+      "min": 115
+     },
+     "auto": {
+      "m": 9479,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4732816924",
+   "name": "Premier Inn",
+   "typ": "Hotel",
+   "lat": 53.56254,
+   "lon": 10.032462,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/de/de/hotels/deutschland/hamburg/hamburg/hamburg-city-ost.html",
+   "adresse": "Lübecker Straße 109, 22087 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7834,
+     "fuss": {
+      "m": 9258,
+      "min": 115
+     },
+     "auto": {
+      "m": 9405,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4548362787",
+   "name": "Hamburger Hostel",
+   "typ": "Hostel",
+   "lat": 53.567804,
+   "lon": 10.059517,
    "sterne": null,
    "marke": null,
    "website": null,
@@ -3719,139 +3617,169 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7487,
-     "weg_m": 13473,
-     "minuten": 19,
-     "verkehr": "auto"
+     "luftlinie_m": 7962,
+     "fuss": {
+      "m": 9354,
+      "min": 117
+     },
+     "auto": {
+      "m": 9269,
+      "min": 16
+     }
     }
    ]
   },
   {
-   "id": "osm-n1263113628",
-   "name": "Hostel Fangdieck",
+   "id": "osm-n8955292425",
+   "name": "Hostel Margot",
    "typ": "Hostel",
-   "lat": 53.596612,
-   "lon": 9.901072,
+   "lat": 53.58177,
+   "lon": 9.933073,
    "sterne": null,
    "marke": null,
-   "website": "http://www.hostel-fangdieck.de/",
-   "adresse": "Fangdieckstraße 55, 22547 Hamburg",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7045,
+     "fuss": {
+      "m": 9284,
+      "min": 120
+     },
+     "auto": {
+      "m": 9558,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w407311301",
+   "name": "Hostel Centrum",
+   "typ": "Hostel",
+   "lat": 53.562712,
+   "lon": 10.030523,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hostel-centrum.de",
+   "adresse": "Hohenfelder Straße 20, 22087 Hamburg",
    "zimmer": null,
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7581,
-     "weg_m": 11013,
-     "minuten": 19,
-     "verkehr": "auto"
+     "luftlinie_m": 7783,
+     "fuss": {
+      "m": 9300,
+      "min": 115
+     },
+     "auto": {
+      "m": 9372,
+      "min": 16
+     }
     }
    ]
   },
   {
-   "id": "osm-w139084180",
-   "name": "Radisson Blu",
+   "id": "osm-w305370742",
+   "name": "Hotel Zollhof",
    "typ": "Hotel",
-   "lat": 53.561558,
-   "lon": 9.987417,
-   "sterne": null,
-   "marke": "Radisson Blu",
-   "website": "https://www.radissonblu.com/de/hotel-hamburg",
-   "adresse": "2, 20355 Hamburg",
-   "zimmer": "556",
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 7641,
-     "weg_m": 9931,
-     "minuten": 19,
-     "verkehr": "auto"
-    }
-   ]
-  },
-  {
-   "id": "osm-w108546798",
-   "name": "Steigenberger Hotel Treudelberg",
-   "typ": "Hotel",
-   "lat": 53.673981,
-   "lon": 10.091015,
+   "lat": 53.576141,
+   "lon": 10.078736,
    "sterne": null,
    "marke": null,
-   "website": "https://www.steigenberger.com/hotels/alle-hotels/deutschland/hamburg/steigenberger-hotel-treudelberg",
-   "adresse": "Lemsahler Landstraße 45, 22397 Hamburg",
-   "zimmer": null,
-   "rollstuhl": "yes",
+   "website": "https://hotelzollhof.de/",
+   "adresse": "Wandsbeker Zollstraße 71-73, 22041 Hamburg",
+   "zimmer": "40",
+   "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7680,
-     "weg_m": 10130,
-     "minuten": 19,
-     "verkehr": "auto"
+     "luftlinie_m": 7917,
+     "fuss": {
+      "m": 9560,
+      "min": 120
+     },
+     "auto": {
+      "m": 9304,
+      "min": 17
+     }
     }
    ]
   },
   {
-   "id": "osm-w1358345141",
-   "name": "Zleep Hotel Hamburg Volkspark",
+   "id": "osm-n293712228",
+   "name": "Crowne Plaza",
    "typ": "Hotel",
-   "lat": 53.592863,
-   "lon": 9.90194,
+   "lat": 53.562829,
+   "lon": 10.019524,
    "sterne": null,
-   "marke": "H Rewards",
-   "website": "https://hrewards.com/de/zleep-hotel-hamburg-volkspark",
-   "adresse": "Farnhornstieg 8, 22525 Hamburg",
+   "marke": "Crowne Plaza",
+   "website": "http://www.ihg.com/crowneplaza/hotels/de/de/hamburg/hamge/hoteldetail",
+   "adresse": "Graumannsweg 10, 22087 Hamburg",
    "zimmer": null,
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7744,
-     "weg_m": 10468,
-     "minuten": 19,
-     "verkehr": "auto"
+     "luftlinie_m": 7623,
+     "fuss": {
+      "m": 9458,
+      "min": 125
+     },
+     "auto": {
+      "m": 9313,
+      "min": 16
+     }
     }
    ]
   },
   {
-   "id": "osm-n4225391595",
-   "name": "Kleinhuis",
+   "id": "osm-n2166005402",
+   "name": "bedpark",
    "typ": "Hotel",
-   "lat": 53.670027,
-   "lon": 10.098214,
+   "lat": 53.590345,
+   "lon": 9.918519,
    "sterne": null,
-   "marke": "Karina Voss-Kleinhuis",
-   "website": "https://www.mellingburgerschleuse.de/",
-   "adresse": "Mellingburgredder 1, 22395 Hamburg",
-   "zimmer": "47",
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7789,
-     "weg_m": 10134,
-     "minuten": 20,
-     "verkehr": "auto"
+     "luftlinie_m": 7055,
+     "fuss": {
+      "m": 9322,
+      "min": 119
+     },
+     "auto": {
+      "m": 9455,
+      "min": 17
+     }
     }
    ]
   },
@@ -3869,14 +3797,799 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:34Z",
+   "abruf": "2026-12-07T14:50Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 7918,
-     "weg_m": 12021,
-     "minuten": 21,
-     "verkehr": "auto"
+     "luftlinie_m": 7915,
+     "fuss": {
+      "m": 9334,
+      "min": 121
+     },
+     "auto": {
+      "m": 12021,
+      "min": 21
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w98480094",
+   "name": "Holiday Inn Express Hamburg City Centre",
+   "typ": "Hotel",
+   "lat": 53.562557,
+   "lon": 10.032128,
+   "sterne": null,
+   "marke": "Holiday Inn Express",
+   "website": "http://www.hiexpress.com/",
+   "adresse": "Lübecker Straße 109, 22087 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7826,
+     "fuss": {
+      "m": 9336,
+      "min": 116
+     },
+     "auto": {
+      "m": 9488,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w315491783",
+   "name": "IntercityHotel Hamburg Dammtor-Messe",
+   "typ": "Hotel",
+   "lat": 53.560068,
+   "lon": 9.981055,
+   "sterne": null,
+   "marke": "IntercityHotel",
+   "website": "https://hrewards.com/de/intercityhotel-hamburg-dammtor-messe/",
+   "adresse": "St. Petersburger Straße 1, 20355 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7947,
+     "fuss": {
+      "m": 9933,
+      "min": 132
+     },
+     "auto": {
+      "m": 9380,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12390111676",
+   "name": "Mövenpick",
+   "typ": "Hotel",
+   "lat": 53.564086,
+   "lon": 9.971084,
+   "sterne": null,
+   "marke": "Mövenpick",
+   "website": "https://movenpick.accor.com/de/europe/germany/hamburg/hotel-hamburg.html",
+   "adresse": "Sternschanze 6, 20357 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7651,
+     "fuss": {
+      "m": 9551,
+      "min": 126
+     },
+     "auto": {
+      "m": 9421,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w139084180",
+   "name": "Radisson Blu",
+   "typ": "Hotel",
+   "lat": 53.561558,
+   "lon": 9.987417,
+   "sterne": null,
+   "marke": "Radisson Blu",
+   "website": "https://www.radissonblu.com/de/hotel-hamburg",
+   "adresse": "2, 20355 Hamburg",
+   "zimmer": "556",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7723,
+     "fuss": {
+      "m": 9422,
+      "min": 125
+     },
+     "auto": {
+      "m": 9931,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n297502646",
+   "name": "Ibis Budget Hamburg City Ost",
+   "typ": "Hotel",
+   "lat": 53.57539,
+   "lon": 10.074991,
+   "sterne": null,
+   "marke": "Ibis Budget",
+   "website": null,
+   "adresse": "Wandsbeker Zollstraße 25-29, 22041 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7825,
+     "fuss": {
+      "m": 9437,
+      "min": 119
+     },
+     "auto": {
+      "m": 9466,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6281594183",
+   "name": "Pyjama Park Schanzenviertel",
+   "typ": "Hotel",
+   "lat": 53.56203,
+   "lon": 9.964948,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pyjama-park.de/",
+   "adresse": "Bartelsstraße 12, 20357 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7984,
+     "fuss": {
+      "m": 9927,
+      "min": 131
+     },
+     "auto": {
+      "m": 9442,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n410976985",
+   "name": "Instant Sleep",
+   "typ": "Hostel",
+   "lat": 53.563685,
+   "lon": 9.959491,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.instantsleep.de/",
+   "adresse": "Max-Brauer-Allee 277, 22769 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7927,
+     "fuss": {
+      "m": 9924,
+      "min": 131
+     },
+     "auto": {
+      "m": 9479,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w37724057",
+   "name": "The George",
+   "typ": "Hotel",
+   "lat": 53.561052,
+   "lon": 10.014807,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.thegeorge-hotel.de/",
+   "adresse": "Barcastraße 3, 22087 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7776,
+     "fuss": {
+      "m": 9606,
+      "min": 127
+     },
+     "auto": {
+      "m": 9486,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w245433227",
+   "name": "ibis budget Hamburg Altona",
+   "typ": "Hotel",
+   "lat": 53.573024,
+   "lon": 9.939853,
+   "sterne": null,
+   "marke": "Ibis Budget",
+   "website": "http://ibisbudgethotel.ibis.com/de/hotel-2711-ibis-budget-hamburg-altona-ex-etap-hotel/index.shtml",
+   "adresse": "Holstenkamp 3, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7570,
+     "fuss": {
+      "m": 10086,
+      "min": 133
+     },
+     "auto": {
+      "m": 9506,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11851348006",
+   "name": "Relexa Bellevue",
+   "typ": "Hotel",
+   "lat": 53.560467,
+   "lon": 10.012925,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.relexa-hotel-hamburg.de/",
+   "adresse": "An der Alster 14, 20099 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7827,
+     "fuss": {
+      "m": 9775,
+      "min": 127
+     },
+     "auto": {
+      "m": 9526,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4131449963",
+   "name": "City Apartment Hotel Hamburg",
+   "typ": "Hotel",
+   "lat": 53.560688,
+   "lon": 10.023999,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.cityhotel-hamburg.de/",
+   "adresse": "Schröderstraße 35-35a, 22087 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7908,
+     "fuss": {
+      "m": 9529,
+      "min": 117
+     },
+     "auto": {
+      "m": 9694,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w108546798",
+   "name": "Steigenberger Hotel Treudelberg",
+   "typ": "Hotel",
+   "lat": 53.673981,
+   "lon": 10.091015,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.steigenberger.com/hotels/alle-hotels/deutschland/hamburg/steigenberger-hotel-treudelberg",
+   "adresse": "Lemsahler Landstraße 45, 22397 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7637,
+     "fuss": {
+      "m": 9605,
+      "min": 128
+     },
+     "auto": {
+      "m": 10130,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4225391595",
+   "name": "Kleinhuis",
+   "typ": "Hotel",
+   "lat": 53.670027,
+   "lon": 10.098214,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mellingburgerschleuse.de/",
+   "adresse": "Mellingburgredder 1, 22395 Hamburg",
+   "zimmer": "47",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7753,
+     "fuss": {
+      "m": 9633,
+      "min": 123
+     },
+     "auto": {
+      "m": 10134,
+      "min": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34328316",
+   "name": "Motel One Hamburg-Altona",
+   "typ": "Hotel",
+   "lat": 53.574917,
+   "lon": 9.93886,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "http://www.motel-one.com/de/hotels/hamburg/hotel-hamburg-altona",
+   "adresse": "Kieler Straße 171, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": "yes",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7429,
+     "fuss": {
+      "m": 9945,
+      "min": 132
+     },
+     "auto": {
+      "m": 9649,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w368064192",
+   "name": "Hotel Helgoland",
+   "typ": "Hotel",
+   "lat": 53.575352,
+   "lon": 9.938426,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kieler Straße 173-177, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7405,
+     "fuss": {
+      "m": 9877,
+      "min": 130
+     },
+     "auto": {
+      "m": 9707,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w101103302",
+   "name": "Hotel SleepInn Volkspark",
+   "typ": "Hotel",
+   "lat": 53.588237,
+   "lon": 9.919932,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-sleepinn-volkspark.de",
+   "adresse": "Försterweg 163, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7135,
+     "fuss": {
+      "m": 9746,
+      "min": 127
+     },
+     "auto": {
+      "m": 9850,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w98742242",
+   "name": "Sporthotel Racket Inn",
+   "typ": "Hotel",
+   "lat": 53.652818,
+   "lon": 9.920063,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5900,
+     "fuss": {
+      "m": 10862,
+      "min": 145
+     },
+     "auto": {
+      "m": 9758,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w41504949",
+   "name": "Aussen Alster",
+   "typ": "Hotel",
+   "lat": 53.559525,
+   "lon": 10.012027,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.aussenalsterhotel.de/",
+   "adresse": "Schmilinskystraße 11-13, 20099 Hamburg",
+   "zimmer": "27",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7926,
+     "fuss": {
+      "m": 9930,
+      "min": 131
+     },
+     "auto": {
+      "m": 9867,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w41523879",
+   "name": "CVJM",
+   "typ": "Hotel",
+   "lat": 53.559034,
+   "lon": 10.009762,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.cvjm-hamburg.de/",
+   "adresse": "An der Alster 40, 20099 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7969,
+     "fuss": {
+      "m": 10120,
+      "min": 132
+     },
+     "auto": {
+      "m": 9883,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w41573183",
+   "name": "Le Royal Méridien",
+   "typ": "Hotel",
+   "lat": 53.558352,
+   "lon": 10.007882,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.lemeridienhamburg.com/",
+   "adresse": "An der Alster 52, 20099 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 8037,
+     "fuss": {
+      "m": 10209,
+      "min": 133
+     },
+     "auto": {
+      "m": 9948,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9290782643",
+   "name": "Gästhaus Picklapp",
+   "typ": "Pension",
+   "lat": 53.604454,
+   "lon": 9.89632,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7506,
+     "fuss": {
+      "m": 9969,
+      "min": 129
+     },
+     "auto": {
+      "m": 13473,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2965205404",
+   "name": "Arena Hostel Hamburg",
+   "typ": "Hostel",
+   "lat": 53.595884,
+   "lon": 9.903498,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.arena-hostel-hamburg.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7513,
+     "fuss": {
+      "m": 10050,
+      "min": 131
+     },
+     "auto": {
+      "m": 10822,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w236819733",
+   "name": "Ökotel",
+   "typ": "Hotel",
+   "lat": 53.641861,
+   "lon": 9.909111,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.oekotel.de/",
+   "adresse": "Holsteiner Chaussee 347, 22457 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6206,
+     "fuss": {
+      "m": 10064,
+      "min": 134
+     },
+     "auto": {
+      "m": 10078,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1263113628",
+   "name": "Hostel Fangdieck",
+   "typ": "Hostel",
+   "lat": 53.596612,
+   "lon": 9.901072,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hostel-fangdieck.de/",
+   "adresse": "Fangdieckstraße 55, 22547 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7610,
+     "fuss": {
+      "m": 10295,
+      "min": 134
+     },
+     "auto": {
+      "m": 11013,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1358345141",
+   "name": "Zleep Hotel Hamburg Volkspark",
+   "typ": "Hotel",
+   "lat": 53.592863,
+   "lon": 9.90194,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hrewards.com/de/zleep-hotel-hamburg-volkspark",
+   "adresse": "Farnhornstieg 8, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7777,
+     "fuss": {
+      "m": 10440,
+      "min": 136
+     },
+     "auto": {
+      "m": 10468,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w186967135",
+   "name": "Hotel Ausspann",
+   "typ": "Hotel",
+   "lat": 53.650659,
+   "lon": 9.907641,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-ausspann.de/",
+   "adresse": "Holsteiner Chaussee 428, 22457 Hamburg",
+   "zimmer": "30",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T14:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6567,
+     "fuss": {
+      "m": 11051,
+      "min": 147
+     },
+     "auto": {
+      "m": 10835,
+      "min": 17
+     }
     }
    ]
   }

@@ -19,11 +19,24 @@ SCHWELLEN = {
     "min_gefunden_anker": True, # Anker muss in OSM gefunden werden
 }
 
+# Wege: Je Hotel werden Fußweg und Autofahrt berechnet. Angezeigt wird zuerst der Fußweg, wenn er kürzer ist als
+# die Autostrecke und höchstens fuss_vorrang_max_min Minuten dauert (niemand fährt zum Terminal gegenüber Auto).
+# In Fuß-Nischen (Kreuzfahrt, Event) steht der Fußweg immer vorn, sofern er plausibel ist.
+# Unplausibel (verworfen): Route länger als plausibel_faktor × Luftlinie + plausibel_puffer_m oder langsamer als
+# plausibel_min_kmh (z. B. Fährverbindung mit Wartezeit im Fußrouting).
+WEGE = {
+    "fuss_vorrang_max_min": 15,
+    "plausibel_faktor": 4,
+    "plausibel_puffer_m": 1500,
+    "plausibel_min_kmh": 2,
+}
+
 NISCHEN = {
     "flughafen": {
         "slug": "hotels-am-flughafen",
         "titel": "Hotels am Flughafen",
-        "kurz": "Übernachten vor dem Abflug, Parken für die Urlaubsdauer, Shuttle zum Terminal.",
+        "kurz": "Für alle, die vor einem frühen Flug in der Nähe übernachten oder das Auto während des Urlaubs am Hotel lassen wollen.",
+        "h1": "Hotels am {name}",
         "seitentitel": "Hotels am {name}: Entfernung, Shuttle und Parken",
         "radius": 8000, "verkehr": "auto", "linie": "kern",
         "kriterien": [],        # Steffens Kriterien („Darauf achte ich …“), leer = Kasten ausgeblendet
@@ -31,7 +44,8 @@ NISCHEN = {
     "kreuzfahrt": {
         "slug": "hotel-vor-der-kreuzfahrt",
         "titel": "Hotel vor der Kreuzfahrt",
-        "kurz": "Am Vorabend anreisen, entspannt einschiffen: Hotels nah am Terminal.",
+        "kurz": "Wer schon am Vorabend anreist, findet hier die Hotels, die am nächsten an den Kreuzfahrtterminals liegen.",
+        "h1": "Hotels nahe den Kreuzfahrtterminals in {ort}",
         "seitentitel": "Hotel vor der Kreuzfahrt in {ort}: nah am Terminal",
         "radius": 3000, "verkehr": "fuss", "linie": "kern",
         "kriterien": [],
@@ -39,7 +53,8 @@ NISCHEN = {
     "event": {
         "slug": "hotels-fuer-konzerte-und-messen",
         "titel": "Hotels für Konzerte und Messen",
-        "kurz": "Nach dem Konzert zu Fuß ins Bett: Hotels in Laufnähe zu Arenen und Messen.",
+        "kurz": "Hotels, von denen du nach dem Konzert oder dem Messetag zu Fuß zurückkommst.",
+        "h1": "Hotels nahe {name} in {ort}",
         "seitentitel": "Hotels nahe {name}: zu Fuß zum Konzert oder zur Messe",
         "radius": 2500, "verkehr": "fuss", "linie": "kern",
         "kriterien": [],
@@ -48,13 +63,13 @@ NISCHEN = {
     "wellness": {
         "slug": "wellness-zu-zweit",
         "titel": "Wellness zu zweit",
-        "kurz": "Adults only, Whirlpool oder Sauna im Zimmer, Spa.",
+        "kurz": "Hotels nur für Erwachsene, mit Whirlpool oder Sauna im Zimmer und eigenem Spa.",
         "linie": "zweite", "quelle": "feed", "kriterien": [],
     },
     "hund": {
         "slug": "urlaub-mit-hund",
         "titel": "Urlaub mit Hund",
-        "kurz": "Hotels, in denen Hunde erlaubt sind: Zusatzkosten und Strandnähe auf einen Blick.",
+        "kurz": "Hotels, in denen Hunde willkommen sind, mit Zusatzkosten und Entfernung zum Strand.",
         "linie": "zweite", "quelle": "feed", "kriterien": [],
     },
 }
@@ -105,7 +120,7 @@ ANKER = [
     {"id": "kiel", "nische": "kreuzfahrt", "name": "Kreuzfahrtterminals Kiel", "ort": "Kiel",
      "punkte": [_t("Ostseekai", 'nwr["name"~"Ostseekai"]', 54.3260, 10.1410),
                 _t("Norwegenkai", 'nwr["name"~"Norwegenkai"]', 54.3160, 10.1380),
-                _t("Ostuferhafen", 'nwr["name"~"Ostuferhafen"]', 54.3600, 10.1830)]},
+                _t("Ostuferhafen", 'nwr["name"="Ostuferhafen"]["landuse"]', 54.3344, 10.1744)]},
     {"id": "warnemuende", "nische": "kreuzfahrt", "name": "Kreuzfahrtterminal Warnemünde", "ort": "Rostock-Warnemünde",
      "punkte": [_t("Warnemünde Cruise Center", 'nwr["name"~"Cruise Center|Passagierkai",i]', 54.1790, 12.0900)]},
     {"id": "bremerhaven", "nische": "kreuzfahrt", "name": "Columbus Cruise Center Bremerhaven", "ort": "Bremerhaven",

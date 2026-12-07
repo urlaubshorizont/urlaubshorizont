@@ -21,7 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.dirname(HERE)
 ROOT = os.path.dirname(SRC)
 sys.path.insert(0, os.path.join(SRC, "config"))
-from nischen import ANKER, NISCHEN  # noqa: E402
+from nischen import ANKER, NISCHEN, WEGE  # noqa: E402
 
 OUT = os.path.join(ROOT, "_daten", "orte")
 UA = "urlaubshorizont.de-datenlauf/1.0 (+https://urlaubshorizont.de)"
@@ -154,29 +154,48 @@ def normalisieren(els, abruf):
     return merged
 
 
-def wege(hotels, punkte, verkehr):
-    """Weglänge und Dauer je Hotel zu jedem Zielpunkt (OSRM-Table, je Punkt ein Aufruf in Blöcken)."""
+def plausibel(weg_m, sek, luft_m):
+    kmh = (weg_m / 1000) / (sek / 3600) if sek else 99
+    return weg_m <= WEGE["plausibel_faktor"] * luft_m + WEGE["plausibel_puffer_m"] and kmh >= WEGE["plausibel_min_kmh"]
+
+
+def wege(hotels, punkte):
+    """Fußweg und Autofahrt je Hotel zu jedem Zielpunkt (OSRM-Table, Blöcke à 80).
+
+    Je Weg: {"luftlinie_m", "fuss": {"m", "min"} | None, "auto": {...} | None}. Unplausible Routen (riesige Umwege,
+    z. B. weil der Punkt auf einer Insel im Routennetz liegt) werden verworfen. Welcher Weg zuerst angezeigt wird,
+    entscheidet build.py nach WEGE in nischen.py."""
+    verworfen = 0
     for i, p in enumerate(punkte):
         for h in hotels:
             h.setdefault("wege", [None] * len(punkte))
             if p["gefunden"]:
-                h["wege"][i] = {"luftlinie_m": round(luftlinie((h["lat"], h["lon"]), (p["lat_osm"], p["lon_osm"])))}
+                h["wege"][i] = {"luftlinie_m": round(luftlinie((h["lat"], h["lon"]), (p["lat_osm"], p["lon_osm"]))),
+                                "fuss": None, "auto": None}
         if not p["gefunden"]:
             continue
-        for start in range(0, len(hotels), 80):
-            block = hotels[start:start + 80]
-            coords = ";".join([f"{p['lon_osm']},{p['lat_osm']}"] + [f"{h['lon']},{h['lat']}" for h in block])
-            url = (ROUTING[verkehr] + coords + "?sources=" + ";".join(str(k) for k in range(1, len(block) + 1))
-                   + "&destinations=0&annotations=duration,distance")
-            try:
-                res = http_json(url, tries=3)
-            except Exception as e:
-                print(f"   Routing nicht verfügbar ({e}); nur Luftlinie")
-                break
-            for h, dur, dist in zip(block, res.get("durations", []), res.get("distances", [])):
-                if dur and dur[0] is not None:
-                    h["wege"][i].update({"weg_m": round(dist[0]), "minuten": max(1, round(dur[0] / 60)), "verkehr": verkehr})
-            time.sleep(2)
+        for verkehr in ("fuss", "auto"):
+            for start in range(0, len(hotels), 80):
+                block = hotels[start:start + 80]
+                coords = ";".join([f"{p['lon_osm']},{p['lat_osm']}"] + [f"{h['lon']},{h['lat']}" for h in block])
+                url = (ROUTING[verkehr] + coords + "?sources=" + ";".join(str(k) for k in range(1, len(block) + 1))
+                       + "&destinations=0&annotations=duration,distance")
+                try:
+                    res = http_json(url, tries=3)
+                except Exception as e:
+                    print(f"   Routing {verkehr} nicht verfügbar ({e}); nur Luftlinie")
+                    break
+                for h, dur, dist in zip(block, res.get("durations", []), res.get("distances", [])):
+                    if not dur or dur[0] is None:
+                        continue
+                    w = h["wege"][i]
+                    if plausibel(dist[0], dur[0], w["luftlinie_m"]):
+                        w[verkehr] = {"m": round(dist[0]), "min": max(1, round(dur[0] / 60))}
+                    else:
+                        verworfen += 1
+                time.sleep(2)
+    if verworfen:
+        print(f"   {verworfen} unplausible Routen verworfen (nur Luftlinie bzw. anderer Verkehrsweg)")
 
 
 def lauf(anker):
@@ -192,11 +211,11 @@ def lauf(anker):
         punkte.append(r)
         time.sleep(2)
     hotels = normalisieren(hotels_holen(punkte, n["radius"]), abruf)
-    wege(hotels, punkte, n["verkehr"])
+    wege(hotels, punkte)
 
-    def key(h):
+    def key(h):  # grobe Vorsortierung nach kürzester Strecke; build.py sortiert endgültig
         ws = [w for w in h["wege"] if w]
-        return min((w.get("minuten", 999), w["luftlinie_m"]) for w in ws) if ws else (999, 10 ** 9)
+        return min(min([r["m"] for r in (w["fuss"], w["auto"]) if r] or [w["luftlinie_m"]]) for w in ws) if ws else 10 ** 9
     hotels.sort(key=key)
     os.makedirs(OUT, exist_ok=True)
     daten = {"anker": {k: v for k, v in anker.items() if k != "punkte"}, "punkte": punkte,
