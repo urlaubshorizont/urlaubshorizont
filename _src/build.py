@@ -217,7 +217,7 @@ document.querySelectorAll("[data-einwilligung]").forEach(function(x){x.addEventL
 
 CONSENT_HTML = """
 <div class="consent" id="consent" role="dialog" aria-labelledby="consent-h" hidden>
-  <p id="consent-h"><strong>Darf ich Google Analytics nutzen?</strong> Damit sehe ich, welche Seiten gelesen werden.
+  <p id="consent-h"><strong>Google Analytics erlauben?</strong> Damit lässt sich auswerten, welche Seiten gelesen werden.
   Dabei setzt Google Cookies und verarbeitet Daten auch in den USA. Ohne Zustimmung wird nichts geladen.
   Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
   <div class="knoepfe"><button type="button" class="nein">Ablehnen</button><button type="button" class="ja">Akzeptieren</button></div>
@@ -317,7 +317,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
       {pin}
     </nav>
   </div>
-  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Buchst du darüber, erhalte ich eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
+  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Bei einer Buchung darüber erhält Urlaubshorizont eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
   <p class="copy">© {SITE['year']} {SITE['name']}</p>
 </div></footer>
 {CONSENT_HTML if gtag else ""}
@@ -471,16 +471,16 @@ def faq(o, hotels, verkehr, reich_min, n_reich):
                    (f"Ja, {len(nah)} Unterkünfte liegen weniger als 1 km Luftlinie von den Terminals entfernt, "
                     f"zum Beispiel {nah[0]['name']}.") if nah else
                    f"Nein, die nächste Unterkunft ({hotels[0]['name']}) liegt mehr als 1 km Luftlinie entfernt."))
-        qa.append(("Kann ich mein Auto während des Urlaubs am Hotel parken?",
+        qa.append(("Kann das Auto während des Urlaubs am Hotel parken?",
                    "Viele Flughafenhotels bieten Pakete aus Übernachtung, Parken für die Reisedauer und Shuttle an "
                    "(„Park, Sleep & Fly“). Ob und zu welchen Bedingungen, ist je Hotel verschieden und steht beim jeweiligen Angebot."))
     elif nische == "kreuzfahrt":
-        qa.append(("Von welchem Terminal legt mein Schiff ab?",
+        qa.append(("Von welchem Terminal legt das Schiff ab?",
                    "Das Terminal steht in den Reiseunterlagen der Reederei. Die Tabelle zeigt die Gehzeit zu jedem Terminal, "
-                   "das ich in den Kartendaten gefunden habe."))
+                   "das in den Kartendaten eingetragen ist."))
     elif nische == "event":
         drei = ", ".join(f"{h['name']} ({weg_kurz(bester_weg(h, verkehr), verkehr)})" for h in hotels[:3])
-        qa.append(("Komme ich nach der Veranstaltung zu Fuß zurück ins Hotel?",
+        qa.append(("Geht es nach der Veranstaltung zu Fuß zurück ins Hotel?",
                    f"Bei {n_reich} Unterkünften dauert der Fußweg höchstens {reich_min} Minuten. Am kürzesten: {drei}."))
     qa.append(("Wie aktuell sind die Angaben?",
                f"Die Kartendaten stammen vom {datum(o['d']['abruf'])}. Preise und freie Zimmer siehst du beim Buchungsportal."))
@@ -521,7 +521,7 @@ def baue_finder(o, alle):
 
     kriterien = ""
     if n.get("kriterien"):
-        kriterien = (f'<div class="box"><h2>Darauf achte ich bei {E(n["titel"])}</h2><ul>'
+        kriterien = (f'<div class="box"><h2>Darauf kommt es an: {E(n["titel"])}</h2><ul>'
                      + "".join(f"<li>{E(k)}</li>" for k in n["kriterien"]) + "</ul></div>")
     fakten = ""
     if a.get("fakten"):
@@ -665,7 +665,7 @@ def baue_textseiten():
   <h2>Kartendaten</h2>
   <p>Hotel- und Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, verfügbar unter der Open Database License (ODbL).</p>
   <h2>Haftung für Links</h2>
-  <p>Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte ich keinen Einfluss habe. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich.</p>
+  <p>Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte kein Einfluss besteht. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich.</p>
 </section>"""
     write("impressum/index.html", page("impressum/index.html", f"Impressum | {SITE['name']}", "Impressum", imp))
 
@@ -690,7 +690,7 @@ def baue_textseiten():
   <h2>Verantwortlicher</h2>
   <p>Verantwortlich ist der Betreiber dieser Website. Name und Anschrift findest du im <a href="../impressum/">Impressum</a>. E-Mail: <a href="mailto:{SITE['email']}">{SITE['email']}</a></p>
   <h2>Hosting</h2>
-  <p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., USA. Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Daten, insbesondere die IP-Adresse, Datum und Uhrzeit des Zugriffs sowie Browserinformationen, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; mein berechtigtes Interesse liegt in einer sicheren und zuverlässigen Bereitstellung der Website. Dabei kann eine Übermittlung in die USA stattfinden. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert; die Übermittlung stützt sich auf den Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).</p>
+  <p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., USA. Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Daten, insbesondere die IP-Adresse, Datum und Uhrzeit des Zugriffs sowie Browserinformationen, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt in einer sicheren und zuverlässigen Bereitstellung der Website. Dabei kann eine Übermittlung in die USA stattfinden. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert; die Übermittlung stützt sich auf den Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).</p>
   <h2>Schriften und Karten</h2>
   <p>Schriften liegen auf diesem Server, es werden keine Schriften von fremden Servern geladen. Die Lageskizzen werden aus OpenStreetMap-Daten vorab erzeugt; beim Aufruf werden keine Kartendienste Dritter kontaktiert.</p>
   {google}

@@ -40,7 +40,7 @@ NISCHEN = {
         "h1": "Hotels am {name}",
         "seitentitel": "Hotels am {name}: Entfernung, Shuttle und Parken",
         "radius": 8000, "verkehr": "auto", "linie": "kern",
-        "kriterien": [],        # Steffens Kriterien („Darauf achte ich …“), leer = Kasten ausgeblendet
+        "kriterien": [],        # Steffens Kriterien (Kasten „Darauf kommt es an“, neutral formuliert), leer = Kasten ausgeblendet
     },
     "kreuzfahrt": {
         "slug": "hotel-vor-der-kreuzfahrt",
