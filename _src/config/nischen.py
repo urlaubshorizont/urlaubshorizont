@@ -8,7 +8,8 @@ Felder je Anker:
   name      Anzeigename, ort = Stadt
   punkte    ein oder mehrere Zielpunkte (z. B. mehrere Kreuzfahrtterminals):
             name, osm = Overpass-Filter zum Auffinden, lat/lon = Suchmitte (nur ungefähr;
-            die genaue Lage holt die Pipeline aus OpenStreetMap)
+            die genaue Lage und die Eingänge holt die Pipeline aus OpenStreetMap),
+            terminal_namen = optionales Namensmuster der Passagierterminals (Flughafen)
   fakten    öffentlich recherchierte Fakten (Parkpreise, Anfahrt) mit quelle + stand; leer = kein Kasten
 """
 
@@ -84,7 +85,7 @@ TERMINAL = 'nwr["aeroway"="terminal"]'
 ANKER = [
     # ---- Flughäfen (Suchmitte = Terminalbereich)
     {"id": "hamburg", "nische": "flughafen", "name": "Flughafen Hamburg", "ort": "Hamburg", "code": "HAM",
-     "punkte": [_t("Terminals", TERMINAL, 53.6316, 9.9886)],
+     "punkte": [{**_t("Terminals", TERMINAL, 53.6316, 9.9886), "terminal_namen": r"^Terminal [12]$"}],
      "fakten": {"html": "<p>Für Urlaubsparker empfiehlt der Flughafen die Parkhäuser P1 und P2 direkt an den Terminals "
                         "sowie das Parkhaus P8-9 („Holiday“). Die Preise hängen von Reisezeit und Buchungszeitpunkt ab.</p>",
                 "quelle": "https://www.hamburg-airport.de/en/transport-parking/parking/long-stay",

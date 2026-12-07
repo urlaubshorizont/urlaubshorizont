@@ -28,6 +28,57 @@ MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August"
 SPONSORED = 'rel="sponsored nofollow noopener" target="_blank"'
 
 
+# ---------------------------------------------------------------- Farben und Zeichnungen
+FARBE = {"flughafen": "#2F6FA3", "kreuzfahrt": "#2C6966", "event": "#B5485F",
+         "wellness": "#7A5C99", "hund": "#9A6B2F"}
+
+SYMBOL = {
+    "flughafen": '<path d="M21 12c0-1-.8-1.6-1.8-1.6h-4.7L9.6 3H7.7l2.6 7.4H5.6L4 8.2H2.6l1 3.8-1 3.8H4l1.6-2.2h4.7L7.7 21h1.9l4.9-7.4h4.7c1 0 1.8-.6 1.8-1.6z"/>',
+    "kreuzfahrt": '<path d="M2.5 15h19l-2.6 4.5H5.4z"/><path d="M5.5 15v-3.5h13V15"/><path d="M8 11.5V8.5h7.5v3"/><path d="M12.5 8.5V5h2.2v3.5"/>',
+    "event": '<path d="M2.5 19.5h19"/><path d="M4 19.5v-5C4 11 7.6 8.8 12 8.8s8 2.2 8 5.7v5"/><path d="M8.5 19.5v-4.2M12 19.5v-4.6M15.5 19.5v-4.2"/><path d="M4.5 10.5Q12 1.5 19.5 10.5"/>',
+    "wellness": '<path d="M4 14h16v2.5a3.5 3.5 0 0 1-3.5 3.5h-9A3.5 3.5 0 0 1 4 16.5z"/><path d="M8.5 10.5c-1-1.3 1-2.2 0-3.5M12 10.5c-1-1.3 1-2.2 0-3.5M15.5 10.5c-1-1.3 1-2.2 0-3.5"/>',
+    "hund": '<path d="M6 10.5 4 6l4 1.5h5L17 4v5.5l3 2.5-1.5 2.5H16l-1.5 6h-2.2l-.8-4H8.8l-1 4H5.6L6.5 14z"/>',
+}
+
+
+def symbol(nische, cls="symbol"):
+    return (f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" '
+            f'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{SYMBOL.get(nische, "")}</svg>')
+
+
+def wellen(y):
+    return f"M0 {y} q15 -5 30 0 " + " ".join(["t30 0"] * 39)
+
+
+# Horizont-Zeichnung der Startseite: Tower und Terminal, Kreuzfahrtschiff, Arena mit Bogen, Flugzeug.
+HORIZONT = (
+    '<svg class="horizont" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'
+    '<defs><linearGradient id="hz-h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F2D3F"/>'
+    '<stop offset="1" stop-color="#21506B"/></linearGradient></defs>'
+    '<rect width="1200" height="120" fill="url(#hz-h)"/><rect y="120" width="1200" height="80" fill="#0F2D3F"/>'
+    '<path d="M770 120a70 70 0 0 1 140 0z" fill="#E0679B" opacity=".14"/>'
+    '<path d="M794 120a46 46 0 0 1 92 0z" fill="#E0679B"/>'
+    '<g stroke="#E0679B" stroke-linecap="round" stroke-width="2.4" opacity=".55">'
+    '<path d="M800 129h80M812 137h56M824 145h32M833 153h14"/></g>'
+    '<g fill="#F4F7F6" fill-opacity=".9" stroke="none">'
+    '<path d="M70 120V83h-7l3-10h22l3 10h-7v37z"/><path d="M95 120v-13h120v13z"/><path d="M215 120v-8h40v8z"/>'
+    '<path d="M985 120c5-28 105-28 110 0z"/><path d="M1105 120V96h22v24zM1131 120V84h16v24 12zM1151 120v-18h30v18zM935 120v-16h26v16z"/>'
+    '</g>'
+    '<path d="M993 120Q1040 38 1087 120" fill="none" stroke="#F4F7F6" stroke-opacity=".9" stroke-width="3"/>'
+    '<g transform="translate(520 120)"><path d="M0-12h178l-11 12H14z" fill="#F4F7F6"/>'
+    '<path d="M22-12v-10h132v10zM36-22v-8h104v8zM52-30v-7h72v7z" fill="#F4F7F6"/>'
+    '<path d="M104-37l4-13h15l-2 13z" fill="#E0679B"/>'
+    '<path d="M27-17h122M41-26h94" stroke="#21506B" stroke-width="2" stroke-dasharray="3 4"/></g>'
+    '<g transform="translate(300 58) rotate(-9)" fill="#F4F7F6">'
+    '<path d="M-220 3H-6" stroke="#F4F7F6" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="10 7"/>'
+    '<path d="M0 0c8-4 52-5 66-3 6 1 6 6 0 7L6 5C1 5-2 2 0 0z"/><path d="M30 1h18L34 20h-7z"/>'
+    '<path d="M33-2h11l-8-10h-5z" fill-opacity=".7"/><path d="M4 0-1-14h7l9 14z"/></g>'
+    '<g fill="none" stroke="#F4F7F6" stroke-linecap="round" stroke-width="1.6">'
+    f'<path d="{wellen(146)}" opacity=".45"/><path d="{wellen(166)}" opacity=".28"/><path d="{wellen(186)}" opacity=".15"/></g>'
+    '<path d="M0 120h1200" stroke="#F4F7F6" stroke-opacity=".55"/>'
+    '</svg>')
+
+
 # ---------------------------------------------------------------- Format-Hilfen
 def km(m):
     if m >= 1000 and m % 1000 == 0:
@@ -243,10 +294,10 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
 </style>
 {ld}
 </head>
-<body>
+<body class="n-{active or 'none'}">
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <div class="kopfleiste"><header class="site">
-  <a class="brand" href="{root}"><img src="{root}logo/zeichen.svg" alt="" width="30" height="30">{SITE['name']}</a>
+  <a class="brand" href="{root}"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="190" height="35"></a>
   <nav aria-label="Hauptnavigation">{nav}</nav>
 </header></div>
 <main id="inhalt">
@@ -255,7 +306,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
 <footer class="site"><div class="innen">
   <div class="foot-grid">
     <div>
-      <p class="foot-brand">{SITE['name']}</p>
+      <p class="foot-brand"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="173" height="32"></p>
       <p class="note">{E(SITE['claim'])}.</p>
       <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de.</p>
     </div>
@@ -349,7 +400,8 @@ def karte(o, hotels):
 
     def px(x, y):
         return W / 2 + (x - cx) * s, H / 2 - (y - cy) * s
-    teile = [f'<rect width="{W}" height="{H}" fill="#F4F7F6"/>']
+    teile = [f'<rect width="{W}" height="{H}" fill="#F3F6F7"/>']
+    farbe = FARBE.get(o["a"]["nische"], "#2C6966")
     # Entfernungsringe um den ersten Punkt
     p0 = px(*xy(pts[0]["lat_osm"], pts[0]["lon_osm"]))
     max_r = max(math.hypot(x - xy(pts[0]["lat_osm"], pts[0]["lon_osm"])[0], y - xy(pts[0]["lat_osm"], pts[0]["lon_osm"])[1])
@@ -357,16 +409,16 @@ def karte(o, hotels):
     ringe = [r for r in (250, 500, 1000, 2000, 3000, 5000, 8000) if r <= max_r * 1.05][-3:]
     for r in ringe:
         teile.append(f'<circle cx="{p0[0]:.1f}" cy="{p0[1]:.1f}" r="{r * s:.1f}" fill="none" stroke="#BFD9E6" stroke-width="1.5" stroke-dasharray="4 4"/>')
-        teile.append(f'<text x="{p0[0] + r * s * 0.707 + 4:.1f}" y="{p0[1] - r * s * 0.707 - 4:.1f}" font-size="11" fill="#4F6672" font-family="IBM Plex Mono, monospace">{km(r)}</text>')
+        teile.append(f'<text x="{p0[0] + r * s * 0.707 + 4:.1f}" y="{p0[1] - r * s * 0.707 - 4:.1f}" font-size="11" fill="#4F6672" font-family="system-ui, sans-serif">{km(r)}</text>')
     for i, h in enumerate(hotels, 1):
         x, y = px(*xy(h["lat"], h["lon"]))
-        teile.append(f'<g><circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="#2C6966" stroke="#fff" stroke-width="1.5"/>'
-                     f'<text x="{x:.1f}" y="{y + 3.5:.1f}" font-size="10" text-anchor="middle" fill="#fff" font-family="Atkinson Hyperlegible, sans-serif" font-weight="700">{i}</text>'
+        teile.append(f'<g><circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="{farbe}" stroke="#fff" stroke-width="1.5"/>'
+                     f'<text x="{x:.1f}" y="{y + 3.5:.1f}" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">{i}</text>'
                      f'<title>{i}. {E(h["name"])}</title></g>')
     for p in pts:
         x, y = px(*xy(p["lat_osm"], p["lon_osm"]))
         teile.append(f'<rect x="{x - 7:.1f}" y="{y - 7:.1f}" width="14" height="14" fill="#0F2D3F" transform="rotate(45 {x:.1f} {y:.1f})"/>'
-                     f'<text x="{x + 12:.1f}" y="{y + 4:.1f}" font-size="12" font-weight="700" fill="#0F2D3F" font-family="Atkinson Hyperlegible, sans-serif" paint-order="stroke" stroke="#F4F7F6" stroke-width="3">{E(p["name"])}</text>')
+                     f'<text x="{x + 12:.1f}" y="{y + 4:.1f}" font-size="12" font-weight="700" fill="#0F2D3F" font-family="system-ui, sans-serif" paint-order="stroke" stroke="#F3F6F7" stroke-width="3">{E(p["name"])}</text>')
     svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Lageskizze: {E(o["a"]["name"])} und die {len(hotels)} nächsten Unterkünfte">'
            + "".join(teile) + "</svg>")
     return (f'<figure class="karte">{svg}<figcaption>Lageskizze, nicht maßstabsgetreu im Detail. Ringe: Luftlinie. '
@@ -458,8 +510,11 @@ def baue_finder(o, alle):
     for nr, h in enumerate(hotels, 1):
         link, label = buchen_link(h, a["ort"])
         links = f'<a class="buchen" href="{E(link)}" {SPONSORED}>{E(label)}</a>'
-        if h.get("website") and not ist_partner(h["website"]):
-            links += f'<a href="{E(h["website"])}" rel="nofollow noopener" target="_blank">Website</a>'
+        web = h.get("website") or ""
+        if web and not web.lower().startswith(("http://", "https://")):
+            web = "https://" + web.lstrip("/")
+        if web and not ist_partner(web):
+            links += f'<a href="{E(web)}" rel="nofollow noopener" target="_blank">Website</a>'
         info = ", ".join(x for x in (h["typ"], sterne(h), h.get("marke") or "") if x)
         zellen = "".join(f'<td class="weg">{weg_html(h["wege"][i], verkehr)}</td>' for i in gef)
         zeilen += (f'<tr><td class="nr">{nr}</td><td class="hotel">{E(h["name"])}<small>{E(info)}</small>'
@@ -488,10 +543,12 @@ def baue_finder(o, alle):
     titel_h1 = n["h1"].format(name=a["name"], ort=a["ort"])
     titel_seo = n["seitentitel"].format(name=a["name"], ort=a["ort"])
     body = f"""
-<section class="finder-kopf">
+<section class="band kopf"><div class="innen">
   <p class="crumbs"><a href="../../">Start</a> / <a href="../">{E(n['titel'])}</a></p>
-  <h1>{E(titel_h1)}</h1>
+  <div class="titel">{symbol(a["nische"])}<h1>{E(titel_h1)}</h1></div>
   <p class="stand">{len(o['hotels'])} Unterkünfte im Umkreis von {km(d['radius_m'])}, Datenstand {datum(d['abruf'])}</p>
+</div></section>
+<section class="finder-kopf">
   <div class="prose">{intro}</div>
   <div class="finder-grid">
     {karte(o, hotels)}
@@ -543,10 +600,12 @@ def baue_nische(key, n, orte):
     liste = "".join(
         orts_zeile(o, "") for o in eigene)
     body = f"""
-<section class="plain">
+<section class="band kopf"><div class="innen">
   <p class="crumbs"><a href="../">Start</a></p>
-  <h1>{E(n['titel'])}</h1>
+  <div class="titel">{symbol(key)}<h1>{E(n['titel'])}</h1></div>
   <p class="lead">{E(n['kurz'])}</p>
+</div></section>
+<section class="plain">
   <ul class="orte">{liste}</ul>
 </section>"""
     write(f"{n['slug']}/index.html", page(f"{n['slug']}/index.html", f"{n['titel']}: alle Orte im Vergleich | {SITE['name']}",
@@ -568,14 +627,16 @@ def baue_start(orte, aktive):
     for k, n in NISCHEN.items():
         eigene = sorted([o for o in orte if o["ok"] and o["a"]["nische"] == k], key=lambda o: o["a"]["name"])
         if k in aktive and eigene:
-            teile += (f'<div class="anlass"><h2><a href="{n["slug"]}/">{E(n["titel"])}</a></h2><p>{E(n["kurz"])}</p>'
+            teile += (f'<div class="anlass n-{k}">{symbol(k)}<h2><a href="{n["slug"]}/">{E(n["titel"])}</a></h2><p>{E(n["kurz"])}</p>'
                       f'<ul class="orte">{"".join(orts_zeile(o, n["slug"] + "/") for o in eigene)}</ul></div>')
     spaeter = [n["titel"] for k, n in NISCHEN.items() if n.get("linie") == "zweite"]
     body = f"""
-<section class="start">
+<section class="band hero"><div class="innen">
   <h1>{E(st['titel'])}</h1>
   <p class="lead">{E(st['lead'])}</p>
-  {teile}
+</div>{HORIZONT}</section>
+<section class="start">
+  <div class="anlaesse">{teile}</div>
   <p class="spaeter">{E(st['spaeter'].format(liste=" und ".join(spaeter)))}</p>
   <p class="note">{E(st['methode'])} <a href="ueber-mich/">Mehr zur Methode</a></p>
 </section>"""

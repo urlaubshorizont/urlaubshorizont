@@ -12,6 +12,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -74,21 +75,41 @@ def lage(e):
 
 # ---------------------------------------------------------------- Schritte
 def punkt_finden(p):
-    """Sucht den Zielpunkt (Terminal, Arena …) in OSM nahe der ungefähren Lage."""
-    els = overpass(f"[out:json][timeout:60];({p['osm']}(around:3000,{p['lat']},{p['lon']}););out center tags;")
-    if not els:
-        return {**p, "gefunden": False, "lat_osm": None, "lon_osm": None}
+    """Sucht den Zielpunkt (Terminal, Arena …) in OSM nahe der ungefähren Lage.
+
+    Ergebnis enthält "ziele": die Eingänge (entrance) des gefundenen Gebäudes. Wege werden zum nächsten Eingang
+    berechnet, nicht zur Gebäudemitte (sonst wirkt ein Hotel gegenüber dem Terminal 10 Minuten entfernt).
+    Ohne eingetragene Eingänge dient die Gebäudemitte als Ziel."""
+    q = (f"[out:json][timeout:60];({p['osm']}(around:3000,{p['lat']},{p['lon']}););out center;out count;"
+         f'way._;node(w)["entrance"];out;')
+    els = overpass(q)
+    trenn = next((k for k, e in enumerate(els) if e["type"] == "count"), len(els))
+    kand, eing = els[:trenn], {e["id"]: e for e in els[trenn + 1:]}
+    if not kand:
+        return {**p, "gefunden": False, "lat_osm": None, "lon_osm": None, "ziele": []}
+
+    def ziele_von(auswahl):
+        z = [(e["lat"], e["lon"]) for w in auswahl if w["type"] == "way"
+             for nid in w.get("nodes", []) if nid in eing for e in [eing[nid]]]
+        z = list(dict.fromkeys((round(a, 6), round(b, 6)) for a, b in z))
+        return z or [tuple(round(x, 6) for x in lage(w)) for w in auswahl]
+
     if p["osm"].startswith('nwr["aeroway"="terminal"]'):
-        # Flughafen: Mittelpunkt der Passagierterminals („Terminal …“), sonst aller Terminals
-        benannt = [e for e in els if e.get("tags", {}).get("name", "").lower().startswith("terminal")]
-        els = benannt or els
-        pts = [lage(e) for e in els]
-        c = (sum(x[0] for x in pts) / len(pts), sum(x[1] for x in pts) / len(pts))
-        return {**p, "gefunden": True, "lat_osm": round(c[0], 6), "lon_osm": round(c[1], 6),
-                "osm_treffer": [e.get("tags", {}).get("name", "") for e in els][:6]}
-    best = min(els, key=lambda e: luftlinie(lage(e), (p["lat"], p["lon"])))
+        # Flughafen: Passagierterminals nach Namen (je Anker einstellbar), dazu unbenannte Terminalteile direkt daneben
+        muster = re.compile(p.get("terminal_namen") or r"^terminal\b", re.I)
+        benannt = [e for e in kand if muster.search(e.get("tags", {}).get("name", ""))] or kand
+        mitte = (sum(lage(e)[0] for e in benannt) / len(benannt), sum(lage(e)[1] for e in benannt) / len(benannt))
+        auswahl = benannt + [e for e in kand if e not in benannt and not e.get("tags", {}).get("name")
+                             and luftlinie(lage(e), mitte) < 600]
+        return {**p, "gefunden": True, "lat_osm": round(mitte[0], 6), "lon_osm": round(mitte[1], 6),
+                "ziele": ziele_von(auswahl)[:20],
+                "osm_treffer": [e.get("tags", {}).get("name", "") for e in auswahl][:8]}
+    # Sonst: echte Gebäude/Flächen vor Linien und Punkten (z. B. Arena statt Dachbogen oder Haltestelle)
+    flaeche = [e for e in kand if e["type"] != "node" and any(k in e.get("tags", {}) for k in
+               ("building", "leisure", "amenity", "landuse", "aeroway", "man_made"))]
+    best = min(flaeche or kand, key=lambda e: luftlinie(lage(e), (p["lat"], p["lon"])))
     c = lage(best)
-    return {**p, "gefunden": True, "lat_osm": round(c[0], 6), "lon_osm": round(c[1], 6),
+    return {**p, "gefunden": True, "lat_osm": round(c[0], 6), "lon_osm": round(c[1], 6), "ziele": ziele_von([best])[:20],
             "osm_id": f"{best['type'][0]}{best['id']}", "osm_name": best.get("tags", {}).get("name", ""),
             "abweichung_m": round(luftlinie(c, (p["lat"], p["lon"])))}
 
@@ -160,42 +181,50 @@ def plausibel(weg_m, sek, luft_m):
 
 
 def wege(hotels, punkte):
-    """Fußweg und Autofahrt je Hotel zu jedem Zielpunkt (OSRM-Table, Blöcke à 80).
+    """Fußweg und Autofahrt je Hotel zum nächsten Eingang jedes Zielpunkts (OSRM-Table, Blöcke à 60).
 
     Je Weg: {"luftlinie_m", "fuss": {"m", "min"} | None, "auto": {...} | None}. Unplausible Routen (riesige Umwege,
-    z. B. weil der Punkt auf einer Insel im Routennetz liegt) werden verworfen. Welcher Weg zuerst angezeigt wird,
-    entscheidet build.py nach WEGE in nischen.py."""
+    Fähren mit Wartezeit) werden verworfen. Welcher Weg zuerst angezeigt wird, entscheidet build.py (WEGE)."""
     verworfen = 0
     for i, p in enumerate(punkte):
+        ziele = [tuple(z) for z in (p.get("ziele") or ([(p["lat_osm"], p["lon_osm"])] if p["gefunden"] else []))]
         for h in hotels:
             h.setdefault("wege", [None] * len(punkte))
-            if p["gefunden"]:
-                h["wege"][i] = {"luftlinie_m": round(luftlinie((h["lat"], h["lon"]), (p["lat_osm"], p["lon_osm"]))),
+            if ziele:
+                h["wege"][i] = {"luftlinie_m": round(min(luftlinie((h["lat"], h["lon"]), z) for z in ziele)),
                                 "fuss": None, "auto": None}
-        if not p["gefunden"]:
+        if not ziele:
             continue
+        nz = len(ziele)
         for verkehr in ("fuss", "auto"):
-            for start in range(0, len(hotels), 80):
-                block = hotels[start:start + 80]
-                coords = ";".join([f"{p['lon_osm']},{p['lat_osm']}"] + [f"{h['lon']},{h['lat']}" for h in block])
-                url = (ROUTING[verkehr] + coords + "?sources=" + ";".join(str(k) for k in range(1, len(block) + 1))
-                       + "&destinations=0&annotations=duration,distance")
+            for start in range(0, len(hotels), 60):
+                block = hotels[start:start + 60]
+                coords = ";".join([f"{z[1]},{z[0]}" for z in ziele] + [f"{h['lon']},{h['lat']}" for h in block])
+                url = (ROUTING[verkehr] + coords
+                       + "?sources=" + ";".join(str(k) for k in range(nz, nz + len(block)))
+                       + "&destinations=" + ";".join(str(k) for k in range(nz))
+                       + "&annotations=duration,distance")
                 try:
                     res = http_json(url, tries=3)
                 except Exception as e:
                     print(f"   Routing {verkehr} nicht verfügbar ({e}); nur Luftlinie")
                     break
-                for h, dur, dist in zip(block, res.get("durations", []), res.get("distances", [])):
-                    if not dur or dur[0] is None:
-                        continue
+                for h, durs, dists in zip(block, res.get("durations", []), res.get("distances", [])):
                     w = h["wege"][i]
-                    if plausibel(dist[0], dur[0], w["luftlinie_m"]):
-                        w[verkehr] = {"m": round(dist[0]), "min": max(1, round(dur[0] / 60))}
-                    else:
-                        verworfen += 1
+                    beste = None
+                    for z, dur, dist in zip(ziele, durs or [], dists or []):
+                        if dur is None or dist is None:
+                            continue
+                        if not plausibel(dist, dur, luftlinie((h["lat"], h["lon"]), z)):
+                            verworfen += 1
+                            continue
+                        if beste is None or dur < beste[0]:
+                            beste = (dur, dist)
+                    if beste:
+                        w[verkehr] = {"m": round(beste[1]), "min": max(1, round(beste[0] / 60))}
                 time.sleep(2)
     if verworfen:
-        print(f"   {verworfen} unplausible Routen verworfen (nur Luftlinie bzw. anderer Verkehrsweg)")
+        print(f"   {verworfen} unplausible Routen verworfen")
 
 
 def lauf(anker):
@@ -205,8 +234,8 @@ def lauf(anker):
     punkte = []
     for p in anker["punkte"]:
         r = punkt_finden(p)
-        msg = (f"gefunden ({r.get('osm_name') or ', '.join(r.get('osm_treffer', []))[:60]}, "
-               f"{r.get('abweichung_m', 0)} m von Suchmitte)") if r["gefunden"] else "NICHT gefunden"
+        msg = (f"gefunden ({r.get('osm_name') or ', '.join(x for x in r.get('osm_treffer', []) if x)[:60]}, "
+               f"{r.get('abweichung_m', 0)} m von Suchmitte, {len(r['ziele'])} Ziel(e)/Eingänge)") if r["gefunden"] else "NICHT gefunden"
         print(f"   Punkt {p['name']}: {msg}")
         punkte.append(r)
         time.sleep(2)
