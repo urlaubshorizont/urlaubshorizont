@@ -9,7 +9,6 @@ STARTSEITE = {
     "titel": "Hotels in der Nähe von Flughafen, Kreuzfahrtterminal, Arena und Messe",
     "lead": ("Ich vergleiche Hotels danach, wie weit sie vom Terminal, vom Hafen oder von der Halle entfernt sind. "
              "Fußweg und Fahrzeit sind aus Kartendaten berechnet, nicht aus Angaben der Hotels übernommen."),
-    "spaeter": "Seiten zu {liste} sind in Arbeit.",
     "methode": ("Alle Hotels stammen aus OpenStreetMap, jede Seite nennt ihren Datenstand. "
                 "Gezeigt werden alle Unterkünfte im Umkreis, nicht nur eine Auswahl."),
 }

@@ -46,39 +46,6 @@ def symbol(nische, cls="symbol"):
             f'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{SYMBOL.get(nische, "")}</svg>')
 
 
-def wellen(y):
-    return f"M0 {y} q15 -5 30 0 " + " ".join(["t30 0"] * 39)
-
-
-# Horizont-Zeichnung der Startseite: Tower und Terminal, Kreuzfahrtschiff, Arena mit Bogen, Flugzeug.
-HORIZONT = (
-    '<svg class="horizont" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'
-    '<defs><linearGradient id="hz-h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F2D3F"/>'
-    '<stop offset="1" stop-color="#21506B"/></linearGradient></defs>'
-    '<rect width="1200" height="120" fill="url(#hz-h)"/><rect y="120" width="1200" height="80" fill="#0F2D3F"/>'
-    '<path d="M770 120a70 70 0 0 1 140 0z" fill="#E0679B" opacity=".14"/>'
-    '<path d="M794 120a46 46 0 0 1 92 0z" fill="#E0679B"/>'
-    '<g stroke="#E0679B" stroke-linecap="round" stroke-width="2.4" opacity=".55">'
-    '<path d="M800 129h80M812 137h56M824 145h32M833 153h14"/></g>'
-    '<g fill="#F4F7F6" fill-opacity=".9" stroke="none">'
-    '<path d="M70 120V83h-7l3-10h22l3 10h-7v37z"/><path d="M95 120v-13h120v13z"/><path d="M215 120v-8h40v8z"/>'
-    '<path d="M985 120c5-28 105-28 110 0z"/><path d="M1105 120V96h22v24zM1131 120V84h16v24 12zM1151 120v-18h30v18zM935 120v-16h26v16z"/>'
-    '</g>'
-    '<path d="M993 120Q1040 38 1087 120" fill="none" stroke="#F4F7F6" stroke-opacity=".9" stroke-width="3"/>'
-    '<g transform="translate(520 120)"><path d="M0-12h178l-11 12H14z" fill="#F4F7F6"/>'
-    '<path d="M22-12v-10h132v10zM36-22v-8h104v8zM52-30v-7h72v7z" fill="#F4F7F6"/>'
-    '<path d="M104-37l4-13h15l-2 13z" fill="#E0679B"/>'
-    '<path d="M27-17h122M41-26h94" stroke="#21506B" stroke-width="2" stroke-dasharray="3 4"/></g>'
-    '<g transform="translate(300 58) rotate(-9)" fill="#F4F7F6">'
-    '<path d="M-220 3H-6" stroke="#F4F7F6" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="10 7"/>'
-    '<path d="M0 0c8-4 52-5 66-3 6 1 6 6 0 7L6 5C1 5-2 2 0 0z"/><path d="M30 1h18L34 20h-7z"/>'
-    '<path d="M33-2h11l-8-10h-5z" fill-opacity=".7"/><path d="M4 0-1-14h7l9 14z"/></g>'
-    '<g fill="none" stroke="#F4F7F6" stroke-linecap="round" stroke-width="1.6">'
-    f'<path d="{wellen(146)}" opacity=".45"/><path d="{wellen(166)}" opacity=".28"/><path d="{wellen(186)}" opacity=".15"/></g>'
-    '<path d="M0 120h1200" stroke="#F4F7F6" stroke-opacity=".55"/>'
-    '</svg>')
-
-
 # ---------------------------------------------------------------- Format-Hilfen
 def km(m):
     if m >= 1000 and m % 1000 == 0:
@@ -627,17 +594,19 @@ def baue_start(orte, aktive):
     for k, n in NISCHEN.items():
         eigene = sorted([o for o in orte if o["ok"] and o["a"]["nische"] == k], key=lambda o: o["a"]["name"])
         if k in aktive and eigene:
-            teile += (f'<div class="anlass n-{k}">{symbol(k)}<h2><a href="{n["slug"]}/">{E(n["titel"])}</a></h2><p>{E(n["kurz"])}</p>'
-                      f'<ul class="orte">{"".join(orts_zeile(o, n["slug"] + "/") for o in eigene)}</ul></div>')
-    spaeter = [n["titel"] for k, n in NISCHEN.items() if n.get("linie") == "zweite"]
+            teile += (f'<li class="anlass n-{k}"><div class="anlass-kopf">{symbol(k)}<h2><a href="{n["slug"]}/">{E(n["titel"])}</a></h2></div>'
+                      f'<p>{E(n["kurz"])}</p><ul class="orte">{"".join(orts_zeile(o, n["slug"] + "/") for o in eigene)}</ul>'
+                      f'<a class="alle" href="{n["slug"]}/">Alle Orte ansehen</a></li>')
+        elif n.get("linie") == "zweite" or k not in aktive:
+            teile += (f'<li class="anlass leise n-{k}"><div class="anlass-kopf">{symbol(k)}<h2>{E(n["titel"])}</h2></div>'
+                      f'<p>{E(n["kurz"])}</p><p class="bald">Seiten in Arbeit</p></li>')
     body = f"""
 <section class="band hero"><div class="innen">
   <h1>{E(st['titel'])}</h1>
   <p class="lead">{E(st['lead'])}</p>
-</div>{HORIZONT}</section>
+</div></section>
 <section class="start">
-  <div class="anlaesse">{teile}</div>
-  <p class="spaeter">{E(st['spaeter'].format(liste=" und ".join(spaeter)))}</p>
+  <ul class="anlaesse">{teile}</ul>
   <p class="note">{E(st['methode'])} <a href="ueber-mich/">Mehr zur Methode</a></p>
 </section>"""
     write("index.html", page("index.html", f"{SITE['name']}: {SITE['claim']}",

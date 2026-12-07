@@ -55,7 +55,7 @@ else{f.querySelector(".err").textContent="Falsches Passwort.";i.select();}});});
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <meta name="theme-color" content="#0F2D3F">
 <style>
-/* Urlaubshorizont: nüchterne Gebrauchsseite. Systemschrift, weißer Grund, Linien statt Karten.
+/* Urlaubshorizont: Systemschrift, blauer Kopf, Boxen mit Icon je Anlass, Linien in Tabellen.
    Farben aus dem Logo: Tiefsee-Tinte, Seegras, Leuchtfeuer-Magenta (nur für Buchungslinks). */
 :root {
   --bg: #fff;
@@ -112,10 +112,9 @@ main > section:first-child { margin-top: 1.5rem; }
 main > section.band:first-child { margin-top: 0; }
 
 /* Farbige Bänder */
-.band.hero { background: var(--head); color: #fff; padding-top: 2.75rem; }
+.band.hero { background: var(--head); color: #fff; padding: 2.75rem 0 5.5rem; }
 .hero h1 { font-size: clamp(1.9rem, 4.2vw, 2.9rem); max-width: 24ch; line-height: 1.12; }
 .hero .lead { color: #c5d3db; max-width: 56ch; margin-bottom: 0; }
-.horizont { display: block; width: 100%; height: clamp(120px, 17vw, 200px); margin-top: 1.5rem; }
 .band.kopf { background: color-mix(in srgb, var(--akzent) 10%, #fff); border-bottom: 1px solid color-mix(in srgb, var(--akzent) 25%, #fff); padding: 1.25rem 0 1.1rem; }
 .kopf .titel { display: flex; align-items: center; gap: .8rem; }
 .kopf h1 { margin: 0; }
@@ -125,14 +124,23 @@ main > section.band:first-child { margin-top: 0; }
 .section-head h2 { margin: 0 0 .4rem; }
 .section-head .note { margin: 0 0 .4rem; }
 
-/* Startseite */
-.anlaesse { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 2.5rem 2.5rem; }
-.anlass h2 { font-size: 1.25rem; margin: .7rem 0 .3rem; }
-.anlass h2 a { color: var(--akzent); text-decoration: none; }
-.anlass h2 a:hover { text-decoration: underline; }
-.anlass > p { color: var(--muted); margin-bottom: .75rem; font-size: .95rem; }
-.anlass .orte { border-top-color: var(--akzent); border-top-width: 2px; }
-.spaeter { color: var(--muted); }
+/* Startseite: Anlass-Boxen, ragen in den blauen Kopf hinein */
+main > section.start { margin-top: -3.5rem; position: relative; }
+.anlaesse { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 1.25rem; }
+.anlass { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1.25rem 1.35rem 1.1rem; box-shadow: 0 1px 2px rgba(15,45,63,.06), 0 4px 14px rgba(15,45,63,.07); }
+.anlass-kopf { display: flex; align-items: center; gap: .75rem; margin-bottom: .6rem; }
+.anlass h2 { font-size: 1.2rem; margin: 0; }
+.anlass h2 a { color: var(--ink); text-decoration: none; }
+.anlass h2 a:hover { color: var(--akzent); text-decoration: underline; }
+.anlass > p { color: var(--muted); font-size: .95rem; margin-bottom: .9rem; }
+.anlass .orte { margin-top: auto; }
+.anlass .orte li:last-child { border-bottom: 0; }
+.anlass .alle { margin-top: .6rem; font-weight: 600; font-size: .95rem; color: var(--akzent); }
+.anlass.leise { background: var(--soft); box-shadow: none; }
+.anlass.leise .symbol { background: #9aa6ae; }
+.anlass .bald { margin: auto 0 0; color: var(--muted); font-size: .9rem; font-style: italic; }
+body.n-wellness, .n-wellness { --akzent: #7A5C99; }
+body.n-hund, .n-hund { --akzent: #9A6B2F; }
 
 /* Ortsliste (Start und Übersicht) */
 .orte { list-style: none; margin: .5rem 0 0; padding: 0; border-top: 1px solid var(--line); }
@@ -221,6 +229,7 @@ footer.site .note { color: #a9bcc7; }
   header.site nav { gap: .2rem .9rem; }
   .kurz div { grid-template-columns: 1fr; gap: 0; }
 }
+.start > .note { margin-top: 1.75rem; }
 
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://urlaubshorizont.de/"}, {"@type": "ListItem", "position": 2, "name": "Hotels am Flughafen", "item": "https://urlaubshorizont.de/hotels-am-flughafen/"}, {"@type": "ListItem", "position": 3, "name": "Flughafen Hamburg", "item": "https://urlaubshorizont.de/hotels-am-flughafen/hamburg/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Welches Hotel liegt am nächsten am Flughafen Hamburg?", "acceptedAnswer": {"@type": "Answer", "text": "Radisson Blu Hotel, Hamburg Airport, 11 Min. zu Fuß entfernt (berechnet)."}}, {"@type": "Question", "name": "Wie viele Hotels gibt es in der Nähe?", "acceptedAnswer": {"@type": "Answer", "text": "Im Umkreis von 8 km liegen 152 Unterkünfte mit Namen in den Kartendaten, davon 73 in höchstens 15 Minuten zu Fuß oder mit dem Auto."}}, {"@type": "Question", "name": "Gibt es Hotels direkt am Terminal?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 2 Unterkünfte liegen weniger als 1 km Luftlinie von den Terminals entfernt, zum Beispiel Radisson Blu Hotel, Hamburg Airport."}}, {"@type": "Question", "name": "Kann ich mein Auto während des Urlaubs am Hotel parken?", "acceptedAnswer": {"@type": "Answer", "text": "Viele Flughafenhotels bieten Pakete aus Übernachtung, Parken für die Reisedauer und Shuttle an („Park, Sleep & Fly“). Ob und zu welchen Bedingungen, ist je Hotel verschieden und steht beim jeweiligen Angebot."}}, {"@type": "Question", "name": "Wie aktuell sind die Angaben?", "acceptedAnswer": {"@type": "Answer", "text": "Die Kartendaten stammen vom 7. Dezember 2026. Preise und freie Zimmer siehst du beim Buchungsportal."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Hotels am Flughafen Hamburg", "numberOfItems": 25, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Hotel", "name": "Radisson Blu Hotel, Hamburg Airport", "address": "Flughafenstraße 1-3, 22335 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.632431, "longitude": 10.00828}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Hotel", "name": "Leonardo Inn Airport", "address": "Zeppelinstraße 12, 22335 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.625006, "longitude": 10.010875}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Hotel", "name": "Motel One Hamburg-Airport", "address": "Alsterkrugchaussee 455-459, 22335 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.62305, "longitude": 10.010403}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Hotel", "name": "b&b Hotels", "address": "Alsterkrugchaussee 445, 22335 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.622489, "longitude": 10.01024}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "LodgingBusiness", "name": "Airport Hostel Hamburg", "address": "Alsterkrugchaussee 439, 22335 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.622114, "longitude": 10.010083}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Hotel", "name": "Kocks", "address": "Langenhorner Chaussee 79, 22415 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.639991, "longitude": 10.012675}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Hotel", "name": "Courtyard by Marriott Hamburg Airport", "address": "Flughafenstraße 47, 22415 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.640209, "longitude": 10.012032}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Hotel", "name": "Mein Hotel", "address": "Langenhorner Chaussee 99, 22415 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.641347, "longitude": 10.012035}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Hotel", "name": "Hotel Denbu", "address": "Traute-Lafrenz-Straße 171, 22297 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.617931, "longitude": 10.004302}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Hotel", "name": "Hotel Boutique 125 by INA", "address": "Langenhorner Chaussee 125, 22415 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.643218, "longitude": 10.012512}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Hotel", "name": "Appartello", "address": "Sportallee 4, 22335 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.614455, "longitude": 10.000608}}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Hotel", "name": "Hotel Cockpit", "geo": {"@type": "GeoCoordinates", "latitude": 53.646041, "longitude": 10.012088}}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Hotel", "name": "Leonardo Hotel Hamburg Airport", "address": "Langenhorner Chaussee 183, 22415 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.647249, "longitude": 10.010396}}}, {"@type": "ListItem", "position": 14, "item": {"@type": "Hotel", "name": "PLAZA INN Hamburg City Nord", "address": "Alsterdorfer Straße 575a", "geo": {"@type": "GeoCoordinates", "latitude": 53.620415, "longitude": 10.032586}}}, {"@type": "ListItem", "position": 15, "item": {"@type": "LodgingBusiness", "name": "Drei Eichen", "geo": {"@type": "GeoCoordinates", "latitude": 53.613389, "longitude": 9.978456}}}, {"@type": "ListItem", "position": 16, "item": {"@type": "Hotel", "name": "Fore", "address": "Kapstadtring 1, 22297 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.602195, "longitude": 10.027396}}}, {"@type": "ListItem", "position": 17, "item": {"@type": "Hotel", "name": "Holiday Inn Hamburg - City Nord", "address": "Kapstadtring 2a, 22297 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.601256, "longitude": 10.027921}}}, {"@type": "ListItem", "position": 18, "item": {"@type": "Hotel", "name": "Pension Just Sleep", "address": "Mexikoring 7, 22297 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.601761, "longitude": 10.023089}}}, {"@type": "ListItem", "position": 19, "item": {"@type": "Hotel", "name": "Leonardo Hotel Hamburg City Nord", "address": "Mexikoring 1, 22297 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.601351, "longitude": 10.023658}}}, {"@type": "ListItem", "position": 20, "item": {"@type": "Hotel", "name": "Alsterkrug Hotel", "address": "Alsterkrugchaussee 277, 22297 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.613021, "longitude": 9.998732}}}, {"@type": "ListItem", "position": 21, "item": {"@type": "LodgingBusiness", "name": "Pension Villa Bergmann", "address": "Köppenstraße 5, 22453 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.607791, "longitude": 9.978902}}}, {"@type": "ListItem", "position": 22, "item": {"@type": "Hotel", "name": "Entrée Gross Borstel Garni Hotel", "address": "Borsteler Chaussee 168, 22453 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.609143, "longitude": 9.976173}}}, {"@type": "ListItem", "position": 23, "item": {"@type": "Hotel", "name": "Nordport Plaza", "address": "Südportal 2, 22848 Norderstedt", "geo": {"@type": "GeoCoordinates", "latitude": 53.653816, "longitude": 9.983701}}}, {"@type": "ListItem", "position": 24, "item": {"@type": "Hotel", "name": "Garner Hotel Hamburg Nord", "address": "Steilshooper Allee 53, 22309 Hamburg", "geo": {"@type": "GeoCoordinates", "latitude": 53.60889, "longitude": 10.050961}}}, {"@type": "ListItem", "position": 25, "item": {"@type": "Hotel", "name": "Condi-Hotel", "address": "Brillkamp 10", "geo": {"@type": "GeoCoordinates", "latitude": 53.644082, "longitude": 10.048005}}}]}</script>
