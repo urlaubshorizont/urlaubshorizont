@@ -36,6 +36,21 @@ def bild(*schluessel):
     return None
 
 
+def bildnachweise():
+    """Abschnitt fürs Impressum: alle verwendeten Bilder mit Motiv, Fotograf, Quelle und Lizenz."""
+    if not BILDER:
+        return ""
+    zeilen = []
+    for k, b in sorted(BILDER.items(), key=lambda x: x[1]["alt"]):
+        foto = (f'<a href="{E(b["fotograf_url"])}" rel="noopener">{E(b["fotograf"])}</a>' if b.get("fotograf_url")
+                else E(b["fotograf"]))
+        lizenz = (f'<a href="{E(b["lizenz_url"])}" rel="noopener">{E(b["lizenz"])}</a>' if b.get("lizenz_url")
+                  else E(b["lizenz"]))
+        zeilen.append(f'<li>{E(b["alt"])}: Foto {foto}, <a href="{E(b["seite"])}" rel="noopener">{E(b["quelle"])}</a>, '
+                      f'{lizenz}, verkleinert und zugeschnitten</li>')
+    return '<h2 id="bildnachweise">Bildnachweise</h2><ul>' + "".join(zeilen) + "</ul>"
+
+
 def kopf_band(klasse, innen, b, root):
     """Farbiges Band; mit Bild als abgedunkelter Hintergrund samt Bildnachweis."""
     if not b:
@@ -46,10 +61,9 @@ def kopf_band(klasse, innen, b, root):
               else E(b["lizenz"]))
     return (f'<section class="band {klasse} mit-bild">'
             f'<img class="kopfbild" src="{root}{b["gross"]}" srcset="{root}{b["klein"]} 900w, {root}{b["gross"]} 1800w" '
-            f'sizes="100vw" alt="{E(b["alt"])}" fetchpriority="high" decoding="async" style="object-position:{E(b.get("pos", "center"))}">'
-            f'<div class="innen">{innen}</div>'
-            f'<p class="bildnachweis">{E(b["alt"])}. Foto: {foto}, <a href="{E(b["seite"])}" rel="noopener">{E(b["quelle"])}</a>, {lizenz}</p>'
-            f'</section>')
+            f'sizes="100vw" alt="{E(b["alt"])}" title="Foto: {E(b["fotograf"])}, {E(b["quelle"])}, {E(b["lizenz"])}" '
+            f'fetchpriority="high" decoding="async" style="object-position:{E(b.get("pos", "center"))}">'
+            f'<div class="innen">{innen}</div></section>')
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
           "September", "Oktober", "November", "Dezember"]
 SPONSORED = 'rel="sponsored nofollow noopener" target="_blank"'
@@ -311,7 +325,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
     <nav aria-label="Anlässe">{foot_nischen}</nav>
     <nav aria-label="Rechtliches">
       <a href="{root}ueber-mich/">Über mich</a>
-      <a href="{root}impressum/">Impressum</a>
+      <a href="{root}impressum/">Impressum</a>{f'<a href="{root}impressum/#bildnachweise">Bildnachweise</a>' if BILDER else ""}
       <a href="{root}datenschutz/">Datenschutz</a>
       {einw}
       {pin}
@@ -664,6 +678,7 @@ def baue_textseiten():
   <p>Steffen Witte, Anschrift wie oben</p>
   <h2>Kartendaten</h2>
   <p>Hotel- und Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, verfügbar unter der Open Database License (ODbL).</p>
+{bildnachweise()}
   <h2>Haftung für Links</h2>
   <p>Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte kein Einfluss besteht. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich.</p>
 </section>"""
