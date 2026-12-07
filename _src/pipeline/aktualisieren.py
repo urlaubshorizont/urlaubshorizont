@@ -54,7 +54,10 @@ def overpass(q):
     for _ in range(3):
         for url in OVERPASS:
             try:
-                return http_json(url, {"data": q}, tries=1)["elements"]
+                res = http_json(url, {"data": q}, tries=1)
+                if "runtime error" in res.get("remark", "") or "timed out" in res.get("remark", ""):
+                    raise RuntimeError("Teilantwort: " + res["remark"][:80])  # überlastet, Ergebnis unvollständig
+                return res["elements"]
             except Exception as e:
                 errors.append(str(e)[:120])
                 time.sleep(5)
@@ -239,7 +242,16 @@ def lauf(anker):
         print(f"   Punkt {p['name']}: {msg}")
         punkte.append(r)
         time.sleep(2)
+    path = os.path.join(OUT, f"{anker['nische']}-{anker['id']}.json")
+    if not any(p["gefunden"] for p in punkte):
+        raise RuntimeError("Zielpunkt nicht gefunden; bisherige Daten bleiben unverändert")
     hotels = normalisieren(hotels_holen(punkte, n["radius"]), abruf)
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            vorher = len(json.load(f).get("hotels", []))
+        if vorher >= 10 and len(hotels) < vorher * 0.5:
+            raise RuntimeError(f"nur {len(hotels)} statt bisher {vorher} Unterkünfte; vermutlich unvollständige "
+                               "Antwort, bisherige Daten bleiben unverändert")
     wege(hotels, punkte)
 
     def key(h):  # grobe Vorsortierung nach kürzester Strecke; build.py sortiert endgültig
@@ -250,7 +262,6 @@ def lauf(anker):
     daten = {"anker": {k: v for k, v in anker.items() if k != "punkte"}, "punkte": punkte,
              "radius_m": n["radius"], "verkehr": n["verkehr"], "abruf": abruf,
              "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de", "hotels": hotels}
-    path = os.path.join(OUT, f"{anker['nische']}-{anker['id']}.json")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(daten, f, ensure_ascii=False, indent=1)
     print(f"   {len(hotels)} Unterkünfte gespeichert -> {os.path.relpath(path, ROOT)}")

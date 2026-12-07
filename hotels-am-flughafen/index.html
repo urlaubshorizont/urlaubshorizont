@@ -231,6 +231,26 @@ footer.site .note { color: #a9bcc7; }
 }
 .start > .note { margin-top: 1.75rem; }
 
+/* Kopfbild: Foto als abgedunkelter Hintergrund des Bandes */
+.band.mit-bild { position: relative; overflow: hidden; background: var(--head); color: #fff; border-bottom: 0; }
+.band.mit-bild .kopfbild { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.band.mit-bild::before { content: ""; position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(90deg, rgba(15,45,63,.86) 0%, rgba(15,45,63,.62) 50%, rgba(15,45,63,.2) 100%); }
+.band.mit-bild > .innen { position: relative; z-index: 2; }
+.band.kopf.mit-bild { padding: clamp(5rem, 13vw, 9.5rem) 0 1.6rem; }
+.band.mit-bild .crumbs, .band.mit-bild .crumbs a, .band.mit-bild .stand, .band.mit-bild .lead { color: #dfe8ed; }
+.band.mit-bild .symbol { box-shadow: 0 0 0 2px rgba(255,255,255,.85); }
+.bildnachweis { position: absolute; right: .6rem; bottom: .35rem; z-index: 2; margin: 0; max-width: 60%; text-align: right;
+  font-size: .72rem; line-height: 1.3; color: rgba(255,255,255,.78); }
+.bildnachweis a { color: inherit; }
+.band.hero.mit-bild { padding-bottom: 6rem; }
+.band.hero .bildnachweis { top: .5rem; bottom: auto; }
+@media (max-width: 34rem) {
+  .band.mit-bild::before { background: rgba(15,45,63,.72); }
+  .band.kopf.mit-bild { padding-top: 3.5rem; }
+  .bildnachweis { max-width: 90%; }
+}
+
 </style>
 
 </head>
@@ -248,7 +268,7 @@ footer.site .note { color: #a9bcc7; }
   <p class="lead">Für alle, die vor einem frühen Flug in der Nähe übernachten oder das Auto während des Urlaubs am Hotel lassen wollen.</p>
 </div></section>
 <section class="plain">
-  <ul class="orte"><li><div><a href="hamburg/">Flughafen Hamburg</a><small>152 Unterkünfte, am nächsten: Radisson Blu Hotel, Hamburg Airport</small></div><span class="mono">11 Min. zu Fuß</span></li></ul>
+  <ul class="orte"><li><div><a href="hamburg/">Flughafen Hamburg</a><small>143 Unterkünfte, am nächsten: Radisson Blu Hotel, Hamburg Airport</small></div><span class="mono">4 Min. zu Fuß</span></li></ul>
 </section>
 </main>
 <footer class="site"><div class="innen">

@@ -23,6 +23,33 @@ import texte  # noqa: E402
 
 E = html.escape
 CSS = open(os.path.join(HERE, "style.css"), encoding="utf-8").read()
+_BILDER_DATEI = os.path.join(OUT, "_daten", "bilder.json")
+BILDER = json.load(open(_BILDER_DATEI, encoding="utf-8")) if os.path.exists(_BILDER_DATEI) else {}
+
+
+def bild(*schluessel):
+    """Erstes vorhandene Kopfbild zu den Schlüsseln (z. B. "kreuzfahrt-hamburg", dann "ort:Hamburg")."""
+    for k in schluessel:
+        b = BILDER.get(k)
+        if b and os.path.exists(os.path.join(OUT, b["gross"])):
+            return b
+    return None
+
+
+def kopf_band(klasse, innen, b, root):
+    """Farbiges Band; mit Bild als abgedunkelter Hintergrund samt Bildnachweis."""
+    if not b:
+        return f'<section class="band {klasse}"><div class="innen">{innen}</div></section>'
+    foto = (f'<a href="{E(b["fotograf_url"])}" rel="noopener">{E(b["fotograf"])}</a>' if b.get("fotograf_url")
+            else E(b["fotograf"]))
+    lizenz = (f'<a href="{E(b["lizenz_url"])}" rel="noopener">{E(b["lizenz"])}</a>' if b.get("lizenz_url")
+              else E(b["lizenz"]))
+    return (f'<section class="band {klasse} mit-bild">'
+            f'<img class="kopfbild" src="{root}{b["gross"]}" srcset="{root}{b["klein"]} 900w, {root}{b["gross"]} 1800w" '
+            f'sizes="100vw" alt="{E(b["alt"])}" fetchpriority="high" decoding="async" style="object-position:{E(b.get("pos", "center"))}">'
+            f'<div class="innen">{innen}</div>'
+            f'<p class="bildnachweis">{E(b["alt"])}. Foto: {foto}, <a href="{E(b["seite"])}" rel="noopener">{E(b["quelle"])}</a>, {lizenz}</p>'
+            f'</section>')
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
           "September", "Oktober", "November", "Dezember"]
 SPONSORED = 'rel="sponsored nofollow noopener" target="_blank"'
@@ -216,6 +243,10 @@ def kern_nischen():
     return [(k, n) for k, n in NISCHEN.items() if n.get("linie") == "kern" and k in AKTIVE]
 
 
+PEXELS = (' Fotos bereitgestellt von <a href="https://www.pexels.com" rel="noopener">Pexels</a> (Photos provided by Pexels).'
+          if any(b.get("quelle") == "Pexels" for b in BILDER.values()) else "")
+
+
 def page(path, title, desc, body, active="", index=True, jsonld=None):
     depth = path.count("/")
     root = "../" * depth
@@ -275,7 +306,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None):
     <div>
       <p class="foot-brand"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="173" height="32"></p>
       <p class="note">{E(SITE['claim'])}.</p>
-      <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de.</p>
+      <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de.{PEXELS}</p>
     </div>
     <nav aria-label="Anlässe">{foot_nischen}</nav>
     <nav aria-label="Rechtliches">
@@ -510,11 +541,11 @@ def baue_finder(o, alle):
     titel_h1 = n["h1"].format(name=a["name"], ort=a["ort"])
     titel_seo = n["seitentitel"].format(name=a["name"], ort=a["ort"])
     body = f"""
-<section class="band kopf"><div class="innen">
+{kopf_band("kopf", f"""
   <p class="crumbs"><a href="../../">Start</a> / <a href="../">{E(n['titel'])}</a></p>
   <div class="titel">{symbol(a["nische"])}<h1>{E(titel_h1)}</h1></div>
   <p class="stand">{len(o['hotels'])} Unterkünfte im Umkreis von {km(d['radius_m'])}, Datenstand {datum(d['abruf'])}</p>
-</div></section>
+""", bild(f"{a['nische']}-{a['id']}", f"ort:{a['ort']}"), "../../")}
 <section class="finder-kopf">
   <div class="prose">{intro}</div>
   <div class="finder-grid">
@@ -567,11 +598,11 @@ def baue_nische(key, n, orte):
     liste = "".join(
         orts_zeile(o, "") for o in eigene)
     body = f"""
-<section class="band kopf"><div class="innen">
+{kopf_band("kopf", f"""
   <p class="crumbs"><a href="../">Start</a></p>
   <div class="titel">{symbol(key)}<h1>{E(n['titel'])}</h1></div>
   <p class="lead">{E(n['kurz'])}</p>
-</div></section>
+""", bild(f"nische:{key}"), "../")}
 <section class="plain">
   <ul class="orte">{liste}</ul>
 </section>"""
@@ -601,10 +632,10 @@ def baue_start(orte, aktive):
             teile += (f'<li class="anlass leise n-{k}"><div class="anlass-kopf">{symbol(k)}<h2>{E(n["titel"])}</h2></div>'
                       f'<p>{E(n["kurz"])}</p><p class="bald">Seiten in Arbeit</p></li>')
     body = f"""
-<section class="band hero"><div class="innen">
+{kopf_band("hero", f"""
   <h1>{E(st['titel'])}</h1>
   <p class="lead">{E(st['lead'])}</p>
-</div></section>
+""", bild("start"), "")}
 <section class="start">
   <ul class="anlaesse">{teile}</ul>
   <p class="note">{E(st['methode'])} <a href="ueber-mich/">Mehr zur Methode</a></p>
