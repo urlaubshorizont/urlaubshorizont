@@ -14,6 +14,16 @@
    "gefunden": true,
    "lat_osm": 54.325099,
    "lon_osm": 10.145658,
+   "ziele": [
+    [
+     54.325395,
+     10.146206
+    ],
+    [
+     54.32488,
+     10.145313
+    ]
+   ],
    "osm_id": "w25862037",
    "osm_name": "Ostseekai 27",
    "abweichung_m": 318
@@ -24,11 +34,17 @@
    "lat": 54.316,
    "lon": 10.138,
    "gefunden": true,
-   "lat_osm": 54.316804,
-   "lon_osm": 10.139169,
-   "osm_id": "n283251508",
-   "osm_name": "Kiel Norwegenkai",
-   "abweichung_m": 117
+   "lat_osm": 54.316564,
+   "lon_osm": 10.139803,
+   "ziele": [
+    [
+     54.316564,
+     10.139803
+    ]
+   ],
+   "osm_id": "w25921859",
+   "osm_name": "Norwegenkai",
+   "abweichung_m": 133
   },
   {
    "name": "Ostuferhafen",
@@ -38,6 +54,12 @@
    "gefunden": true,
    "lat_osm": 54.334369,
    "lon_osm": 10.17439,
+   "ziele": [
+    [
+     54.334369,
+     10.17439
+    ]
+   ],
    "osm_id": "w149869148",
    "osm_name": "Ostuferhafen",
    "abweichung_m": 4
@@ -45,7 +67,7 @@
  ],
  "radius_m": 3000,
  "verkehr": "fuss",
- "abruf": "2026-12-07T14:53Z",
+ "abruf": "2026-12-07T15:35Z",
  "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
  "hotels": [
   {
@@ -62,29 +84,29 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 244,
+     "luftlinie_m": 241,
      "fuss": {
-      "m": 383,
+      "m": 375,
       "min": 5
      },
      "auto": {
-      "m": 741,
+      "m": 754,
       "min": 2
      }
     },
     {
-     "luftlinie_m": 1078,
+     "luftlinie_m": 1096,
      "fuss": {
-      "m": 3027,
+      "m": 2998,
       "min": 39
      },
      "auto": {
-      "m": 4883,
-      "min": 10
+      "m": 4513,
+      "min": 9
      }
     },
     {
@@ -105,33 +127,36 @@
    "lon": 10.142511,
    "sterne": null,
    "marke": null,
-   "website": "www.hostel-am-hafen.de",
+   "website": "https://www.hostel-am-hafen.de",
    "adresse": "Wall 58, 24103 Kiel",
    "zimmer": null,
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 348,
+     "luftlinie_m": 315,
      "fuss": {
-      "m": 444,
-      "min": 6
+      "m": 379,
+      "min": 5
      },
      "auto": {
-      "m": 901,
-      "min": 3
+      "m": 466,
+      "min": 2
      }
     },
     {
-     "luftlinie_m": 676,
+     "luftlinie_m": 690,
      "fuss": {
-      "m": 2720,
+      "m": 2691,
       "min": 35
      },
-     "auto": null
+     "auto": {
+      "m": 3931,
+      "min": 8
+     }
     },
     {
      "luftlinie_m": 2449,
@@ -157,27 +182,30 @@
    "rollstuhl": "limited",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 400,
+     "luftlinie_m": 367,
      "fuss": {
-      "m": 474,
+      "m": 466,
       "min": 6
      },
      "auto": {
-      "m": 934,
-      "min": 3
+      "m": 499,
+      "min": 2
      }
     },
     {
-     "luftlinie_m": 659,
+     "luftlinie_m": 679,
      "fuss": {
-      "m": 2610,
-      "min": 34
+      "m": 2581,
+      "min": 33
      },
-     "auto": null
+     "auto": {
+      "m": 3964,
+      "min": 8
+     }
     },
     {
      "luftlinie_m": 2518,
@@ -203,27 +231,30 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 361,
+     "luftlinie_m": 331,
      "fuss": {
-      "m": 485,
+      "m": 477,
       "min": 6
      },
      "auto": {
-      "m": 833,
-      "min": 3
+      "m": 845,
+      "min": 2
      }
     },
     {
-     "luftlinie_m": 767,
+     "luftlinie_m": 790,
      "fuss": {
-      "m": 2637,
+      "m": 2608,
       "min": 34
      },
-     "auto": null
+     "auto": {
+      "m": 4604,
+      "min": 9
+     }
     },
     {
      "luftlinie_m": 2490,
@@ -249,29 +280,29 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1259,
+     "luftlinie_m": 1231,
      "fuss": {
-      "m": 2255,
+      "m": 2191,
       "min": 32
      },
      "auto": {
-      "m": 4141,
-      "min": 9
+      "m": 3707,
+      "min": 8
      }
     },
     {
-     "luftlinie_m": 386,
+     "luftlinie_m": 341,
      "fuss": {
-      "m": 736,
+      "m": 708,
       "min": 8
      },
      "auto": {
-      "m": 2109,
-      "min": 6
+      "m": 1739,
+      "min": 4
      }
     },
     {
@@ -285,83 +316,37 @@
    ]
   },
   {
-   "id": "osm-n10109875916",
-   "name": "O adagio",
-   "typ": "Hotel",
-   "lat": 54.3207,
-   "lon": 10.138033,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": "Holstenbrücke 28",
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 696,
-     "fuss": {
-      "m": 828,
-      "min": 10
-     },
-     "auto": {
-      "m": 1382,
-      "min": 4
-     }
-    },
-    {
-     "luftlinie_m": 439,
-     "fuss": {
-      "m": 2149,
-      "min": 28
-     },
-     "auto": null
-    },
-    {
-     "luftlinie_m": 2805,
-     "fuss": null,
-     "auto": {
-      "m": 8104,
-      "min": 14
-     }
-    }
-   ]
-  },
-  {
    "id": "osm-n10109921917",
-   "name": "Ibis styles",
+   "name": "Hotel Kiel-Schwedenkai",
    "typ": "Hotel",
    "lat": 54.320735,
    "lon": 10.137992,
    "sterne": null,
-   "marke": "Ibis Styles",
-   "website": "https://all.accor.com/hotel/A744/index.de.shtml",
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/kiel/hotel-kiel-schwedenkai/",
    "adresse": "Holstenbrücke 26, 24103 Kiel",
    "zimmer": null,
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 695,
+     "luftlinie_m": 662,
      "fuss": {
-      "m": 833,
+      "m": 825,
       "min": 10
      },
      "auto": {
-      "m": 1382,
-      "min": 4
+      "m": 948,
+      "min": 3
      }
     },
     {
-     "luftlinie_m": 444,
+     "luftlinie_m": 478,
      "fuss": {
-      "m": 2154,
+      "m": 2125,
       "min": 28
      },
      "auto": null
@@ -390,29 +375,29 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
      "luftlinie_m": 680,
      "fuss": {
-      "m": 838,
+      "m": 830,
       "min": 11
      },
      "auto": {
-      "m": 1218,
+      "m": 1231,
       "min": 3
      }
     },
     {
-     "luftlinie_m": 1382,
+     "luftlinie_m": 1411,
      "fuss": {
-      "m": 3389,
+      "m": 3360,
       "min": 44
      },
      "auto": {
-      "m": 5360,
-      "min": 11
+      "m": 4990,
+      "min": 10
      }
     },
     {
@@ -420,98 +405,6 @@
      "fuss": null,
      "auto": {
       "m": 9496,
-      "min": 16
-     }
-    }
-   ]
-  },
-  {
-   "id": "osm-n6062062906",
-   "name": "the niu Welly",
-   "typ": "Hotel",
-   "lat": 54.320706,
-   "lon": 10.135652,
-   "sterne": null,
-   "marke": "the niu",
-   "website": "https://the.niu.de/welly",
-   "adresse": "Andreas-Gayk-Straße 10, 24103 Kiel",
-   "zimmer": null,
-   "rollstuhl": "limited",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 812,
-     "fuss": {
-      "m": 919,
-      "min": 12
-     },
-     "auto": {
-      "m": 1407,
-      "min": 3
-     }
-    },
-    {
-     "luftlinie_m": 490,
-     "fuss": {
-      "m": 2083,
-      "min": 27
-     },
-     "auto": null
-    },
-    {
-     "luftlinie_m": 2936,
-     "fuss": null,
-     "auto": {
-      "m": 8129,
-      "min": 14
-     }
-    }
-   ]
-  },
-  {
-   "id": "osm-w115266968",
-   "name": "B&B Hotel Kiel-Holstenbrücke",
-   "typ": "Hotel",
-   "lat": 54.321943,
-   "lon": 10.135173,
-   "sterne": null,
-   "marke": "B&B Hotels",
-   "website": null,
-   "adresse": "Willestraße 8-10, 24103 Kiel",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 765,
-     "fuss": {
-      "m": 920,
-      "min": 12
-     },
-     "auto": {
-      "m": 1464,
-      "min": 4
-     }
-    },
-    {
-     "luftlinie_m": 627,
-     "fuss": {
-      "m": 2235,
-      "min": 29
-     },
-     "auto": null
-    },
-    {
-     "luftlinie_m": 2894,
-     "fuss": null,
-     "auto": {
-      "m": 8953,
       "min": 16
      }
     }
@@ -531,29 +424,29 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1072,
+     "luftlinie_m": 1054,
      "fuss": {
-      "m": 2833,
-      "min": 43
+      "m": 2769,
+      "min": 42
      },
      "auto": {
-      "m": 4751,
-      "min": 10
+      "m": 4316,
+      "min": 9
      }
     },
     {
-     "luftlinie_m": 693,
+     "luftlinie_m": 648,
      "fuss": {
-      "m": 928,
+      "m": 900,
       "min": 12
      },
      "auto": {
-      "m": 1544,
-      "min": 4
+      "m": 1174,
+      "min": 3
      }
     },
     {
@@ -567,50 +460,99 @@
    ]
   },
   {
-   "id": "osm-n388254362",
-   "name": "Dietrichsdorfer Hof",
+   "id": "osm-n6062062906",
+   "name": "Holiday Inn the niu Welly",
    "typ": "Hotel",
-   "lat": 54.332004,
-   "lon": 10.182633,
+   "lat": 54.320706,
+   "lon": 10.135652,
    "sterne": null,
-   "marke": null,
-   "website": "https://www.dietrichsdorfer-hof.de/",
-   "adresse": "Heikendorfer Weg 54, 24149 Kiel",
+   "marke": "Holiday Inn",
+   "website": "https://the.niu.de/welly",
+   "adresse": "Andreas-Gayk-Straße 10, 24103 Kiel",
    "zimmer": null,
-   "rollstuhl": "no",
+   "rollstuhl": "limited",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 2517,
+     "luftlinie_m": 780,
      "fuss": {
-      "m": 3502,
-      "min": 46
+      "m": 910,
+      "min": 12
      },
      "auto": {
-      "m": 8602,
-      "min": 15
+      "m": 973,
+      "min": 2
      }
     },
     {
-     "luftlinie_m": 3286,
+     "luftlinie_m": 533,
      "fuss": {
-      "m": 4906,
-      "min": 64
+      "m": 2054,
+      "min": 27
      },
      "auto": {
-      "m": 5587,
-      "min": 11
+      "m": 3623,
+      "min": 7
      }
     },
     {
-     "luftlinie_m": 596,
+     "luftlinie_m": 2936,
      "fuss": null,
      "auto": {
-      "m": 1020,
-      "min": 3
+      "m": 8129,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w115266968",
+   "name": "B&B Hotel Kiel-Holstenbrücke",
+   "typ": "Hotel",
+   "lat": 54.321943,
+   "lon": 10.135173,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/hotel/kiel-holstenbruecke",
+   "adresse": "Willestraße 8-10, 24103 Kiel",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:35Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 734,
+     "fuss": {
+      "m": 912,
+      "min": 11
+     },
+     "auto": {
+      "m": 1477,
+      "min": 4
+     }
+    },
+    {
+     "luftlinie_m": 669,
+     "fuss": {
+      "m": 2206,
+      "min": 28
+     },
+     "auto": {
+      "m": 4032,
+      "min": 8
+     }
+    },
+    {
+     "luftlinie_m": 2894,
+     "fuss": null,
+     "auto": {
+      "m": 8953,
+      "min": 16
      }
     }
    ]
@@ -629,25 +571,25 @@
    "rollstuhl": "limited",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 887,
+     "luftlinie_m": 854,
      "fuss": {
-      "m": 1023,
+      "m": 1015,
       "min": 13
      },
      "auto": {
-      "m": 1481,
-      "min": 4
+      "m": 1046,
+      "min": 3
      }
     },
     {
-     "luftlinie_m": 475,
+     "luftlinie_m": 521,
      "fuss": {
-      "m": 1970,
-      "min": 26
+      "m": 1941,
+      "min": 25
      },
      "auto": null
     },
@@ -657,6 +599,55 @@
      "auto": {
       "m": 8202,
       "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n388254362",
+   "name": "Dietrichsdorfer Hof",
+   "typ": "Hotel",
+   "lat": 54.332004,
+   "lon": 10.182633,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.dietrichsdorfer-hof.de/",
+   "adresse": "Heikendorfer Weg 54, 24149 Kiel",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:35Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2474,
+     "fuss": {
+      "m": 3461,
+      "min": 46
+     },
+     "auto": {
+      "m": 8168,
+      "min": 14
+     }
+    },
+    {
+     "luftlinie_m": 3265,
+     "fuss": {
+      "m": 4877,
+      "min": 64
+     },
+     "auto": {
+      "m": 5217,
+      "min": 10
+     }
+    },
+    {
+     "luftlinie_m": 596,
+     "fuss": null,
+     "auto": {
+      "m": 1020,
+      "min": 3
      }
     }
    ]
@@ -675,29 +666,29 @@
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 998,
+     "luftlinie_m": 965,
      "fuss": {
-      "m": 1088,
+      "m": 1080,
       "min": 14
      },
      "auto": {
-      "m": 1939,
-      "min": 4
+      "m": 1505,
+      "min": 3
      }
     },
     {
-     "luftlinie_m": 518,
+     "luftlinie_m": 567,
      "fuss": {
-      "m": 2049,
+      "m": 2020,
       "min": 26
      },
      "auto": {
-      "m": 3485,
-      "min": 8
+      "m": 3114,
+      "min": 6
      }
     },
     {
@@ -724,29 +715,29 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1591,
+     "luftlinie_m": 1563,
      "fuss": {
-      "m": 2467,
-      "min": 37
+      "m": 2402,
+      "min": 36
      },
      "auto": {
-      "m": 3720,
-      "min": 8
+      "m": 3285,
+      "min": 7
      }
     },
     {
-     "luftlinie_m": 670,
+     "luftlinie_m": 635,
      "fuss": {
-      "m": 1207,
+      "m": 1178,
       "min": 15
      },
      "auto": {
-      "m": 1688,
-      "min": 5
+      "m": 1317,
+      "min": 3
      }
     },
     {
@@ -773,29 +764,29 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1598,
+     "luftlinie_m": 1571,
      "fuss": {
-      "m": 2496,
-      "min": 37
+      "m": 2432,
+      "min": 36
      },
      "auto": {
-      "m": 3690,
-      "min": 8
+      "m": 3256,
+      "min": 7
      }
     },
     {
-     "luftlinie_m": 688,
+     "luftlinie_m": 652,
      "fuss": {
-      "m": 1236,
+      "m": 1208,
       "min": 15
      },
      "auto": {
-      "m": 1658,
-      "min": 5
+      "m": 1287,
+      "min": 3
      }
     },
     {
@@ -822,29 +813,29 @@
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1054,
+     "luftlinie_m": 1024,
      "fuss": {
-      "m": 1248,
+      "m": 1240,
       "min": 16
      },
      "auto": {
-      "m": 1961,
+      "m": 2112,
       "min": 5
      }
     },
     {
-     "luftlinie_m": 762,
+     "luftlinie_m": 811,
      "fuss": {
-      "m": 2256,
+      "m": 2228,
       "min": 29
      },
      "auto": {
-      "m": 4261,
-      "min": 9
+      "m": 3890,
+      "min": 8
      }
     },
     {
@@ -854,52 +845,6 @@
       "m": 8643,
       "min": 15
      }
-    }
-   ]
-  },
-  {
-   "id": "osm-n618262288",
-   "name": "Kieler Yacht Club",
-   "typ": "Hotel",
-   "lat": 54.339764,
-   "lon": 10.156001,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.hotel-kyc.de/",
-   "adresse": "Kiellinie 70, 24105 Kiel",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 1763,
-     "fuss": {
-      "m": 1977,
-      "min": 26
-     },
-     "auto": {
-      "m": 1942,
-      "min": 4
-     }
-    },
-    {
-     "luftlinie_m": 2777,
-     "fuss": {
-      "m": 4666,
-      "min": 66
-     },
-     "auto": {
-      "m": 6502,
-      "min": 13
-     }
-    },
-    {
-     "luftlinie_m": 1335,
-     "fuss": null,
-     "auto": null
     }
    ]
   },
@@ -917,29 +862,29 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1626,
+     "luftlinie_m": 1603,
      "fuss": {
-      "m": 2729,
-      "min": 38
+      "m": 2664,
+      "min": 37
      },
      "auto": {
-      "m": 3965,
-      "min": 8
+      "m": 3531,
+      "min": 7
      }
     },
     {
-     "luftlinie_m": 878,
+     "luftlinie_m": 832,
      "fuss": {
-      "m": 1341,
+      "m": 1312,
       "min": 17
      },
      "auto": {
-      "m": 1933,
-      "min": 5
+      "m": 1562,
+      "min": 4
      }
     },
     {
@@ -948,6 +893,101 @@
      "auto": {
       "m": 5307,
       "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n618262288",
+   "name": "Kieler Yacht Club",
+   "typ": "Hotel",
+   "lat": 54.339764,
+   "lon": 10.156001,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-kyc.de/",
+   "adresse": "Kiellinie 70, 24105 Kiel",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": "yes",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:35Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1719,
+     "fuss": {
+      "m": 1936,
+      "min": 25
+     },
+     "auto": {
+      "m": 1964,
+      "min": 4
+     }
+    },
+    {
+     "luftlinie_m": 2785,
+     "fuss": {
+      "m": 4637,
+      "min": 66
+     },
+     "auto": {
+      "m": 6132,
+      "min": 11
+     }
+    },
+    {
+     "luftlinie_m": 1335,
+     "fuss": null,
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n291577599",
+   "name": "InterCityHotel Kiel",
+   "typ": "Hotel",
+   "lat": 54.314851,
+   "lon": 10.132959,
+   "sterne": null,
+   "marke": "IntercityHotel",
+   "website": null,
+   "adresse": "Kaistraße 54, 24114 Kiel",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:35Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1373,
+     "fuss": {
+      "m": 1724,
+      "min": 22
+     },
+     "auto": {
+      "m": 1752,
+      "min": 4
+     }
+    },
+    {
+     "luftlinie_m": 483,
+     "fuss": {
+      "m": 1360,
+      "min": 17
+     },
+     "auto": {
+      "m": 2802,
+      "min": 6
+     }
+    },
+    {
+     "luftlinie_m": 3454,
+     "fuss": null,
+     "auto": {
+      "m": 7308,
+      "min": 12
      }
     }
    ]
@@ -966,29 +1006,29 @@
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1229,
+     "luftlinie_m": 1197,
      "fuss": {
-      "m": 1373,
+      "m": 1364,
       "min": 18
      },
      "auto": {
-      "m": 2346,
-      "min": 5
+      "m": 1912,
+      "min": 4
      }
     },
     {
-     "luftlinie_m": 649,
+     "luftlinie_m": 697,
      "fuss": {
-      "m": 1924,
-      "min": 25
+      "m": 1896,
+      "min": 24
      },
      "auto": {
-      "m": 3425,
-      "min": 8
+      "m": 3055,
+      "min": 6
      }
     },
     {
@@ -1015,29 +1055,29 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1166,
+     "luftlinie_m": 1135,
      "fuss": {
-      "m": 1387,
+      "m": 1379,
       "min": 18
      },
      "auto": {
-      "m": 2045,
-      "min": 5
+      "m": 1610,
+      "min": 4
      }
     },
     {
-     "luftlinie_m": 772,
+     "luftlinie_m": 821,
      "fuss": {
-      "m": 2163,
+      "m": 2134,
       "min": 28
      },
      "auto": {
-      "m": 3590,
-      "min": 8
+      "m": 3220,
+      "min": 7
      }
     },
     {
@@ -1046,55 +1086,6 @@
      "auto": {
       "m": 8141,
       "min": 14
-     }
-    }
-   ]
-  },
-  {
-   "id": "osm-n291577599",
-   "name": "InterCityHotel Kiel",
-   "typ": "Hotel",
-   "lat": 54.314851,
-   "lon": 10.132959,
-   "sterne": null,
-   "marke": "IntercityHotel",
-   "website": null,
-   "adresse": "Kaistraße 54, 24114 Kiel",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 1406,
-     "fuss": {
-      "m": 1732,
-      "min": 23
-     },
-     "auto": {
-      "m": 2186,
-      "min": 5
-     }
-    },
-    {
-     "luftlinie_m": 458,
-     "fuss": {
-      "m": 1388,
-      "min": 18
-     },
-     "auto": {
-      "m": 3173,
-      "min": 7
-     }
-    },
-    {
-     "luftlinie_m": 3454,
-     "fuss": null,
-     "auto": {
-      "m": 7308,
-      "min": 12
      }
     }
    ]
@@ -1113,27 +1104,30 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1294,
+     "luftlinie_m": 1261,
      "fuss": {
-      "m": 1564,
+      "m": 1556,
       "min": 20
      },
      "auto": {
-      "m": 1850,
-      "min": 4
+      "m": 1415,
+      "min": 3
      }
     },
     {
-     "luftlinie_m": 406,
+     "luftlinie_m": 442,
      "fuss": {
-      "m": 1409,
+      "m": 1380,
       "min": 18
      },
-     "auto": null
+     "auto": {
+      "m": 2958,
+      "min": 6
+     }
     },
     {
      "luftlinie_m": 3365,
@@ -1159,27 +1153,30 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1223,
+     "luftlinie_m": 1190,
      "fuss": {
-      "m": 1527,
+      "m": 1519,
       "min": 19
      },
      "auto": {
-      "m": 1889,
-      "min": 4
+      "m": 1454,
+      "min": 3
      }
     },
     {
-     "luftlinie_m": 348,
+     "luftlinie_m": 387,
      "fuss": {
-      "m": 1441,
+      "m": 1412,
       "min": 18
      },
-     "auto": null
+     "auto": {
+      "m": 2997,
+      "min": 6
+     }
     },
     {
      "luftlinie_m": 3294,
@@ -1205,84 +1202,35 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1576,
+     "luftlinie_m": 1536,
      "fuss": {
-      "m": 2148,
+      "m": 2108,
       "min": 28
      },
      "auto": {
-      "m": 2088,
+      "m": 2110,
       "min": 5
      }
     },
     {
-     "luftlinie_m": 2581,
+     "luftlinie_m": 2594,
      "fuss": {
-      "m": 4806,
+      "m": 4777,
       "min": 61
      },
      "auto": {
-      "m": 6648,
-      "min": 14
+      "m": 6278,
+      "min": 12
      }
     },
     {
      "luftlinie_m": 1545,
      "fuss": null,
      "auto": null
-    }
-   ]
-  },
-  {
-   "id": "osm-n3267138183",
-   "name": "Liegeplatz 13",
-   "typ": "Hotel",
-   "lat": 54.31705,
-   "lon": 10.128003,
-   "sterne": null,
-   "marke": null,
-   "website": "https://www.premiereclasse.com/de/hotels/hotel-liegeplatz-13-kiel-premiere-classe",
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": "yes",
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 1453,
-     "fuss": {
-      "m": 1626,
-      "min": 21
-     },
-     "auto": {
-      "m": 2234,
-      "min": 5
-     }
-    },
-    {
-     "luftlinie_m": 725,
-     "fuss": {
-      "m": 1987,
-      "min": 26
-     },
-     "auto": {
-      "m": 3175,
-      "min": 7
-     }
-    },
-    {
-     "luftlinie_m": 3572,
-     "fuss": null,
-     "auto": {
-      "m": 7586,
-      "min": 14
-     }
     }
    ]
   },
@@ -1300,29 +1248,29 @@
    "rollstuhl": "limited",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1513,
+     "luftlinie_m": 1480,
      "fuss": {
-      "m": 1751,
+      "m": 1743,
       "min": 23
      },
      "auto": {
-      "m": 2391,
-      "min": 5
+      "m": 1956,
+      "min": 4
      }
     },
     {
-     "luftlinie_m": 636,
+     "luftlinie_m": 668,
      "fuss": {
-      "m": 1642,
+      "m": 1613,
       "min": 21
      },
      "auto": {
-      "m": 3204,
-      "min": 8
+      "m": 2834,
+      "min": 7
      }
     },
     {
@@ -1336,98 +1284,49 @@
    ]
   },
   {
-   "id": "osm-n387442687",
-   "name": "Am Segelhafen Hotel",
+   "id": "osm-n3267138183",
+   "name": "Liegeplatz 13",
    "typ": "Hotel",
-   "lat": 54.326193,
-   "lon": 10.183143,
-   "sterne": 3.0,
-   "marke": null,
-   "website": "https://www.am-segelhafen-hotel.com/",
-   "adresse": null,
-   "zimmer": "57",
-   "rollstuhl": "limited",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 2434,
-     "fuss": {
-      "m": 3602,
-      "min": 47
-     },
-     "auto": {
-      "m": 7516,
-      "min": 13
-     }
-    },
-    {
-     "luftlinie_m": 3037,
-     "fuss": {
-      "m": 3814,
-      "min": 50
-     },
-     "auto": {
-      "m": 4042,
-      "min": 8
-     }
-    },
-    {
-     "luftlinie_m": 1072,
-     "fuss": null,
-     "auto": {
-      "m": 1775,
-      "min": 5
-     }
-    }
-   ]
-  },
-  {
-   "id": "osm-w128631826",
-   "name": "Rabe's Hotel",
-   "typ": "Hotel",
-   "lat": 54.315809,
-   "lon": 10.127274,
+   "lat": 54.31705,
+   "lon": 10.128003,
    "sterne": null,
    "marke": null,
-   "website": "http://www.rabes-hotel.de/",
-   "adresse": "Ringstraße 30, 24103 Kiel",
+   "website": "https://www.premiereclasse.com/de/hotels/hotel-liegeplatz-13-kiel-premiere-classe",
+   "adresse": null,
    "zimmer": null,
-   "rollstuhl": "no",
-   "hunde": null,
+   "rollstuhl": null,
+   "hunde": "yes",
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1578,
+     "luftlinie_m": 1421,
      "fuss": {
-      "m": 1777,
-      "min": 23
+      "m": 1618,
+      "min": 21
      },
      "auto": {
-      "m": 3103,
+      "m": 1799,
+      "min": 4
+     }
+    },
+    {
+     "luftlinie_m": 767,
+     "fuss": {
+      "m": 1958,
+      "min": 25
+     },
+     "auto": {
+      "m": 2804,
       "min": 6
      }
     },
     {
-     "luftlinie_m": 779,
-     "fuss": {
-      "m": 1822,
-      "min": 23
-     },
-     "auto": {
-      "m": 3369,
-      "min": 8
-     }
-    },
-    {
-     "luftlinie_m": 3687,
+     "luftlinie_m": 3572,
      "fuss": null,
      "auto": {
-      "m": 7780,
+      "m": 7586,
       "min": 14
      }
     }
@@ -1447,29 +1346,29 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1625,
+     "luftlinie_m": 1593,
      "fuss": {
-      "m": 2099,
+      "m": 2090,
       "min": 27
      },
      "auto": {
-      "m": 2571,
-      "min": 6
+      "m": 2136,
+      "min": 5
      }
     },
     {
-     "luftlinie_m": 646,
+     "luftlinie_m": 661,
      "fuss": {
-      "m": 1792,
+      "m": 1763,
       "min": 23
      },
      "auto": {
-      "m": 3016,
-      "min": 7
+      "m": 2646,
+      "min": 6
      }
     },
     {
@@ -1478,6 +1377,104 @@
      "auto": {
       "m": 7152,
       "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w128631826",
+   "name": "Rabe's Hotel",
+   "typ": "Hotel",
+   "lat": 54.315809,
+   "lon": 10.127274,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.rabes-hotel.de/",
+   "adresse": "Ringstraße 30, 24103 Kiel",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:35Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1545,
+     "fuss": {
+      "m": 1769,
+      "min": 23
+     },
+     "auto": {
+      "m": 2669,
+      "min": 5
+     }
+    },
+    {
+     "luftlinie_m": 817,
+     "fuss": {
+      "m": 1793,
+      "min": 23
+     },
+     "auto": {
+      "m": 2999,
+      "min": 7
+     }
+    },
+    {
+     "luftlinie_m": 3687,
+     "fuss": null,
+     "auto": {
+      "m": 7780,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n387442687",
+   "name": "Am Segelhafen Hotel",
+   "typ": "Hotel",
+   "lat": 54.326193,
+   "lon": 10.183143,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.am-segelhafen-hotel.com/",
+   "adresse": null,
+   "zimmer": "57",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:35Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2397,
+     "fuss": {
+      "m": 3562,
+      "min": 47
+     },
+     "auto": {
+      "m": 7082,
+      "min": 12
+     }
+    },
+    {
+     "luftlinie_m": 3008,
+     "fuss": {
+      "m": 3785,
+      "min": 49
+     },
+     "auto": {
+      "m": 3672,
+      "min": 7
+     }
+    },
+    {
+     "luftlinie_m": 1072,
+     "fuss": null,
+     "auto": {
+      "m": 1775,
+      "min": 5
      }
     }
    ]
@@ -1496,29 +1493,29 @@
    "rollstuhl": "limited",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1701,
+     "luftlinie_m": 1668,
      "fuss": {
-      "m": 2043,
+      "m": 2035,
       "min": 27
      },
      "auto": {
-      "m": 2462,
-      "min": 6
+      "m": 2027,
+      "min": 5
      }
     },
     {
-     "luftlinie_m": 715,
+     "luftlinie_m": 727,
      "fuss": {
-      "m": 1815,
+      "m": 1786,
       "min": 24
      },
      "auto": {
-      "m": 2907,
-      "min": 7
+      "m": 2536,
+      "min": 5
      }
     },
     {
@@ -1527,6 +1524,55 @@
      "auto": {
       "m": 7042,
       "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n524101909",
+   "name": "Hotel an der Hörn",
+   "typ": "Hotel",
+   "lat": 54.310669,
+   "lon": 10.129,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://hotelanderhoern.de/",
+   "adresse": "Gablenzstraße 8, 24114 Kiel",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:35Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1902,
+     "fuss": {
+      "m": 2274,
+      "min": 28
+     },
+     "auto": {
+      "m": 3174,
+      "min": 7
+     }
+    },
+    {
+     "luftlinie_m": 960,
+     "fuss": {
+      "m": 2144,
+      "min": 26
+     },
+     "auto": {
+      "m": 1792,
+      "min": 4
+     }
+    },
+    {
+     "luftlinie_m": 3951,
+     "fuss": null,
+     "auto": {
+      "m": 6574,
+      "min": 11
      }
     }
    ]
@@ -1545,29 +1591,29 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 2305,
+     "luftlinie_m": 2268,
      "fuss": {
-      "m": 2688,
+      "m": 2647,
       "min": 35
      },
      "auto": {
-      "m": 2800,
+      "m": 2822,
       "min": 6
      }
     },
     {
-     "luftlinie_m": 3294,
+     "luftlinie_m": 3310,
      "fuss": {
-      "m": 5377,
+      "m": 5348,
       "min": 76
      },
      "auto": {
-      "m": 7360,
-      "min": 14
+      "m": 6990,
+      "min": 13
      }
     },
     {
@@ -1591,29 +1637,29 @@
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1660,
+     "luftlinie_m": 1630,
      "fuss": {
-      "m": 1985,
+      "m": 1977,
       "min": 25
      },
      "auto": {
-      "m": 2575,
-      "min": 5
+      "m": 2140,
+      "min": 4
      }
     },
     {
-     "luftlinie_m": 1166,
+     "luftlinie_m": 1213,
      "fuss": {
-      "m": 2453,
+      "m": 2424,
       "min": 31
      },
      "auto": {
-      "m": 3590,
-      "min": 8
+      "m": 3219,
+      "min": 6
      }
     },
     {
@@ -1640,29 +1686,29 @@
    "rollstuhl": null,
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 3025,
+     "luftlinie_m": 2985,
      "fuss": {
-      "m": 4272,
+      "m": 4232,
       "min": 54
      },
      "auto": {
-      "m": 8457,
-      "min": 15
+      "m": 8022,
+      "min": 14
      }
     },
     {
-     "luftlinie_m": 3688,
+     "luftlinie_m": 3660,
      "fuss": {
-      "m": 4930,
-      "min": 62
+      "m": 4902,
+      "min": 61
      },
      "auto": {
-      "m": 5442,
-      "min": 11
+      "m": 5071,
+      "min": 9
      }
     },
     {
@@ -1671,55 +1717,6 @@
      "auto": {
       "m": 2081,
       "min": 5
-     }
-    }
-   ]
-  },
-  {
-   "id": "osm-n524101909",
-   "name": "Hotel an der Hörn",
-   "typ": "Hotel",
-   "lat": 54.310669,
-   "lon": 10.129,
-   "sterne": 3.0,
-   "marke": null,
-   "website": "https://hotelanderhoern.de/",
-   "adresse": "Gablenzstraße 8, 24114 Kiel",
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 1934,
-     "fuss": {
-      "m": 2282,
-      "min": 28
-     },
-     "auto": {
-      "m": 3609,
-      "min": 7
-     }
-    },
-    {
-     "luftlinie_m": 949,
-     "fuss": {
-      "m": 2173,
-      "min": 26
-     },
-     "auto": {
-      "m": 2162,
-      "min": 5
-     }
-    },
-    {
-     "luftlinie_m": 3951,
-     "fuss": null,
-     "auto": {
-      "m": 6574,
-      "min": 11
      }
     }
    ]
@@ -1738,29 +1735,29 @@
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 2301,
+     "luftlinie_m": 2268,
      "fuss": {
-      "m": 2533,
+      "m": 2524,
       "min": 31
      },
      "auto": {
-      "m": 3530,
-      "min": 8
+      "m": 3095,
+      "min": 7
      }
     },
     {
-     "luftlinie_m": 1324,
+     "luftlinie_m": 1335,
      "fuss": {
-      "m": 2424,
+      "m": 2395,
       "min": 29
      },
      "auto": {
-      "m": 3267,
-      "min": 8
+      "m": 2896,
+      "min": 6
      }
     },
     {
@@ -1787,29 +1784,29 @@
    "rollstuhl": "no",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 1276,
+     "luftlinie_m": 1244,
      "fuss": {
-      "m": 4652,
-      "min": 67
+      "m": 4881,
+      "min": 65
      },
      "auto": {
-      "m": 6280,
-      "min": 12
+      "m": 5845,
+      "min": 11
      }
     },
     {
-     "luftlinie_m": 1864,
+     "luftlinie_m": 1839,
      "fuss": {
-      "m": 2748,
-      "min": 36
+      "m": 2719,
+      "min": 35
      },
      "auto": {
-      "m": 3073,
-      "min": 7
+      "m": 2702,
+      "min": 5
      }
     },
     {
@@ -1836,29 +1833,29 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 2220,
+     "luftlinie_m": 2215,
      "fuss": {
-      "m": 2862,
+      "m": 2854,
       "min": 37
      },
      "auto": {
-      "m": 3337,
+      "m": 3349,
       "min": 7
      }
     },
     {
-     "luftlinie_m": 2855,
+     "luftlinie_m": 2893,
      "fuss": {
-      "m": 4954,
+      "m": 4925,
       "min": 65
      },
      "auto": {
-      "m": 6231,
-      "min": 12
+      "m": 5860,
+      "min": 11
      }
     },
     {
@@ -1885,29 +1882,29 @@
    "rollstuhl": "yes",
    "hunde": null,
    "quelle": "OpenStreetMap",
-   "abruf": "2026-12-07T14:53Z",
+   "abruf": "2026-12-07T15:35Z",
    "programme": [],
    "wege": [
     {
-     "luftlinie_m": 2994,
+     "luftlinie_m": 2986,
      "fuss": {
-      "m": 3431,
+      "m": 3423,
       "min": 45
      },
      "auto": {
-      "m": 3781,
-      "min": 8
+      "m": 3794,
+      "min": 7
      }
     },
     {
-     "luftlinie_m": 3222,
+     "luftlinie_m": 3270,
      "fuss": {
-      "m": 4917,
-      "min": 64
+      "m": 4888,
+      "min": 63
      },
      "auto": {
-      "m": 6025,
-      "min": 12
+      "m": 5655,
+      "min": 10
      }
     },
     {

@@ -1,0 +1,58 @@
+{
+ "event-lanxess-arena-koeln": {
+  "abruf": "2026-12-07T15:46Z",
+  "alt": "LANXESS arena in Köln-Deutz",
+  "bild_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Lanxess-Arena%2C_K%C3%B6ln-4103.jpg",
+  "fotograf": "Raimond Spekking",
+  "fotograf_url": "",
+  "gross": "bilder/event-lanxess-arena-koeln-1800.webp",
+  "klein": "bilder/event-lanxess-arena-koeln-900.webp",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "pos": "center 55%",
+  "quelle": "Wikimedia Commons",
+  "seite": "https://commons.wikimedia.org/wiki/File:Lanxess-Arena,_K%C3%B6ln-4103.jpg"
+ },
+ "ort:Hamburg": {
+  "abruf": "2026-12-07T15:45Z",
+  "alt": "Hamburger Hafen mit Elbphilharmonie",
+  "bild_url": "https://images.pexels.com/photos/12857738/pexels-photo-12857738.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "fotograf": "Paparazzi Ratzfatzzi",
+  "fotograf_url": "https://www.pexels.com/de-de/@paparazziratzfatzzi/",
+  "gross": "bilder/hamburg-1800.webp",
+  "klein": "bilder/hamburg-900.webp",
+  "lizenz": "Pexels-Lizenz",
+  "lizenz_url": "https://www.pexels.com/de-de/lizenz/",
+  "pos": "center 60%",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/de-de/foto/hafen-boot-schiff-seebrucke-12857738/"
+ },
+ "ort:Kiel": {
+  "abruf": "2026-12-07T15:46Z",
+  "alt": "Kreuzfahrtschiff am Ostseekai in Kiel",
+  "bild_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Ostseekai%2C_Kiel%2C_MSC_Poesia-3520.jpg",
+  "fotograf": "Raimond Spekking",
+  "fotograf_url": "",
+  "gross": "bilder/kiel-1800.webp",
+  "klein": "bilder/kiel-900.webp",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "pos": "center 55%",
+  "quelle": "Wikimedia Commons",
+  "seite": "https://commons.wikimedia.org/wiki/File:Ostseekai,_Kiel,_MSC_Poesia-3520.jpg"
+ },
+ "start": {
+  "abruf": "2026-12-07T15:45Z",
+  "alt": "Sonnenuntergang über den Wolken, Blick aus dem Flugzeug",
+  "bild_url": "https://images.pexels.com/photos/18136344/pexels-photo-18136344.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "fotograf": "Denniz Futalan",
+  "fotograf_url": "https://www.pexels.com/de-de/@denniz-futalan-339724/",
+  "gross": "bilder/start-1800.webp",
+  "klein": "bilder/start-900.webp",
+  "lizenz": "Pexels-Lizenz",
+  "lizenz_url": "https://www.pexels.com/de-de/lizenz/",
+  "pos": "center 45%",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/de-de/foto/blick-auf-den-sonnenuntergang-aus-einem-flugzeug-18136344/"
+ }
+}
