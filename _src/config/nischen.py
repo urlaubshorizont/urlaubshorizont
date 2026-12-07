@@ -1,0 +1,138 @@
+"""Nischen, Ankerpunkte und Qualitätsschwellen. Reine Konfiguration, keine Logik.
+
+Ein Ankerpunkt ist der feste Ort, um den es geht (Terminal, Arena, Messe). Pro Anker entsteht
+eine Finder-Seite, sobald die Qualitätsschwelle erreicht ist.
+
+Felder je Anker:
+  id        bleibt dauerhaft gleich, ist Teil der Adresse /<nische-slug>/<id>/
+  name      Anzeigename, ort = Stadt
+  punkte    ein oder mehrere Zielpunkte (z. B. mehrere Kreuzfahrtterminals):
+            name, osm = Overpass-Filter zum Auffinden, lat/lon = Suchmitte (nur ungefähr;
+            die genaue Lage holt die Pipeline aus OpenStreetMap)
+  fakten    öffentlich recherchierte Fakten (Parkpreise, Anfahrt) mit quelle + stand; leer = kein Kasten
+"""
+
+# Qualitätsregel: Seite nur veröffentlichen, wenn genug Daten da sind.
+SCHWELLEN = {
+    "min_hotels": 5,            # Hotels mit Koordinaten im Radius
+    "max_tabelle": 25,          # höchstens so viele Hotels in der Tabelle
+    "min_gefunden_anker": True, # Anker muss in OSM gefunden werden
+}
+
+NISCHEN = {
+    "flughafen": {
+        "slug": "hotels-am-flughafen",
+        "titel": "Hotels am Flughafen",
+        "kurz": "Übernachten vor dem Abflug, Parken für die Urlaubsdauer, Shuttle zum Terminal.",
+        "seitentitel": "Hotels am {name}: Entfernung, Shuttle und Parken",
+        "radius": 8000, "verkehr": "auto", "linie": "kern",
+        "kriterien": [],        # Steffens Kriterien („Darauf achte ich …“), leer = Kasten ausgeblendet
+    },
+    "kreuzfahrt": {
+        "slug": "hotel-vor-der-kreuzfahrt",
+        "titel": "Hotel vor der Kreuzfahrt",
+        "kurz": "Am Vorabend anreisen, entspannt einschiffen: Hotels nah am Terminal.",
+        "seitentitel": "Hotel vor der Kreuzfahrt in {ort}: nah am Terminal",
+        "radius": 3000, "verkehr": "fuss", "linie": "kern",
+        "kriterien": [],
+    },
+    "event": {
+        "slug": "hotels-fuer-konzerte-und-messen",
+        "titel": "Hotels für Konzerte und Messen",
+        "kurz": "Nach dem Konzert zu Fuß ins Bett: Hotels in Laufnähe zu Arenen und Messen.",
+        "seitentitel": "Hotels nahe {name}: zu Fuß zum Konzert oder zur Messe",
+        "radius": 2500, "verkehr": "fuss", "linie": "kern",
+        "kriterien": [],
+    },
+    # Zweite Linie: braucht Ausstattungsdaten aus Feeds (OpenStreetMap kennt z. B. „Whirlpool im Zimmer“ nicht).
+    "wellness": {
+        "slug": "wellness-zu-zweit",
+        "titel": "Wellness zu zweit",
+        "kurz": "Adults only, Whirlpool oder Sauna im Zimmer, Spa.",
+        "linie": "zweite", "quelle": "feed", "kriterien": [],
+    },
+    "hund": {
+        "slug": "urlaub-mit-hund",
+        "titel": "Urlaub mit Hund",
+        "kurz": "Hotels, in denen Hunde erlaubt sind: Zusatzkosten und Strandnähe auf einen Blick.",
+        "linie": "zweite", "quelle": "feed", "kriterien": [],
+    },
+}
+
+
+def _t(name, osm, lat, lon):
+    return {"name": name, "osm": osm, "lat": lat, "lon": lon}
+
+
+TERMINAL = 'nwr["aeroway"="terminal"]'
+
+ANKER = [
+    # ---- Flughäfen (Suchmitte = Terminalbereich)
+    {"id": "hamburg", "nische": "flughafen", "name": "Flughafen Hamburg", "ort": "Hamburg", "code": "HAM",
+     "punkte": [_t("Terminals", TERMINAL, 53.6316, 9.9886)],
+     "fakten": {"html": "<p>Für Urlaubsparker empfiehlt der Flughafen die Parkhäuser P1 und P2 direkt an den Terminals "
+                        "sowie das Parkhaus P8-9 („Holiday“). Die Preise hängen von Reisezeit und Buchungszeitpunkt ab.</p>",
+                "quelle": "https://www.hamburg-airport.de/en/transport-parking/parking/long-stay",
+                "quelle_name": "Hamburg Airport", "stand": "Dezember 2026"}},
+    {"id": "frankfurt", "nische": "flughafen", "name": "Flughafen Frankfurt", "ort": "Frankfurt am Main", "code": "FRA",
+     "punkte": [_t("Terminals", TERMINAL, 50.0510, 8.5720)]},
+    {"id": "muenchen", "nische": "flughafen", "name": "Flughafen München", "ort": "München", "code": "MUC",
+     "punkte": [_t("Terminals", TERMINAL, 48.3537, 11.7860)]},
+    {"id": "duesseldorf", "nische": "flughafen", "name": "Flughafen Düsseldorf", "ort": "Düsseldorf", "code": "DUS",
+     "punkte": [_t("Terminals", TERMINAL, 51.2790, 6.7660)]},
+    {"id": "berlin", "nische": "flughafen", "name": "Flughafen Berlin Brandenburg", "ort": "Berlin", "code": "BER",
+     "punkte": [_t("Terminals", TERMINAL, 52.3650, 13.5100)]},
+    {"id": "stuttgart", "nische": "flughafen", "name": "Flughafen Stuttgart", "ort": "Stuttgart", "code": "STR",
+     "punkte": [_t("Terminals", TERMINAL, 48.6900, 9.1920)]},
+    {"id": "koeln-bonn", "nische": "flughafen", "name": "Flughafen Köln/Bonn", "ort": "Köln", "code": "CGN",
+     "punkte": [_t("Terminals", TERMINAL, 50.8790, 7.1220)]},
+    {"id": "hannover", "nische": "flughafen", "name": "Flughafen Hannover", "ort": "Hannover", "code": "HAJ",
+     "punkte": [_t("Terminals", TERMINAL, 52.4600, 9.6850)]},
+    {"id": "nuernberg", "nische": "flughafen", "name": "Flughafen Nürnberg", "ort": "Nürnberg", "code": "NUE",
+     "punkte": [_t("Terminals", TERMINAL, 49.4990, 11.0780)]},
+    {"id": "bremen", "nische": "flughafen", "name": "Flughafen Bremen", "ort": "Bremen", "code": "BRE",
+     "punkte": [_t("Terminals", TERMINAL, 53.0475, 8.7870)]},
+    {"id": "leipzig-halle", "nische": "flughafen", "name": "Flughafen Leipzig/Halle", "ort": "Leipzig", "code": "LEJ",
+     "punkte": [_t("Terminals", TERMINAL, 51.4240, 12.2360)]},
+    {"id": "dortmund", "nische": "flughafen", "name": "Flughafen Dortmund", "ort": "Dortmund", "code": "DTM",
+     "punkte": [_t("Terminals", TERMINAL, 51.5180, 7.6120)]},
+
+    # ---- Kreuzfahrthäfen (je Hafen eine Seite, Entfernung zu jedem Terminal)
+    {"id": "hamburg", "nische": "kreuzfahrt", "name": "Kreuzfahrtterminals Hamburg", "ort": "Hamburg",
+     "punkte": [_t("Cruise Center Steinwerder", 'nwr["name"~"Steinwerder",i]["name"~"Cruise",i]', 53.5370, 9.9620),
+                _t("Cruise Center Altona", 'nwr["name"~"Altona",i]["name"~"Cruise",i]', 53.5440, 9.9310),
+                _t("Cruise Center HafenCity", 'nwr["name"~"HafenCity",i]["name"~"Cruise",i]', 53.5420, 9.9980)]},
+    {"id": "kiel", "nische": "kreuzfahrt", "name": "Kreuzfahrtterminals Kiel", "ort": "Kiel",
+     "punkte": [_t("Ostseekai", 'nwr["name"~"Ostseekai"]', 54.3260, 10.1410),
+                _t("Norwegenkai", 'nwr["name"~"Norwegenkai"]', 54.3160, 10.1380),
+                _t("Ostuferhafen", 'nwr["name"~"Ostuferhafen"]', 54.3600, 10.1830)]},
+    {"id": "warnemuende", "nische": "kreuzfahrt", "name": "Kreuzfahrtterminal Warnemünde", "ort": "Rostock-Warnemünde",
+     "punkte": [_t("Warnemünde Cruise Center", 'nwr["name"~"Cruise Center|Passagierkai",i]', 54.1790, 12.0900)]},
+    {"id": "bremerhaven", "nische": "kreuzfahrt", "name": "Columbus Cruise Center Bremerhaven", "ort": "Bremerhaven",
+     "punkte": [_t("Columbus Cruise Center", 'nwr["name"~"Columbus",i]', 53.5600, 8.5560)]},
+
+    # ---- Arenen und Messen
+    {"id": "lanxess-arena-koeln", "nische": "event", "name": "LANXESS arena", "ort": "Köln",
+     "punkte": [_t("LANXESS arena", 'nwr["name"~"LANXESS arena",i]', 50.9384, 6.9830)],
+     "fakten": {"html": "<p>Die Arena liegt direkt am Bahnhof Köln Messe/Deutz; eine Fußgängerbrücke führt zum Eingang Nord. "
+                        "Die vier Arena-Parkhäuser (P1 bis P4, Einfahrtshöhe 1,90 m) kosten regulär 2 € pro Stunde. "
+                        "Bei öffentlichen Veranstaltungen gibt es den Arena-Tarif von 9 €, gültig bis 3 Stunden nach Veranstaltungsende.</p>",
+                "quelle": "https://www.koeln.de/lanxess-arena/lanxess-arena-parken-und-anfahrt-mit-dem-pkw/",
+                "quelle_name": "koeln.de", "stand": "Mai 2026"}},
+    {"id": "barclays-arena-hamburg", "nische": "event", "name": "Barclays Arena", "ort": "Hamburg",
+     "punkte": [_t("Barclays Arena", 'nwr["name"~"Barclays Arena",i]', 53.5890, 9.8990)]},
+    {"id": "uber-arena-berlin", "nische": "event", "name": "Uber Arena", "ort": "Berlin",
+     "punkte": [_t("Uber Arena", 'nwr["name"~"Uber Arena",i]', 52.5054, 13.4433)]},
+    {"id": "olympiahalle-muenchen", "nische": "event", "name": "Olympiahalle München", "ort": "München",
+     "punkte": [_t("Olympiahalle", 'nwr["name"~"Olympiahalle",i]', 48.1747, 11.5503)]},
+    {"id": "westfalenhallen-dortmund", "nische": "event", "name": "Westfalenhallen", "ort": "Dortmund",
+     "punkte": [_t("Westfalenhallen", 'nwr["name"~"Westfalenhalle",i]', 51.4950, 7.4570)]},
+    {"id": "messe-duesseldorf", "nische": "event", "name": "Messe Düsseldorf", "ort": "Düsseldorf",
+     "punkte": [_t("Messe Düsseldorf", 'nwr["name"~"Messe Düsseldorf",i]', 51.2614, 6.7400)]},
+    {"id": "messe-frankfurt", "nische": "event", "name": "Messe Frankfurt", "ort": "Frankfurt am Main",
+     "punkte": [_t("Messe Frankfurt", 'nwr["name"~"Messe Frankfurt",i]', 50.1117, 8.6475)]},
+    {"id": "messe-hannover", "nische": "event", "name": "Messegelände Hannover", "ort": "Hannover",
+     "punkte": [_t("Messegelände", 'nwr["name"~"Messegelände|Deutsche Messe",i]', 52.3210, 9.8050)]},
+    {"id": "messe-muenchen", "nische": "event", "name": "Messe München", "ort": "München",
+     "punkte": [_t("Messe München", 'nwr["name"~"Messe München",i]', 48.1360, 11.6950)]},
+]

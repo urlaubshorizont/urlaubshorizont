@@ -1,93 +1,85 @@
-"""Erzeugt die komplette Website urlaubshorizont.de aus content.py.
+"""Erzeugt die Website urlaubshorizont.de aus Konfiguration (_src/config/) und Daten (_daten/orte/).
 
-Aufruf (im Projektordner):  python3 _src/build.py
-Ausgabe: alle Seiten im Projektordner (eine Ebene über _src/).
-Der Ordner _src/ wird von GitHub Pages nicht veröffentlicht.
+Aufruf (im Projektordner):  python _src/build.py
+Daten vorher holen/aktualisieren:  python _src/pipeline/aktualisieren.py
+Ausgabe: alle Seiten im Projektordner. _src/ und _daten/ werden nicht veröffentlicht.
 """
+import datetime as dt
 import html
 import json
+import math
 import os
+import shutil
 import sys
+import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)
-sys.path.insert(0, HERE)
-from content import SITE, MONTHS, DESTINATIONS, ARTICLES  # noqa: E402
+DATEN = os.path.join(OUT, "_daten", "orte")
+sys.path.insert(0, os.path.join(HERE, "config"))
+from seite import SITE  # noqa: E402
+from nischen import NISCHEN, ANKER, SCHWELLEN  # noqa: E402
+import texte  # noqa: E402
 
 E = html.escape
 CSS = open(os.path.join(HERE, "style.css"), encoding="utf-8").read()
+MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
+          "September", "Oktober", "November", "Dezember"]
+SPONSORED = 'rel="sponsored nofollow noopener" target="_blank"'
 
 
-# ---------------------------------------------------------------- Bausteine
-PHOTO_DIR = os.path.join(OUT, "bilder")          # veröffentlicht
-SOURCE_DIR = os.path.join(HERE, "fotos")         # deine Originale, NICHT veröffentlicht
+# ---------------------------------------------------------------- Format-Hilfen
+def km(m):
+    if m >= 1000 and m % 1000 == 0:
+        return f"{m // 1000} km"
+    if m < 1000:
+        return f"{int(round(m / 10.0) * 10)} m"
+    return f"{m / 1000:.1f} km".replace(".", ",")
 
 
-def process_photos():
-    """Originale aus _src/fotos/ verkleinern, Metadaten (GPS, Kamera) entfernen
-    und als bilder/<reiseziel>.jpg speichern."""
-    os.makedirs(PHOTO_DIR, exist_ok=True)
-    if not os.path.isdir(SOURCE_DIR):
-        return
-    try:
-        from PIL import Image, ImageOps
-    except ImportError:
-        print("Hinweis: Pillow fehlt. Installieren mit:  pip install pillow")
-        print("         Ohne Pillow werden Fotos aus _src/fotos/ nicht übernommen.")
-        return
-    slugs = {d["slug"] for d in DESTINATIONS}
-    for name in sorted(os.listdir(SOURCE_DIR)):
-        slug, ext = os.path.splitext(name)
-        if ext.lower() not in (".jpg", ".jpeg", ".png", ".webp", ".heic"):
-            continue
-        if slug not in slugs:
-            print(f"Übersprungen: {name} (Dateiname muss einem Reiseziel entsprechen, z. B. kanaren.jpg)")
-            continue
-        src = os.path.join(SOURCE_DIR, name)
-        dst = os.path.join(PHOTO_DIR, f"{slug}.jpg")
-        if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
-            continue
-        img = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
-        img.thumbnail((2000, 2000))
-        img.save(dst, "JPEG", quality=82, optimize=True, progressive=True)  # ohne EXIF/GPS
-        print(f"Foto übernommen: {name} -> bilder/{slug}.jpg ({os.path.getsize(dst) // 1024} KB)")
+def datum(iso):
+    d = dt.datetime.strptime(iso[:10], "%Y-%m-%d")
+    return f"{d.day}. {MONATE[d.month - 1]} {d.year}"
 
 
-def photo(slug):
-    """Dateiname des Reiseziel-Fotos in bilder/ oder None."""
-    for ext in ("jpg", "jpeg", "webp", "png"):
-        if os.path.exists(os.path.join(PHOTO_DIR, f"{slug}.{ext}")):
-            return f"{slug}.{ext}"
-    return None
+def modus(verkehr):
+    return "zu Fuß" if verkehr == "fuss" else "mit dem Auto"
 
 
-def tile_style(d, prefix):
-    """Inline-Style für Flächen: Foto, falls vorhanden, sonst Farbhorizont."""
-    p = photo(d["slug"])
-    base = f"--sky:{d['sky']};--land:{d['land']}"
-    return f"{base};--img:url('{prefix}bilder/{p}')" if p else base
+def weg_kurz(w, verkehr):
+    if not w:
+        return "–"
+    if w.get("minuten"):
+        return f"{w['minuten']} Min. {modus(verkehr)}"
+    return f"{km(w['luftlinie_m'])} Luftlinie"
 
 
-def tile_class(d):
-    return " has-img" if photo(d["slug"]) else ""
-
-def months_bar(best, compact=False):
-    cells = "".join(
-        f'<li class="m{" on" if i + 1 in best else ""}" title="{MONTHS[i]}">'
-        f'<span aria-hidden="true">{MONTHS[i][0]}</span></li>'
-        for i in range(12)
-    )
-    label = "Beste Reisezeit: " + ", ".join(MONTHS[i - 1] for i in sorted(best))
-    return f'<ol class="months{" compact" if compact else ""}" aria-label="{E(label)}">{cells}</ol>'
+def weg_html(w, verkehr):
+    if not w:
+        return "–"
+    if w.get("minuten"):
+        return f"{w['minuten']} Min.<small>{km(w['weg_m'])} {modus(verkehr)}</small>"
+    return f"{km(w['luftlinie_m'])}<small>Luftlinie</small>"
 
 
-def nav_link(href, label, active):
-    cur = ' aria-current="page"' if active else ""
-    return f'<a href="{href}"{cur}>{label}</a>'
+def bester_weg(h):
+    ws = [w for w in h["wege"] if w]
+    return min(ws, key=lambda w: (w.get("minuten", 999), w["luftlinie_m"])) if ws else None
 
 
-# Passwortabfrage im Vorschau-Modus (SITE["private"]). Merkt sich die Freigabe im Browser
-# (localStorage), damit man das Passwort nur einmal eingibt. Kein Cookie, nichts wird gesendet.
+def minuten(h):
+    w = bester_weg(h)
+    return w.get("minuten") if w else None
+
+
+def sterne(h):
+    if not h.get("sterne"):
+        return ""
+    s = h["sterne"]
+    return ("★" * int(s)) + ("½" if s % 1 else "")
+
+
+# ---------------------------------------------------------------- Seitenrahmen
 GATE = """
 <style>html.gate body>*:not(#gate){display:none!important}
 #gate{max-width:22rem;margin:18vh auto;padding:0 1rem;font-family:"Atkinson Hyperlegible",system-ui,sans-serif;color:#0F2D3F}
@@ -108,29 +100,81 @@ f.addEventListener("submit",function(ev){ev.preventDefault();
 crypto.subtle.digest("SHA-256",new TextEncoder().encode(i.value)).then(function(b){
 var x=Array.from(new Uint8Array(b)).map(function(n){return n.toString(16).padStart(2,"0")}).join("");
 if(x===H){try{localStorage.setItem(K,H)}catch(e){}d.classList.remove("gate");f.remove();}
-else{f.querySelector(".err").textContent="Falsches Passwort.";i.select();}});});});})();</script>""".replace("__HASH__", SITE.get("password_sha256", ""))
+else{f.querySelector(".err").textContent="Falsches Passwort.";i.select();}});});});})();</script>""".replace(
+    "__HASH__", SITE.get("password_sha256", ""))
+
+# Google-Tag erst nach Einwilligung. Ohne Klick auf „Akzeptieren“ wird nichts von Google geladen.
+# „Ablehnen“ nach vorheriger Zustimmung löscht die Google-Cookies und lädt die Seite neu (Widerruf).
+CONSENT_JS = """<script>(function(){var ID="__ID__",K="uh_einwilligung";
+function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+function set(v){try{localStorage.setItem(K,v)}catch(e){}}
+function laden(){if(window.__uhGtm)return;window.__uhGtm=1;window.dataLayer=window.dataLayer||[];
+window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());
+var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id="+ID;document.head.appendChild(s);}
+function loeschen(){document.cookie.split(";").forEach(function(c){var n=c.split("=")[0].trim();
+if(/^(_ga|_gid|_gat|_gcl)/.test(n)){var h=location.hostname.replace(/^www\\./,"");
+["","; domain="+h,"; domain=."+h].forEach(function(d){document.cookie=n+"=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/"+d;});}});}
+if(get()==="ja")laden();
+document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("consent");if(!b)return;
+var v=get();if(v!=="ja"&&v!=="nein")b.hidden=false;
+b.querySelector(".ja").addEventListener("click",function(){set("ja");b.hidden=true;laden();});
+b.querySelector(".nein").addEventListener("click",function(){var vorher=get();set("nein");b.hidden=true;
+if(vorher==="ja"){loeschen();location.reload();}});
+document.querySelectorAll("[data-einwilligung]").forEach(function(x){x.addEventListener("click",function(){b.hidden=false;b.querySelector(".ja").focus();});});
+});})();</script>"""
+
+CONSENT_HTML = """
+<div class="consent" id="consent" role="dialog" aria-labelledby="consent-h" hidden>
+  <p id="consent-h"><strong>Darf ich Google Analytics nutzen?</strong> Damit sehe ich, welche Seiten gelesen werden.
+  Dabei setzt Google Cookies und verarbeitet Daten auch in den USA. Ohne Zustimmung wird nichts geladen.
+  Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
+  <div class="knoepfe"><button type="button" class="nein">Ablehnen</button><button type="button" class="ja">Akzeptieren</button></div>
+</div>"""
 
 
-def page(path, title, desc, body, active="", og_image="", index=True):
+def nav_link(href, label, active):
+    cur = ' aria-current="page"' if active else ""
+    return f'<a href="{href}"{cur}>{label}</a>'
+
+
+AKTIVE = set()   # Nischen mit mindestens einer veröffentlichten Finder-Seite (wird in main gesetzt)
+PARTNER_DOMAINS = ("booking.com", "expedia.de", "expedia.com", "hotels.com", "check24.de", "holidayextras.com",
+                   "agoda.com", "trivago.de", "hrs.de", "hotel.de")
+
+
+def ist_partner(url):
+    host = urllib.parse.urlparse(url).netloc.lower().split(":")[0]
+    return any(host == d or host.endswith("." + d) for d in PARTNER_DOMAINS)
+
+
+def kern_nischen():
+    return [(k, n) for k, n in NISCHEN.items() if n.get("linie") == "kern" and k in AKTIVE]
+
+
+def page(path, title, desc, body, active="", index=True, jsonld=None):
     depth = path.count("/")
+    root = "../" * depth
+    gtag = SITE.get("google_tag")
+    head_first = CONSENT_JS.replace("__ID__", gtag) if gtag else ""
     if SITE.get("private"):
         robots = '<meta name="robots" content="noindex, nofollow">' + GATE
     else:
         robots = "" if index else '<meta name="robots" content="noindex, follow">'
-    root = "../" * depth
     canonical = SITE["url"] + "/" + (path[:-len("index.html")] if path.endswith("index.html") else path)
     verify = (f'<meta name="p:domain_verify" content="{E(SITE["pinterest_verify"])}">'
-              if SITE["pinterest_verify"] else "")
-    og_tag = f'<meta property="og:image" content="{og_image}">' if og_image else ""
+              if SITE.get("pinterest_verify") else "")
+    ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>'
+                 for x in (jsonld or []))
+    nav = "".join(nav_link(f"{root}{n['slug']}/", NAV_LABEL.get(k, n["titel"]), active == k) for k, n in kern_nischen())
+    nav += nav_link(f"{root}ueber-mich/", "Über mich", active == "about")
+    foot_nischen = "".join(f'<a href="{root}{n["slug"]}/">{E(n["titel"])}</a>' for k, n in kern_nischen())
     pin = (f'<a href="{E(SITE["pinterest"])}" rel="noopener" target="_blank">Pinterest</a>'
-           if SITE["pinterest"] else "")
-    nav = (nav_link(f"{root}#reiseziele", "Reiseziele", active == "home")
-           + nav_link(f"{root}ratgeber/", "Ratgeber", active == "ratgeber")
-           + nav_link(f"{root}reisekalender/", "Reisekalender", active == "kalender")
-           + nav_link(f"{root}ueber-uns/", "Über uns", active == "about"))
+           if SITE.get("pinterest") else "")
+    einw = '<button type="button" class="linkbtn" data-einwilligung>Cookie-Einstellungen</button>' if gtag else ""
     return f"""<!doctype html>
 <html lang="de">
 <head>
+{head_first}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
@@ -143,7 +187,6 @@ def page(path, title, desc, body, active="", og_image="", index=True):
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:locale" content="de_DE">
-{og_tag}
 {verify}
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{root}apple-touch-icon.png">
@@ -153,6 +196,7 @@ def page(path, title, desc, body, active="", og_image="", index=True):
 <style>
 {CSS}
 </style>
+{ld}
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -167,616 +211,446 @@ def page(path, title, desc, body, active="", og_image="", index=True):
   <div class="foot-grid">
     <div>
       <p class="foot-brand">{SITE['name']}</p>
-      <p class="note">{SITE['claim']}.</p>
+      <p class="note">{E(SITE['claim'])}.</p>
+      <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de.</p>
     </div>
-    <nav aria-label="Reiseziele">
-      {''.join(f'<a href="{root}reiseziele/{d["slug"]}/">{d["name"]}</a>' for d in DESTINATIONS)}
-    </nav>
+    <nav aria-label="Anlässe">{foot_nischen}</nav>
     <nav aria-label="Rechtliches">
-      <a href="{root}ratgeber/">Ratgeber</a>
-      <a href="{root}reisekalender/">Reisekalender</a>
-      <a href="{root}ueber-uns/">Über uns</a>
+      <a href="{root}ueber-mich/">Über mich</a>
       <a href="{root}impressum/">Impressum</a>
       <a href="{root}datenschutz/">Datenschutz</a>
+      {einw}
       {pin}
     </nav>
   </div>
-  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Buchst du darüber, erhalten wir eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
+  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Buchst du darüber, erhalte ich eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
   <p class="copy">© {SITE['year']} {SITE['name']}</p>
 </footer>
+{CONSENT_HTML if gtag else ""}
 </body>
 </html>
 """
+
+
+NAV_LABEL = {"flughafen": "Flughafen", "kreuzfahrt": "Kreuzfahrt", "event": "Konzerte & Messen"}
 
 
 def write(path, content):
     full = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
-    with open(full, "w", encoding="utf-8") as f:
+    with open(full, "w", encoding="utf-8", newline="\n") as f:
         f.write(content)
 
 
-def hotel_link(h):
-    if h.get("link"):
-        return h["link"]
-    from content import booking_url
-    return booking_url(*h["booking"])
-
-
-def booking_button(h, label="Preise und Verfügbarkeit bei Booking.com"):
-    return (f'<a class="btn" href="{E(hotel_link(h))}" rel="sponsored nofollow noopener" '
-            f'target="_blank">{label}</a>')
-
-
-def hotel_media(d, h, cls="hotel-img"):
-    if h.get("image"):
-        return (f'<img class="{cls}" src="{E(h["image"])}" alt="{E(h["name"])}" '
-                f'loading="lazy" width="640" height="400">')
-    return (f'<div class="hotel-band" style="--sky:{d["sky"]};--land:{d["land"]}" aria-hidden="true">'
-            f'<span></span></div>')
-
-
-def hotel_card(d, h, prefix):
-    """Kompakte Karte, verlinkt auf die Hotelseite. prefix = Weg von der aktuellen
-    Seite zum Reiseziel-Ordner (z. B. "" auf der Reiseziel-Seite, "../" auf einer Hotelseite)."""
-    tags = "".join(f"<li>{E(t)}</li>" for t in h["tags"])
-    return f"""
-    <li class="hotel compact" id="hotel-{h['id']}">
-      <a class="hotel-link" href="{prefix}{h['id']}/">
-        {hotel_media(d, h)}
-        <div class="hotel-body">
-          <p class="where">{E(h['place'])}</p>
-          <h3>{E(h['name'])}</h3>
-          <ul class="tags">{tags}</ul>
-          <p class="ideal">Ideal für {E(h.get('ideal', ''))}</p>
-          <span class="more">Zum Hotel <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-    </li>"""
-
-
-# ---------------------------------------------------------------- Hotel-Register
-# Jede Hotel-ID, die je veröffentlicht wurde, steht in _src/hotel_ids.txt ("<reiseziel>/<id>").
-# Verschwindet ein Hotel aus content.py, bleibt seine Adresse als Weiterleitung aufs
-# Reiseziel bestehen – Pins zeigen so nie ins Leere.
-REGISTRY = os.path.join(HERE, "hotel_ids.txt")
-
-
-def update_registry():
-    known = set()
-    if os.path.exists(REGISTRY):
-        with open(REGISTRY, encoding="utf-8-sig") as f:
-            known = {ln.strip() for ln in f if "/" in ln and not ln.lstrip().startswith("#")}
-    current = {f"{d['slug']}/{h['id']}" for d in DESTINATIONS for h in d["hotels"]}
-    ids = [h["id"] for d in DESTINATIONS for h in d["hotels"]]
-    dupes = {i for i in ids if ids.count(i) > 1}
-    if dupes:
-        sys.exit(f"Fehler: Hotel-ID mehrfach vergeben: {', '.join(sorted(dupes))}")
-    with open(REGISTRY, "w", encoding="utf-8", newline="\n") as f:
-        f.write("# Alle je veröffentlichten Hotel-Adressen. Nicht von Hand löschen.\n")
-        f.write("".join(f"{x}\n" for x in sorted(known | current)))
-    return sorted(known - current)
-
-
-def build_removed(entry):
-    slug, hid = entry.split("/", 1)
-    dest = next((d for d in DESTINATIONS if d["slug"] == slug), None)
-    target = f"{SITE['url']}/reiseziele/{slug}/" if dest else SITE["url"] + "/"
-    write(f"reiseziele/{slug}/{hid}/index.html", f"""<!doctype html>
-<html lang="de">
-<head>
-<meta charset="utf-8">
-<title>Weiterleitung | {SITE['name']}</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="{target}">
-<meta http-equiv="refresh" content="0; url={target}">
-</head>
-<body>
-<p>Dieses Hotel stellen wir nicht mehr vor. Weiter zu <a href="{target}">{E(dest['name']) if dest else SITE['name']}</a>.</p>
-</body>
-</html>
+def weiterleitung(path, ziel, text):
+    write(path, f"""<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><title>Weiterleitung | {SITE['name']}</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="{ziel}">
+<meta http-equiv="refresh" content="0; url={ziel}"></head>
+<body><p>{E(text)} <a href="{ziel}">Weiter</a>.</p></body></html>
 """)
 
 
-def build_hotel(d, h):
-    tags = "".join(f"<li>{E(t)}</li>" for t in h["tags"])
-    hl = "".join(f"<li>{E(x)}</li>" for x in h.get("highlights", []))
-    others = "".join(hotel_card(d, o, "../") for o in d["hotels"] if o["id"] != h["id"])
-    image = (f'<img class="hotel-photo" src="{E(h["image"])}" alt="{E(h["name"])}" width="1280" height="800">'
-             if h.get("image") else "")
-    og = h.get("image") or (f"{SITE['url']}/bilder/{photo(d['slug'])}" if photo(d["slug"]) else "")
-    path = f"reiseziele/{d['slug']}/{h['id']}/index.html"
-    # Optional in content.py: "fits_if" / "not_if" = Listen mit kurzen Sätzen
-    fit = ""
-    if h.get("fits_if") or h.get("not_if"):
-        yes = "".join(f"<li>{E(x)}</li>" for x in h.get("fits_if", []))
-        no = "".join(f"<li>{E(x)}</li>" for x in h.get("not_if", []))
-        fit = (f'<div class="fit">'
-               + (f'<div><h3>Passt zu dir, wenn …</h3><ul>{yes}</ul></div>' if yes else "")
-               + (f'<div class="no"><h3>Eher nicht, wenn …</h3><ul>{no}</ul></div>' if no else "")
-               + "</div>")
-    arts = [a for a in ARTICLES if any(i == h["id"] for i, _ in a["hotels"])]
-    mentioned = ""
-    if arts:
-        mentioned = ("<h2>Im Ratgeber</h2><ul class=\"art-links\">"
-                     + "".join(f'<li><a href="../../../ratgeber/{a["slug"]}/">{E(a["title"])}</a></li>' for a in arts)
-                     + "</ul>")
+# ---------------------------------------------------------------- Daten
+def lade_orte():
+    """Alle Anker mit Daten. veroeffentlicht = Qualitätsschwelle erreicht."""
+    orte = []
+    for a in ANKER:
+        n = NISCHEN[a["nische"]]
+        if n.get("quelle") == "feed":
+            continue
+        p = os.path.join(DATEN, f"{a['nische']}-{a['id']}.json")
+        if not os.path.exists(p):
+            continue
+        with open(p, encoding="utf-8") as f:
+            d = json.load(f)
+        punkte = [x for x in d["punkte"] if x.get("gefunden")]
+        hotels = [h for h in d["hotels"] if bester_weg(h)]
+        ok = len(punkte) > 0 and len(hotels) >= SCHWELLEN["min_hotels"]
+        orte.append({"a": a, "n": n, "d": d, "punkte": d["punkte"], "hotels": hotels,
+                     "url": f"{n['slug']}/{a['id']}/", "ok": ok})
+    return orte
+
+
+def buchen_link(h, ort):
+    """Bis zur Freigabe der Partnerprogramme: Booking-Suche nach Hotelname + Ort (ohne Tracking).
+    Später hat ein Programm-Link aus dem Feed (h['programme']) Vorrang."""
+    if h.get("programme"):
+        p = h["programme"][0]
+        return p["link"], f"Bei {p['programm']}"
+    q = urllib.parse.quote(f"{h['name']}, {ort}")
+    return f"https://www.booking.com/searchresults.de.html?ss={q}", "Bei Booking.com"
+
+
+# ---------------------------------------------------------------- Karte (SVG, ohne externe Kacheln)
+def karte(o, hotels):
+    W, H = 640, 440
+    pts = [p for p in o["punkte"] if p.get("gefunden")]
+    lat0 = sum(p["lat_osm"] for p in pts) / len(pts)
+    lon0 = sum(p["lon_osm"] for p in pts) / len(pts)
+    kx = math.cos(math.radians(lat0)) * 111320
+    ky = 110540
+
+    def xy(lat, lon):
+        return (lon - lon0) * kx, (lat - lat0) * ky
+    alle = [xy(p["lat_osm"], p["lon_osm"]) for p in pts] + [xy(h["lat"], h["lon"]) for h in hotels]
+    xs, ys = [p[0] for p in alle], [p[1] for p in alle]
+    pad = 40
+    span_x = max(max(xs) - min(xs), 400)
+    span_y = max(max(ys) - min(ys), 300)
+    s = min((W - 2 * pad) / span_x, (H - 2 * pad) / span_y)
+    cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
+
+    def px(x, y):
+        return W / 2 + (x - cx) * s, H / 2 - (y - cy) * s
+    teile = [f'<rect width="{W}" height="{H}" fill="#F4F7F6"/>']
+    # Entfernungsringe um den ersten Punkt
+    p0 = px(*xy(pts[0]["lat_osm"], pts[0]["lon_osm"]))
+    max_r = max(math.hypot(x - xy(pts[0]["lat_osm"], pts[0]["lon_osm"])[0], y - xy(pts[0]["lat_osm"], pts[0]["lon_osm"])[1])
+                for x, y in alle)
+    ringe = [r for r in (250, 500, 1000, 2000, 3000, 5000, 8000) if r <= max_r * 1.05][-3:]
+    for r in ringe:
+        teile.append(f'<circle cx="{p0[0]:.1f}" cy="{p0[1]:.1f}" r="{r * s:.1f}" fill="none" stroke="#BFD9E6" stroke-width="1.5" stroke-dasharray="4 4"/>')
+        teile.append(f'<text x="{p0[0] + r * s * 0.707 + 4:.1f}" y="{p0[1] - r * s * 0.707 - 4:.1f}" font-size="11" fill="#4F6672" font-family="IBM Plex Mono, monospace">{km(r)}</text>')
+    for i, h in enumerate(hotels, 1):
+        x, y = px(*xy(h["lat"], h["lon"]))
+        teile.append(f'<g><circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="#2C6966" stroke="#fff" stroke-width="1.5"/>'
+                     f'<text x="{x:.1f}" y="{y + 3.5:.1f}" font-size="10" text-anchor="middle" fill="#fff" font-family="Atkinson Hyperlegible, sans-serif" font-weight="700">{i}</text>'
+                     f'<title>{i}. {E(h["name"])}</title></g>')
+    for p in pts:
+        x, y = px(*xy(p["lat_osm"], p["lon_osm"]))
+        teile.append(f'<rect x="{x - 7:.1f}" y="{y - 7:.1f}" width="14" height="14" fill="#0F2D3F" transform="rotate(45 {x:.1f} {y:.1f})"/>'
+                     f'<text x="{x + 12:.1f}" y="{y + 4:.1f}" font-size="12" font-weight="700" fill="#0F2D3F" font-family="Atkinson Hyperlegible, sans-serif" paint-order="stroke" stroke="#F4F7F6" stroke-width="3">{E(p["name"])}</text>')
+    svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Lageskizze: {E(o["a"]["name"])} und die {len(hotels)} nächsten Unterkünfte">'
+           + "".join(teile) + "</svg>")
+    return (f'<figure class="karte">{svg}<figcaption>Lageskizze, nicht maßstabsgetreu im Detail. Ringe: Luftlinie. '
+            f'Kartendaten © OpenStreetMap-Mitwirkende.</figcaption></figure>')
+
+
+# ---------------------------------------------------------------- Finder-Seite
+def tipps(o, hotels, verkehr):
+    out, gesehen = [], set()
+    pts = o["punkte"]
+    gefunden = [i for i, p in enumerate(pts) if p.get("gefunden")]
+    if len(gefunden) > 1:
+        for i in gefunden:
+            h = min(hotels, key=lambda h: (h["wege"][i] or {}).get("minuten", 999))
+            out.append((f"Am nächsten zu {pts[i]['name']}", h, weg_kurz(h["wege"][i], verkehr)))
+            gesehen.add(h["id"])
+    else:
+        out.append(("Kürzester Weg", hotels[0], weg_kurz(bester_weg(hotels[0]), verkehr)))
+        gesehen.add(hotels[0]["id"])
+    vier = next((h for h in hotels if (h.get("sterne") or 0) >= 4 and h["id"] not in gesehen), None)
+    if vier:
+        out.append(("Nächstes Haus mit 4+ Sternen", vier, weg_kurz(bester_weg(vier), verkehr)))
+        gesehen.add(vier["id"])
+    kette = next((h for h in hotels if h.get("marke") and h["id"] not in gesehen), None)
+    if kette:
+        out.append(("Nächstes Markenhotel", kette, f"{kette['marke']} · {weg_kurz(bester_weg(kette), verkehr)}"))
+    return "".join(f'<li><p class="label">{E(l)}</p><strong>{E(h["name"])}</strong><span>{E(t)}</span></li>' for l, h, t in out)
+
+
+def faq(o, hotels, verkehr, reich_min, n_reich):
+    a, nische = o["a"], o["a"]["nische"]
+    pts = o["punkte"]
+    gef = [i for i, p in enumerate(pts) if p.get("gefunden")]
+    qa = []
+    if len(gef) > 1:
+        teile = []
+        for i in gef:
+            h = min(hotels, key=lambda h: (h["wege"][i] or {}).get("minuten", 999))
+            teile.append(f"{pts[i]['name']}: {h['name']} ({weg_kurz(h['wege'][i], verkehr)})")
+        qa.append((f"Welche Hotels liegen am nächsten an den Kreuzfahrtterminals in {a['ort']}?", "; ".join(teile) + "."))
+    else:
+        h = hotels[0]
+        ziel = {"flughafen": f"am {a['name']}", "event": f"an {a['name']}"}.get(nische, f"an {a['name']}")
+        qa.append((f"Welches Hotel liegt am nächsten {ziel}?",
+                   f"{h['name']}, {weg_kurz(bester_weg(h), verkehr)} entfernt (berechnet)."))
+    qa.append(("Wie viele Hotels gibt es in der Nähe?",
+               f"Im Umkreis von {km(o['d']['radius_m'])} liegen {len(hotels)} Unterkünfte mit Namen in den Kartendaten, "
+               f"davon {n_reich} in höchstens {reich_min} Minuten {modus(verkehr)}."))
+    if nische == "flughafen":
+        nah = [h for h in hotels if bester_weg(h)["luftlinie_m"] <= 1000]
+        qa.append(("Gibt es Hotels direkt am Terminal?",
+                   (f"Ja, {len(nah)} Unterkünfte liegen weniger als 1 km Luftlinie von den Terminals entfernt, "
+                    f"zum Beispiel {nah[0]['name']}.") if nah else
+                   f"Nein, die nächste Unterkunft ({hotels[0]['name']}) liegt mehr als 1 km Luftlinie entfernt."))
+        qa.append(("Kann ich mein Auto während des Urlaubs am Hotel parken?",
+                   "Viele Flughafenhotels bieten Pakete aus Übernachtung, Parken für die Reisedauer und Shuttle an "
+                   "(„Park, Sleep & Fly“). Ob und zu welchen Bedingungen, ist je Hotel verschieden und steht beim jeweiligen Angebot."))
+    elif nische == "kreuzfahrt":
+        qa.append(("Von welchem Terminal legt mein Schiff ab?",
+                   "Das Terminal steht in den Reiseunterlagen der Reederei. Die Tabelle zeigt die Gehzeit zu jedem Terminal, "
+                   "das ich in den Kartendaten gefunden habe."))
+    elif nische == "event":
+        drei = ", ".join(f"{h['name']} ({weg_kurz(bester_weg(h), verkehr)})" for h in hotels[:3])
+        qa.append(("Komme ich nach der Veranstaltung zu Fuß zurück ins Hotel?",
+                   f"Bei {n_reich} Unterkünften dauert der Fußweg höchstens {reich_min} Minuten. Am kürzesten: {drei}."))
+    qa.append(("Wie aktuell sind die Angaben?",
+               f"Die Kartendaten stammen vom {datum(o['d']['abruf'])}. Preise und freie Zimmer siehst du beim Buchungsportal."))
+    return qa
+
+
+def baue_finder(o, alle):
+    a, n, d = o["a"], o["n"], o["d"]
+    verkehr = d["verkehr"]
+    hotels = o["hotels"][:SCHWELLEN["max_tabelle"]]
+    pts = o["punkte"]
+    gef = [i for i, p in enumerate(pts) if p.get("gefunden")]
+    reich_min = texte.REICHWEITE_MIN[a["nische"]]
+    n_reich = sum(1 for h in o["hotels"] if (minuten(h) or 999) <= reich_min)
+    h0 = o["hotels"][0]
+    werte = {"name": a["name"], "ort": a["ort"], "anzahl": len(o["hotels"]), "radius_km": km(d["radius_m"]).replace(" km", ""),
+             "naechstes": h0["name"], "naechstes_weg": weg_kurz(bester_weg(h0), verkehr),
+             "in_reichweite": n_reich, "reichweite_min": reich_min,
+             "terminals": " und ".join(", ".join(pts[i]["name"] for i in gef).rsplit(", ", 1))}
+    intro = "".join(f"<p>{E(t.format(**werte))}</p>" for t in texte.INTRO[a["nische"]])
+
+    # Tabelle
+    kopf_wege = "".join(f'<th scope="col">{"Weg" if len(gef) == 1 else E(pts[i]["name"])}</th>' for i in gef)
+    zeilen = ""
+    for nr, h in enumerate(hotels, 1):
+        link, label = buchen_link(h, a["ort"])
+        links = f'<a class="buchen" href="{E(link)}" {SPONSORED}>{E(label)}</a>'
+        if h.get("website") and not ist_partner(h["website"]):
+            links += f'<a href="{E(h["website"])}" rel="nofollow noopener" target="_blank">Website</a>'
+        info = " · ".join(x for x in (h["typ"], sterne(h), h.get("marke") or "") if x)
+        zellen = "".join(f'<td class="weg">{weg_html(h["wege"][i], verkehr)}</td>' for i in gef)
+        zeilen += (f'<tr><td class="nr">{nr}</td><td class="hotel">{E(h["name"])}<small>{E(info)}</small>'
+                   f'{"<small>" + E(h["adresse"]) + "</small>" if h.get("adresse") else ""}</td>{zellen}'
+                   f'<td class="links">{links}</td></tr>')
+
+    kriterien = ""
+    if n.get("kriterien"):
+        kriterien = (f'<div class="box"><h2>Darauf achte ich bei {E(n["titel"])}</h2><ul>'
+                     + "".join(f"<li>{E(k)}</li>" for k in n["kriterien"]) + "</ul></div>")
+    fakten = ""
+    if a.get("fakten"):
+        f = a["fakten"]
+        fakten = (f'<div class="box"><h2>Gut zu wissen</h2>{f["html"]}'
+                  f'<p class="note">Quelle: <a href="{E(f["quelle"])}" rel="noopener">{E(f["quelle_name"])}</a>, Stand {E(f["stand"])}</p></div>')
+
+    qa = faq(o, o["hotels"], verkehr, reich_min, n_reich)
+    faq_html = "".join(f"<dt>{E(q)}</dt><dd>{E(r)}</dd>" for q, r in qa)
+
+    verwandt = [x for x in alle if x["ok"] and x is not o and (x["a"]["ort"] == a["ort"] or x["a"]["nische"] == a["nische"])]
+    verwandt.sort(key=lambda x: (x["a"]["ort"] != a["ort"], x["a"]["name"]))
+    verw_html = "".join(f'<li><a href="../../{x["url"]}">{E(x["a"]["name"])}{"" if x["a"]["nische"] == a["nische"] else " · " + E(NAV_LABEL[x["a"]["nische"]])}</a></li>'
+                        for x in verwandt[:10])
+
+    methode = texte.METHODE_KURZ.format(verkehr="Fußweg" if verkehr == "fuss" else "Autofahrt")
+    titel_h1 = n["seitentitel"].format(name=a["name"], ort=a["ort"])
     body = f"""
-<section class="dest-hero hotel-hero{tile_class(d)}" style="{tile_style(d, '../../../')}">
-  <p class="crumb"><a href="../../../">Start</a> <span aria-hidden="true">/</span> <a href="../">{d['name']}</a></p>
-  <h1>{E(h['name'])}</h1>
-  <p class="dest-sub">{E(h['place'])}</p>
-</section>
-
-<div class="cta-bar">
-  {booking_button(h)}
-  <p class="note">Aktuelle Preise und freie Zimmer siehst du direkt bei Booking.com.</p>
-</div>
-
-<div class="dest-body">
-  <article class="prose">
-    {image}
-    <ul class="tags">{tags}</ul>
-    <p>{E(h['text'])}</p>
-    <h2>Das zeichnet das Hotel aus</h2>
-    <ul class="highlights">{hl}</ul>
-    {fit}
-    {mentioned}
-    <p class="note">Links zu Buchungsportalen können Affiliate-Links sein. Für dich ändert sich am Preis nichts.</p>
-  </article>
-  <aside class="facts" aria-label="Auf einen Blick">
-    <h2>Auf einen Blick</h2>
-    <h3>Lage</h3>
-    <p>{E(h['place'])}</p>
-    <h3>Ideal für</h3>
-    <p>{E(h.get('ideal', ''))}</p>
-    <h3>Anreise</h3>
-    <p>{E(h.get('arrival', ''))}</p>
-    <h3>Beste Reisezeit</h3>
-    {months_bar(d['best'])}
-    <h3>Flugzeit ab Deutschland</h3>
-    <p class="mono">{d['flight']}</p>
-    {booking_button(h, "Zum Hotel bei Booking.com")}
-  </aside>
-</div>
-
-<section class="hotels" aria-labelledby="h-more">
-  <div class="section-head">
-    <h2 id="h-more">Weitere Hotels: {d['name']}</h2>
-    <a class="more" href="../">Alles über {d['name']} →</a>
+<section class="finder-kopf">
+  <p class="crumbs"><a href="../../">Start</a> / <a href="../">{E(n['titel'])}</a></p>
+  <h1>{E(titel_h1)}</h1>
+  <p class="stand">Datenstand {datum(d['abruf'])} · {len(o['hotels'])} Unterkünfte · Umkreis {km(d['radius_m'])}</p>
+  <div class="prose">{intro}</div>
+  <div class="finder-grid">
+    {karte(o, hotels)}
+    <div><ul class="tipps">{tipps(o, o['hotels'], verkehr)}</ul>{kriterien}{fakten}</div>
   </div>
-  <ul class="hotel-list">{others}
-  </ul>
 </section>
+
+<section aria-labelledby="h-vergleich">
+  <div class="section-head"><h2 id="h-vergleich">Alle Unterkünfte im Vergleich</h2>
+  <p class="note">Sortiert nach {"Gehzeit" if verkehr == "fuss" else "Fahrzeit"}{"" if len(o["hotels"]) <= len(hotels) else f", die {len(hotels)} nächsten von {len(o['hotels'])}"}. Nummern wie in der Skizze.</p></div>
+  <div class="table-wrap"><table class="vergleich">
+    <thead><tr><th scope="col">Nr.</th><th scope="col">Unterkunft</th>{kopf_wege}<th scope="col">Ansehen</th></tr></thead>
+    <tbody>{zeilen}</tbody>
+  </table></div>
+  <p class="note">{E(methode)}</p>
+</section>
+
+<section class="prose" aria-labelledby="h-faq">
+  <h2 id="h-faq">Häufige Fragen</h2>
+  <dl class="faq">{faq_html}</dl>
+</section>
+{f'<section aria-labelledby="h-verw"><h2 id="h-verw">Passende Seiten</h2><ul class="verwandt">{verw_html}</ul></section>' if verw_html else ""}
 """
-    first = h["text"].split(". ")[0].rstrip(".") + "."
-    # Hotelseiten sind für Google ausgeblendet (dünner Inhalt), bis ein Hotel "index": True bekommt.
-    write(path, page(path, f"{h['name']}, {h['place']} | {SITE['name']}",
-                     f"{h['name']} ({h['place']}): {first}", body, og_image=og,
-                     index=bool(h.get("index"))))
+    url_abs = f"{SITE['url']}/{o['url']}"
+    jsonld = [
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Start", "item": SITE["url"] + "/"},
+            {"@type": "ListItem", "position": 2, "name": n["titel"], "item": f"{SITE['url']}/{n['slug']}/"},
+            {"@type": "ListItem", "position": 3, "name": a["name"], "item": url_abs}]},
+        {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in qa]},
+        {"@context": "https://schema.org", "@type": "ItemList", "name": titel_h1, "numberOfItems": len(hotels),
+         "itemListElement": [{"@type": "ListItem", "position": i, "item": {
+             "@type": "Hotel" if h["typ"] == "Hotel" else "LodgingBusiness", "name": h["name"],
+             **({"address": h["adresse"]} if h.get("adresse") else {}),
+             "geo": {"@type": "GeoCoordinates", "latitude": h["lat"], "longitude": h["lon"]}}}
+             for i, h in enumerate(hotels, 1)]},
+    ]
+    desc = (f"{len(o['hotels'])} Unterkünfte nahe {a['name']} im Vergleich: berechnete "
+            f"{'Gehzeit' if verkehr == 'fuss' else 'Fahrzeit'}, Lage auf der Karte, nächstes Hotel: {h0['name']}.")
+    write(o["url"] + "index.html", page(o["url"] + "index.html", f"{titel_h1} | {SITE['name']}", desc, body,
+                                         a["nische"], jsonld=jsonld))
 
 
-# ---------------------------------------------------------------- Ratgeber-Artikel
-HOTELS = {h["id"]: (d, h) for d in DESTINATIONS for h in d["hotels"]}
-
-
-def check_articles():
-    slugs = [a["slug"] for a in ARTICLES]
-    if len(slugs) != len(set(slugs)):
-        sys.exit("Fehler: Artikel-Slug mehrfach vergeben.")
-    for a in ARTICLES:
-        for hid, _ in a["hotels"]:
-            if hid not in HOTELS:
-                sys.exit(f"Fehler: Artikel {a['slug']} nennt unbekanntes Hotel {hid}.")
-
-
-def article_style(a, prefix):
-    d = next((x for x in DESTINATIONS if x["slug"] == a.get("dest")), DESTINATIONS[0])
-    return d, tile_style(d, prefix), tile_class(d)
-
-
-def build_article(a):
-    d0, style, cls = article_style(a, "../../")
-    intro = "".join(f"<p>{p}</p>" for p in a["intro"])
-    items = ""
-    for n, (hid, note) in enumerate(a["hotels"], 1):
-        d, h = HOTELS[hid]
-        tags = "".join(f"<li>{E(t)}</li>" for t in h["tags"])
-        items += f"""
-    <li class="art-hotel" id="hotel-{hid}">
-      <div class="art-media">{hotel_media(d, h)}<span class="num">{n}</span></div>
-      <div class="art-body">
-        <p class="where">{E(h['place'])}</p>
-        <h2>{E(h['name'])}</h2>
-        <ul class="tags">{tags}</ul>
-        <p>{E(note or h['text'])}</p>
-        <p class="ideal"><strong>Ideal für:</strong> {E(h.get('ideal', ''))}</p>
-        <div class="art-actions">
-          {booking_button(h, "Bei Booking.com ansehen")}
-          <a class="btn-2" href="../../reiseziele/{d['slug']}/{hid}/">Mehr zum Hotel</a>
-        </div>
-      </div>
-    </li>"""
-    dests = []
-    for hid, _ in a["hotels"]:
-        d = HOTELS[hid][0]
-        if d not in dests:
-            dests.append(d)
-    dest_links = " · ".join(f'<a href="../../reiseziele/{d["slug"]}/">{d["name"]}: beste Reisezeit und alle Hotels</a>'
-                            for d in dests)
-    outro = "".join(f"<p>{p}</p>" for p in a.get("outro", []))
-    body = f"""
-<section class="dest-hero art-hero{cls}" style="{style}">
-  <p class="crumb"><a href="../../">Start</a> <span aria-hidden="true">/</span> <a href="../">Ratgeber</a></p>
-  <h1>{E(a['title'])}</h1>
-  <p class="dest-sub">{E(a['short'])}</p>
-</section>
-
-<article class="article">
-  <div class="prose art-intro">
-    {intro}
-    <p class="note">Stand: {a.get('updated', SITE['updated'])}. Links zu Buchungsportalen können Affiliate-Links sein. Für dich ändert sich am Preis nichts.</p>
-  </div>
-  <ol class="art-list">{items}
-  </ol>
-  <div class="prose">
-    {outro}
-    <p>{dest_links}</p>
-  </div>
-</article>
-"""
-    og = f"{SITE['url']}/bilder/{photo(d0['slug'])}" if photo(d0["slug"]) else ""
-    write(f"ratgeber/{a['slug']}/index.html", page(
-        f"ratgeber/{a['slug']}/index.html", f"{a['title']} | {SITE['name']}", a["short"], body,
-        "ratgeber", og_image=og))
-
-
-def article_teasers(arts, prefix):
-    out = ""
-    for a in arts:
-        d, style, cls = article_style(a, prefix)
-        out += f"""
-    <li><a class="art-teaser" href="{prefix}ratgeber/{a['slug']}/">
-      <span class="tile{cls}" style="{style}" aria-hidden="true"></span>
-      <span><strong>{E(a['title'])}</strong><br><small>{len(a['hotels'])} Hotels · {E(a['short'])}</small></span>
-    </a></li>"""
-    return f'<ul class="art-teasers">{out}\n  </ul>'
-
-
-def build_article_index():
+def baue_nische(key, n, orte):
+    eigene = sorted([o for o in orte if o["ok"] and o["a"]["nische"] == key], key=lambda o: o["a"]["name"])
+    if not eigene:
+        return False
+    liste = "".join(
+        f'<li><a href="{o["a"]["id"]}/"><strong>{E(o["a"]["name"])}</strong>'
+        f'<small>{len(o["hotels"])} Unterkünfte · nächstes: {E(o["hotels"][0]["name"])}</small>'
+        f'<span class="mono">{E(weg_kurz(bester_weg(o["hotels"][0]), o["d"]["verkehr"]))}</span></a></li>' for o in eigene)
     body = f"""
 <section class="plain">
-  <h1>Ratgeber</h1>
-  <p class="lead">Hotel-Listen zu bestimmten Urlaubsarten – zum Beispiel nur für Erwachsene, mit eigenem Pool oder besonders ruhig gelegen.</p>
-  {article_teasers(ARTICLES, "../")}
+  <p class="crumbs"><a href="../">Start</a></p>
+  <h1>{E(n['titel'])}</h1>
+  <p class="lead">{E(n['kurz'])}</p>
+  <ul class="orte">{liste}</ul>
 </section>"""
-    write("ratgeber/index.html", page("ratgeber/index.html", f"Ratgeber: Hotel-Listen | {SITE['name']}",
-          "Hotel-Listen zu Urlaubsarten: Adults only, Pool-Villen, ruhige Lage und mehr.", body, "ratgeber"))
+    write(f"{n['slug']}/index.html", page(f"{n['slug']}/index.html", f"{n['titel']}: alle Orte im Vergleich | {SITE['name']}",
+                                          f"{n['titel']}: {n['kurz']} {len(eigene)} Orte mit berechneten Wegen.", body, key))
+    return True
 
 
-# ---------------------------------------------------------------- Reisezeit pro Monat
-MONTH_SLUGS = ["januar", "februar", "maerz", "april", "mai", "juni", "juli",
-               "august", "september", "oktober", "november", "dezember"]
-
-
-def build_month(i):
-    m, slug = MONTHS[i], MONTH_SLUGS[i]
-    good = [d for d in DESTINATIONS if i + 1 in d["best"]]
-    rest = [d for d in DESTINATIONS if i + 1 not in d["best"]]
-    cards = ""
-    for d in good:
-        picks = "".join(f'<li><a href="../../reiseziele/{d["slug"]}/{h["id"]}/">{E(h["name"])}</a> <small>{E(h["place"])}</small></li>'
-                        for h in d["hotels"][:3])
-        cards += f"""
-    <li class="month-dest">
-      <a class="tile{tile_class(d)}" href="../../reiseziele/{d['slug']}/" style="{tile_style(d, '../../')}"><span>{d['name']}</span></a>
-      <div>
-        <h2><a href="../../reiseziele/{d['slug']}/">{d['name']}</a></h2>
-        <p>{d['short']}</p>
-        <p class="note mono">Flug {d['flight']} · beste Reisezeit:</p>
-        {months_bar(d['best'])}
-        <h3>Hotel-Tipps</h3>
-        <ul class="month-picks">{picks}</ul>
-      </div>
-    </li>"""
-    prev_i, next_i = (i - 1) % 12, (i + 1) % 12
-    rest_txt = ", ".join(f'<a href="../../reiseziele/{d["slug"]}/">{d["name"]}</a>' for d in rest)
-    lead = (f"Im {m} sind {len(good)} unserer Reiseziele in ihrer besten Reisezeit."
-            if len(good) != 1 else f"Im {m} ist ein Reiseziel in seiner besten Reisezeit.")
-    body = f"""
-<section class="plain">
-  <p class="plain-crumb"><a href="../../">Start</a> / <a href="../">Reisekalender</a></p>
-  <h1>Wohin im {m}?</h1>
-  <p class="lead">{lead} Hier findest du sie mit Flugzeit und ausgewählten Hotels.</p>
-  <ul class="month-list">{cards}
-  </ul>
-  <p>Weniger ideal im {m}: {rest_txt or '–'}.</p>
-  <p class="note">Die Reisezeiten sind Richtwerte für Sonne und Badewetter. Das Wetter kann von Jahr zu Jahr abweichen.</p>
-  <nav class="month-nav" aria-label="Weitere Monate">
-    <a href="../{MONTH_SLUGS[prev_i]}/">← {MONTHS[prev_i]}</a>
-    <a href="../{MONTH_SLUGS[next_i]}/">{MONTHS[next_i]} →</a>
-  </nav>
-</section>"""
-    names = ", ".join(d["name"] for d in good)
-    write(f"reisekalender/{slug}/index.html", page(
-        f"reisekalender/{slug}/index.html", f"Wohin im {m}? Reiseziele mit Sonne | {SITE['name']}",
-        f"Wohin im {m}: {names} – beste Reisezeit, Flugzeit und ausgewählte Hotels.", body, "kalender"))
-
-
-# ---------------------------------------------------------------- Startseite
-def build_home():
-    horizon = "".join(
-        f'<a class="tile{tile_class(d)}" href="reiseziele/{d["slug"]}/" style="{tile_style(d, "")}">'
-        f'<span>{d["name"]}</span></a>' for d in DESTINATIONS)
-    rows = "".join(f"""
-    <li class="dest">
-      <a class="dest-link" href="reiseziele/{d['slug']}/">
-        <span class="swatch" style="--sky:{d['sky']};--land:{d['land']}" aria-hidden="true"></span>
-        <h3>{d['name']}</h3>
-        <p>{d['short']}</p>
-      </a>
-      {months_bar(d['best'], compact=True)}
-    </li>""" for d in DESTINATIONS)
-
-    # Hotel-Auswahl: je Reiseziel das erste Hotel
-    picks = "".join(f"""
-      <li><a href="reiseziele/{d['slug']}/{d['hotels'][0]['id']}/">
-        <span class="swatch small" style="--sky:{d['sky']};--land:{d['land']}" aria-hidden="true"></span>
-        <span><strong>{E(d['hotels'][0]['name'])}</strong><br><small>{E(d['hotels'][0]['place'])} · {d['name']}</small></span>
-      </a></li>""" for d in DESTINATIONS)
-
+# ---------------------------------------------------------------- Startseite und Textseiten
+def baue_start(orte, aktive):
+    kacheln = ""
+    for k, n in NISCHEN.items():
+        anz = sum(1 for o in orte if o["ok"] and o["a"]["nische"] == k)
+        if k in aktive:
+            kacheln += (f'<li><a class="kachel" href="{n["slug"]}/"><h3>{E(n["titel"])}</h3><p>{E(n["kurz"])}</p>'
+                        f'<span class="mono">{anz} {"Ort" if anz == 1 else "Orte"} →</span></a></li>')
+        elif n.get("linie") == "zweite":
+            kacheln += (f'<li><div class="kachel leise"><h3>{E(n["titel"])}</h3><p>{E(n["kurz"])}</p>'
+                        f'<span class="mono">In Vorbereitung</span></div></li>')
+    st = texte.STARTSEITE
+    methode = "".join(f"<div><h3>{E(t)}</h3><p>{E(x)}</p></div>" for t, x in st["methode"])
     body = f"""
 <section class="hero">
-  <div class="horizon">{horizon}</div>
-  <div class="hero-text">
-    <h1>Wohin geht die nächste Reise?</h1>
-    <p class="lead">Wir stellen Reiseziele vor, zeigen dir die beste Reisezeit auf einen Blick und sammeln Hotels, die sich wirklich lohnen – von den Kanaren bis nach Thailand.</p>
-  </div>
+  <h1>{E(st['titel'])}</h1>
+  <p class="lead">{E(st['lead'])}</p>
 </section>
-
-<section class="index" id="reiseziele" aria-labelledby="h-ziele">
-  <div class="section-head">
-    <h2 id="h-ziele">Reiseziele</h2>
-    <p class="legend"><span class="m on" aria-hidden="true"></span> Beste Reisezeit</p>
-  </div>
-  <ul class="dest-list">{rows}
-  </ul>
+<section aria-labelledby="h-anlass">
+  <div class="section-head"><h2 id="h-anlass">Wofür suchst du ein Hotel?</h2></div>
+  <ul class="kacheln">{kacheln}</ul>
 </section>
-
-<section class="picks" aria-labelledby="h-picks">
-  <div class="section-head">
-    <h2 id="h-picks">Ausgewählte Hotels</h2>
-    <a class="more" href="reisekalender/">Zum Reisekalender →</a>
-  </div>
-  <ul class="pick-list">{picks}
-  </ul>
-</section>
-
-<section class="picks" aria-labelledby="h-art">
-  <div class="section-head">
-    <h2 id="h-art">Aus dem Ratgeber</h2>
-    <a class="more" href="ratgeber/">Alle Hotel-Listen →</a>
-  </div>
-  {article_teasers(ARTICLES[:4], "")}
-</section>
-
-<section class="method">
-  <h2>So wählen wir aus</h2>
-  <div class="method-grid">
-    <div><h3>Lage</h3><p>Strand, Ruhe, Ausflugsziele: Wir achten darauf, dass die Lage zum Reiseziel und zur Urlaubsart passt.</p></div>
-    <div><h3>Ausstattung</h3><p>Pool, Spa, Kinderclub oder Adults only – jedes Hotel ist mit seinen wichtigsten Merkmalen beschrieben.</p></div>
-    <div><h3>Ehrliche Angaben</h3><p>Wir schreiben nur, was sich belegen lässt. Preise nennen wir nicht, weil sie sich täglich ändern.</p></div>
-  </div>
-</section>
-"""
-    write("index.html", page("index.html",
-          f"{SITE['name']} – {SITE['claim']}",
-          "Reiseziele mit bester Reisezeit und ausgewählten Hotels: Kanaren, Mallorca, Karibik, Malediven, Ägypten und Thailand.",
-          body, "home"))
-
-
-# ---------------------------------------------------------------- Reiseziele
-def build_destination(d):
-    intro = "".join(f"<p>{p}</p>" for p in d["intro"])
-    fits = "".join(f"<li>{E(f)}</li>" for f in d["fits"])
-    tips = "".join(f"<li>{E(t)}</li>" for t in d["tips"])
-    hotels = "".join(hotel_card(d, h, "") for h in d["hotels"])
-    # Alte Sprungmarken (#hotel-<id>) auf die Hotelseite umleiten.
-    ids = json.dumps([h["id"] for h in d["hotels"]])
-    jump = ("<script>(function(){var m=location.hash.match(/^#hotel-([a-z0-9-]+)$/);"
-            f"if(m&&{ids}.indexOf(m[1])>=0)location.replace(m[1]+'/');}})();</script>")
-    others = "".join(
-        f'<a class="tile{tile_class(o)}" href="../{o["slug"]}/" style="{tile_style(o, "../../")}"><span>{o["name"]}</span></a>'
-        for o in DESTINATIONS if o["slug"] != d["slug"])
-    credit = (f'<p class="photo-credit">Foto: {E(d["photo_credit"])}</p>'
-              if photo(d["slug"]) and d.get("photo_credit") else "")
-    og = f"{SITE['url']}/bilder/{photo(d['slug'])}" if photo(d["slug"]) else ""
-    ids_here = {h["id"] for h in d["hotels"]}
-    arts = [a for a in ARTICLES if any(i in ids_here for i, _ in a["hotels"])]
-    art_block = (f'\n<section class="picks" aria-labelledby="h-art">\n  <h2 id="h-art">Ratgeber zu {d["name"]}</h2>\n  '
-                 f'{article_teasers(arts, "../../")}\n</section>\n') if arts else ""
-    body = f"""
-<section class="dest-hero{tile_class(d)}" style="{tile_style(d, '../../')}">
-  <p class="crumb"><a href="../../">Start</a> <span aria-hidden="true">/</span> Reiseziele</p>
-  <h1>{d['name']}</h1>
-  <p class="dest-sub">{d['short']}</p>
-  {credit}
-</section>
-
-<div class="dest-body">
-  <article class="prose">
-    {intro}
-    <h2>Gut zu wissen</h2>
-    <ul class="tips">{tips}</ul>
-  </article>
-  <aside class="facts" aria-label="Auf einen Blick">
-    <h2>Auf einen Blick</h2>
-    <h3>Beste Reisezeit</h3>
-    {months_bar(d['best'])}
-    <h3>Flugzeit ab Deutschland</h3>
-    <p class="mono">{d['flight']}</p>
-    <h3>Passt gut für</h3>
-    <ul class="fits">{fits}</ul>
-  </aside>
-</div>
-
-<section class="hotels" aria-labelledby="h-hotels">
-  <div class="section-head">
-    <h2 id="h-hotels">Hotel-Tipps für {d['name']}</h2>
-    <p class="note">Stand: {SITE['updated']}</p>
-  </div>
-  <ul class="hotel-list">{hotels}
-  </ul>
-  {jump}
-</section>
-{art_block}
-<section class="others" aria-labelledby="h-others">
-  <h2 id="h-others">Weitere Reiseziele</h2>
-  <div class="horizon small">{others}</div>
-</section>
-"""
-    write(f"reiseziele/{d['slug']}/index.html", page(
-        f"reiseziele/{d['slug']}/index.html",
-        f"{d['name']}: beste Reisezeit & Hotel-Tipps | {SITE['name']}",
-        f"{d['name']} – {d['short']} Beste Reisezeit, Flugzeit und ausgewählte Hotels.",
-        body, og_image=og))
-
-
-# ---------------------------------------------------------------- Reisekalender
-def build_calendar():
-    head = "".join(f'<th scope="col"><a href="{MONTH_SLUGS[i]}/"><abbr title="Wohin im {m}?">{m[:3]}</abbr></a></th>'
-                   for i, m in enumerate(MONTHS))
-    rows = ""
-    for d in DESTINATIONS:
-        cells = "".join(
-            f'<td class="{"on" if i + 1 in d["best"] else ""}">'
-            f'<span class="sr">{"ideal" if i + 1 in d["best"] else "–"}</span></td>'
-            for i in range(12))
-        rows += f'<tr><th scope="row"><a href="../reiseziele/{d["slug"]}/">{d["name"]}</a></th>{cells}</tr>'
-
-    by_month = ""
-    for i, m in enumerate(MONTHS):
-        ziele = [d for d in DESTINATIONS if i + 1 in d["best"]]
-        links = ", ".join(f'<a href="../reiseziele/{d["slug"]}/">{d["name"]}</a>' for d in ziele) or "–"
-        by_month += f'<li><strong><a href="{MONTH_SLUGS[i]}/">{m}</a>:</strong> {links}</li>'
-
-    body = f"""
-<section class="plain">
-  <h1>Reisekalender</h1>
-  <p class="lead">Welches Reiseziel passt in welchen Monat? Die markierten Monate sind die beste Reisezeit für Badeurlaub.</p>
-  <div class="table-wrap">
-    <table class="calendar">
-      <caption class="sr">Beste Reisezeit nach Reiseziel und Monat</caption>
-      <thead><tr><th scope="col">Reiseziel</th>{head}</tr></thead>
-      <tbody>{rows}</tbody>
-    </table>
-  </div>
-  <h2>Nach Monat</h2>
-  <ul class="by-month">{by_month}</ul>
-  <p class="note">Die Angaben sind Richtwerte für Sonne und Badewetter. Das Wetter kann von Jahr zu Jahr abweichen.</p>
-</section>
-"""
-    write("reisekalender/index.html", page(
-        "reisekalender/index.html",
-        f"Reisekalender: Wohin in welchem Monat? | {SITE['name']}",
-        "Beste Reisezeit für Kanaren, Mallorca, Karibik, Malediven, Ägypten und Thailand auf einen Blick.",
-        body, "kalender"))
-
-
-# ---------------------------------------------------------------- Textseiten
-def build_static():
-    about = f"""
-<section class="plain prose">
-  <h1>Über uns</h1>
-  <p class="lead">{SITE['name']} hilft dir, das passende Reiseziel und ein gutes Hotel zu finden – ohne stundenlanges Vergleichen.</p>
-  <p>{SITE['name']} ist ein unabhängiges Reiseprojekt aus Norddeutschland. Die Idee: Reiseziele kurz und ehrlich vorstellen, die beste Reisezeit auf einen Blick zeigen und Hotels sammeln, bei denen Lage und Ausstattung zur Urlaubsart passen.</p>
-  <h2>Wie wir auswählen</h2>
-  <p>Wir stellen ausschließlich real existierende Hotels vor und beschreiben nur Merkmale, die sich belegen lassen. Preise nennen wir nicht, weil sie sich ständig ändern. Aktuelle Preise und Verfügbarkeit siehst du direkt beim Buchungsportal.</p>
-  <h2>Wie sich die Seite finanziert</h2>
-  <p>Links zu Buchungsportalen können Affiliate-Links sein. Buchst du darüber, erhalten wir eventuell eine Provision vom Partner. Für dich ändert sich am Preis nichts. So bleibt die Seite kostenlos und ohne Werbebanner. Die Provision hat keinen Einfluss darauf, welche Hotels wir vorstellen.</p>
-  <h2>Kontakt</h2>
-  <p><a href="mailto:info@urlaubshorizont.de">info@urlaubshorizont.de</a></p>
+<section class="method" aria-labelledby="h-methode">
+  <h2 id="h-methode">So vergleiche ich</h2>
+  <div class="method-grid">{methode}</div>
+  <p class="note" style="margin-top:1.5rem"><a href="ueber-mich/">Mehr über die Methode und die Datenquellen</a></p>
 </section>"""
-    write("ueber-uns/index.html", page("ueber-uns/index.html", f"Über uns | {SITE['name']}",
-          f"Wer hinter {SITE['name']} steckt und wie die Hotel-Tipps entstehen.", about, "about"))
+    write("index.html", page("index.html", f"{SITE['name']}: {SITE['claim']}",
+                             "Hotels nach Anlass vergleichen: am Flughafen, vor der Kreuzfahrt, nahe Arenen und Messen. "
+                             "Mit berechneten Wegen und Lageskizze.", body, "home"))
 
-    imp = """
+
+def baue_textseiten():
+    about = f'<section class="plain prose"><h1>Über mich</h1>{texte.UEBER_MICH}<h2>Kontakt</h2><p><a href="mailto:{SITE["email"]}">{SITE["email"]}</a></p></section>'
+    write("ueber-mich/index.html", page("ueber-mich/index.html", f"Über mich | {SITE['name']}",
+          "Wer hinter Urlaubshorizont steckt, welche Datenquellen genutzt werden und wie verglichen wird.", about, "about"))
+    weiterleitung("ueber-uns/index.html", f"{SITE['url']}/ueber-mich/", "Diese Seite heißt jetzt „Über mich“.")
+
+    imp = f"""
 <section class="plain prose legal">
   <h1>Impressum</h1>
   <h2>Angaben gemäß § 5 DDG</h2>
   <p>Steffen Witte<br>Wilhelmstraße 25b<br>25336 Elmshorn<br>Deutschland</p>
   <h2>Kontakt</h2>
-  <p>E-Mail: <a href="mailto:info@urlaubshorizont.de">info@urlaubshorizont.de</a></p>
+  <p>E-Mail: <a href="mailto:{SITE['email']}">{SITE['email']}</a></p>
   <h2>Umsatzsteuer</h2>
   <p>Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.</p>
   <h2>Verantwortlich für den Inhalt</h2>
   <p>Steffen Witte, Anschrift wie oben</p>
+  <h2>Kartendaten</h2>
+  <p>Hotel- und Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, verfügbar unter der Open Database License (ODbL).</p>
   <h2>Haftung für Links</h2>
-  <p>Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich.</p>
+  <p>Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte ich keinen Einfluss habe. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich.</p>
 </section>"""
     write("impressum/index.html", page("impressum/index.html", f"Impressum | {SITE['name']}", "Impressum", imp))
 
+    gtag = SITE.get("google_tag")
+    google = f"""
+  <h2>Google Tag Manager und Google Analytics (nur mit Einwilligung)</h2>
+  <p>Wenn du im Banner auf „Akzeptieren“ klickst, lädt diese Website den Google Tag Manager der Google Ireland Limited,
+  Gordon House, Barrow Street, Dublin 4, Irland. Darüber kann Google Analytics eingebunden werden, um die Nutzung der
+  Website statistisch auszuwerten (z. B. aufgerufene Seiten, ungefähre Herkunft, Gerät). Dabei werden Cookies bzw.
+  ähnliche Technologien auf deinem Gerät gespeichert und ausgelesen sowie deine gekürzte IP-Adresse und Nutzungsdaten
+  an Google übermittelt; eine Übermittlung in die USA ist möglich. Google ist unter dem EU-US Data Privacy Framework
+  zertifiziert (Angemessenheitsbeschluss, Art. 45 DSGVO).</p>
+  <p>Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Ohne Einwilligung wird
+  nichts von Google geladen. Deine Entscheidung speichert die Website lokal in deinem Browser (localStorage), damit das
+  Banner nicht bei jedem Aufruf erscheint. Du kannst die Einwilligung jederzeit über
+  <button type="button" class="linkbtn" data-einwilligung>Cookie-Einstellungen</button> (auch im Seitenfuß) widerrufen;
+  dabei werden die Google-Cookies dieser Website gelöscht.</p>
+  <p>Weitere Informationen: <a href="https://policies.google.com/privacy" rel="noopener">Datenschutzerklärung von Google</a>.</p>""" if gtag else ""
     ds = f"""
 <section class="plain prose legal">
   <h1>Datenschutzerklärung</h1>
   <h2>Verantwortlicher</h2>
-  <p>Verantwortlich ist der Betreiber dieser Website. Name und Anschrift findest du im <a href="../impressum/">Impressum</a>. E-Mail: <a href="mailto:info@urlaubshorizont.de">info@urlaubshorizont.de</a></p>
+  <p>Verantwortlich ist der Betreiber dieser Website. Name und Anschrift findest du im <a href="../impressum/">Impressum</a>. E-Mail: <a href="mailto:{SITE['email']}">{SITE['email']}</a></p>
   <h2>Hosting</h2>
-  <p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., USA. Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Daten, insbesondere die IP-Adresse, Datum und Uhrzeit des Zugriffs sowie Browserinformationen, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in einer sicheren und zuverlässigen Bereitstellung der Website. Dabei kann eine Übermittlung in die USA stattfinden. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert; die Übermittlung stützt sich auf den Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).</p>
-  <h2>Keine Cookies, kein Tracking</h2>
-  <p>Diese Website setzt selbst keine Cookies, verwendet keine Analyse- oder Trackingdienste und lädt keine Schriften oder Skripte von fremden Servern.</p>
+  <p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., USA. Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Daten, insbesondere die IP-Adresse, Datum und Uhrzeit des Zugriffs sowie Browserinformationen, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; mein berechtigtes Interesse liegt in einer sicheren und zuverlässigen Bereitstellung der Website. Dabei kann eine Übermittlung in die USA stattfinden. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert; die Übermittlung stützt sich auf den Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).</p>
+  <h2>Schriften und Karten</h2>
+  <p>Schriften liegen auf diesem Server, es werden keine Schriften von fremden Servern geladen. Die Lageskizzen werden aus OpenStreetMap-Daten vorab erzeugt; beim Aufruf werden keine Kartendienste Dritter kontaktiert.</p>
+  {google}
   <h2>Links zu Buchungsportalen</h2>
   <p>Diese Website enthält Links zu Buchungsportalen, die Affiliate-Links sein können. Erst wenn du einen solchen Link anklickst, wirst du zur Website des Anbieters weitergeleitet. Dort kann der Anbieter beziehungsweise ein Partnernetzwerk Cookies oder ähnliche Technologien einsetzen, um eine Buchung zuzuordnen. Dafür ist der jeweilige Anbieter verantwortlich; es gelten dessen Datenschutzhinweise.</p>
-  <h2>Pinterest</h2>
-  <p>Wir verlinken gegebenenfalls auf unser Profil bei Pinterest. Es handelt sich um einen einfachen Link ohne eingebettete Inhalte. Daten werden erst übertragen, wenn du den Link anklickst.</p>
   <h2>Deine Rechte</h2>
-  <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch gegen die Verarbeitung (Art. 15 bis 21 DSGVO). Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
-  <p>Stand: {SITE['updated']}</p>
+  <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch gegen die Verarbeitung (Art. 15 bis 21 DSGVO) und kannst eine erteilte Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
+  <p>Stand: {SITE['datenschutz_stand']}</p>
 </section>"""
     write("datenschutz/index.html", page("datenschutz/index.html", f"Datenschutz | {SITE['name']}", "Datenschutzerklärung", ds))
 
     notfound = """
 <section class="plain">
   <h1>Hier geht's nicht weiter</h1>
-  <p class="lead">Diese Seite gibt es nicht (mehr). Vielleicht findest du dein nächstes Reiseziel auf der Startseite.</p>
+  <p class="lead">Diese Seite gibt es nicht (mehr). Auf der Startseite findest du alle Anlässe.</p>
   <p><a class="btn" href="/">Zur Startseite</a></p>
 </section>"""
     write("404.html", page("404.html", f"Seite nicht gefunden | {SITE['name']}", "Seite nicht gefunden", notfound))
 
 
-# ---------------------------------------------------------------- Technik
-def build_tech():
-    # favicon.svg, apple-touch-icon.png und logo/ erzeugt _src/make_logo.py
+def baue_technik(urls):
     write("CNAME", SITE["domain"] + "\n")
-    # Im Vorschau-Modus kein Sitemap-Hinweis. Crawlen bleibt erlaubt, damit Google das noindex sieht.
     sitemap_line = "" if SITE.get("private") else f"\nSitemap: {SITE['url']}/sitemap.xml\n"
     write("robots.txt", f"User-agent: *\nAllow: /\n{sitemap_line}")
-    urls = ["", "reisekalender/", "ueber-uns/", "impressum/", "datenschutz/"] + \
-           [f"reiseziele/{d['slug']}/" for d in DESTINATIONS] + \
-           [f"reiseziele/{d['slug']}/{h['id']}/" for d in DESTINATIONS for h in d["hotels"] if h.get("index")] +            ["ratgeber/"] + [f"ratgeber/{a['slug']}/" for a in ARTICLES] +            [f"reisekalender/{m}/" for m in MONTH_SLUGS]
     sm = "".join(f"  <url><loc>{SITE['url']}/{u}</loc></url>\n" for u in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n'
           f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}</urlset>\n')
 
 
+def aufraeumen(gueltig):
+    """Entfernt erzeugte Finder-Ordner, die es nicht mehr gibt (z. B. Anker gelöscht)."""
+    for k, n in NISCHEN.items():
+        base = os.path.join(OUT, n["slug"])
+        if not os.path.isdir(base):
+            continue
+        for name in os.listdir(base):
+            p = os.path.join(base, name)
+            if os.path.isdir(p) and f"{n['slug']}/{name}/" not in gueltig:
+                shutil.rmtree(p)
+                print(f"Entfernt: {n['slug']}/{name}/")
+
+
 if __name__ == "__main__":
-    process_photos()
-    check_articles()
-    removed = update_registry()
-    build_home()
-    for d in DESTINATIONS:
-        build_destination(d)
-        for h in d["hotels"]:
-            build_hotel(d, h)
-    for entry in removed:
-        build_removed(entry)
-        print(f"Hinweis: {entry} ist nicht mehr in content.py – Adresse leitet aufs Reiseziel weiter.")
-    build_calendar()
-    for i in range(12):
-        build_month(i)
-    for a in ARTICLES:
-        build_article(a)
-    build_article_index()
-    build_static()
-    build_tech()
-    print("Fertig:", OUT)
+    orte = lade_orte()
+    AKTIVE.update(o["a"]["nische"] for o in orte if o["ok"])
+    urls = ["", "ueber-mich/", "impressum/", "datenschutz/"]
+    gueltig = set()
+    for o in orte:
+        if o["ok"]:
+            baue_finder(o, orte)
+            urls.append(o["url"])
+        else:
+            # Unter der Qualitätsschwelle: Adresse leitet auf die Übersicht (noindex), nicht in der Sitemap
+            weiterleitung(o["url"] + "index.html", f"{SITE['url']}/{o['n']['slug']}/",
+                          "Für diesen Ort gibt es gerade zu wenige Daten.")
+            print(f"Unter Schwelle (ausgeblendet): {o['url']} ({len(o['hotels'])} Unterkünfte)")
+        gueltig.add(o["url"])
+    aktive = set()
+    for k, n in kern_nischen():
+        if baue_nische(k, n, orte):
+            aktive.add(k)
+            urls.insert(1, f"{n['slug']}/")
+    aufraeumen(gueltig)
+    baue_start(orte, aktive)
+    baue_textseiten()
+    baue_technik(urls)
+    print(f"Fertig: {sum(o['ok'] for o in orte)} Finder-Seiten, {len(aktive)} Übersichten.")

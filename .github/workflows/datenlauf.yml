@@ -1,0 +1,61 @@
+# Datenlauf für urlaubshorizont.de
+#
+# Wöchentlich (Sonntag früh) und per Hand: holt die Hotels aus OpenStreetMap, berechnet die Wege,
+# baut die Website neu und veröffentlicht nur, wenn sich etwas geändert hat.
+# Reine Datenverarbeitung, keine KI. Später kommen hier die Partner-Feeds dazu.
+name: Datenlauf
+
+on:
+  schedule:
+    - cron: "23 3 * * 0"   # sonntags 03:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: datenlauf
+  cancel-in-progress: false
+
+jobs:
+  daten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Daten holen (OpenStreetMap + Wege)
+        id: daten
+        continue-on-error: true
+        run: python _src/pipeline/aktualisieren.py
+
+      - name: Website bauen und lokal prüfen
+        run: |
+          python _src/build.py
+          python _src/check_site.py --dir . --report report.md
+
+      - name: Veröffentlichen, wenn sich etwas geändert hat
+        run: |
+          git config user.name "urlaubshorizont-datenlauf"
+          git config user.email "348157250+urlaubshorizont@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "Datenlauf $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Fehlgeschlagene Abrufe melden
+        if: steps.daten.outcome != 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue create --title "Datenlauf: Abruf teilweise fehlgeschlagen" \
+            --body "Mindestens eine Datenquelle hat nicht geantwortet. Die bisherigen Daten bleiben online. [Protokoll]($RUN_URL)"

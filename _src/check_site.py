@@ -1,22 +1,19 @@
 """Website-Check für urlaubshorizont.de (nur Python-Standardbibliothek).
 
 Prüft:
-  1. Alle Pflichtseiten: Start, Reisekalender, Textseiten, jedes Reiseziel,
-     jede je veröffentlichte Hotel-Adresse aus _src/hotel_ids.txt (Pin-Ziele!)
-  2. Jede Hotelseite zeigt den Hotelnamen und einen Booking-Button
-  3. Alle internen Links und Bilder auf allen Seiten (alle Seiten werden durchlaufen)
-  4. Ratgeber-Artikel nennen nur vorhandene Hotels und verlinken deren Hotelseiten;
-     Sitemap enthält nur Hotelseiten mit index=True
-  5. Alle Adressen aus sitemap.xml
-  6. Unbekannte Adressen liefern 404, http leitet auf https, www auf die Hauptdomain
-  7. HTTPS-Zertifikat ist noch mindestens 14 Tage gültig
+  1. Pflichtseiten: Start, Über mich, Impressum, Datenschutz
+  2. Alle internen Links, Bilder und Schriften auf allen Seiten (alle Seiten werden durchlaufen)
+  3. Jede Finder-Seite aus _daten/orte/ über der Qualitätsschwelle ist erreichbar, hat eine Tabelle,
+     eine Lageskizze und Buchungs-Links mit rel="sponsored"
+  4. Alle Adressen aus sitemap.xml
+  5. Unbekannte Adressen liefern 404, http leitet auf https, www auf die Hauptdomain
+  6. HTTPS-Zertifikat ist noch mindestens 14 Tage gültig
 
-Booking.com-Links werden NICHT abgerufen: Booking blockt automatische Abrufe.
-Das übernimmt nach der CJ-Freigabe der Feed-Abgleich.
+Links zu Buchungsportalen werden NICHT abgerufen (Bot-Schutz).
 
 Aufruf:
   python _src/check_site.py                       # Live-Website
-  python _src/check_site.py --dir .               # lokal gebaute Dateien (ohne Schritt 6/7)
+  python _src/check_site.py --dir .               # lokal gebaute Dateien (ohne Schritt 5/6)
   python _src/check_site.py --report bericht.md   # zusätzlich Bericht als Markdown
 Exit-Code 1, wenn Fehler gefunden wurden.
 """
@@ -33,8 +30,12 @@ import urllib.request
 from html.parser import HTMLParser
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "config"))
+from seite import SITE  # noqa: E402
 sys.path.insert(0, HERE)
-from content import SITE, DESTINATIONS  # noqa: E402
+import build  # noqa: E402  (nur Funktionen/Daten, kein Bau)
+
+PARTNER = build.PARTNER_DOMAINS + ("awin1.com", "dpbolvw.net", "anrdoezrs.net", "jdoqocy.com", "kqzyfj.com", "tkqlhce.com")
 
 UA = "urlaubshorizont-website-check/1.0 (+https://urlaubshorizont.de)"
 
@@ -143,41 +144,8 @@ class Checker:
 
     # -- Prüfungen --------------------------------------------------------
     def check_required(self):
-        pages = {"": "Startseite", "reisekalender/": "Reisekalender", "ueber-uns/": "Über uns",
-                 "impressum/": "Impressum", "datenschutz/": "Datenschutz"}
-        for d in DESTINATIONS:
-            pages[f"reiseziele/{d['slug']}/"] = f"Reiseziel {d['name']}"
+        pages = {"": "Startseite", "ueber-mich/": "Über mich", "impressum/": "Impressum", "datenschutz/": "Datenschutz"}
         bodies = {p: self.expect_page(p, w) for p, w in pages.items()}
-
-        live = {f"{d['slug']}/{h['id']}": (d, h) for d in DESTINATIONS for h in d["hotels"]}
-        registry = os.path.join(HERE, "hotel_ids.txt")
-        known = set(live)
-        if os.path.exists(registry):
-            with open(registry, encoding="utf-8-sig") as f:
-                known |= {ln.strip() for ln in f if "/" in ln and not ln.lstrip().startswith("#")}
-        missing_in_registry = set(live) - known
-        if missing_in_registry:
-            self.err("Hotel nicht im Register `_src/hotel_ids.txt` (Build nicht gelaufen?): "
-                     + ", ".join(sorted(missing_in_registry)))
-
-        for entry in sorted(known):
-            path = f"reiseziele/{entry}/"
-            if entry in live:
-                d, h = live[entry]
-                body = self.expect_page(path, f"Hotelseite {h['name']}")
-                if body is None:
-                    continue
-                if h["name"].replace("&", "&amp;") not in body:
-                    self.err(f"Hotelseite `/{path}` zeigt den Hotelnamen nicht an")
-                if 'rel="sponsored nofollow noopener"' not in body:
-                    self.err(f"Hotelseite `/{path}` hat keinen Buchungs-Button")
-                bodies[path] = body
-            else:
-                body = self.expect_page(path, f"Weiterleitung für entferntes Hotel {entry}")
-                if body is not None and 'http-equiv="refresh"' not in body:
-                    self.err(f"`/{path}` sollte aufs Reiseziel weiterleiten, tut es aber nicht")
-                else:
-                    self.notes.append(f"`/{path}` leitet weiter (Hotel entfernt)")
         return {p: b for p, b in bodies.items() if b}
 
     def check_links(self, bodies):
@@ -201,8 +169,9 @@ class Checker:
                 netloc = urllib.parse.urlparse(target).netloc
                 if netloc != self.host:
                     external.add(target)
-                    if "booking.com" in netloc and "sponsored" not in rel:
-                        self.err(f"Booking-Link ohne rel=sponsored auf `{path}`")
+                    host = netloc.lower().split(":")[0]
+                    if any(host == x or host.endswith("." + x) for x in PARTNER) and "sponsored" not in rel:
+                        self.err(f"Partner-Link ohne rel=sponsored auf `{path}`: {netloc}")
                     continue
                 if target in seen:
                     continue
@@ -215,29 +184,25 @@ class Checker:
                     queue.append((target, tbody))
         self.crawled = crawled
         self.notes.append(f"{len(crawled)} Seiten durchlaufen, {len(seen)} interne Adressen geprüft, "
-                          f"{len(external)} externe Links (Booking) nicht abgerufen")
+                          f"{len(external)} externe Links nicht abgerufen")
 
     def check_rules(self):
-        """Inhaltliche Regeln: Ratgeber-Artikel und Hotelseiten."""
-        try:
-            from content import ARTICLES
-        except ImportError:
-            ARTICLES = []
-        live = {h["id"]: d for d in DESTINATIONS for h in d["hotels"]}
-        for a in ARTICLES:
-            path = f"ratgeber/{a['slug']}/"
-            body = self.expect_page(path, f"Ratgeber-Artikel {a['title']}")
-            for hid, _ in a["hotels"]:
-                if hid not in live:
-                    self.err(f"Artikel `/{path}` nennt Hotel `{hid}`, das nicht mehr auf der Website ist")
-                elif body is not None and f"/{live[hid]['slug']}/{hid}/" not in body:
-                    self.err(f"Artikel `/{path}` verlinkt die Hotelseite von `{hid}` nicht")
-        st, sm, _, _ = self.fetch(self.url("sitemap.xml"))
-        for d in DESTINATIONS:
-            for h in d["hotels"]:
-                in_sm = f"/reiseziele/{d['slug']}/{h['id']}/<" in sm
-                if bool(h.get("index")) != in_sm:
-                    self.err(f"Hotel `{h['id']}`: Sitemap passt nicht zur Einstellung index={bool(h.get('index'))}")
+        """Jede Finder-Seite über der Qualitätsschwelle: erreichbar, Tabelle, Skizze, Buchungs-Links."""
+        orte = build.lade_orte()
+        ok = [o for o in orte if o["ok"]]
+        for o in ok:
+            body = self.expect_page(o["url"], f"Finder-Seite {o['a']['name']}")
+            if body is None:
+                continue
+            if 'class="vergleich"' not in body:
+                self.err(f"`/{o['url']}` hat keine Vergleichstabelle")
+            if "<svg" not in body:
+                self.err(f"`/{o['url']}` hat keine Lageskizze")
+            if 'rel="sponsored nofollow noopener"' not in body:
+                self.err(f"`/{o['url']}` hat keine Buchungs-Links")
+        if not ok:
+            self.err("Keine einzige Finder-Seite über der Qualitätsschwelle (Daten fehlen?)")
+        self.notes.append(f"{len(ok)} Finder-Seiten geprüft, {len(orte) - len(ok)} unter der Qualitätsschwelle ausgeblendet")
 
     def check_sitemap(self):
         status, body, _, _ = self.fetch(self.url("sitemap.xml"))
