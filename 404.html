@@ -125,7 +125,7 @@ main > section.band:first-child { margin-top: 0; }
 .section-head .note { margin: 0 0 .4rem; }
 
 /* Startseite: Anlass-Boxen, ragen in den blauen Kopf hinein */
-main > section.start { margin-top: -3.5rem; position: relative; }
+main > section.start { margin-top: -3.5rem; position: relative; z-index: 5; }
 .anlaesse { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 1.25rem; }
 .anlass { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1.25rem 1.35rem 1.1rem; box-shadow: 0 1px 2px rgba(15,45,63,.06), 0 4px 14px rgba(15,45,63,.07); }
 .anlass-kopf { display: flex; align-items: center; gap: .75rem; margin-bottom: .6rem; }
@@ -232,7 +232,7 @@ footer.site .note { color: #a9bcc7; }
 .start > .note { margin-top: 1.75rem; }
 
 /* Kopfbild: Foto als abgedunkelter Hintergrund des Bandes */
-.band.mit-bild { position: relative; overflow: hidden; background: var(--head); color: #fff; border-bottom: 0; }
+.band.mit-bild { position: relative; overflow: hidden; isolation: isolate; background: var(--head); color: #fff; border-bottom: 0; }
 .band.mit-bild .kopfbild { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .band.mit-bild::before { content: ""; position: absolute; inset: 0; z-index: 1;
   background: linear-gradient(90deg, rgba(15,45,63,.86) 0%, rgba(15,45,63,.62) 50%, rgba(15,45,63,.2) 100%); }
