@@ -1,0 +1,4780 @@
+{
+ "anker": {
+  "id": "lanxess-arena-koeln",
+  "nische": "event",
+  "name": "LANXESS arena",
+  "ort": "Köln",
+  "fakten": {
+   "html": "<p>Die Arena liegt direkt am Bahnhof Köln Messe/Deutz; eine Fußgängerbrücke führt zum Eingang Nord. Die vier Arena-Parkhäuser (P1 bis P4, Einfahrtshöhe 1,90 m) kosten regulär 2 € pro Stunde. Bei öffentlichen Veranstaltungen gibt es den Arena-Tarif von 9 €, gültig bis 3 Stunden nach Veranstaltungsende.</p>",
+   "quelle": "https://www.koeln.de/lanxess-arena/lanxess-arena-parken-und-anfahrt-mit-dem-pkw/",
+   "quelle_name": "koeln.de",
+   "stand": "Mai 2026"
+  }
+ },
+ "punkte": [
+  {
+   "name": "LANXESS arena",
+   "osm": "nwr[\"name\"~\"LANXESS arena\",i]",
+   "lat": 50.9384,
+   "lon": 6.983,
+   "gefunden": true,
+   "lat_osm": 50.93846,
+   "lon_osm": 6.982864,
+   "ziele": [
+    [
+     50.93846,
+     6.982864
+    ]
+   ],
+   "osm_id": "w7827669",
+   "osm_name": "LANXESS arena",
+   "abweichung_m": 12
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-07T15:30Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w549947941",
+   "name": "Hotel Stadtpalais",
+   "typ": "Hotel",
+   "lat": 50.936852,
+   "lon": 6.983692,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelstadtpalais.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 224,
+      "min": 2
+     },
+     "auto": {
+      "m": 351,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w217750680",
+   "name": "Insel-Hotel",
+   "typ": "Hotel",
+   "lat": 50.938874,
+   "lon": 6.977918,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.insel-hotel-koeln.de/",
+   "adresse": "Constantinstraße 96, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 350,
+     "fuss": {
+      "m": 530,
+      "min": 4
+     },
+     "auto": {
+      "m": 746,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w61730613",
+   "name": "Boarding-House",
+   "typ": "Hotel",
+   "lat": 50.937887,
+   "lon": 6.991065,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Gummersbacher Straße 2, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 578,
+     "fuss": {
+      "m": 573,
+      "min": 7
+     },
+     "auto": {
+      "m": 796,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w518916557",
+   "name": "B&B Hotel Köln-Messe",
+   "typ": "Hotel",
+   "lat": 50.938659,
+   "lon": 6.991499,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/koeln-messe",
+   "adresse": "Gummersbacher Straße 6, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 605,
+     "fuss": {
+      "m": 672,
+      "min": 8
+     },
+     "auto": {
+      "m": 1003,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w217750671",
+   "name": "Hotel Skada City Cölln",
+   "typ": "Hotel",
+   "lat": 50.939372,
+   "lon": 6.975652,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.skada-city.de/",
+   "adresse": "Constantinstraße 78, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 515,
+     "fuss": {
+      "m": 695,
+      "min": 7
+     },
+     "auto": {
+      "m": 941,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w283428682",
+   "name": "Hotel Alt Deutz",
+   "typ": "Hotel",
+   "lat": 50.937477,
+   "lon": 6.976647,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelaltdeutz.eu/",
+   "adresse": "Graf-Geßler-Straße 13, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 449,
+     "fuss": {
+      "m": 738,
+      "min": 8
+     },
+     "auto": {
+      "m": 788,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w217750625",
+   "name": "Upstairs",
+   "typ": "Hotel",
+   "lat": 50.938398,
+   "lon": 6.975691,
+   "sterne": null,
+   "marke": null,
+   "website": "http://auf-achse.de/unsere_arbeit_upstairs.htm",
+   "adresse": "Alsenstraße 25-27, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 503,
+     "fuss": {
+      "m": 791,
+      "min": 8
+     },
+     "auto": {
+      "m": 1214,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r1173746",
+   "name": "Dorint An der Messe",
+   "typ": "Hotel",
+   "lat": 50.942605,
+   "lon": 6.982105,
+   "sterne": null,
+   "marke": "Dorint",
+   "website": "https://hotel-koeln-messe.dorint.com/",
+   "adresse": "Deutz-Mülheimer Straße 22-24, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 464,
+     "fuss": {
+      "m": 858,
+      "min": 8
+     },
+     "auto": {
+      "m": 1884,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r11518821",
+   "name": "Motel One Köln-Messe",
+   "typ": "Hotel",
+   "lat": 50.942051,
+   "lon": 6.976652,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/koeln/hotel-koeln-messe/",
+   "adresse": "Hans-Imhoff-Straße 3, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 591,
+     "fuss": {
+      "m": 892,
+      "min": 9
+     },
+     "auto": {
+      "m": 1347,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2270507070",
+   "name": "Merlin",
+   "typ": "Hotel",
+   "lat": 50.938783,
+   "lon": 6.974752,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-merlin.de/",
+   "adresse": "Siegesstraße 40, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 570,
+     "fuss": {
+      "m": 895,
+      "min": 10
+     },
+     "auto": {
+      "m": 1533,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2270507799",
+   "name": "pilar",
+   "typ": "Hotel",
+   "lat": 50.93875,
+   "lon": 6.974472,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-pilar.de",
+   "adresse": "Siegesstraße 34, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 589,
+     "fuss": {
+      "m": 915,
+      "min": 10
+     },
+     "auto": {
+      "m": 1513,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8531349412",
+   "name": "Adina Hotel Cologne",
+   "typ": "Hotel",
+   "lat": 50.942346,
+   "lon": 6.976413,
+   "sterne": null,
+   "marke": "Adina Hotels",
+   "website": "https://www.adinahotels.com/de/apartments/cologne/",
+   "adresse": "Hans-Imhoff-Straße 1, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 625,
+     "fuss": {
+      "m": 930,
+      "min": 10
+     },
+     "auto": {
+      "m": 1398,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2887524956",
+   "name": "Messehotel Köln-Deutz",
+   "typ": "Hotel",
+   "lat": 50.934406,
+   "lon": 6.979152,
+   "sterne": null,
+   "marke": null,
+   "website": "https://messehotel-deutz.de/",
+   "adresse": "Theodor-Hürth-Straße 2, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 520,
+     "fuss": {
+      "m": 955,
+      "min": 11
+     },
+     "auto": {
+      "m": 995,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n370908696",
+   "name": "Zur guten Quelle",
+   "typ": "Hotel",
+   "lat": 50.936946,
+   "lon": 6.972635,
+   "sterne": null,
+   "marke": null,
+   "website": "https://gutequelle.com/",
+   "adresse": "Deutzer Freiheit 59, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 736,
+     "fuss": {
+      "m": 970,
+      "min": 11
+     },
+     "auto": {
+      "m": 1140,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w285102606",
+   "name": "DJH Jugendherberge Köln-Deutz - City-Hostel",
+   "typ": "Hostel",
+   "lat": 50.939046,
+   "lon": 6.973568,
+   "sterne": null,
+   "marke": "Deutsches Jugendherbergswerk",
+   "website": "https://koeln-deutz.jugendherberge.de",
+   "adresse": "Siegesstraße 5, 50679 Köln",
+   "zimmer": "157",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 655,
+     "fuss": {
+      "m": 979,
+      "min": 11
+     },
+     "auto": {
+      "m": 1509,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w283444325",
+   "name": "Hotel Graf Adolph",
+   "typ": "Hotel",
+   "lat": 50.93508,
+   "lon": 6.974111,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Adolphstraße 12, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 719,
+     "fuss": {
+      "m": 1008,
+      "min": 12
+     },
+     "auto": {
+      "m": 1536,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w283113095",
+   "name": "La Maison",
+   "typ": "Hotel",
+   "lat": 50.935588,
+   "lon": 6.973252,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Tempelstraße 6, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 745,
+     "fuss": {
+      "m": 1052,
+      "min": 12
+     },
+     "auto": {
+      "m": 1518,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w283113096",
+   "name": "Hotel Tempelhof",
+   "typ": "Hotel",
+   "lat": 50.935007,
+   "lon": 6.973055,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Tempelstraße 22, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 787,
+     "fuss": {
+      "m": 1094,
+      "min": 13
+     },
+     "auto": {
+      "m": 1452,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w285102602",
+   "name": "Liberty Hotel Cologne",
+   "typ": "Hotel",
+   "lat": 50.937925,
+   "lon": 6.972099,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Karlstraße 5-7, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 757,
+     "fuss": {
+      "m": 1098,
+      "min": 13
+     },
+     "auto": {
+      "m": 1428,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w283113098",
+   "name": "Penny Pincher Inn",
+   "typ": "Hostel",
+   "lat": 50.934866,
+   "lon": 6.97301,
+   "sterne": null,
+   "marke": null,
+   "website": "https://penny-pincher.de/",
+   "adresse": "Tempelstraße 26, 50679 Köln",
+   "zimmer": "4",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 798,
+     "fuss": {
+      "m": 1108,
+      "min": 13
+     },
+     "auto": {
+      "m": 1436,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w195796224",
+   "name": "Hotel Ilbertz",
+   "typ": "Hotel",
+   "lat": 50.938349,
+   "lon": 6.972122,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-ilbertz.de/",
+   "adresse": "Mindener Straße 6, 50679 Köln",
+   "zimmer": "26",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 753,
+     "fuss": {
+      "m": 1110,
+      "min": 12
+     },
+     "auto": {
+      "m": 1347,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w283113097",
+   "name": "Hotel Freiheit",
+   "typ": "Hotel",
+   "lat": 50.935613,
+   "lon": 6.971194,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelfreiheit.de/",
+   "adresse": "Siegburger Straße 33-37, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 877,
+     "fuss": {
+      "m": 1179,
+      "min": 14
+     },
+     "auto": {
+      "m": 1647,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n291866803",
+   "name": "Pension Helenenwall",
+   "typ": "Hotel",
+   "lat": 50.933469,
+   "lon": 6.973866,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 840,
+     "fuss": {
+      "m": 1193,
+      "min": 14
+     },
+     "auto": {
+      "m": 1262,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w21113432",
+   "name": "Hyatt Regency Cologne",
+   "typ": "Hotel",
+   "lat": 50.940384,
+   "lon": 6.969588,
+   "sterne": 5.0,
+   "marke": "Hyatt Regency",
+   "website": "https://www.hyatt.com/hyatt-regency/en-US/colog-hyatt-regency-cologne",
+   "adresse": "Kennedy-Ufer 2a, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 955,
+     "fuss": {
+      "m": 1194,
+      "min": 13
+     },
+     "auto": {
+      "m": 1463,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w87685928",
+   "name": "Ibis Hotel Köln Messe",
+   "typ": "Hotel",
+   "lat": 50.943588,
+   "lon": 6.986193,
+   "sterne": null,
+   "marke": "Ibis",
+   "website": "http://www.ibis.com/de/hotel-3744-ibis-koeln-messe/index.shtml",
+   "adresse": "Brügelmannstraße 1, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 616,
+     "fuss": {
+      "m": 1262,
+      "min": 15
+     },
+     "auto": {
+      "m": 1814,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1038585547",
+   "name": "Maugeri Ital. Hotel",
+   "typ": "Hotel",
+   "lat": 50.940465,
+   "lon": 6.999073,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Peter-Stühlen-Straße 118-120, Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1157,
+     "fuss": {
+      "m": 1284,
+      "min": 16
+     },
+     "auto": {
+      "m": 1807,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w225796877",
+   "name": "Ars Vivendi",
+   "typ": "Hotel",
+   "lat": 50.933414,
+   "lon": 6.994364,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Lahnstraße 30, 51105 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 982,
+     "fuss": {
+      "m": 1285,
+      "min": 15
+     },
+     "auto": {
+      "m": 1331,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13301010001",
+   "name": "Hotel Arena",
+   "typ": "Hotel",
+   "lat": 50.939477,
+   "lon": 7.000547,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelarena-cologne.com/",
+   "adresse": "Vorsterstraße 55-59, 51103",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1244,
+     "fuss": {
+      "m": 1293,
+      "min": 16
+     },
+     "auto": {
+      "m": 2067,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w44636676",
+   "name": "Hotel Radisson Blu",
+   "typ": "Hotel",
+   "lat": 50.943938,
+   "lon": 6.985048,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.radissonblu.com/hotel-cologne",
+   "adresse": "Messe-Kreisel 3, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 628,
+     "fuss": {
+      "m": 1303,
+      "min": 15
+     },
+     "auto": {
+      "m": 1718,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6781626766",
+   "name": "Hotel Rahmani",
+   "typ": "Hotel",
+   "lat": 50.939667,
+   "lon": 7.001,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1278,
+     "fuss": {
+      "m": 1354,
+      "min": 17
+     },
+     "auto": {
+      "m": 1968,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w205391053",
+   "name": "Ibis Budget Köln Messe",
+   "typ": "Hotel",
+   "lat": 50.943882,
+   "lon": 6.98694,
+   "sterne": null,
+   "marke": "Ibis Budget",
+   "website": null,
+   "adresse": "Brügelmannstraße 7, 50679 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 667,
+     "fuss": {
+      "m": 1364,
+      "min": 16
+     },
+     "auto": {
+      "m": 1901,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13205114910",
+   "name": "Moji 2",
+   "typ": "Hotel",
+   "lat": 50.937012,
+   "lon": 7.003125,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.moji-hotels.de/mojihotel2",
+   "adresse": "Sieversstraße 14-16, 51103 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1429,
+     "fuss": {
+      "m": 1641,
+      "min": 21
+     },
+     "auto": {
+      "m": 1795,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w334098988",
+   "name": "Hotel Hayk",
+   "typ": "Hotel",
+   "lat": 50.937187,
+   "lon": 6.96265,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.hotelhayk.com/",
+   "adresse": "Frankenwerft 9, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1423,
+     "fuss": {
+      "m": 1910,
+      "min": 23
+     },
+     "auto": {
+      "m": 2730,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w49989515",
+   "name": "Enteresan",
+   "typ": "Hotel",
+   "lat": 50.937349,
+   "lon": 6.962578,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hausenteresan.de",
+   "adresse": "Frankenwerft 13, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1427,
+     "fuss": {
+      "m": 1945,
+      "min": 23
+     },
+     "auto": {
+      "m": 2748,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w329198733",
+   "name": "Hotel Der Löwenbräu",
+   "typ": "Hotel",
+   "lat": 50.93774,
+   "lon": 6.962426,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://loewenbraeu-koeln.com/",
+   "adresse": "Frankenwerft 21, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1434,
+     "fuss": {
+      "m": 1984,
+      "min": 24
+     },
+     "auto": {
+      "m": 2792,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w246655383",
+   "name": "Hotel Böhmer",
+   "typ": "Hotel",
+   "lat": 50.938554,
+   "lon": 7.007927,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kalker Hauptstraße 216, 51103 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1756,
+     "fuss": {
+      "m": 1989,
+      "min": 25
+     },
+     "auto": {
+      "m": 2682,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w246438431",
+   "name": "Hotel Moji",
+   "typ": "Hotel",
+   "lat": 50.938942,
+   "lon": 7.007751,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kalker Hauptstraße 233, 51103 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1745,
+     "fuss": {
+      "m": 1990,
+      "min": 25
+     },
+     "auto": {
+      "m": 2012,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w334098987",
+   "name": "CityClass Hotel am Heumarkt",
+   "typ": "Hotel",
+   "lat": 50.937413,
+   "lon": 6.961927,
+   "sterne": null,
+   "marke": "CityClass Hotels",
+   "website": "https://cityclass.de",
+   "adresse": "Auf dem Rothenberg 7-9, 50667 Köln",
+   "zimmer": "53",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1472,
+     "fuss": {
+      "m": 2004,
+      "min": 24
+     },
+     "auto": {
+      "m": 2760,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w48358594",
+   "name": "XII Apostel Albergo Hotel",
+   "typ": "Hotel",
+   "lat": 50.937523,
+   "lon": 6.96067,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.xii-apostel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1559,
+     "fuss": {
+      "m": 2006,
+      "min": 24
+     },
+     "auto": {
+      "m": 2866,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w29139315",
+   "name": "Kommerz",
+   "typ": "Hotel",
+   "lat": 50.943278,
+   "lon": 6.960602,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.guennewig.de/kommerzh/homepage.php",
+   "adresse": "Johannisstraße 30-34, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1649,
+     "fuss": {
+      "m": 2020,
+      "min": 24
+     },
+     "auto": {
+      "m": 3618,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w198133750",
+   "name": "The Deutz",
+   "typ": "Hotel",
+   "lat": 50.950398,
+   "lon": 6.989894,
+   "sterne": null,
+   "marke": null,
+   "website": "https://thedeutz.de/",
+   "adresse": "Adam-Stegerwald-Straße 9, 51063 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1416,
+     "fuss": {
+      "m": 2036,
+      "min": 23
+     },
+     "auto": {
+      "m": 2369,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w29139915",
+   "name": "Breslauer Hof am Dom",
+   "typ": "Hotel",
+   "lat": 50.943861,
+   "lon": 6.960739,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-breslauer-hof.de/",
+   "adresse": "Johannisstraße 56, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1662,
+     "fuss": {
+      "m": 2040,
+      "min": 24
+     },
+     "auto": {
+      "m": 3603,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3406990576",
+   "name": "Hotel zur Malzmühle",
+   "typ": "Hotel",
+   "lat": 50.934702,
+   "lon": 6.960697,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.muehlenkoelsch.de/index.php/hotel.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1609,
+     "fuss": {
+      "m": 2053,
+      "min": 25
+     },
+     "auto": {
+      "m": 2937,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w329198727",
+   "name": "Altstadt- Hotel",
+   "typ": "Hotel",
+   "lat": 50.937721,
+   "lon": 6.961561,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Salzgasse 7, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1495,
+     "fuss": {
+      "m": 2076,
+      "min": 25
+     },
+     "auto": {
+      "m": 2796,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w70684986",
+   "name": "Hotel Allegro",
+   "typ": "Hotel",
+   "lat": 50.934435,
+   "lon": 6.962614,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-allegro-koeln.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1488,
+     "fuss": {
+      "m": 2076,
+      "min": 24
+     },
+     "auto": {
+      "m": 2660,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w334388942",
+   "name": "Maritim Hotel",
+   "typ": "Hotel",
+   "lat": 50.935584,
+   "lon": 6.962012,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.maritim.de/de/hotels/deutschland/hotel-koeln",
+   "adresse": "Heumarkt 20, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1496,
+     "fuss": {
+      "m": 2082,
+      "min": 25
+     },
+     "auto": {
+      "m": 2533,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w60794997",
+   "name": "Lint Hotel Köln",
+   "typ": "Hotel",
+   "lat": 50.938141,
+   "lon": 6.960906,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lint-hotel.de/",
+   "adresse": "Lintgasse 7, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1539,
+     "fuss": {
+      "m": 2098,
+      "min": 25
+     },
+     "auto": {
+      "m": 2866,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w62116578",
+   "name": "Drei Kronen",
+   "typ": "Hotel",
+   "lat": 50.940061,
+   "lon": 6.961673,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-drei-kronen.de/",
+   "adresse": "Auf dem Brand 6, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1495,
+     "fuss": {
+      "m": 2100,
+      "min": 26
+     },
+     "auto": {
+      "m": 3766,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w62116582",
+   "name": "Prevôt",
+   "typ": "Hotel",
+   "lat": 50.939985,
+   "lon": 6.961683,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.prevot-hotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1494,
+     "fuss": {
+      "m": 2100,
+      "min": 26
+     },
+     "auto": {
+      "m": 3774,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13387459118",
+   "name": "B-Chill",
+   "typ": "Hotel",
+   "lat": 50.934352,
+   "lon": 6.9596,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Am Malzbüchel 1, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1693,
+     "fuss": {
+      "m": 2103,
+      "min": 26
+     },
+     "auto": {
+      "m": 2462,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w51774291",
+   "name": "Hotel Zum Kostbaren Blut",
+   "typ": "Hotel",
+   "lat": 50.937879,
+   "lon": 6.960037,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.zumkostbarenblut.com/",
+   "adresse": "Unter Käster 9, 50667 Köln",
+   "zimmer": "9",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1601,
+     "fuss": {
+      "m": 2117,
+      "min": 26
+     },
+     "auto": {
+      "m": 2865,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w29142268",
+   "name": "Marriott",
+   "typ": "Hotel",
+   "lat": 50.945138,
+   "lon": 6.961653,
+   "sterne": null,
+   "marke": "Marriott",
+   "website": "https://www.marriott.de/hotels/travel/cgnmc-cologne-marriott-hotel/",
+   "adresse": "Johannisstraße 76-80, Köln",
+   "zimmer": "365",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1661,
+     "fuss": {
+      "m": 2117,
+      "min": 26
+     },
+     "auto": {
+      "m": 3780,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w334388943",
+   "name": "Mauritius-Hotel",
+   "typ": "Hotel",
+   "lat": 50.933936,
+   "lon": 6.959884,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mauritius-altstadt.de/",
+   "adresse": "An der Malzmühle 8, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1687,
+     "fuss": {
+      "m": 2122,
+      "min": 26
+     },
+     "auto": {
+      "m": 2480,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w236557607",
+   "name": "Hotel Ludwig",
+   "typ": "Hotel",
+   "lat": 50.944709,
+   "lon": 6.960592,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelludwig.de/",
+   "adresse": "Brandenburger Straße 24, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1708,
+     "fuss": {
+      "m": 2134,
+      "min": 26
+     },
+     "auto": {
+      "m": 3680,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w329053909",
+   "name": "Kunibert der Fiese",
+   "typ": "Hotel",
+   "lat": 50.939353,
+   "lon": 6.96181,
+   "sterne": null,
+   "marke": null,
+   "website": "https://kunibertderfiese.com/",
+   "adresse": "Am Bollwerk 1-5, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1479,
+     "fuss": {
+      "m": 2158,
+      "min": 26
+     },
+     "auto": {
+      "m": 2977,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w329053900",
+   "name": "Hotel an der Philhamonie",
+   "typ": "Hotel",
+   "lat": 50.939675,
+   "lon": 6.961271,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hadpc.com/",
+   "adresse": "Große Neugasse 36, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1519,
+     "fuss": {
+      "m": 2169,
+      "min": 27
+     },
+     "auto": {
+      "m": 3785,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w329053898",
+   "name": "Hotel Römerhafen",
+   "typ": "Hotel",
+   "lat": 50.939552,
+   "lon": 6.96171,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-roemerhafen.de/",
+   "adresse": "Am Bollwerk 9-11, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1487,
+     "fuss": {
+      "m": 2178,
+      "min": 27
+     },
+     "auto": {
+      "m": 3802,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w334084496",
+   "name": "Dorint Hotel am Heumarkt Köln",
+   "typ": "Hotel",
+   "lat": 50.935631,
+   "lon": 6.957477,
+   "sterne": null,
+   "marke": "Dorint",
+   "website": "https://hotel-koeln-city.dorint.com/",
+   "adresse": "Pipinstraße 1, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1807,
+     "fuss": {
+      "m": 2180,
+      "min": 27
+     },
+     "auto": {
+      "m": 3145,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r965410",
+   "name": "Hotel Mondial am Dom Cologne MGallery",
+   "typ": "Hotel",
+   "lat": 50.9401,
+   "lon": 6.960795,
+   "sterne": null,
+   "marke": null,
+   "website": "https://all.accor.com/hotel/1306/index.en.shtml",
+   "adresse": "Kurt-Hackenberg-Platz 1, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1557,
+     "fuss": {
+      "m": 2182,
+      "min": 27
+     },
+     "auto": {
+      "m": 3684,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w282173454",
+   "name": "Lyskirchen",
+   "typ": "Hotel",
+   "lat": 50.933588,
+   "lon": 6.962322,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-lyskirchen.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1538,
+     "fuss": {
+      "m": 2186,
+      "min": 26
+     },
+     "auto": {
+      "m": 2741,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w236557599",
+   "name": "Hotel Müller",
+   "typ": "Hotel",
+   "lat": 50.944787,
+   "lon": 6.960295,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Brandenburger Straße 20, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1731,
+     "fuss": {
+      "m": 2188,
+      "min": 26
+     },
+     "auto": {
+      "m": 4509,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w198143385",
+   "name": "Ayun Hotel",
+   "typ": "Hotel",
+   "lat": 50.951876,
+   "lon": 6.989973,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Deutz-Mülheimer Straße 184, 51063 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1573,
+     "fuss": {
+      "m": 2200,
+      "min": 26
+     },
+     "auto": {
+      "m": 2491,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w32697539",
+   "name": "Buchholz",
+   "typ": "Hotel",
+   "lat": 50.946036,
+   "lon": 6.962467,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kunibertsgasse 5, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1659,
+     "fuss": {
+      "m": 2210,
+      "min": 27
+     },
+     "auto": {
+      "m": 3858,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4725666300",
+   "name": "Hotel Lyskirchen",
+   "typ": "Hotel",
+   "lat": 50.933373,
+   "lon": 6.962244,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1552,
+     "fuss": {
+      "m": 2210,
+      "min": 26
+     },
+     "auto": {
+      "m": 2765,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w281907414",
+   "name": "Hotel Ahl Meerkatzen",
+   "typ": "Hotel",
+   "lat": 50.933152,
+   "lon": 6.958997,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.novum-hotels.com/hotel-ahl-meerkatzen-koeln",
+   "adresse": "Mathiasstraße 21, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1774,
+     "fuss": {
+      "m": 2220,
+      "min": 28
+     },
+     "auto": {
+      "m": 2578,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3352988137",
+   "name": "Hotel Ibis Köln Am Dom",
+   "typ": "Hotel",
+   "lat": 50.942635,
+   "lon": 6.957913,
+   "sterne": null,
+   "marke": "Ibis",
+   "website": "https://all.accor.com/hotel/0739/index.en.shtml",
+   "adresse": "Bahnhofsvorplatz, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1809,
+     "fuss": {
+      "m": 2220,
+      "min": 27
+     },
+     "auto": {
+      "m": 4044,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w50072758",
+   "name": "Artisthotel Monte Christo",
+   "typ": "Hotel",
+   "lat": 50.93664,
+   "lon": 6.957105,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-monte-christo.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1816,
+     "fuss": {
+      "m": 2232,
+      "min": 27
+     },
+     "auto": {
+      "m": 2948,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w168912450",
+   "name": "Casa Colonia",
+   "typ": "Hotel",
+   "lat": 50.946067,
+   "lon": 6.961677,
+   "sterne": null,
+   "marke": null,
+   "website": "https://casa-colonia.de/",
+   "adresse": "Machabäerstraße 63, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1709,
+     "fuss": {
+      "m": 2237,
+      "min": 27
+     },
+     "auto": {
+      "m": 3777,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w62229136",
+   "name": "Hotel Skada Köln",
+   "typ": "Hotel",
+   "lat": 50.946414,
+   "lon": 7.005228,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.skada.de/",
+   "adresse": "Solinger Straße 1, 51103 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1799,
+     "fuss": {
+      "m": 2237,
+      "min": 28
+     },
+     "auto": {
+      "m": 2522,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w236557589",
+   "name": "Hotel Berg",
+   "typ": "Hotel",
+   "lat": 50.944895,
+   "lon": 6.959517,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Brandenburger Straße 6, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1785,
+     "fuss": {
+      "m": 2241,
+      "min": 27
+     },
+     "auto": {
+      "m": 4456,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w236557608",
+   "name": "Hotel Brandenburger Hof",
+   "typ": "Hotel",
+   "lat": 50.944912,
+   "lon": 6.95936,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Brandenburger Straße 2-4, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1796,
+     "fuss": {
+      "m": 2252,
+      "min": 27
+     },
+     "auto": {
+      "m": 4444,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3220459320",
+   "name": "Artrock Downtown",
+   "typ": "Hotel",
+   "lat": 50.935606,
+   "lon": 6.956604,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.artrock-downtown.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1867,
+     "fuss": {
+      "m": 2267,
+      "min": 28
+     },
+     "auto": {
+      "m": 3169,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11155521375",
+   "name": "Haus am Dom",
+   "typ": "Hotel",
+   "lat": 50.945436,
+   "lon": 6.960072,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.haus-am-dom.com/",
+   "adresse": "Jakordenstraße 12",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1775,
+     "fuss": {
+      "m": 2290,
+      "min": 28
+     },
+     "auto": {
+      "m": 4545,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w329198769",
+   "name": "Rhein-Hotel Sankt Martin",
+   "typ": "Hotel",
+   "lat": 50.93816,
+   "lon": 6.962378,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Frankenwerft 31, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1436,
+     "fuss": {
+      "m": 2294,
+      "min": 28
+     },
+     "auto": {
+      "m": 2840,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w282654465",
+   "name": "Hotel Domspitzen",
+   "typ": "Hotel",
+   "lat": 50.945337,
+   "lon": 6.958541,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Domstraße 25, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1868,
+     "fuss": {
+      "m": 2296,
+      "min": 28
+     },
+     "auto": {
+      "m": 4411,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w329041030",
+   "name": "Hotel Am Museum",
+   "typ": "Hotel",
+   "lat": 50.939651,
+   "lon": 6.959661,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Unter Taschenmacher 18-20, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1631,
+     "fuss": {
+      "m": 2298,
+      "min": 28
+     },
+     "auto": {
+      "m": 3713,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w48360660",
+   "name": "Garner Hotel Cologne Engelbertz",
+   "typ": "Hotel",
+   "lat": 50.937861,
+   "lon": 6.956586,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Obenmarspforten 1;3, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1843,
+     "fuss": {
+      "m": 2302,
+      "min": 28
+     },
+     "auto": {
+      "m": 2846,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w328165399",
+   "name": "Hotel Altstadt Bräu",
+   "typ": "Hotel",
+   "lat": 50.939554,
+   "lon": 6.959351,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1652,
+     "fuss": {
+      "m": 2312,
+      "min": 28
+     },
+     "auto": {
+      "m": 3693,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w334212716",
+   "name": "Hotel am Augustinerplatz",
+   "typ": "Hotel",
+   "lat": 50.935636,
+   "lon": 6.956295,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotel-am-augustinerplatz.de/",
+   "adresse": "Hohe Straße 30, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1888,
+     "fuss": {
+      "m": 2320,
+      "min": 28
+     },
+     "auto": {
+      "m": 3096,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w328165372",
+   "name": "CityClass Hotel am Dom",
+   "typ": "Hotel",
+   "lat": 50.939699,
+   "lon": 6.958835,
+   "sterne": 4.0,
+   "marke": "CityClass Hotels",
+   "website": "https://cityclass.de",
+   "adresse": "Am Hof 38 - 46, 50667 Köln",
+   "zimmer": "104",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1689,
+     "fuss": {
+      "m": 2353,
+      "min": 29
+     },
+     "auto": {
+      "m": 3902,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w482484333",
+   "name": "Excelsior Hotel Ernst",
+   "typ": "Hotel",
+   "lat": 50.942163,
+   "lon": 6.956345,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.excelsiorhotelernst.com/",
+   "adresse": "Trankgasse 1-5, 50667 Köln",
+   "zimmer": "138",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1903,
+     "fuss": {
+      "m": 2359,
+      "min": 28
+     },
+     "auto": {
+      "m": 3810,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w27881350",
+   "name": "Smarty Cologne Dom Hotel",
+   "typ": "Hotel",
+   "lat": 50.942381,
+   "lon": 6.955595,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.smarty-hotels.com/colognedom",
+   "adresse": "An den Dominikanern 1, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1960,
+     "fuss": {
+      "m": 2364,
+      "min": 29
+     },
+     "auto": {
+      "m": 3854,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w328165373",
+   "name": "Hotel Sion",
+   "typ": "Hotel",
+   "lat": 50.939248,
+   "lon": 6.959244,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-sion.de/",
+   "adresse": "Kleine Budengasse 15, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1657,
+     "fuss": {
+      "m": 2365,
+      "min": 29
+     },
+     "auto": {
+      "m": 3803,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w44129950",
+   "name": "CityClass Hotel Alter Markt",
+   "typ": "Hotel",
+   "lat": 50.93906,
+   "lon": 6.959606,
+   "sterne": null,
+   "marke": "CityClass Hotels",
+   "website": "https://cityclass.de",
+   "adresse": "Alter Markt 55, 50667 Köln",
+   "zimmer": "63",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1631,
+     "fuss": {
+      "m": 2368,
+      "min": 29
+     },
+     "auto": {
+      "m": 3806,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1444710629",
+   "name": "The Dom Hotel",
+   "typ": "Hotel",
+   "lat": 50.941575,
+   "lon": 6.95598,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.the-dom-hotel.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1915,
+     "fuss": {
+      "m": 2368,
+      "min": 29
+     },
+     "auto": {
+      "m": 3767,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w27881352",
+   "name": "Zur Post am Dom",
+   "typ": "Hotel",
+   "lat": 50.942242,
+   "lon": 6.955658,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Marzellenstraße 7, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1952,
+     "fuss": {
+      "m": 2378,
+      "min": 29
+     },
+     "auto": {
+      "m": 3830,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w198143387",
+   "name": "Hotel Arkadia",
+   "typ": "Hotel",
+   "lat": 50.951118,
+   "lon": 6.992862,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "http://hotel-arkadia.de/",
+   "adresse": "Gaußstraße 29, 51063 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1572,
+     "fuss": {
+      "m": 2379,
+      "min": 28
+     },
+     "auto": {
+      "m": 2668,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w44129955",
+   "name": "Hotel Bürgerhof",
+   "typ": "Hotel",
+   "lat": 50.938958,
+   "lon": 6.959458,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.buergerhof-hotel.de/",
+   "adresse": "Bürgerstraße 16-18, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1641,
+     "fuss": {
+      "m": 2380,
+      "min": 29
+     },
+     "auto": {
+      "m": 3819,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w27881348",
+   "name": "Central - Hotel am Dom",
+   "typ": "Hotel",
+   "lat": 50.942418,
+   "lon": 6.955475,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.centralamdom.de/",
+   "adresse": "An den Dominikanern 3, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1969,
+     "fuss": {
+      "m": 2384,
+      "min": 29
+     },
+     "auto": {
+      "m": 3862,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w281896499",
+   "name": "Chocolate Museum a-partments",
+   "typ": "Hotel",
+   "lat": 50.931952,
+   "lon": 6.962012,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Holzgasse 16, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1631,
+     "fuss": {
+      "m": 2393,
+      "min": 29
+     },
+     "auto": {
+      "m": 3395,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w334410818",
+   "name": "Ariane",
+   "typ": "Hotel",
+   "lat": 50.933745,
+   "lon": 6.955973,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.centro-hotels.de/de/standorte/koeln/Centro_Hotel_Ariane/Centro_Hotel_Ariane.html",
+   "adresse": "Hohe Pforte 19, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1956,
+     "fuss": {
+      "m": 2402,
+      "min": 30
+     },
+     "auto": {
+      "m": 2768,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w50456275",
+   "name": "Stern am Rathaus",
+   "typ": "Hotel",
+   "lat": 50.938714,
+   "lon": 6.959418,
+   "sterne": 1.0,
+   "marke": null,
+   "website": "https://www.stern-am-rathaus.de/",
+   "adresse": "Bürgerstraße 6, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1643,
+     "fuss": {
+      "m": 2408,
+      "min": 30
+     },
+     "auto": {
+      "m": 3846,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w144988701",
+   "name": "Hotel Merian",
+   "typ": "Hotel",
+   "lat": 50.945895,
+   "lon": 6.957882,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Allerheiligenstraße 17, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1936,
+     "fuss": {
+      "m": 2415,
+      "min": 29
+     },
+     "auto": {
+      "m": 4530,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w328264591",
+   "name": "Hilton Cologne",
+   "typ": "Hotel",
+   "lat": 50.943236,
+   "lon": 6.955462,
+   "sterne": 4.0,
+   "marke": "Hilton",
+   "website": "https://www.hilton.com/en/hotels/cgnhihi-hilton-cologne/",
+   "adresse": "Marzellenstraße 13-17, 50668 Köln",
+   "zimmer": "296",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1992,
+     "fuss": {
+      "m": 2423,
+      "min": 29
+     },
+     "auto": {
+      "m": 3955,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3358722354",
+   "name": "Legend Hotel",
+   "typ": "Hotel",
+   "lat": 50.938575,
+   "lon": 6.959316,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.legendhotel.de/",
+   "adresse": "Bürgerstraße 2, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1650,
+     "fuss": {
+      "m": 2424,
+      "min": 30
+     },
+     "auto": {
+      "m": 3863,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7155874738",
+   "name": "Boutique 003 Köln am Dom",
+   "typ": "Hotel",
+   "lat": 50.942144,
+   "lon": 6.955403,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Andreaskloster 6/8, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1967,
+     "fuss": {
+      "m": 2427,
+      "min": 29
+     },
+     "auto": {
+      "m": 3822,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w334607024",
+   "name": "art'otel cologne",
+   "typ": "Hotel",
+   "lat": 50.931009,
+   "lon": 6.963094,
+   "sterne": null,
+   "marke": "Art'otel",
+   "website": "https://www.artotels.com/hotels/gercoart",
+   "adresse": "Holzmarkt 4, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1614,
+     "fuss": {
+      "m": 2434,
+      "min": 29
+     },
+     "auto": {
+      "m": 3067,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w101588065",
+   "name": "Appartel am Dom",
+   "typ": "Hotel",
+   "lat": 50.945661,
+   "lon": 6.957866,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.appartelamdom.de/",
+   "adresse": "Allerheiligenstraße 2, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1926,
+     "fuss": {
+      "m": 2435,
+      "min": 30
+     },
+     "auto": {
+      "m": 4529,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n377684591",
+   "name": "A&O Köln Dom",
+   "typ": "Hotel",
+   "lat": 50.941519,
+   "lon": 6.954854,
+   "sterne": null,
+   "marke": "A&O",
+   "website": "https://www.aohostels.com/de/koeln/koeln-dom/",
+   "adresse": "Komödienstraße 19-21, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1992,
+     "fuss": {
+      "m": 2448,
+      "min": 30
+     },
+     "auto": {
+      "m": 3743,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w30776610",
+   "name": "Hotel Eden am Hof",
+   "typ": "Hotel",
+   "lat": 50.939774,
+   "lon": 6.957359,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-eden.de/",
+   "adresse": "Am Hof 18, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1793,
+     "fuss": {
+      "m": 2453,
+      "min": 30
+     },
+     "auto": {
+      "m": 3248,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n566134994",
+   "name": "Opera",
+   "typ": "Hotel",
+   "lat": 50.937224,
+   "lon": 6.954251,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.operahotel.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2010,
+     "fuss": {
+      "m": 2453,
+      "min": 30
+     },
+     "auto": {
+      "m": 3490,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w236587330",
+   "name": "Domblick Garni",
+   "typ": "Hotel",
+   "lat": 50.946151,
+   "lon": 6.959115,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Domstraße 28, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1871,
+     "fuss": {
+      "m": 2464,
+      "min": 31
+     },
+     "auto": {
+      "m": 4508,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w27881361",
+   "name": "Sandmanns",
+   "typ": "Hotel",
+   "lat": 50.942453,
+   "lon": 6.955199,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-sandmanns.de/",
+   "adresse": "An den Dominikanern 7, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1989,
+     "fuss": {
+      "m": 2466,
+      "min": 30
+     },
+     "auto": {
+      "m": 3842,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w282923281",
+   "name": "Domstern",
+   "typ": "Hotel",
+   "lat": 50.946077,
+   "lon": 6.959149,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.domstern.de/",
+   "adresse": "Domstraße 26, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1865,
+     "fuss": {
+      "m": 2472,
+      "min": 31
+     },
+     "auto": {
+      "m": 4500,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w86415853",
+   "name": "Hotel Heinzelmännchen",
+   "typ": "Hotel",
+   "lat": 50.933058,
+   "lon": 6.956049,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-heinzelmaennchen.com/",
+   "adresse": "Hohe Pforte 5-7, 50676 Köln",
+   "zimmer": "21",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1973,
+     "fuss": {
+      "m": 2485,
+      "min": 31
+     },
+     "auto": {
+      "m": 3210,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w88338266",
+   "name": "Hotel Callas am Dom",
+   "typ": "Hotel",
+   "lat": 50.939905,
+   "lon": 6.956174,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.callashotel.de/",
+   "adresse": "Hohe Straße 137, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1877,
+     "fuss": {
+      "m": 2500,
+      "min": 31
+     },
+     "auto": {
+      "m": 3532,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w247084449",
+   "name": "Leonardo Hotel",
+   "typ": "Hotel",
+   "lat": 50.94794,
+   "lon": 7.005746,
+   "sterne": null,
+   "marke": "Leonardo Boutique",
+   "website": "https://www.leonardo-hotels.de/deutschland-hotels/hotel-koln/koln-hotel",
+   "adresse": "Waldecker Straße 11-15, 51065 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1919,
+     "fuss": {
+      "m": 2514,
+      "min": 32
+     },
+     "auto": {
+      "m": 2664,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14069223788",
+   "name": "Station",
+   "typ": "Hotel",
+   "lat": 50.944061,
+   "lon": 6.956073,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hostel-cologne.de/",
+   "adresse": "Marzellenstraße 44-56, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1978,
+     "fuss": {
+      "m": 2514,
+      "min": 31
+     },
+     "auto": {
+      "m": 4045,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w144905099",
+   "name": "Savoy Boardinghouse",
+   "typ": "Hotel",
+   "lat": 50.946455,
+   "lon": 6.956675,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Eigelstein 22, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2039,
+     "fuss": {
+      "m": 2527,
+      "min": 31
+     },
+     "auto": {
+      "m": 4104,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w328265553",
+   "name": "Drei Könige am Dom",
+   "typ": "Hotel",
+   "lat": 50.944211,
+   "lon": 6.956157,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.drei-koenige-hotel.de",
+   "adresse": "Marzellenstraße 58-60, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1977,
+     "fuss": {
+      "m": 2531,
+      "min": 31
+     },
+     "auto": {
+      "m": 4063,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w868033250",
+   "name": "Urban Loft",
+   "typ": "Hotel",
+   "lat": 50.94653,
+   "lon": 6.955919,
+   "sterne": null,
+   "marke": null,
+   "website": "https://urbanlofthotels.com/cologne",
+   "adresse": "Eigelstein 41, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2090,
+     "fuss": {
+      "m": 2542,
+      "min": 31
+     },
+     "auto": {
+      "m": 4163,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w282292944",
+   "name": "Hotel Eigel",
+   "typ": "Hotel",
+   "lat": 50.946644,
+   "lon": 6.956303,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Eigelstein 45, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2072,
+     "fuss": {
+      "m": 2545,
+      "min": 31
+     },
+     "auto": {
+      "m": 4086,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w32949877",
+   "name": "Hotel Königshof",
+   "typ": "Hotel",
+   "lat": 50.940076,
+   "lon": 6.955709,
+   "sterne": null,
+   "marke": null,
+   "website": "https://arthouse-koenigshof.de/",
+   "adresse": "Richartzstraße 14-16, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1911,
+     "fuss": {
+      "m": 2546,
+      "min": 32
+     },
+     "auto": {
+      "m": 3548,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w282654372",
+   "name": "DJH Jugendherberge Pathpoint Cologne - Backpacker Hostel",
+   "typ": "Hostel",
+   "lat": 50.946176,
+   "lon": 6.957969,
+   "sterne": null,
+   "marke": "Deutsches Jugendherbergswerk",
+   "website": "https://www.pathpoint-cologne.de/",
+   "adresse": "Allerheiligenstraße 15, 50668 Köln",
+   "zimmer": "34",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1944,
+     "fuss": {
+      "m": 2562,
+      "min": 32
+     },
+     "auto": {
+      "m": 4057,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w144886425",
+   "name": "Savoy Hotel",
+   "typ": "Hotel",
+   "lat": 50.94648,
+   "lon": 6.957131,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.savoy.de/",
+   "adresse": "Turiner Straße 9, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2011,
+     "fuss": {
+      "m": 2568,
+      "min": 32
+     },
+     "auto": {
+      "m": 3982,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w37863946",
+   "name": "A&O Köln Hauptbahnhof",
+   "typ": "Hotel",
+   "lat": 50.945412,
+   "lon": 6.955431,
+   "sterne": null,
+   "marke": "A&O",
+   "website": "https://www.aohostels.com/de/koeln/koeln-hauptbahnhof/",
+   "adresse": "Ursulaplatz 10-12, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2072,
+     "fuss": {
+      "m": 2572,
+      "min": 32
+     },
+     "auto": {
+      "m": 4222,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12724961002",
+   "name": "Premier Inn Köln City Centre",
+   "typ": "Hotel",
+   "lat": 50.945191,
+   "lon": 6.955349,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/de/de/hotels/deutschland/nordrhein-westfalen/koeln/koln-city-centre.html",
+   "adresse": "Ursulaplatz 9-11",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2068,
+     "fuss": {
+      "m": 2576,
+      "min": 32
+     },
+     "auto": {
+      "m": 4225,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w27274660",
+   "name": "Lindner Hotel Cologne Am Dom",
+   "typ": "Hotel",
+   "lat": 50.943713,
+   "lon": 6.954305,
+   "sterne": 4.0,
+   "marke": "Hyatt",
+   "website": "https://www.hyatt.com/jdv-by-hyatt/en-US/cgnjr-lindner-hotel-cologne-am-dom",
+   "adresse": "An den Dominikanern 4a, 50668 Köln",
+   "zimmer": "130",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2085,
+     "fuss": {
+      "m": 2601,
+      "min": 32
+     },
+     "auto": {
+      "m": 3928,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w52336765",
+   "name": "NH Köln - City",
+   "typ": "Hotel",
+   "lat": 50.930742,
+   "lon": 6.962055,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.nh-hotels.de/nh/de/hotels/deutschland/koln/nh-koeln-city.html",
+   "adresse": "Holzmarkt 47, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1692,
+     "fuss": {
+      "m": 2605,
+      "min": 31
+     },
+     "auto": {
+      "m": 3046,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w37863948",
+   "name": "Classic Hotel Harmonie",
+   "typ": "Hotel",
+   "lat": 50.945325,
+   "lon": 6.954885,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.classic-hotel-harmonie.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2104,
+     "fuss": {
+      "m": 2607,
+      "min": 32
+     },
+     "auto": {
+      "m": 4256,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w37863938",
+   "name": "Star am Dom",
+   "typ": "Hotel",
+   "lat": 50.945051,
+   "lon": 6.954803,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Ursulastraße 4-8, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2098,
+     "fuss": {
+      "m": 2616,
+      "min": 32
+     },
+     "auto": {
+      "m": 4030,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w61845063",
+   "name": "Classik Hotel Antonius",
+   "typ": "Hotel",
+   "lat": 50.948207,
+   "lon": 6.959888,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Dagobertstraße 32, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1941,
+     "fuss": {
+      "m": 2622,
+      "min": 33
+     },
+     "auto": {
+      "m": 4239,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w289396897",
+   "name": "The New Yorker Hotel",
+   "typ": "Hotel",
+   "lat": 50.955006,
+   "lon": 6.99337,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.thenewyorker.de/",
+   "adresse": "Deutz-Mülheimer Straße 204, 51063 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1982,
+     "fuss": {
+      "m": 2628,
+      "min": 31
+     },
+     "auto": {
+      "m": 4419,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w176030615",
+   "name": "Aparthotel Adagio Köln City",
+   "typ": "Hotel",
+   "lat": 50.93198,
+   "lon": 6.955013,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.adagio-city.com/gb/hotel-8288-aparthotel-adagio-koln-city/index.shtml",
+   "adresse": "Blaubach 3, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2080,
+     "fuss": {
+      "m": 2641,
+      "min": 33
+     },
+     "auto": {
+      "m": 2898,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w328259591",
+   "name": "Hotel Am Römerbrunnen",
+   "typ": "Hotel",
+   "lat": 50.941646,
+   "lon": 6.9514,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.domhotel-koeln.com/",
+   "adresse": "Komödienstraße 54, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2233,
+     "fuss": {
+      "m": 2675,
+      "min": 33
+     },
+     "auto": {
+      "m": 3960,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w29188201",
+   "name": "PhiLeRo Hotel Köln",
+   "typ": "Hotel",
+   "lat": 50.939532,
+   "lon": 7.017172,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.philerohotel-koeln.de/",
+   "adresse": "Bennoplatz 2, 51103 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2407,
+     "fuss": {
+      "m": 2691,
+      "min": 35
+     },
+     "auto": {
+      "m": 2799,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w282396915",
+   "name": "Santo",
+   "typ": "Hotel",
+   "lat": 50.948325,
+   "lon": 6.958819,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Dagobertstraße 20-26, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2010,
+     "fuss": {
+      "m": 2696,
+      "min": 34
+     },
+     "auto": {
+      "m": 4317,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w26987801",
+   "name": "Motel One Köln-Neumarkt",
+   "typ": "Hotel",
+   "lat": 50.935778,
+   "lon": 6.951145,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/koeln/hotel-koeln-neumarkt/",
+   "adresse": "Cäcilienstraße 32, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2243,
+     "fuss": {
+      "m": 2706,
+      "min": 33
+     },
+     "auto": {
+      "m": 3808,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w281938370",
+   "name": "Hotel La Isla",
+   "typ": "Hotel",
+   "lat": 50.947432,
+   "lon": 6.955986,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Eintrachtstraße 4, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2131,
+     "fuss": {
+      "m": 2738,
+      "min": 34
+     },
+     "auto": {
+      "m": 4412,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r88211",
+   "name": "Mercure Severinshof",
+   "typ": "Hotel",
+   "lat": 50.929556,
+   "lon": 6.956599,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": "https://www.accorhotels.com/de/hotel-1206-mercure-hotel-severinshof-koeln-city/index.shtml",
+   "adresse": "Kleine Spitzengasse 1, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2090,
+     "fuss": {
+      "m": 2743,
+      "min": 35
+     },
+     "auto": {
+      "m": 3254,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w176030619",
+   "name": "Motel One",
+   "typ": "Hotel",
+   "lat": 50.931427,
+   "lon": 6.95481,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/",
+   "adresse": "Tel-Aviv-Straße 6, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2116,
+     "fuss": {
+      "m": 2745,
+      "min": 35
+     },
+     "auto": {
+      "m": 3008,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w353947476",
+   "name": "Marriott Courtyard Cologne",
+   "typ": "Hotel",
+   "lat": 50.948889,
+   "lon": 6.958636,
+   "sterne": null,
+   "marke": "Marriott",
+   "website": "http://www.marriott.com/hotels/travel/cgncy-courtyard-cologne/",
+   "adresse": "Dagobertstraße 23-29, 50668 Köln",
+   "zimmer": "236",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2056,
+     "fuss": {
+      "m": 2787,
+      "min": 35
+     },
+     "auto": {
+      "m": 4375,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13934960484",
+   "name": "Apartment Hotel Citylight",
+   "typ": "Hotel",
+   "lat": 50.940064,
+   "lon": 6.951016,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelcitylight.de/",
+   "adresse": "Kupfergasse 4, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2239,
+     "fuss": {
+      "m": 2804,
+      "min": 34
+     },
+     "auto": {
+      "m": 3977,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w328812473",
+   "name": "Humboldt 1",
+   "typ": "Hotel",
+   "lat": 50.940107,
+   "lon": 6.951023,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kupfergasse 4, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2239,
+     "fuss": {
+      "m": 2804,
+      "min": 34
+     },
+     "auto": {
+      "m": 3977,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w328812460",
+   "name": "Humboldt1 Palais-Hotel",
+   "typ": "Hotel",
+   "lat": 50.94012,
+   "lon": 6.950854,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.humboldt1.de/hotel/",
+   "adresse": "Kupfergasse 10, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2250,
+     "fuss": {
+      "m": 2816,
+      "min": 35
+     },
+     "auto": {
+      "m": 3989,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w282647888",
+   "name": "Hotel City",
+   "typ": "Hotel",
+   "lat": 50.946491,
+   "lon": 6.954385,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ursulagartenstraße 26, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2186,
+     "fuss": {
+      "m": 2826,
+      "min": 35
+     },
+     "auto": {
+      "m": 4288,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w328487147",
+   "name": "Cerano City Hotel",
+   "typ": "Hotel",
+   "lat": 50.94079,
+   "lon": 6.94918,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.cerano-hotels.de/",
+   "adresse": "Elisenstraße 16, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2374,
+     "fuss": {
+      "m": 2864,
+      "min": 35
+     },
+     "auto": {
+      "m": 3991,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w36822579",
+   "name": "Hotel Europäischer Hof",
+   "typ": "Hotel",
+   "lat": 50.940937,
+   "lon": 6.950134,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.europaeischerhof-koeln.de/",
+   "adresse": "Appellhofplatz 31, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2310,
+     "fuss": {
+      "m": 2870,
+      "min": 35
+     },
+     "auto": {
+      "m": 3697,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n605011588",
+   "name": "City Pension Storch II",
+   "typ": "Hotel",
+   "lat": 50.948821,
+   "lon": 6.955684,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.city-pension.com/",
+   "adresse": "Im Stavenhof 22, Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2226,
+     "fuss": {
+      "m": 2891,
+      "min": 36
+     },
+     "auto": {
+      "m": 4451,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4692617942",
+   "name": "Kölner Pension",
+   "typ": "Pension",
+   "lat": 50.9484,
+   "lon": 6.954296,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.koelner-pension.de/",
+   "adresse": "Weidengasse 54, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2286,
+     "fuss": {
+      "m": 2892,
+      "min": 36
+     },
+     "auto": {
+      "m": 4639,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w29214631",
+   "name": "Appartment Service Das Köln",
+   "typ": "Hotel",
+   "lat": 50.937962,
+   "lon": 6.949657,
+   "sterne": null,
+   "marke": null,
+   "website": "https://daskoeln.com",
+   "adresse": "Hämergasse 4-14, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2327,
+     "fuss": {
+      "m": 2896,
+      "min": 36
+     },
+     "auto": {
+      "m": 3494,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w281938423",
+   "name": "Hotel Ziegenhagen",
+   "typ": "Hotel",
+   "lat": 50.947991,
+   "lon": 6.954369,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Plankgasse 62, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2260,
+     "fuss": {
+      "m": 2897,
+      "min": 36
+     },
+     "auto": {
+      "m": 4644,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w159178122",
+   "name": "Koncept Hotel International",
+   "typ": "Hotel",
+   "lat": 50.930643,
+   "lon": 6.952395,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.koncepthotels.com/hotel-international-koeln/",
+   "adresse": "Blaubach 13, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2305,
+     "fuss": {
+      "m": 2925,
+      "min": 37
+     },
+     "auto": {
+      "m": 3165,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w282449462",
+   "name": "SUN",
+   "typ": "Hotel",
+   "lat": 50.946831,
+   "lon": 6.952125,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Plankgasse 7, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2346,
+     "fuss": {
+      "m": 2927,
+      "min": 36
+     },
+     "auto": {
+      "m": 4846,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w45830808",
+   "name": "Wasserturm Hotel Cologne, Curio Collection by Hilton",
+   "typ": "Hotel",
+   "lat": 50.931612,
+   "lon": 6.951728,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hilton.com/en/hotels/cgnwtqq-wasserturm-hotel-cologne/",
+   "adresse": "Kaygasse 2, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2311,
+     "fuss": {
+      "m": 2936,
+      "min": 37
+     },
+     "auto": {
+      "m": 3440,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w100036387",
+   "name": "Premier Inn Köln City Süd",
+   "typ": "Hotel",
+   "lat": 50.930163,
+   "lon": 6.953729,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/de/de/hotels/deutschland/nordrhein-westfalen/koeln/koeln-city-sued.html",
+   "adresse": "Perlengraben 2, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2240,
+     "fuss": {
+      "m": 2950,
+      "min": 38
+     },
+     "auto": {
+      "m": 3358,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w252798067",
+   "name": "Novotel Koeln City",
+   "typ": "Hotel",
+   "lat": 50.926807,
+   "lon": 6.963497,
+   "sterne": 4.0,
+   "marke": "Novotel",
+   "website": "https://all.accor.com/hotel/3127/index.de.shtml",
+   "adresse": "Bayenstraße 51, 50678 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1876,
+     "fuss": {
+      "m": 2964,
+      "min": 36
+     },
+     "auto": {
+      "m": 4093,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w228007565",
+   "name": "Mercure Hotel",
+   "typ": "Hotel",
+   "lat": 50.951932,
+   "lon": 6.963992,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": null,
+   "adresse": "Belfortstraße 2, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1998,
+     "fuss": {
+      "m": 2978,
+      "min": 37
+     },
+     "auto": {
+      "m": 4395,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w33512584",
+   "name": "Hotel Altera Pars",
+   "typ": "Hotel",
+   "lat": 50.935128,
+   "lon": 6.947514,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.alterapars-koeln.de/",
+   "adresse": "Thieboldsgasse 133, 50676 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2505,
+     "fuss": {
+      "m": 3007,
+      "min": 37
+     },
+     "auto": {
+      "m": 3994,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w249539226",
+   "name": "Hotel Coellner Hof",
+   "typ": "Hotel",
+   "lat": 50.949873,
+   "lon": 6.955677,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Hansaring 100, 50670 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2289,
+     "fuss": {
+      "m": 3017,
+      "min": 38
+     },
+     "auto": {
+      "m": 4628,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2420772655",
+   "name": "Hansadom",
+   "typ": "Hotel",
+   "lat": 50.949665,
+   "lon": 6.954883,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Hansaring 96, 50670 Köln",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2323,
+     "fuss": {
+      "m": 3041,
+      "min": 38
+     },
+     "auto": {
+      "m": 4688,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4366727990",
+   "name": "Hotel Garni Emir",
+   "typ": "Hotel",
+   "lat": 50.94934,
+   "lon": 6.953905,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-emir.de/",
+   "adresse": "Hansaring 82",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2362,
+     "fuss": {
+      "m": 3069,
+      "min": 39
+     },
+     "auto": {
+      "m": 4766,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1184048365",
+   "name": "Mecure",
+   "typ": "Hotel",
+   "lat": 50.952163,
+   "lon": 6.962908,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": "https://www.mercure-hotel-koeln-belfortstrasse.de/",
+   "adresse": "Belfortstraße 9, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2068,
+     "fuss": {
+      "m": 3092,
+      "min": 38
+     },
+     "auto": {
+      "m": 4661,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w328845298",
+   "name": "Hotel Glockengasse",
+   "typ": "Hotel",
+   "lat": 50.938629,
+   "lon": 6.949848,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Glockengasse 64-66, 50667 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2314,
+     "fuss": {
+      "m": 3097,
+      "min": 39
+     },
+     "auto": {
+      "m": 3965,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w250353206",
+   "name": "Hotel Viktoria",
+   "typ": "Hotel",
+   "lat": 50.953667,
+   "lon": 6.968868,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelviktoria.com",
+   "adresse": "Worringer Straße 23, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1955,
+     "fuss": {
+      "m": 3126,
+      "min": 39
+     },
+     "auto": {
+      "m": 4482,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12148112252",
+   "name": "Villa Sophia",
+   "typ": "Hotel",
+   "lat": 50.951727,
+   "lon": 6.960544,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelvillasophia.de/",
+   "adresse": "Riehler Straße 8, 50668 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2150,
+     "fuss": {
+      "m": 3226,
+      "min": 40
+     },
+     "auto": {
+      "m": 4575,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n535560624",
+   "name": "HOPPER Hotel St. Josef",
+   "typ": "Hotel",
+   "lat": 50.924562,
+   "lon": 6.960532,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hopper.de/hotel-st-josef/",
+   "adresse": "Dreikönigenstraße 1-3, 50678 Köln",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2199,
+     "fuss": {
+      "m": 3362,
+      "min": 41
+     },
+     "auto": {
+      "m": 4216,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n442702966",
+   "name": "Accent Severin Hotel",
+   "typ": "Hotel",
+   "lat": 50.924438,
+   "lon": 6.958515,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Severinstraße 61, 50678 Köln",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T15:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2311,
+     "fuss": {
+      "m": 3377,
+      "min": 42
+     },
+     "auto": {
+      "m": 4518,
+      "min": 7
+     }
+    }
+   ]
+  }
+ ]
+}
