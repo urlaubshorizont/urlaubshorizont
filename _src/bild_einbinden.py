@@ -26,6 +26,18 @@ DATEI = os.path.join(ROOT, "_daten", "bilder.json")
 UA = "urlaubsweiser.de-bilder/1.0 (+https://urlaubsweiser.de)"
 
 
+def teilbild(img, pos="center"):
+    """Ausschnitt 1200 x 630 (1,91 : 1). pos wie CSS object-position, z. B. "center 40%" (nur die Höhe zählt)."""
+    w, h = 1200, 630
+    f = max(w / img.width, h / img.height)
+    b = img.resize((round(img.width * f), round(img.height * f)), Image.LANCZOS)
+    teile = pos.split()
+    y_anteil = float(teile[1].rstrip("%")) / 100 if len(teile) > 1 and teile[1].endswith("%") else 0.5
+    x0 = (b.width - w) // 2
+    y0 = round((b.height - h) * y_anteil)
+    return b.crop((x0, y0, x0 + w, y0 + h))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("schluessel")
@@ -59,12 +71,20 @@ def main():
         dateien[breite] = rel
         print(f"{rel}: {b.width}x{b.height}, {os.path.getsize(os.path.join(ROOT, rel)) // 1024} KB")
 
+    # Vorschaubild zum Teilen (og:image): 1200 x 630 als JPEG, das lesen alle Dienste
+    rel = f"bilder/{name}-teilen.jpg"
+    teilbild(img, a.pos).save(os.path.join(ROOT, rel), "JPEG", quality=82, optimize=True, progressive=True)
+    dateien["teilen"] = rel
+    print(f"{rel}: 1200x630, {os.path.getsize(os.path.join(ROOT, rel)) // 1024} KB")
+
     daten = {}
     if os.path.exists(DATEI):
         with open(DATEI, encoding="utf-8") as f:
             daten = json.load(f)
+    alt = daten.get(a.schluessel, {})
     daten[a.schluessel] = {
-        "gross": dateien[1800], "klein": dateien[900], "alt": a.alt, "pos": a.pos,
+        **{k: v for k, v in alt.items() if k in ("text",)},   # Einstellungen von Hand bleiben erhalten
+        "gross": dateien[1800], "klein": dateien[900], "teilen": dateien["teilen"], "alt": a.alt, "pos": a.pos,
         "fotograf": a.fotograf, "fotograf_url": a.fotograf_url, "quelle": a.quelle, "seite": a.seite,
         "lizenz": a.lizenz, "lizenz_url": a.lizenz_url, "bild_url": a.bild_url,
         "abruf": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),

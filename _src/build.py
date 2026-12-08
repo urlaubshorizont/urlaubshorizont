@@ -266,7 +266,7 @@ PEXELS = (' Fotos bereitgestellt von <a href="https://www.pexels.com" rel="noope
           if any(b.get("quelle") == "Pexels" for b in BILDER.values()) else "")
 
 
-def page(path, title, desc, body, active="", index=True, jsonld=None, farbe=None):
+def page(path, title, desc, body, active="", index=True, jsonld=None, farbe=None, teilen=None):
     depth = path.count("/")
     root = "../" * depth
     gtag = SITE.get("google_tag")
@@ -278,6 +278,12 @@ def page(path, title, desc, body, active="", index=True, jsonld=None, farbe=None
     canonical = SITE["url"] + "/" + (path[:-len("index.html")] if path.endswith("index.html") else path)
     verify = (f'<meta name="p:domain_verify" content="{E(SITE["pinterest_verify"])}">'
               if SITE.get("pinterest_verify") else "")
+    og_bild = ""
+    if teilen and teilen.get("teilen"):   # Vorschaubild beim Teilen (WhatsApp, Pinterest, Facebook)
+        og_bild = (f'<meta property="og:image" content="{SITE["url"]}/{teilen["teilen"]}">'
+                   f'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+                   f'<meta property="og:image:alt" content="{E(teilen["alt"])}">'
+                   f'<meta name="twitter:card" content="summary_large_image">')
     ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>'
                  for x in (jsonld or []))
     bereich = "anlass" if active in NISCHEN else active
@@ -302,6 +308,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None, farbe=None
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:locale" content="de_DE">
+{og_bild}
 {verify}
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{root}apple-touch-icon.png">
@@ -920,9 +927,13 @@ def baue_start(orte, aktive):
   <div><h2>Reiseziele</h2><ul class="verwandt">{ziele}</ul><p><a href="reiseziele/">Alle Reiseziele</a></p></div>
   <div><h2>Ratgeber</h2><ul class="orte">{ratgeber_liste("")}</ul></div>
 </section>"""
-    write("index.html", page("index.html", f"{SITE['name']}: {SITE['claim']}",
-                             "Hotels in der Nähe von Flughäfen, Kreuzfahrtterminals, Arenen und Messen, "
-                             "mit berechnetem Fußweg und Fahrzeit.", body, "home"))
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/",
+           "inLanguage": "de-DE", "description": st["seo_beschreibung"]},
+          {"@context": "https://schema.org", "@type": "Organization", "name": SITE["name"], "url": SITE["url"] + "/",
+           "logo": SITE["url"] + "/logo/zeichen-512.png",
+           "sameAs": [x for x in (SITE.get("pinterest"),) if x]}]
+    write("index.html", page("index.html", st["seo_titel"], st["seo_beschreibung"], body, "home",
+                             jsonld=ld, teilen=bild("start")))
 
 
 def baue_textseiten():

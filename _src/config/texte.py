@@ -7,6 +7,10 @@ Stimme (Entscheidung 07.12.2026): alle Texte allgemein, ohne Ich und ohne Wir. N
 
 STARTSEITE = {
     "titel": "Hotels mit kurzen Wegen",
+    # Für Suchmaschinen und Vorschau beim Teilen (Title bis etwa 60 Zeichen, Beschreibung 140 bis 155)
+    "seo_titel": "Hotels mit kurzen Wegen | Urlaubsweiser",
+    "seo_beschreibung": ("Urlaubsweiser.de vergleicht Hotels nach dem Weg zum Strand, Flughafen, Kreuzfahrtterminal "
+                         "oder zur Arena. Fußweg und Fahrzeit aus Kartendaten berechnet."),
     "lead": ("Urlaubsweiser.de vergleicht Hotels danach, wie weit sie vom Strand, Kreuzfahrtterminal, Flughafen oder "
              "einer Arena entfernt sind. Fußweg und Fahrzeit sind aus Kartendaten berechnet. "
              "Hier findest du dein passendes Hotel mit kurzen Wegen."),
