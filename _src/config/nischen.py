@@ -10,6 +10,7 @@ Felder je Anker:
             name, osm = Overpass-Filter zum Auffinden, lat/lon = Suchmitte (nur ungefähr;
             die genaue Lage und die Eingänge holt die Pipeline aus OpenStreetMap),
             terminal_namen = optionales Namensmuster der Passagierterminals (Flughafen)
+  ohne      optional: Namen, die keine Unterkunft sind und ausgeblendet werden (z. B. Lounges in OSM als hotel)
   fakten    öffentlich recherchierte Fakten (Parkpreise, Anfahrt) mit quelle + stand; leer = kein Kasten
 """
 
@@ -60,6 +61,15 @@ NISCHEN = {
         "radius": 2500, "verkehr": "fuss", "linie": "kern",
         "kriterien": [],
     },
+    "strand": {
+        "slug": "hotels-am-strand",
+        "titel": "Hotels am Strand",
+        "kurz": "Hotels in klassischen Urlaubsorten, sortiert nach dem Fußweg zum nächsten Strand.",
+        "h1": "Hotels am Strand in {name}",
+        "seitentitel": "Hotels am Strand in {name}, {ort}: Fußweg zum Meer",
+        "radius": 2000, "verkehr": "fuss", "nur_fuss": True, "linie": "kern",
+        "kriterien": [],
+    },
     # Zweite Linie: braucht Ausstattungsdaten aus Feeds (OpenStreetMap kennt z. B. „Whirlpool im Zimmer“ nicht).
     "wellness": {
         "slug": "wellness-zu-zweit",
@@ -92,7 +102,7 @@ ANKER = [
                 "quelle_name": "Hamburg Airport", "stand": "Dezember 2026"}},
     {"id": "frankfurt", "nische": "flughafen", "name": "Flughafen Frankfurt", "ort": "Frankfurt am Main", "code": "FRA",
      "punkte": [_t("Terminals", TERMINAL, 50.0510, 8.5720)]},
-    {"id": "muenchen", "nische": "flughafen", "name": "Flughafen München", "ort": "München", "code": "MUC",
+    {"id": "muenchen", "nische": "flughafen", "name": "Flughafen München", "ort": "München", "code": "MUC", "ohne": ["VIP Wing"],
      "punkte": [_t("Terminals", TERMINAL, 48.3537, 11.7860)]},
     {"id": "duesseldorf", "nische": "flughafen", "name": "Flughafen Düsseldorf", "ort": "Düsseldorf", "code": "DUS",
      "punkte": [_t("Terminals", TERMINAL, 51.2790, 6.7660)]},
@@ -152,3 +162,14 @@ ANKER = [
     {"id": "messe-muenchen", "nische": "event", "name": "Messe München", "ort": "München",
      "punkte": [_t("Messe München", 'nwr["name"~"Messe München",i]', 48.1360, 11.6950)]},
 ]
+
+
+# Strandorte aus der Reiseziel-Liste: je Ort ein Anker, Ziel sind alle Strände (natural=beach) im Umkreis
+from reiseziele import ZIELE  # noqa: E402
+
+for _z in ZIELE:
+    for _o in _z["orte"]:
+        ANKER.append({"id": f"{_z['slug']}-{_o['id']}", "nische": "strand", "name": _o["name"], "ort": _z["name"],
+                      "ziel": _z["slug"], "land": _z["land"],
+                      "punkte": [{"name": "Strand", "art": "strand", "osm": 'nwr["natural"="beach"]',
+                                  "lat": _o["lat"], "lon": _o["lon"]}]})

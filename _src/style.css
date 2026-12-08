@@ -87,6 +87,13 @@ main > section.start.nah { margin-top: 1.75rem; }
 .anlass .bald { margin: auto 0 0; color: var(--muted); font-size: .9rem; font-style: italic; }
 body.n-wellness, .n-wellness { --akzent: #7A5C99; }
 body.n-hund, .n-hund { --akzent: #9A6B2F; }
+body.n-strand, .n-strand { --akzent: #1F7FA0; }
+body.n-reisezeit, .n-reisezeit { --akzent: #C0612B; }
+.tabelle { overflow-x: auto; }
+table.klima td { white-space: nowrap; }
+table.klima th small { display: block; color: var(--muted); font-weight: 400; font-size: .85rem; }
+.monate { display: flex; flex-wrap: wrap; gap: .3rem .8rem; }
+.monate a[aria-current] { font-weight: 700; text-decoration: none; color: var(--ink, inherit); }
 
 /* Ortsliste (Start und Übersicht) */
 .orte { list-style: none; margin: .5rem 0 0; padding: 0; border-top: 1px solid var(--line); }

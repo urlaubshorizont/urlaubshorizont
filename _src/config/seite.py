@@ -3,7 +3,7 @@ SITE = {
     "name": "Urlaubsweiser",
     "domain": "urlaubsweiser.de",
     "url": "https://urlaubsweiser.de",
-    "claim": "Hotels für den Anlass: Flughafen, Kreuzfahrt, Konzert und Messe",
+    "claim": "Hotels mit kurzen Wegen zu Strand, Flughafen, Schiff und Arena",
     "autor": "Steffen",           # Vorname in Texten; voller Name nur im Impressum
     "email": "info@urlaubsweiser.de",
     "pinterest": "https://de.pinterest.com/Urlaubsweiser/",              # Profil-Link, leer = kein Link

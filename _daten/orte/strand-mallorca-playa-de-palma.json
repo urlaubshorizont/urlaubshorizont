@@ -1,0 +1,2628 @@
+{
+ "anker": {
+  "id": "mallorca-playa-de-palma",
+  "nische": "strand",
+  "name": "Playa de Palma",
+  "ort": "Mallorca",
+  "ziel": "mallorca",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 39.523,
+   "lon": 2.746,
+   "gefunden": true,
+   "lat_osm": 39.519572,
+   "lon_osm": 2.740954,
+   "ziele": [
+    [
+     39.506264,
+     2.751323
+    ],
+    [
+     39.520555,
+     2.739988
+    ],
+    [
+     39.521422,
+     2.739005
+    ],
+    [
+     39.517212,
+     2.743415
+    ],
+    [
+     39.519572,
+     2.740954
+    ],
+    [
+     39.50739,
+     2.750643
+    ],
+    [
+     39.525029,
+     2.734983
+    ],
+    [
+     39.516413,
+     2.744305
+    ],
+    [
+     39.517953,
+     2.742677
+    ],
+    [
+     39.518806,
+     2.741889
+    ],
+    [
+     39.525869,
+     2.733925
+    ],
+    [
+     39.512004,
+     2.747999
+    ],
+    [
+     39.505833,
+     2.751174
+    ],
+    [
+     39.510206,
+     2.749204
+    ],
+    [
+     39.511001,
+     2.748633
+    ],
+    [
+     39.512898,
+     2.747296
+    ],
+    [
+     39.513829,
+     2.746534
+    ],
+    [
+     39.508262,
+     2.750226
+    ],
+    [
+     39.51562,
+     2.745005
+    ],
+    [
+     39.509229,
+     2.749689
+    ],
+    [
+     39.524206,
+     2.735862
+    ],
+    [
+     39.514682,
+     2.745814
+    ],
+    [
+     39.52169,
+     2.73837
+    ],
+    [
+     39.528405,
+     2.730911
+    ],
+    [
+     39.522782,
+     2.737497
+    ],
+    [
+     39.529098,
+     2.730063
+    ],
+    [
+     39.527709,
+     2.731749
+    ],
+    [
+     39.523471,
+     2.736676
+    ],
+    [
+     39.531253,
+     2.726526
+    ],
+    [
+     39.531711,
+     2.725323
+    ],
+    [
+     39.508596,
+     2.749704
+    ],
+    [
+     39.509465,
+     2.749202
+    ],
+    [
+     39.529753,
+     2.72916
+    ],
+    [
+     39.522488,
+     2.737178
+    ],
+    [
+     39.505128,
+     2.75158
+    ],
+    [
+     39.525323,
+     2.733912
+    ]
+   ],
+   "ziel_namen": [
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de les Meravelles",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma",
+    "Platja de Palma"
+   ],
+   "strände": 6,
+   "osm_treffer": [
+    "Platja de Can Pastilla",
+    "Platja de Palma",
+    "Platja de les Meravelles",
+    "Platja de s'Arenal",
+    "Platja de s'Arenal de Llucmajor"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:11Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w371889634",
+   "name": "Marena Beach",
+   "typ": "Hotel",
+   "lat": 39.506417,
+   "lon": 2.752004,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 61,
+     "fuss": {
+      "m": 66,
+      "min": 1,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w367693118",
+   "name": "HSM Golden playa",
+   "typ": "Hotel",
+   "lat": 39.528628,
+   "lon": 2.731786,
+   "sterne": 3.0,
+   "marke": "HSM",
+   "website": "https://www.saintmichel.net/en/hsm-golden-playa/",
+   "adresse": "Carrer de Marbella 14, 07610 Playa de Palma",
+   "zimmer": "124",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 79,
+      "min": 1,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w882702140",
+   "name": "Acapulco Playa",
+   "typ": "Hotel",
+   "lat": 39.522091,
+   "lon": 2.739433,
+   "sterne": null,
+   "marke": "Grupotel Hotels & Resorts",
+   "website": null,
+   "adresse": "Carrer de la Costa Brava 2, 07610 S'Arenal",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 83,
+     "fuss": {
+      "m": 84,
+      "min": 1,
+      "ziel": "Platja de les Meravelles"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w435008205",
+   "name": "Hispania",
+   "typ": "Hotel",
+   "lat": 39.510334,
+   "lon": 2.75005,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-hispania.com/",
+   "adresse": "carrer Aiguamarina 3, 07600 Palma",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 74,
+     "fuss": {
+      "m": 84,
+      "min": 1,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w478950291",
+   "name": "Kontiki playa",
+   "typ": "Hotel",
+   "lat": 39.524883,
+   "lon": 2.7363,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 84,
+     "fuss": {
+      "m": 89,
+      "min": 1,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w435008204",
+   "name": "AYA Seahotel – Adults Only",
+   "typ": "Hotel",
+   "lat": 39.510827,
+   "lon": 2.749716,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelaya.com/",
+   "adresse": "carretera de s'Arenal, 07600 Palma",
+   "zimmer": "142",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 82,
+     "fuss": {
+      "m": 94,
+      "min": 1,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w478950289",
+   "name": "Negresco",
+   "typ": "Hotel",
+   "lat": 39.525805,
+   "lon": 2.735149,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 87,
+     "fuss": {
+      "m": 97,
+      "min": 1,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w367693115",
+   "name": "Tropical",
+   "typ": "Hotel",
+   "lat": 39.528278,
+   "lon": 2.732183,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 73,
+     "fuss": {
+      "m": 99,
+      "min": 1,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w151995059",
+   "name": "Universal Hotel Neptuno – Adults Only",
+   "typ": "Hotel",
+   "lat": 39.514311,
+   "lon": 2.747108,
+   "sterne": 4.0,
+   "marke": "Universal Beach Hotels",
+   "website": "https://www.universalbeachhotels.com/en/hoteles/universal-hotel-neptuno-adults-only",
+   "adresse": "Carrer del Llaüt 34, 07600 Palma",
+   "zimmer": "114",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 73,
+     "fuss": {
+      "m": 117,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1158431385",
+   "name": "Cabot Playa Grande",
+   "typ": "Hotel",
+   "lat": 39.509943,
+   "lon": 2.750397,
+   "sterne": 3.0,
+   "marke": "Cabot Hotels",
+   "website": "https://www.cabot-hotels.com/es/hoteles/playa-de-palma/cabot-playa-grande/",
+   "adresse": "carrer Aiguamarina 8, 07600 Palma",
+   "zimmer": "54",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 100,
+     "fuss": {
+      "m": 128,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4953035123",
+   "name": "Hotel iris",
+   "typ": "Hotel",
+   "lat": 39.506083,
+   "lon": 2.752737,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 123,
+     "fuss": {
+      "m": 128,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w371889636",
+   "name": "Iris",
+   "typ": "Hotel",
+   "lat": 39.506516,
+   "lon": 2.752564,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotelirismallorca.com/es/",
+   "adresse": "Carrer d'Amílcar 3, Palma",
+   "zimmer": "61",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 110,
+     "fuss": {
+      "m": 133,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1238661949",
+   "name": "Sol de Mallorca",
+   "typ": "Hotel",
+   "lat": 39.506403,
+   "lon": 2.752791,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer d'Amílcar 5, 07600 Palma",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 127,
+     "fuss": {
+      "m": 134,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w951736284",
+   "name": "Garonda",
+   "typ": "Hotel",
+   "lat": 39.520328,
+   "lon": 2.741339,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 90,
+     "fuss": {
+      "m": 135,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w143828115",
+   "name": "MySeaHouse Flamingo",
+   "typ": "Hotel",
+   "lat": 39.515397,
+   "lon": 2.746399,
+   "sterne": 4.0,
+   "marke": "MSH Hotels",
+   "website": "https://www.myseahouseflamingo.com/",
+   "adresse": "carrer de la Missió de San Diego 2, 07600 Palma",
+   "zimmer": "110",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 94,
+     "fuss": {
+      "m": 140,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1284817741",
+   "name": "Xapala",
+   "typ": "Hotel",
+   "lat": 39.506393,
+   "lon": 2.7529,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 136,
+     "fuss": {
+      "m": 143,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w443678225",
+   "name": "Léman",
+   "typ": "Hotel",
+   "lat": 39.521154,
+   "lon": 2.741494,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 145,
+     "fuss": {
+      "m": 154,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w435014695",
+   "name": "Dunas Blancas",
+   "typ": "Hotel",
+   "lat": 39.509343,
+   "lon": 2.750852,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 101,
+     "fuss": {
+      "m": 156,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w974010775",
+   "name": "Aparthotel Fontanellas Playa",
+   "typ": "Hotel",
+   "lat": 39.532,
+   "lon": 2.726698,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.aparthotelfontanellas.com/",
+   "adresse": "carrer de la Caravel·la, 07610 Can Pastilla",
+   "zimmer": "227",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 84,
+     "fuss": {
+      "m": 157,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w882702142",
+   "name": "tent Capi Playa",
+   "typ": "Hotel",
+   "lat": 39.522629,
+   "lon": 2.74004,
+   "sterne": 3.0,
+   "marke": "Fergus",
+   "website": "https://www.tenthotels.com/de/tent-capi-playa/",
+   "adresse": "Carrer de la Costa Brava 4, 07610 S'Arenal",
+   "zimmer": "78",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 161,
+     "fuss": {
+      "m": 163,
+      "min": 2,
+      "ziel": "Platja de les Meravelles"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w738876602",
+   "name": "Raxa",
+   "typ": "Hotel",
+   "lat": 39.530032,
+   "lon": 2.731585,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 167,
+     "fuss": {
+      "m": 168,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w948124966",
+   "name": "Hipotels Gran Playa de Palma",
+   "typ": "Hotel",
+   "lat": 39.51427,
+   "lon": 2.748643,
+   "sterne": 4.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/granplayadepalma/",
+   "adresse": "Carrer de les Canyes, 07600 Playa de Palma",
+   "zimmer": "368",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 187,
+     "fuss": {
+      "m": 171,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w202265387",
+   "name": "Riu San Francisco",
+   "typ": "Hotel",
+   "lat": 39.516924,
+   "lon": 2.745336,
+   "sterne": 4.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/en/hotel/spain/majorca/hotel-riu-san-francisco/",
+   "adresse": "Carrer del Llaüt 24, 07610 Playa de Palma",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 105,
+     "fuss": {
+      "m": 177,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w823054804",
+   "name": "Planet One Hotel",
+   "typ": "Hotel",
+   "lat": 39.507902,
+   "lon": 2.751659,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.planet-one-hotel.com/",
+   "adresse": "Calle Trasimeno 26, 07600 Palma de Mallorca",
+   "zimmer": "81",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 104,
+     "fuss": {
+      "m": 183,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395904345",
+   "name": "Iberostar Waves Bahía de Palma",
+   "typ": "Hotel",
+   "lat": 39.524238,
+   "lon": 2.736987,
+   "sterne": 4.0,
+   "marke": "Iberostar Hotels & Resorts",
+   "website": "https://www.iberostar.com/en/hotels/majorca/iberostar-bahia-de-palma/",
+   "adresse": "Carrer de Marbella 32, 07610 Palma",
+   "zimmer": "217",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 89,
+     "fuss": {
+      "m": 185,
+      "min": 2,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12285650901",
+   "name": "Hotel Sant Jordi",
+   "typ": "Hotel",
+   "lat": 39.530451,
+   "lon": 2.730699,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 153,
+     "fuss": {
+      "m": 188,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w383591539",
+   "name": "Hostal Alce",
+   "typ": "Hostel",
+   "lat": 39.519769,
+   "lon": 2.743728,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de les Parcel·les 14, 07610 Palma",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 191,
+     "fuss": {
+      "m": 190,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1001558385",
+   "name": "RIU Hotels & Resorts",
+   "typ": "Hotel",
+   "lat": 39.518413,
+   "lon": 2.744604,
+   "sterne": null,
+   "marke": "RIU",
+   "website": "https://www.riu.com",
+   "adresse": "Carrer del Llaüt 23, 07610 Palma",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 168,
+     "fuss": {
+      "m": 192,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w454689679",
+   "name": "Pil·larí Playa",
+   "typ": "Hotel",
+   "lat": 39.526218,
+   "lon": 2.734617,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.alltours.de/hotels/allsun-pil-lari-playa-mallorca-pmi50.html",
+   "adresse": "Carrer de Marbella 24, 07610 Palma",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 71,
+     "fuss": {
+      "m": 200,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w784747022",
+   "name": "Riu Concordia",
+   "typ": "Hotel",
+   "lat": 39.517897,
+   "lon": 2.74566,
+   "sterne": 4.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/en/hotel/spain/majorca/hotel-riu-concordia",
+   "adresse": "Camí de les Meravelles 8, 07610 Palma",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 202,
+     "fuss": {
+      "m": 209,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n761759455",
+   "name": "Coral",
+   "typ": "Hotel",
+   "lat": 39.519289,
+   "lon": 2.743859,
+   "sterne": 1.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 177,
+     "fuss": {
+      "m": 216,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1357530242",
+   "name": "Foners",
+   "typ": "Hotel",
+   "lat": 39.517601,
+   "lon": 2.746147,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 206,
+     "fuss": {
+      "m": 220,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w443678227",
+   "name": "Príncipe",
+   "typ": "Hotel",
+   "lat": 39.521625,
+   "lon": 2.742217,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 225,
+     "fuss": {
+      "m": 224,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395904357",
+   "name": "Iberostar Selection Playa de Palma",
+   "typ": "Hotel",
+   "lat": 39.523209,
+   "lon": 2.738232,
+   "sterne": 5.0,
+   "marke": "Iberostar Hotels & Resorts",
+   "website": "https://www.iberostar.com/en/hotels/majorca/iberostar-playa-de-palma/",
+   "adresse": "Carrer de Marbella 36, 07610 Palma",
+   "zimmer": "190",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 234,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w788925734",
+   "name": "Gran Fiesta",
+   "typ": "Hotel",
+   "lat": 39.525297,
+   "lon": 2.735833,
+   "sterne": null,
+   "marke": "HM",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 239,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w784747023",
+   "name": "Niàgara",
+   "typ": "Hotel",
+   "lat": 39.51731,
+   "lon": 2.746293,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 198,
+     "fuss": {
+      "m": 239,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w478950290",
+   "name": "Riviera playa",
+   "typ": "Hotel",
+   "lat": 39.525621,
+   "lon": 2.735422,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 76,
+     "fuss": {
+      "m": 239,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w448053712",
+   "name": "Ambos Mundos",
+   "typ": "Hotel",
+   "lat": 39.526259,
+   "lon": 2.735972,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 161,
+     "fuss": {
+      "m": 242,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w435008210",
+   "name": "Ayron Park",
+   "typ": "Hotel",
+   "lat": 39.510356,
+   "lon": 2.751422,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 191,
+     "fuss": {
+      "m": 248,
+      "min": 3,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1121207208",
+   "name": "plaza Son Rigo",
+   "typ": "Hotel",
+   "lat": 39.522091,
+   "lon": 2.741381,
+   "sterne": null,
+   "marke": "hotels Houm",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 208,
+     "fuss": {
+      "m": 267,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1764219911",
+   "name": "Hostal Triunfo",
+   "typ": "Hostel",
+   "lat": 39.509516,
+   "lon": 2.75218,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 216,
+     "fuss": {
+      "m": 273,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w448053711",
+   "name": "Pamplona",
+   "typ": "Hotel",
+   "lat": 39.526341,
+   "lon": 2.736665,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 205,
+     "fuss": {
+      "m": 283,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1213140037",
+   "name": "Aura by Aubamar",
+   "typ": "Hotel",
+   "lat": 39.519386,
+   "lon": 2.745313,
+   "sterne": null,
+   "marke": "Aubamar Hotels",
+   "website": "https://www.aubamar.com/de/aura-by-aubamar",
+   "adresse": "carrer de les Canyes 9, 07610 Playa de Palma",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 277,
+     "fuss": {
+      "m": 285,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w448053706",
+   "name": "Oleander",
+   "typ": "Hotel",
+   "lat": 39.525886,
+   "lon": 2.73773,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 246,
+     "fuss": {
+      "m": 291,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1217630617",
+   "name": "Planet Blue Hotel",
+   "typ": "Hotel",
+   "lat": 39.507173,
+   "lon": 2.753334,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Cannes 23, 07600 s'Arenal",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 200,
+     "fuss": {
+      "m": 295,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w448054168",
+   "name": "Caballero",
+   "typ": "Hotel",
+   "lat": 39.52728,
+   "lon": 2.736161,
+   "sterne": null,
+   "marke": "BG Hotel",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 248,
+     "fuss": {
+      "m": 300,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1263890720",
+   "name": "Playa Sol",
+   "typ": "Hotel",
+   "lat": 39.506988,
+   "lon": 2.753938,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 238,
+     "fuss": {
+      "m": 301,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w435011490",
+   "name": "Timor",
+   "typ": "Hotel",
+   "lat": 39.512614,
+   "lon": 2.750875,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 256,
+     "fuss": {
+      "m": 307,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w435011488",
+   "name": "Cabot Tres Torres Apartaments",
+   "typ": "Hotel",
+   "lat": 39.513869,
+   "lon": 2.750519,
+   "sterne": 2.0,
+   "marke": "Cabot Hotels",
+   "website": "https://www.cabot-hotels.com/de/hotels/playa-de-palma/cabot-tres-torres-apartments/",
+   "adresse": "Carrer dels Trobadors 5, 07600 Platja de Palma",
+   "zimmer": "40",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 297,
+     "fuss": {
+      "m": 326,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w935774273",
+   "name": "Nets",
+   "typ": "Hotel",
+   "lat": 39.522975,
+   "lon": 2.741977,
+   "sterne": null,
+   "marke": "hotels Houm",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 308,
+     "fuss": {
+      "m": 328,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1170499902",
+   "name": "Teide",
+   "typ": "Hotel",
+   "lat": 39.508261,
+   "lon": 2.753272,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 245,
+     "fuss": {
+      "m": 331,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w447550914",
+   "name": "Riutort",
+   "typ": "Hotel",
+   "lat": 39.507989,
+   "lon": 2.753875,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 285,
+     "fuss": {
+      "m": 336,
+      "min": 4,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w478171792",
+   "name": "Cristóbal Colón",
+   "typ": "Hotel",
+   "lat": 39.520682,
+   "lon": 2.744198,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 288,
+     "fuss": {
+      "m": 338,
+      "min": 5,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r10024349",
+   "name": "Iberostar Selection Llaut Palma",
+   "typ": "Hotel",
+   "lat": 39.513315,
+   "lon": 2.751136,
+   "sterne": 5.0,
+   "marke": "Iberostar Hotels & Resorts",
+   "website": "https://www.iberostar.com/en/hotels/majorca/iberostar-llaut-palma/",
+   "adresse": "Avinguda d'Amèrica 2, 07600 Playa de Palma",
+   "zimmer": "186",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 306,
+     "fuss": {
+      "m": 338,
+      "min": 5,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395904349",
+   "name": "Iberostar Waves Cristina",
+   "typ": "Hotel",
+   "lat": 39.524055,
+   "lon": 2.73976,
+   "sterne": 4.0,
+   "marke": "Iberostar Hotels & Resorts",
+   "website": "https://www.iberostar.com/en/hotels/majorca/iberostar-ciudad-blanca/",
+   "adresse": "Carrer de Bartomeu Xamena, 07610 Palma",
+   "zimmer": "405",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 240,
+     "fuss": {
+      "m": 338,
+      "min": 5,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w784747021",
+   "name": "Obelisco",
+   "typ": "Hotel",
+   "lat": 39.518593,
+   "lon": 2.74673,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 319,
+     "fuss": {
+      "m": 343,
+      "min": 5,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12046182422",
+   "name": "AHOI! Urban Beach",
+   "typ": "Hotel",
+   "lat": 39.50735,
+   "lon": 2.754414,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mllhotels.com",
+   "adresse": "Carretera Militar 247",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 291,
+     "fuss": {
+      "m": 356,
+      "min": 5,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w461012917",
+   "name": "Hotel Riu Bravo",
+   "typ": "Hotel",
+   "lat": 39.515601,
+   "lon": 2.747678,
+   "sterne": 4.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/en/hotel/spain/majorca/hotel-riu-bravo/?",
+   "adresse": "Carrer de la Missió de San Diego 4, 07610 Playa de Palma",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 190,
+     "fuss": {
+      "m": 366,
+      "min": 5,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w443678223",
+   "name": "Luxor",
+   "typ": "Hotel",
+   "lat": 39.522893,
+   "lon": 2.743095,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 372,
+     "fuss": {
+      "m": 372,
+      "min": 5,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w461012915",
+   "name": "Hotel Pabisa Playa de Palma",
+   "typ": "Hotel",
+   "lat": 39.516293,
+   "lon": 2.748909,
+   "sterne": 4.0,
+   "marke": "Pabisa Hotels",
+   "website": "https://www.pabisa.com/de/pabisa-playa-de-palma",
+   "adresse": "Avinguda de Fra Joan Llabrés 16, 07600 Playa de Palma",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 320,
+     "fuss": {
+      "m": 376,
+      "min": 5,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w478171794",
+   "name": "Riu Festival",
+   "typ": "Hotel",
+   "lat": 39.519231,
+   "lon": 2.74638,
+   "sterne": 4.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/en/hotel/spain/majorca/hotel-riu-festival/",
+   "adresse": "Camí de les Meravelles 7, 07610 Palma",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 339,
+     "fuss": {
+      "m": 380,
+      "min": 5,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w800333170",
+   "name": "Aubamar Palma Resort",
+   "typ": "Hotel",
+   "lat": 39.517508,
+   "lon": 2.748396,
+   "sterne": 5.0,
+   "marke": "Aubamar Hotels",
+   "website": "https://www.aubamar.com/de/aubamar-palma-resort",
+   "adresse": "Avinguda de Fra Joan Llabrés, 07600 Playa de Palma",
+   "zimmer": "354",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 359,
+     "fuss": {
+      "m": 398,
+      "min": 5,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w935774267",
+   "name": "Maria Isabel",
+   "typ": "Hotel",
+   "lat": 39.523829,
+   "lon": 2.741889,
+   "sterne": 3.0,
+   "marke": "THB",
+   "website": null,
+   "adresse": "Carrer de Vilagarcía de Arousa 19, 07610 S'Arenal",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 364,
+     "fuss": {
+      "m": 416,
+      "min": 6,
+      "ziel": "Platja de les Meravelles"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w338978650",
+   "name": "Venus Playa",
+   "typ": "Hotel",
+   "lat": 39.523487,
+   "lon": 2.742335,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 366,
+     "fuss": {
+      "m": 422,
+      "min": 6,
+      "ziel": "Platja de les Meravelles"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1324973049",
+   "name": "Hotel Copaiba",
+   "typ": "Hotel",
+   "lat": 39.523404,
+   "lon": 2.742449,
+   "sterne": 3.0,
+   "marke": "Honne Hotels",
+   "website": "https://honnehotels.com/en/copaiba/",
+   "adresse": "Carrer de Vilagarcía de Arousa 24, 07610 Platja de Palma",
+   "zimmer": "80",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 369,
+     "fuss": {
+      "m": 424,
+      "min": 6,
+      "ziel": "Platja de les Meravelles"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w935774272",
+   "name": "Palma Cactus",
+   "typ": "Hotel",
+   "lat": 39.524234,
+   "lon": 2.741641,
+   "sterne": null,
+   "marke": "Vibra Hotels",
+   "website": "https://www.vibrahotels.com/mallorca/playa-de-palma/hotel-vibra-palma",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 386,
+     "fuss": {
+      "m": 439,
+      "min": 6,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w435011493",
+   "name": "Paradiso Garden",
+   "typ": "Hotel",
+   "lat": 39.51212,
+   "lon": 2.751148,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mac-hotels.com/de/hotel-mac-paradiso-garden-mallorca",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 249,
+     "fuss": {
+      "m": 457,
+      "min": 6,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w478171798",
+   "name": "Caramelo Palma Beach",
+   "typ": "Hotel",
+   "lat": 39.520327,
+   "lon": 2.747245,
+   "sterne": 3.0,
+   "marke": "Globales",
+   "website": "https://www.caramelohotels.com/en/hotels/caramelo-palma-beach-in-palma/",
+   "adresse": "Carrer de Sant Ramon Nonat 16, 07610 Playa de Palma",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 472,
+     "fuss": {
+      "m": 479,
+      "min": 6,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w202265373",
+   "name": "Pabisa Orlando",
+   "typ": "Hotel",
+   "lat": 39.518328,
+   "lon": 2.747195,
+   "sterne": 3.0,
+   "marke": "Pabisa Hotels",
+   "website": "https://www.pabisa.com/en/pabisa-orlando/aparthotel.html",
+   "adresse": "carrer de les Canyes 15, 07610 Playa de Palma",
+   "zimmer": "73",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 327,
+     "fuss": {
+      "m": 481,
+      "min": 6,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w338978651",
+   "name": "Luxor Playa",
+   "typ": "Hotel",
+   "lat": 39.52356,
+   "lon": 2.742702,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 396,
+     "fuss": {
+      "m": 489,
+      "min": 7,
+      "ziel": "Platja de les Meravelles"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w948124965",
+   "name": "Hipotels Playa de Palma Palace",
+   "typ": "Hotel",
+   "lat": 39.514483,
+   "lon": 2.75008,
+   "sterne": 5.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/playadepalmapalace/",
+   "adresse": "Avinguda de Fra Joan Llabrés 20, 07600 Palma",
+   "zimmer": "224",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 297,
+     "fuss": {
+      "m": 490,
+      "min": 7,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w443678222",
+   "name": "Boreal",
+   "typ": "Hotel",
+   "lat": 39.522723,
+   "lon": 2.744203,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 435,
+     "fuss": {
+      "m": 492,
+      "min": 7,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w37072242",
+   "name": "Indico Rock",
+   "typ": "Hotel",
+   "lat": 39.509183,
+   "lon": 2.75498,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 421,
+     "fuss": {
+      "m": 502,
+      "min": 7,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w37072247",
+   "name": "tent Playa de Palma",
+   "typ": "Hotel",
+   "lat": 39.509705,
+   "lon": 2.755218,
+   "sterne": 3.0,
+   "marke": "Fergus",
+   "website": "https://www.tenthotels.com/en/tent-playa-de-palma",
+   "adresse": "carrer dels Tamarells, 07600 Palma",
+   "zimmer": "193",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 457,
+     "fuss": {
+      "m": 511,
+      "min": 7,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w478171795",
+   "name": "Pabisa Chico",
+   "typ": "Hotel",
+   "lat": 39.519995,
+   "lon": 2.747566,
+   "sterne": 4.0,
+   "marke": "Pabisa Hotels",
+   "website": "https://www.pabisa.com/en/pabisa-chico/hotel.html",
+   "adresse": "Camí de les Meravelles, 07610 Playa de Palma",
+   "zimmer": "95",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 472,
+     "fuss": {
+      "m": 513,
+      "min": 7,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r10024322",
+   "name": "Palma Bay Club Resort",
+   "typ": "Hotel",
+   "lat": 39.506839,
+   "lon": 2.755526,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 366,
+     "fuss": {
+      "m": 530,
+      "min": 7,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629983738",
+   "name": "HR Mix Perú Playa",
+   "typ": "Hotel",
+   "lat": 39.521892,
+   "lon": 2.746294,
+   "sterne": 2.0,
+   "marke": "Mix Hotels",
+   "website": "https://www.mixhotels.com/hoteles/hr-mix-peru-playa/",
+   "adresse": "Carrer de la Mar d'Aral 12, 07610 Playa de Palma",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 510,
+     "fuss": {
+      "m": 543,
+      "min": 7,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1283855157",
+   "name": "Cóndor",
+   "typ": "Hotel",
+   "lat": 39.522064,
+   "lon": 2.745042,
+   "sterne": null,
+   "marke": "Nura",
+   "website": "https://www.nurahotels.com/nura-condor.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 447,
+     "fuss": {
+      "m": 574,
+      "min": 8,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1038893875",
+   "name": "Hotel Riu Playa Park",
+   "typ": "Hotel",
+   "lat": 39.518873,
+   "lon": 2.748156,
+   "sterne": 4.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/es/hotel/espana/mallorca/hotel-riu-playa-park/index.jsp",
+   "adresse": "Carrer del Pare Bartomeu Salvà 15, 07610 Playa de Palma",
+   "zimmer": "450",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 429,
+     "fuss": {
+      "m": 575,
+      "min": 8,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w431908830",
+   "name": "Taurus Park",
+   "typ": "Hotel",
+   "lat": 39.513225,
+   "lon": 2.753288,
+   "sterne": null,
+   "marke": "Grupotel Hotels & Resorts",
+   "website": null,
+   "adresse": "Avinguda d'Amèrica 7, 07600 Playa de Palma",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 470,
+     "fuss": {
+      "m": 601,
+      "min": 8,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1084710627",
+   "name": "Vista Odín",
+   "typ": "Hotel",
+   "lat": 39.522443,
+   "lon": 2.746786,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.vistaodin.com",
+   "adresse": "Carrer de la Mar d'Aral, 07610 Palma",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 583,
+     "fuss": {
+      "m": 614,
+      "min": 8,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w431908828",
+   "name": "Orient",
+   "typ": "Hotel",
+   "lat": 39.51448,
+   "lon": 2.753008,
+   "sterne": null,
+   "marke": "Grupotel Hotels & Resorts",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 510,
+     "fuss": {
+      "m": 615,
+      "min": 8,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3195219681",
+   "name": "Orsi",
+   "typ": "Hotel",
+   "lat": 39.508856,
+   "lon": 2.756388,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hostalorsi.de/",
+   "adresse": "Enric Vaquer, 07600",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 519,
+     "fuss": {
+      "m": 616,
+      "min": 8,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w493344785",
+   "name": "Metropolitan Playa",
+   "typ": "Hotel",
+   "lat": 39.522912,
+   "lon": 2.746379,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 595,
+     "fuss": {
+      "m": 655,
+      "min": 9,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w493344784",
+   "name": "Cosmopolitan",
+   "typ": "Hotel",
+   "lat": 39.523545,
+   "lon": 2.745956,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "4",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 610,
+     "fuss": {
+      "m": 722,
+      "min": 10,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w431908829",
+   "name": "Playa de Palma suites & spa",
+   "typ": "Hotel",
+   "lat": 39.514097,
+   "lon": 2.754562,
+   "sterne": null,
+   "marke": "Grupotel Hotels & Resorts",
+   "website": null,
+   "adresse": "camí de Ca na Gabriela 4, 07600 Playa de Palma",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 609,
+     "fuss": {
+      "m": 723,
+      "min": 10,
+      "ziel": "Platja de Palma"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

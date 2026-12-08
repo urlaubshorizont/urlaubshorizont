@@ -21,13 +21,13 @@ document.querySelectorAll("[data-einwilligung]").forEach(function(x){x.addEventL
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reiseziele | Urlaubsweiser</title>
-<meta name="description" content="Orte mit Hotelvergleich nahe Flughafen, Kreuzfahrtterminal, Arena oder Messe.">
+<meta name="description" content="Urlaubsziele in Europa, im Nahen Osten und in Afrika mit Strandhotels und Klima, dazu Städte in Deutschland.">
 
 <link rel="canonical" href="https://urlaubsweiser.de/reiseziele/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Urlaubsweiser">
 <meta property="og:title" content="Reiseziele | Urlaubsweiser">
-<meta property="og:description" content="Orte mit Hotelvergleich nahe Flughafen, Kreuzfahrtterminal, Arena oder Messe.">
+<meta property="og:description" content="Urlaubsziele in Europa, im Nahen Osten und in Afrika mit Strandhotels und Klima, dazu Städte in Deutschland.">
 <meta property="og:url" content="https://urlaubsweiser.de/reiseziele/">
 <meta property="og:locale" content="de_DE">
 
@@ -124,6 +124,13 @@ main > section.start.nah { margin-top: 1.75rem; }
 .anlass .bald { margin: auto 0 0; color: var(--muted); font-size: .9rem; font-style: italic; }
 body.n-wellness, .n-wellness { --akzent: #7A5C99; }
 body.n-hund, .n-hund { --akzent: #9A6B2F; }
+body.n-strand, .n-strand { --akzent: #1F7FA0; }
+body.n-reisezeit, .n-reisezeit { --akzent: #C0612B; }
+.tabelle { overflow-x: auto; }
+table.klima td { white-space: nowrap; }
+table.klima th small { display: block; color: var(--muted); font-weight: 400; font-size: .85rem; }
+.monate { display: flex; flex-wrap: wrap; gap: .3rem .8rem; }
+.monate a[aria-current] { font-weight: 700; text-decoration: none; color: var(--ink, inherit); }
 
 /* Ortsliste (Start und Übersicht) */
 .orte { list-style: none; margin: .5rem 0 0; padding: 0; border-top: 1px solid var(--line); }
@@ -243,18 +250,18 @@ footer.site .note { color: #a9bcc7; }
 <section class="band kopf"><div class="innen">
   <p class="crumbs"><a href="../">Start</a></p>
   <h1>Reiseziele</h1>
-  <p class="lead">Alle Orte mit Hotelvergleich nach Flughafen, Kreuzfahrtterminal, Arena oder Messe.</p>
+  <p class="lead">Urlaubsziele mit Strandhotels und Klima, dazu Städte mit Hotels nahe Flughafen, Hafen, Arena und Messe.</p>
 </div></section>
-<section class="plain"><ul class="orte"><li><div><a href="../hotels-am-flughafen/hamburg/">Hamburg</a><small>Flughafen Hamburg</small></div><span class="mono">1 Seite</span></li><li><div><a href="../hotel-vor-der-kreuzfahrt/kiel/">Kiel</a><small>Kreuzfahrtterminals Kiel</small></div><span class="mono">1 Seite</span></li><li><div><a href="../hotels-fuer-konzerte-und-messen/lanxess-arena-koeln/">Köln</a><small>LANXESS arena</small></div><span class="mono">1 Seite</span></li></ul></section>
+<section class="plain"><h2>Europa</h2><ul class="orte"><li><div><a href="../hotels-am-strand/mallorca-playa-de-palma/">Mallorca</a><small>Hotels am Strand in Playa de Palma</small></div><span class="mono">Spanien</span></li><li><div><a href="../hotels-am-strand/tuerkische-riviera-side/">Türkische Riviera</a><small>Hotels am Strand in Side</small></div><span class="mono">Türkei</span></li></ul><h2>Afrika</h2><ul class="orte"><li><div><a href="../hotels-am-strand/aegypten-rotes-meer-hurghada/">Ägypten (Rotes Meer)</a><small>Hotels am Strand in Hurghada</small></div><span class="mono">Ägypten</span></li></ul><h2>Städte in Deutschland</h2><ul class="orte"><li><div><a href="../hotels-am-flughafen/duesseldorf/">Düsseldorf</a><small>Flughafen Düsseldorf</small></div><span class="mono"></span></li><li><div><a href="../hotels-am-flughafen/frankfurt/">Frankfurt am Main</a><small>Flughafen Frankfurt</small></div><span class="mono"></span></li><li><div><a href="../hotels-am-flughafen/hamburg/">Hamburg</a><small>Flughafen Hamburg</small></div><span class="mono"></span></li><li><div><a href="../hotel-vor-der-kreuzfahrt/kiel/">Kiel</a><small>Kreuzfahrtterminals Kiel</small></div><span class="mono"></span></li><li><div><a href="../hotels-fuer-konzerte-und-messen/lanxess-arena-koeln/">Köln</a><small>LANXESS arena</small></div><span class="mono"></span></li><li><div><a href="../hotels-am-flughafen/muenchen/">München</a><small>Flughafen München</small></div><span class="mono"></span></li></ul></section>
 </main>
 <footer class="site"><div class="innen">
   <div class="foot-grid">
     <div>
       <p class="foot-brand"><img src="../logo/logo-hell.svg" alt="Urlaubsweiser" width="176" height="40"></p>
-      <p class="note">Hotels für den Anlass: Flughafen, Kreuzfahrt, Konzert und Messe.</p>
+      <p class="note">Hotels mit kurzen Wegen zu Strand, Flughafen, Schiff und Arena.</p>
       <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de. Fotos bereitgestellt von <a href="https://www.pexels.com" rel="noopener">Pexels</a> (Photos provided by Pexels).</p>
     </div>
-    <nav aria-label="Anlässe"><a href="../hotels-am-flughafen/">Hotels am Flughafen</a><a href="../hotel-vor-der-kreuzfahrt/">Hotel vor der Kreuzfahrt</a><a href="../hotels-fuer-konzerte-und-messen/">Hotels für Konzerte und Messen</a></nav>
+    <nav aria-label="Anlässe"><a href="../hotels-am-flughafen/">Hotels am Flughafen</a><a href="../hotel-vor-der-kreuzfahrt/">Hotel vor der Kreuzfahrt</a><a href="../hotels-fuer-konzerte-und-messen/">Hotels für Konzerte und Messen</a><a href="../hotels-am-strand/">Hotels am Strand</a></nav>
     <nav aria-label="Rechtliches">
       <a href="../ratgeber/">Ratgeber</a>
       <a href="../ueber-mich/">Über mich</a>

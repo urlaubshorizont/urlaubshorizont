@@ -6,9 +6,9 @@ Stimme (Entscheidung 07.12.2026): alle Texte allgemein, ohne Ich und ohne Wir. N
 """
 
 STARTSEITE = {
-    "titel": "Hotels in der Nähe von Flughafen, Kreuzfahrtterminal, Arena und Messe",
-    "lead": ("Hotels im Vergleich danach, wie weit sie vom Terminal, vom Hafen oder von der Halle entfernt sind. "
-             "Fußweg und Fahrzeit sind aus Kartendaten berechnet, nicht aus Angaben der Hotels übernommen."),
+    "titel": "Hotels mit kurzen Wegen zum Strand, zum Flughafen, zum Schiff und zur Arena",
+    "lead": ("Hotels im Vergleich danach, wie weit sie vom Strand, vom Terminal, vom Hafen oder von der Halle entfernt "
+             "sind. Fußweg und Fahrzeit sind aus Kartendaten berechnet, nicht aus Angaben der Hotels übernommen."),
     "methode": ("Alle Hotels stammen aus OpenStreetMap, jede Seite nennt ihren Datenstand. "
                 "Gezeigt werden alle Unterkünfte im Umkreis, nicht nur eine Auswahl."),
 }
@@ -35,9 +35,16 @@ INTRO = {
         "{in_reichweite} davon sind in höchstens {reichweite_min} Minuten zu Fuß erreichbar. Bei großen Konzerten und "
         "Messen sind gerade diese Hotels früh ausgebucht.",
     ],
+    "strand": [
+        "In {name} ({ort}) liegen im Umkreis von {radius_km} km {anzahl} Hotels und Unterkünfte, die in den Kartendaten "
+        "eingetragen sind. Am nächsten am Strand liegt {naechstes} ({naechstes_weg}).",
+        "{in_reichweite} Unterkünfte liegen höchstens {reichweite_min} Minuten zu Fuß vom nächsten Strand entfernt. "
+        "Gerechnet wird bis zum Rand des Strandes, wie er in OpenStreetMap eingezeichnet ist. Wege durch Hotelanlagen "
+        "zum hoteleigenen Strand fehlen dort manchmal, dann ist der echte Weg kürzer als angegeben.",
+    ],
 }
 
-REICHWEITE_MIN = {"flughafen": 15, "kreuzfahrt": 20, "event": 20}
+REICHWEITE_MIN = {"flughafen": 15, "kreuzfahrt": 20, "event": 20, "strand": 5}
 
 METHODE_KURZ = ("So entsteht der Vergleich: Alle Unterkünfte stammen aus OpenStreetMap, die Wege berechnet der "
                 "Routenplaner von routing.openstreetmap.de ({verkehr}). Sterne stehen nur dort, wo sie in den Kartendaten "

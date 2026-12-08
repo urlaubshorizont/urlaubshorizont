@@ -12,6 +12,7 @@ import os
 import shutil
 import sys
 import urllib.parse
+from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)
@@ -21,6 +22,7 @@ from seite import SITE  # noqa: E402
 from nischen import NISCHEN, ANKER, SCHWELLEN, WEGE  # noqa: E402
 import texte  # noqa: E402
 from ratgeber import RATGEBER  # noqa: E402
+from reiseziele import ZIELE, REGIONEN  # noqa: E402
 
 E = html.escape
 CSS = open(os.path.join(HERE, "style.css"), encoding="utf-8").read()
@@ -72,7 +74,7 @@ SPONSORED = 'rel="sponsored nofollow noopener" target="_blank"'
 
 # ---------------------------------------------------------------- Farben und Zeichnungen
 FARBE = {"flughafen": "#2F6FA3", "kreuzfahrt": "#2C6966", "event": "#B5485F",
-         "wellness": "#7A5C99", "hund": "#9A6B2F"}
+         "wellness": "#7A5C99", "hund": "#9A6B2F", "strand": "#1F7FA0"}
 
 SYMBOL = {
     "flughafen": '<path d="M21 12c0-1-.8-1.6-1.8-1.6h-4.7L9.6 3H7.7l2.6 7.4H5.6L4 8.2H2.6l1 3.8-1 3.8H4l1.6-2.2h4.7L7.7 21h1.9l4.9-7.4h4.7c1 0 1.8-.6 1.8-1.6z"/>',
@@ -80,6 +82,8 @@ SYMBOL = {
     "event": '<path d="M2.5 19.5h19"/><path d="M4 19.5v-5C4 11 7.6 8.8 12 8.8s8 2.2 8 5.7v5"/><path d="M8.5 19.5v-4.2M12 19.5v-4.6M15.5 19.5v-4.2"/><path d="M4.5 10.5Q12 1.5 19.5 10.5"/>',
     "wellness": '<path d="M4 14h16v2.5a3.5 3.5 0 0 1-3.5 3.5h-9A3.5 3.5 0 0 1 4 16.5z"/><path d="M8.5 10.5c-1-1.3 1-2.2 0-3.5M12 10.5c-1-1.3 1-2.2 0-3.5M15.5 10.5c-1-1.3 1-2.2 0-3.5"/>',
     "hund": '<path d="M6 10.5 4 6l4 1.5h5L17 4v5.5l3 2.5-1.5 2.5H16l-1.5 6h-2.2l-.8-4H8.8l-1 4H5.6L6.5 14z"/>',
+    "strand": '<path d="M3 12.5a9 9 0 0 1 18 0z"/><path d="M12 3.5v9M12 12.5l3 8"/><path d="M2.5 20.5c2-1.3 4-1.3 6 0s4 1.3 6 0 4-1.3 6.5 0"/>',
+    "reisezeit": '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/>',
 }
 
 
@@ -119,7 +123,7 @@ def weg(w, standard):
         return {"verkehr": None, "m": None, "min": None, "luft": w["luftlinie_m"], "alt": None}
     f, a = w.get("fuss"), w.get("auto")
     if f and (standard == "fuss" or not a or (f["m"] <= a["m"] and f["min"] <= WEGE["fuss_vorrang_max_min"])):
-        return {"verkehr": "fuss", "m": f["m"], "min": f["min"], "luft": w["luftlinie_m"],
+        return {"verkehr": "fuss", "m": f["m"], "min": f["min"], "luft": w["luftlinie_m"], "ziel": f.get("ziel"),
                 "alt": {"verkehr": "auto", **a} if a else None}
     if a:
         return {"verkehr": "auto", "m": a["m"], "min": a["min"], "luft": w["luftlinie_m"],
@@ -149,6 +153,8 @@ def weg_html(w, standard):
     if not r["min"]:
         return f"{km(r['luft'])}<small>Luftlinie</small>"
     out = f"{r['min']} Min.<small>{km(r['m'])} {modus(r['verkehr'])}</small>"
+    if r.get("ziel"):
+        out += f"<small>bis {E(r['ziel'])}</small>"
     if standard == "auto" and r["verkehr"] == "fuss" and r["alt"]:
         out += f"<small>Auto: {r['alt']['min']} Min.</small>"
     return out
@@ -342,7 +348,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None, farbe=None
 """
 
 
-NAV_LABEL = {"flughafen": "Flughafen", "kreuzfahrt": "Kreuzfahrt", "event": "Konzerte & Messen"}
+NAV_LABEL = {"flughafen": "Flughafen", "kreuzfahrt": "Kreuzfahrt", "event": "Konzerte & Messen", "strand": "Strand"}
 HAUPTNAV = [("reiseziele", "reiseziele/", "Reiseziele"), ("anlass", "hotels-nach-anlass/", "Hotels nach Anlass"),
             ("ratgeber", "ratgeber/", "Ratgeber"), ("about", "ueber-mich/", "Über mich")]
 
@@ -377,7 +383,7 @@ def lade_orte():
         with open(p, encoding="utf-8") as f:
             d = json.load(f)
         punkte = [x for x in d["punkte"] if x.get("gefunden")]
-        hotels = [h for h in d["hotels"] if bester_weg(h)]
+        hotels = [h for h in d["hotels"] if bester_weg(h) and h["name"] not in a.get("ohne", [])]
         hotels.sort(key=lambda h: weg_laenge(bester_weg(h, d["verkehr"]), d["verkehr"]))
         ok = len(punkte) > 0 and len(hotels) >= SCHWELLEN["min_hotels"]
         orte.append({"a": a, "n": n, "d": d, "punkte": d["punkte"], "hotels": hotels,
@@ -477,7 +483,8 @@ def faq(o, hotels, verkehr, reich_min, n_reich):
         qa.append((f"Welche Hotels liegen am nächsten an den Kreuzfahrtterminals in {a['ort']}?", "; ".join(teile) + "."))
     else:
         h = hotels[0]
-        ziel = {"flughafen": f"am {a['name']}", "event": f"an {a['name']}"}.get(nische, f"an {a['name']}")
+        ziel = {"flughafen": f"am {a['name']}", "event": f"an {a['name']}",
+                "strand": f"am Strand in {a['name']}"}.get(nische, f"an {a['name']}")
         qa.append((f"Welches Hotel liegt am nächsten {ziel}?",
                    f"{h['name']}, {weg_kurz(bester_weg(h, verkehr), verkehr)} entfernt (berechnet)."))
     qa.append(("Wie viele Hotels gibt es in der Nähe?",
@@ -496,6 +503,15 @@ def faq(o, hotels, verkehr, reich_min, n_reich):
         qa.append(("Von welchem Terminal legt das Schiff ab?",
                    "Das Terminal steht in den Reiseunterlagen der Reederei. Die Tabelle zeigt die Gehzeit zu jedem Terminal, "
                    "das in den Kartendaten eingetragen ist."))
+    elif nische == "strand":
+        direkt = [h for h in hotels if (minuten(h, verkehr) or 99) <= 2]
+        qa.append(("Welche Hotels liegen direkt am Strand?",
+                   (f"{len(direkt)} Unterkünfte sind höchstens 2 Minuten zu Fuß vom Strand entfernt, zum Beispiel "
+                    + ", ".join(h["name"] for h in direkt[:3]) + ".") if direkt else
+                   f"Keine Unterkunft liegt höchstens 2 Minuten zu Fuß vom Strand entfernt. Am nächsten: {hotels[0]['name']}."))
+        qa.append(("Gibt es einen hoteleigenen Strand?",
+                   "Das steht nicht in den Kartendaten. Ob ein Hotel einen eigenen Strandabschnitt mit Liegen hat, "
+                   "steht beim jeweiligen Angebot."))
     elif nische == "event":
         drei = ", ".join(f"{h['name']} ({weg_kurz(bester_weg(h, verkehr), verkehr)})" for h in hotels[:3])
         qa.append(("Geht es nach der Veranstaltung zu Fuß zurück ins Hotel?",
@@ -554,8 +570,10 @@ def baue_finder(o, alle):
     verwandt.sort(key=lambda x: (x["a"]["ort"] != a["ort"], x["a"]["name"]))
     verw_html = "".join(f'<li><a href="../../{x["url"]}">{E(x["a"]["name"])}{"" if x["a"]["nische"] == a["nische"] else " (" + E(NAV_LABEL[x["a"]["nische"]]) + ")"}</a></li>'
                         for x in verwandt[:10])
-    if len(REISEZIELE.get(a["ort"], [])) >= 2:
-        verw_html = f'<li><a href="../../reiseziele/{ort_slug(a["ort"])}/">Alle Seiten zu {E(a["ort"])}</a></li>' + verw_html
+    if hat_hub(a["ort"]):
+        verw_html = f'<li><a href="../../reiseziele/{ziel_slug(a["ort"])}/">Alle Seiten zu {E(a["ort"])}</a></li>' + verw_html
+    if klima_von(a["ort"]):
+        verw_html = f'<li><a href="../../reisezeit/{ziel_slug(a["ort"])}/">Reisezeit und Klima: {E(a["ort"])}</a></li>' + verw_html
     verw_html += "".join(f'<li><a href="../../ratgeber/{g["slug"]}/">{E(g["titel"])}</a></li>'
                          for g in RATGEBER if g["nische"] in (a["nische"], None))
 
@@ -751,18 +769,116 @@ def baue_textseiten():
 
 
 # ---------------------------------------------------------------- Ratgeber, Reiseziele, Hotels nach Anlass
-REISEZIELE = {}   # Ort -> veröffentlichte Finder-Seiten (wird in main gesetzt)
+REISEZIELE = {}   # Ort/Ziel -> veröffentlichte Finder-Seiten (wird in main gesetzt; Ziele mit Klimadaten auch ohne Seiten)
 _UML = str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss", "Ä": "ae", "Ö": "oe", "Ü": "ue"})
+ZIEL_NACH_NAME = {z["name"]: z for z in ZIELE}
+KLIMA_DIR = os.environ.get("UW_KLIMA") or os.path.join(OUT, "_daten", "klima")   # UW_KLIMA nur zum Testen
+KLIMA = {}        # Ziel-Slug -> Klimadaten (nur vollständige Dateien)
+MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November",
+          "Dezember"]
+MONAT_SLUG = [m.lower().translate(_UML) for m in MONATE]
+KLIMA_QUELLE = ('Klimadaten: <a href="https://cds.climate.copernicus.eu/" rel="noopener">Copernicus Climate Change Service '
+                '/ ECMWF, ERA5</a>, Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="noopener">'
+                'CC BY 4.0</a>. Verändert: Monatsmittel 1991 bis 2020, je Ziel für die nächste Gitterzelle berechnet.')
+BADEN_AB = 22     # Wassertemperatur in °C, ab der ein Monat als Badesaison gilt
+
+
+def lade_klima():
+    for z in ZIELE:
+        p = os.path.join(KLIMA_DIR, f"{z['slug']}.json")
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                k = json.load(f)
+            if len(k.get("monate", [])) == 12:
+                KLIMA[z["slug"]] = k
 
 
 def ort_slug(ort):
     return "".join(c if c.isalnum() else "-" for c in ort.translate(_UML).lower()).strip("-").replace("--", "-")
 
 
+def ziel_slug(ort):
+    return ZIEL_NACH_NAME[ort]["slug"] if ort in ZIEL_NACH_NAME else ort_slug(ort)
+
+
+def klima_von(ort):
+    z = ZIEL_NACH_NAME.get(ort)
+    return KLIMA.get(z["slug"]) if z else None
+
+
+def hat_hub(ort):
+    return len(REISEZIELE.get(ort, [])) + (1 if klima_von(ort) else 0) >= 2
+
+
 def reiseziel_link(ort, root):
-    """Ab zwei Seiten gibt es eine eigene Ortsseite, sonst geht der Link direkt zur einzigen Finder-Seite."""
-    seiten = REISEZIELE[ort]
-    return f"{root}reiseziele/{ort_slug(ort)}/" if len(seiten) >= 2 else f"{root}{seiten[0]['url']}"
+    """Ab zwei Bausteinen (Finder-Seiten, Klimatabelle) gibt es eine eigene Seite, sonst geht der Link direkt dorthin."""
+    if hat_hub(ort):
+        return f"{root}reiseziele/{ziel_slug(ort)}/"
+    seiten = REISEZIELE.get(ort) or []
+    return f"{root}{seiten[0]['url']}" if seiten else f"{root}reisezeit/{ziel_slug(ort)}/"
+
+
+def anzahl(n, einzahl, mehrzahl):
+    return f"einem {einzahl}" if n == 1 else f"{n} {mehrzahl}"
+
+
+def zahl(x, stellen=0):
+    if x is None:
+        return "keine Angabe"
+    return f"{x:.{stellen}f}".replace(".", ",")
+
+
+def monatsliste(nummern):
+    """[6, 7, 8, 9] -> „Juni bis September“; Lücken werden einzeln genannt."""
+    if not nummern:
+        return ""
+    if len(nummern) == 12:
+        return "ganzjährig"
+    teile, start = [], nummern[0]
+    for a, b in zip(nummern, nummern[1:] + [None]):
+        if b != a + 1:
+            teile.append(MONATE[start - 1] if start == a else f"{MONATE[start - 1]} bis {MONATE[a - 1]}")
+            start = b
+    return " und ".join(", ".join(teile).rsplit(", ", 1))
+
+
+def klima_fakten(k):
+    ms = k["monate"]
+    warm = max(ms, key=lambda m: m["tag_max"])
+    kalt = min(ms, key=lambda m: m["tag_max"])
+    out = [f"Am wärmsten ist es im {MONATE[warm['monat'] - 1]} mit tagsüber im Mittel {zahl(warm['tag_max'])} °C, "
+           f"am kühlsten im {MONATE[kalt['monat'] - 1]} mit {zahl(kalt['tag_max'])} °C."]
+    wasser = [m for m in ms if m.get("wasser") is not None]
+    if wasser:
+        baden = [m["monat"] for m in wasser if m["wasser"] >= BADEN_AB]
+        top = max(wasser, key=lambda m: m["wasser"])
+        if baden:
+            out.append(f"Das Meer hat von {monatsliste(baden)} im Mittel mindestens {BADEN_AB} °C "
+                       f"(am wärmsten im {MONATE[top['monat'] - 1]} mit {zahl(top['wasser'])} °C)."
+                       if len(baden) < 12 else f"Das Meer hat das ganze Jahr über im Mittel mindestens {BADEN_AB} °C.")
+        else:
+            out.append(f"Das Meer erreicht im Mittel höchstens {zahl(top['wasser'])} °C ({MONATE[top['monat'] - 1]}).")
+    sonnig = [m for m in ms if m.get("sonne_h") is not None]
+    if sonnig:
+        s = max(sonnig, key=lambda m: m["sonne_h"])
+        out.append(f"Die meiste Sonne gibt es im {MONATE[s['monat'] - 1]} mit {zahl(s['sonne_h'], 1)} Stunden am Tag.")
+    return out
+
+
+def klima_tabelle(k, monat_root=None):
+    zeilen = ""
+    for m in k["monate"]:
+        name = MONATE[m["monat"] - 1]
+        if monat_root is not None:
+            name = f'<a href="{monat_root}reisezeit/{MONAT_SLUG[m["monat"] - 1]}/">{name}</a>'
+        zeilen += (f'<tr><th scope="row">{name}</th><td>{zahl(m["tag_max"])} °C</td><td>{zahl(m["nacht_min"])} °C</td>'
+                   f'<td>{zahl(m.get("wasser"))}{" °C" if m.get("wasser") is not None else ""}</td>'
+                   f'<td>{zahl(m.get("sonne_h"), 1)}{" h" if m.get("sonne_h") is not None else ""}</td>'
+                   f'<td>{zahl(m["regentage"])}</td></tr>')
+    return ('<div class="tabelle"><table class="vergleich klima"><thead><tr><th scope="col">Monat</th>'
+            '<th scope="col">Tag</th><th scope="col">Nacht</th><th scope="col">Wasser</th>'
+            '<th scope="col">Sonne pro Tag</th><th scope="col">Regentage</th></tr></thead>'
+            f'<tbody>{zeilen}</tbody></table></div>')
 
 
 def baue_ratgeber(orte):
@@ -805,18 +921,46 @@ def baue_ratgeber(orte):
     return urls
 
 
+def gruppe_von(ort):
+    z = ZIEL_NACH_NAME.get(ort)
+    return z["region"] if z else "Städte in Deutschland"
+
+
+def inhalt_text(ort):
+    teile = []
+    seiten = REISEZIELE.get(ort, [])
+    strand = [o for o in seiten if o["a"]["nische"] == "strand"]
+    andere = [o for o in seiten if o["a"]["nische"] != "strand"]
+    if strand:
+        teile.append(f"Hotels am Strand in {', '.join(o['a']['name'] for o in strand)}")
+    teile += [o["a"]["name"] for o in andere]
+    if klima_von(ort):
+        teile.append("Klima und Reisezeit")
+    return ", ".join(teile)
+
+
+def klima_box(ort, root):
+    k = klima_von(ort)
+    if not k:
+        return ""
+    fakten = " ".join(klima_fakten(k))
+    return (f'<li class="anlass n-reisezeit"><div class="anlass-kopf">{symbol("reisezeit")}<h2>Reisezeit und Klima</h2></div>'
+            f'<p>{E(fakten)}</p><a class="alle" href="{root}reisezeit/{ziel_slug(ort)}/">Klimatabelle für alle Monate</a></li>')
+
+
 def baue_reiseziele():
     urls = ["reiseziele/"]
-    zeilen = ""
     gueltig = set()
+    gruppen = defaultdict(list)
     for ort in sorted(REISEZIELE):
         seiten = sorted(REISEZIELE[ort], key=lambda o: (list(NISCHEN).index(o["a"]["nische"]), o["a"]["name"]))
-        namen = ", ".join(o["a"]["name"] for o in seiten)
-        zeilen += (f'<li><div><a href="{reiseziel_link(ort, "../")}">{E(ort)}</a><small>{E(namen)}</small></div>'
-                   f'<span class="mono">{len(seiten)} {"Seite" if len(seiten) == 1 else "Seiten"}</span></li>')
-        if len(seiten) < 2:
+        z = ZIEL_NACH_NAME.get(ort)
+        gruppen[gruppe_von(ort)].append(
+            f'<li><div><a href="{reiseziel_link(ort, "../")}">{E(ort)}</a><small>{E(inhalt_text(ort))}</small></div>'
+            f'<span class="mono">{E(z["land"]) if z else ""}</span></li>')
+        if not hat_hub(ort):
             continue
-        slug = ort_slug(ort)
+        slug = ziel_slug(ort)
         gueltig.add(slug)
         boxen = ""
         for k in dict.fromkeys(o["a"]["nische"] for o in seiten):
@@ -824,33 +968,139 @@ def baue_reiseziele():
             eigene = [o for o in seiten if o["a"]["nische"] == k]
             boxen += (f'<li class="anlass n-{k}"><div class="anlass-kopf">{symbol(k)}<h2>{E(n["titel"])}</h2></div>'
                       f'<ul class="orte">{"".join(orts_zeile(o, f"../../{n["slug"]}/") for o in eigene)}</ul></li>')
+        boxen += klima_box(ort, "../../")
         tipps_rg = ratgeber_liste("../../", nur={o["a"]["nische"] for o in seiten})
+        if z:
+            h1, lead = ort, "Hotels am Strand mit berechnetem Fußweg zum Meer und das Klima für jeden Monat."
+            titel = f"{ort}: Strandhotels und beste Reisezeit | {SITE['name']}"
+        else:
+            namen = ", ".join(o["a"]["name"] for o in seiten)
+            h1, lead = f"Hotels in {ort}", f"Unterkünfte nahe {namen}, mit berechnetem Fußweg und Fahrzeit."
+            titel = f"Hotels in {ort}: Flughafen, Hafen, Arena und Messe | {SITE['name']}"
         body = f"""
 {kopf_band("kopf", f'''
   <p class="crumbs"><a href="../../">Start</a> / <a href="../">Reiseziele</a></p>
-  <h1>Hotels in {E(ort)}</h1>
-  <p class="lead">Unterkünfte nahe {E(namen)}, mit berechnetem Fußweg und Fahrzeit.</p>
+  <h1>{E(h1)}</h1>
+  <p class="lead">{E(lead)}</p>
 ''', bild(f"ort:{ort}"), "../../")}
 <section class="start nah"><ul class="anlaesse">{boxen}</ul></section>
 {f'<section><h2>Ratgeber</h2><ul class="orte">{tipps_rg}</ul></section>' if tipps_rg else ""}"""
         pfad = f"reiseziele/{slug}/index.html"
-        write(pfad, page(pfad, f"Hotels in {ort}: Flughafen, Hafen, Arena und Messe | {SITE['name']}",
-                         f"Hotels in {ort} nahe {namen}, mit berechneten Wegen.", body, "reiseziele"))
+        write(pfad, page(pfad, titel, f"{ort}. {lead}", body, "reiseziele"))
         urls.append(f"reiseziele/{slug}/")
     base = os.path.join(OUT, "reiseziele")
     for name in os.listdir(base) if os.path.isdir(base) else []:
         if os.path.isdir(os.path.join(base, name)) and name not in gueltig:
             shutil.rmtree(os.path.join(base, name))
             print(f"Entfernt: reiseziele/{name}/")
+    teile = "".join(f'<h2>{E(g)}</h2><ul class="orte">{"".join(gruppen[g])}</ul>'
+                    for g in REGIONEN + ["Städte in Deutschland"] if gruppen.get(g))
     body = f"""
 {kopf_band("kopf", '''
   <p class="crumbs"><a href="../">Start</a></p>
   <h1>Reiseziele</h1>
-  <p class="lead">Alle Orte mit Hotelvergleich nach Flughafen, Kreuzfahrtterminal, Arena oder Messe.</p>
+  <p class="lead">Urlaubsziele mit Strandhotels und Klima, dazu Städte mit Hotels nahe Flughafen, Hafen, Arena und Messe.</p>
 ''', None, "../")}
-<section class="plain"><ul class="orte">{zeilen}</ul></section>"""
+<section class="plain">{teile}</section>"""
     write("reiseziele/index.html", page("reiseziele/index.html", f"Reiseziele | {SITE['name']}",
-          "Orte mit Hotelvergleich nahe Flughafen, Kreuzfahrtterminal, Arena oder Messe.", body, "reiseziele"))
+          "Urlaubsziele in Europa, im Nahen Osten und in Afrika mit Strandhotels und Klima, dazu Städte in Deutschland.",
+          body, "reiseziele"))
+    return urls
+
+
+def baue_reisezeit():
+    """Klimaseite je Ziel, Monatsseiten („Wo ist es im März warm?“) und Übersicht. Nur Ziele mit Klimadaten."""
+    base = os.path.join(OUT, "reisezeit")
+    if not KLIMA:
+        if os.path.isdir(base):
+            shutil.rmtree(base)
+            print("Entfernt: reisezeit/ (keine Klimadaten)")
+        return []
+    urls = ["reisezeit/"]
+    ziele = [z for z in ZIELE if z["slug"] in KLIMA]
+    for z in ziele:
+        k = KLIMA[z["slug"]]
+        ort = z["name"]
+        strand = [o for o in REISEZIELE.get(ort, []) if o["a"]["nische"] == "strand"]
+        links = "".join(orts_zeile(o, f'../../{o["n"]["slug"]}/') for o in strand)
+        pfad = f"reisezeit/{z['slug']}/index.html"
+        body = f"""
+{kopf_band("kopf", f'''
+  <p class="crumbs"><a href="../../">Start</a> / <a href="../">Reisezeit</a></p>
+  <h1>Beste Reisezeit für {E(ort)}</h1>
+  <p class="lead">Temperatur, Wasser, Sonne und Regentage für jeden Monat, gemittelt über 1991 bis 2020.</p>
+''', bild(f"ort:{ort}"), "../../")}
+<section class="plain prose">{"".join(f"<p>{E(t)}</p>" for t in klima_fakten(k))}</section>
+<section>
+  <h2>Klimatabelle {E(ort)}</h2>
+  {klima_tabelle(k, "../../")}
+  <p class="note">Tag und Nacht: mittlere Höchst- und Tiefsttemperatur. Regentage: Tage mit mindestens 1 mm Niederschlag.
+  {KLIMA_QUELLE}</p>
+</section>
+{f'<section><h2>Hotels am Strand in {E(ort)}</h2><ul class="orte">{links}</ul></section>' if links else ""}"""
+        write(pfad, page(pfad, f"Reisezeit {ort}: Klima, Wassertemperatur und Sonne | {SITE['name']}",
+                         f"Beste Reisezeit für {ort}: " + " ".join(klima_fakten(k)[:2]), body, "reisezeit"))
+        urls.append(f"reisezeit/{z['slug']}/")
+
+    monate_ok = len(ziele) >= SCHWELLEN.get("min_ziele_monat", 5)
+    if monate_ok:
+        for i, mname in enumerate(MONATE):
+            werte = sorted(((z, KLIMA[z["slug"]]["monate"][i]) for z in ziele), key=lambda x: -x[1]["tag_max"])
+            warm = [z["name"] for z, m in werte if m["tag_max"] >= 25]
+            baden = [z["name"] for z, m in werte if (m.get("wasser") or 0) >= BADEN_AB]
+            text = (f"Im {mname} sind es an {anzahl(len(warm), 'Ziel', 'Zielen')} von {len(werte)} tagsüber im Mittel mindestens 25 °C"
+                    + (f", am wärmsten in {werte[0][0]['name']} mit {zahl(werte[0][1]['tag_max'])} °C." if warm else
+                       f". Am wärmsten ist es in {werte[0][0]['name']} mit {zahl(werte[0][1]['tag_max'])} °C.")
+                    + (f" Badewetter mit mindestens {BADEN_AB} °C Wassertemperatur gibt es in {anzahl(len(baden), 'Ziel', 'Zielen')}."
+                       if baden else f" Kein Ziel erreicht im Mittel {BADEN_AB} °C Wassertemperatur."))
+            zeilen = "".join(
+                f'<tr><th scope="row"><a href="../{z["slug"]}/">{E(z["name"])}</a><small>{E(z["land"])}</small></th>'
+                f'<td>{zahl(m["tag_max"])} °C</td><td>{zahl(m.get("wasser"))}{" °C" if m.get("wasser") is not None else ""}</td>'
+                f'<td>{zahl(m.get("sonne_h"), 1)}{" h" if m.get("sonne_h") is not None else ""}</td><td>{zahl(m["regentage"])}</td></tr>'
+                for z, m in werte)
+            nav = " ".join(f'<a href="../{MONAT_SLUG[j]}/"{' aria-current="page"' if j == i else ""}>{MONATE[j][:3]}</a>'
+                           for j in range(12))
+            pfad = f"reisezeit/{MONAT_SLUG[i]}/index.html"
+            body = f"""
+{kopf_band("kopf", f'''
+  <p class="crumbs"><a href="../../">Start</a> / <a href="../">Reisezeit</a></p>
+  <h1>Wo ist es im {mname} warm?</h1>
+  <p class="lead">{len(werte)} Urlaubsziele in Europa, im Nahen Osten und in Afrika im Vergleich, sortiert nach der Temperatur am Tag.</p>
+''', None, "../../")}
+<section class="plain prose"><p>{E(text)}</p><p class="monate">{nav}</p></section>
+<section>
+  <div class="tabelle"><table class="vergleich klima"><thead><tr><th scope="col">Ziel</th><th scope="col">Tag</th>
+  <th scope="col">Wasser</th><th scope="col">Sonne pro Tag</th><th scope="col">Regentage</th></tr></thead>
+  <tbody>{zeilen}</tbody></table></div>
+  <p class="note">{KLIMA_QUELLE}</p>
+</section>"""
+            write(pfad, page(pfad, f"Wo ist es im {mname} warm? Urlaubsziele im Vergleich | {SITE['name']}",
+                             text, body, "reisezeit"))
+            urls.append(f"reisezeit/{MONAT_SLUG[i]}/")
+    gueltig = {z["slug"] for z in ziele} | (set(MONAT_SLUG) if monate_ok else set())
+    for name in os.listdir(base) if os.path.isdir(base) else []:
+        if os.path.isdir(os.path.join(base, name)) and name not in gueltig:
+            shutil.rmtree(os.path.join(base, name))
+            print(f"Entfernt: reisezeit/{name}/")
+
+    monate = ("<h2>Wo ist es wann warm?</h2><ul class=\"verwandt\">"
+              + "".join(f'<li><a href="{MONAT_SLUG[j]}/">Urlaubsziele im {MONATE[j]}</a></li>' for j in range(12))
+              + "</ul>") if monate_ok else ""
+    gruppen = "".join(
+        f'<h2>{E(g)}</h2><ul class="orte">'
+        + "".join(f'<li><div><a href="{z["slug"]}/">{E(z["name"])}</a><small>{E(" ".join(klima_fakten(KLIMA[z["slug"]])[:1]))}</small></div>'
+                  f'<span class="mono">{E(z["land"])}</span></li>' for z in ziele if z["region"] == g) + "</ul>"
+        for g in REGIONEN if any(z["region"] == g for z in ziele))
+    body = f"""
+{kopf_band("kopf", '''
+  <p class="crumbs"><a href="../">Start</a></p>
+  <h1>Reisezeit</h1>
+  <p class="lead">Klima für Urlaubsziele in Europa, im Nahen Osten und in Afrika: Temperatur, Wasser, Sonne und Regen für jeden Monat.</p>
+''', None, "../")}
+<section class="plain">{monate}{gruppen}<p class="note">{KLIMA_QUELLE}</p></section>"""
+    write("reisezeit/index.html", page("reisezeit/index.html", f"Reisezeit: Klima für Urlaubsziele | {SITE['name']}",
+          "Beste Reisezeit für Urlaubsziele in Europa, im Nahen Osten und in Afrika, mit Klimatabellen für jeden Monat.",
+          body, "reisezeit"))
     return urls
 
 
@@ -892,9 +1142,15 @@ def aufraeumen(gueltig):
 if __name__ == "__main__":
     orte = lade_orte()
     AKTIVE.update(o["a"]["nische"] for o in orte if o["ok"])
+    lade_klima()
     for o in orte:
         if o["ok"]:
             REISEZIELE.setdefault(o["a"]["ort"], []).append(o)
+    for z in ZIELE:
+        if z["slug"] in KLIMA:
+            REISEZIELE.setdefault(z["name"], [])
+    if KLIMA:
+        HAUPTNAV.insert(1, ("reisezeit", "reisezeit/", "Reisezeit"))
     urls = ["", "ueber-mich/", "impressum/", "datenschutz/"]
     gueltig = set()
     for o in orte:
@@ -915,6 +1171,6 @@ if __name__ == "__main__":
     aufraeumen(gueltig)
     baue_start(orte, aktive)
     baue_textseiten()
-    urls += baue_anlass(orte, aktive) + baue_reiseziele() + baue_ratgeber(orte)
+    urls += baue_anlass(orte, aktive) + baue_reiseziele() + baue_reisezeit() + baue_ratgeber(orte)
     baue_technik(urls)
     print(f"Fertig: {sum(o['ok'] for o in orte)} Finder-Seiten, {len(aktive)} Übersichten.")

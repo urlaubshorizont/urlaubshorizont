@@ -77,6 +77,53 @@ def lage(e):
 
 
 # ---------------------------------------------------------------- Schritte
+def strand_finden(p, radius):
+    """Alle Strände (natural=beach) im Umkreis. Ziele sind Punkte entlang der Strandumrisse, etwa alle 100 m.
+    So zählt der Weg bis zum Sand, nicht bis zur Mitte einer langen Strandfläche. Welche Punkte geroutet werden,
+    entscheidet strand_ziele() anhand der Hotels."""
+    q = f"[out:json][timeout:90];({p['osm']}(around:{radius + 500},{p['lat']},{p['lon']}););out geom;"
+    els = overpass(q)
+    punkte = []
+    for e in els:
+        name = e.get("tags", {}).get("name", "")
+        if e["type"] == "node":
+            geo = [{"lat": e["lat"], "lon": e["lon"]}]
+        elif e["type"] == "way":
+            geo = e.get("geometry", [])
+        else:
+            geo = [g for m in e.get("members", []) for g in m.get("geometry", [])]
+        letzter = None
+        for g in geo:
+            pt = (round(g["lat"], 6), round(g["lon"], 6))
+            if letzter is None or luftlinie(pt, letzter) >= 100:
+                punkte.append((pt, name))
+                letzter = pt
+    mitte = (p["lat"], p["lon"])
+    punkte.sort(key=lambda x: luftlinie(x[0], mitte))
+    auswahl = punkte[:40]
+    if not auswahl:
+        return {**p, "gefunden": False, "lat_osm": None, "lon_osm": None, "ziele": []}
+    namen = sorted({e.get("tags", {}).get("name", "") for e in els} - {""})
+    return {**p, "gefunden": True, "lat_osm": auswahl[0][0][0], "lon_osm": auswahl[0][0][1],
+            "ziele": [a for a, _ in auswahl], "ziel_namen": [n for _, n in auswahl], "_alle": punkte,
+            "strände": len(els), "osm_treffer": namen[:8]}
+
+
+def strand_ziele(p, hotels, je_hotel=2, max_ziele=60):
+    """Je Hotel die nächsten Strandpunkte (Luftlinie); davon die häufigsten, höchstens max_ziele."""
+    alle = p.pop("_alle", None)
+    if not alle:
+        return
+    zaehler = {}
+    for h in hotels:
+        naechste = sorted(range(len(alle)), key=lambda k: luftlinie(alle[k][0], (h["lat"], h["lon"])))[:je_hotel]
+        for k in naechste:
+            zaehler[k] = zaehler.get(k, 0) + 1
+    wahl = sorted(zaehler, key=lambda k: -zaehler[k])[:max_ziele]
+    p["ziele"] = [alle[k][0] for k in wahl]
+    p["ziel_namen"] = [alle[k][1] for k in wahl]
+
+
 def punkt_finden(p):
     """Sucht den Zielpunkt (Terminal, Arena …) in OSM nahe der ungefähren Lage.
 
@@ -123,7 +170,8 @@ def hotels_holen(punkte, radius):
         if not p["gefunden"]:
             continue
         q = (f'[out:json][timeout:120];(nwr["tourism"~"^(hotel|motel|guest_house|hostel)$"]'
-             f'(around:{radius},{p["lat_osm"]},{p["lon_osm"]}););out center tags;')
+             f'(around:{radius},{p["lat"] if p.get("art") == "strand" else p["lat_osm"]},'
+             f'{p["lon"] if p.get("art") == "strand" else p["lon_osm"]}););out center tags;')
         for e in overpass(q):
             seen[f"{e['type'][0]}{e['id']}"] = e
         time.sleep(3)
@@ -183,7 +231,7 @@ def plausibel(weg_m, sek, luft_m):
     return weg_m <= WEGE["plausibel_faktor"] * luft_m + WEGE["plausibel_puffer_m"] and kmh >= WEGE["plausibel_min_kmh"]
 
 
-def wege(hotels, punkte):
+def wege(hotels, punkte, verkehrsarten=("fuss", "auto")):
     """Fußweg und Autofahrt je Hotel zum nächsten Eingang jedes Zielpunkts (OSRM-Table, Blöcke à 60).
 
     Je Weg: {"luftlinie_m", "fuss": {"m", "min"} | None, "auto": {...} | None}. Unplausible Routen (riesige Umwege,
@@ -199,9 +247,10 @@ def wege(hotels, punkte):
         if not ziele:
             continue
         nz = len(ziele)
-        for verkehr in ("fuss", "auto"):
-            for start in range(0, len(hotels), 60):
-                block = hotels[start:start + 60]
+        groesse = max(20, 100 - nz)   # öffentlicher OSRM-Server: höchstens 100 Koordinaten je Anfrage
+        for verkehr in verkehrsarten:
+            for start in range(0, len(hotels), groesse):
+                block = hotels[start:start + groesse]
                 coords = ";".join([f"{z[1]},{z[0]}" for z in ziele] + [f"{h['lon']},{h['lat']}" for h in block])
                 url = (ROUTING[verkehr] + coords
                        + "?sources=" + ";".join(str(k) for k in range(nz, nz + len(block)))
@@ -215,16 +264,19 @@ def wege(hotels, punkte):
                 for h, durs, dists in zip(block, res.get("durations", []), res.get("distances", [])):
                     w = h["wege"][i]
                     beste = None
-                    for z, dur, dist in zip(ziele, durs or [], dists or []):
+                    for k, (z, dur, dist) in enumerate(zip(ziele, durs or [], dists or [])):
                         if dur is None or dist is None:
                             continue
                         if not plausibel(dist, dur, luftlinie((h["lat"], h["lon"]), z)):
                             verworfen += 1
                             continue
                         if beste is None or dur < beste[0]:
-                            beste = (dur, dist)
+                            beste = (dur, dist, k)
                     if beste:
                         w[verkehr] = {"m": round(beste[1]), "min": max(1, round(beste[0] / 60))}
+                        name = (p.get("ziel_namen") or [""] * nz)[beste[2]]
+                        if name:
+                            w[verkehr]["ziel"] = name
                 time.sleep(2)
     if verworfen:
         print(f"   {verworfen} unplausible Routen verworfen")
@@ -236,7 +288,7 @@ def lauf(anker):
     print(f"== {anker['nische']}/{anker['id']}: {anker['name']}")
     punkte = []
     for p in anker["punkte"]:
-        r = punkt_finden(p)
+        r = strand_finden(p, n["radius"]) if p.get("art") == "strand" else punkt_finden(p)
         msg = (f"gefunden ({r.get('osm_name') or ', '.join(x for x in r.get('osm_treffer', []) if x)[:60]}, "
                f"{r.get('abweichung_m', 0)} m von Suchmitte, {len(r['ziele'])} Ziel(e)/Eingänge)") if r["gefunden"] else "NICHT gefunden"
         print(f"   Punkt {p['name']}: {msg}")
@@ -252,7 +304,10 @@ def lauf(anker):
         if vorher >= 10 and len(hotels) < vorher * 0.5:
             raise RuntimeError(f"nur {len(hotels)} statt bisher {vorher} Unterkünfte; vermutlich unvollständige "
                                "Antwort, bisherige Daten bleiben unverändert")
-    wege(hotels, punkte)
+    for p in punkte:
+        if p.get("art") == "strand":
+            strand_ziele(p, hotels)
+    wege(hotels, punkte, ("fuss",) if n.get("nur_fuss") else ("fuss", "auto"))
 
     def key(h):  # grobe Vorsortierung nach kürzester Strecke; build.py sortiert endgültig
         ws = [w for w in h["wege"] if w]

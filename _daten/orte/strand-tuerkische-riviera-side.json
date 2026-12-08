@@ -1,0 +1,2508 @@
+{
+ "anker": {
+  "id": "tuerkische-riviera-side",
+  "nische": "strand",
+  "name": "Side",
+  "ort": "Türkische Riviera",
+  "ziel": "tuerkische-riviera",
+  "land": "Türkei"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 36.767,
+   "lon": 31.39,
+   "gefunden": true,
+   "lat_osm": 36.76569,
+   "lon_osm": 31.390116,
+   "ziele": [
+    [
+     36.782609,
+     31.401656
+    ],
+    [
+     36.775967,
+     31.39084
+    ],
+    [
+     36.775104,
+     31.391186
+    ],
+    [
+     36.763884,
+     31.402953
+    ],
+    [
+     36.777742,
+     31.389873
+    ],
+    [
+     36.76516,
+     31.399173
+    ],
+    [
+     36.780353,
+     31.387156
+    ],
+    [
+     36.781181,
+     31.386257
+    ],
+    [
+     36.776871,
+     31.39024
+    ],
+    [
+     36.764351,
+     31.401322
+    ],
+    [
+     36.778863,
+     31.389109
+    ],
+    [
+     36.773109,
+     31.39172
+    ],
+    [
+     36.779808,
+     31.388094
+    ],
+    [
+     36.782215,
+     31.385079
+    ],
+    [
+     36.76569,
+     31.390116
+    ],
+    [
+     36.766183,
+     31.392145
+    ],
+    [
+     36.765635,
+     31.397654
+    ],
+    [
+     36.770487,
+     31.390783
+    ],
+    [
+     36.782792,
+     31.38414
+    ],
+    [
+     36.773554,
+     31.391492
+    ],
+    [
+     36.776256,
+     31.39037
+    ],
+    [
+     36.763407,
+     31.403932
+    ],
+    [
+     36.783417,
+     31.383305
+    ],
+    [
+     36.774799,
+     31.391088
+    ],
+    [
+     36.759602,
+     31.410662
+    ],
+    [
+     36.760213,
+     31.409644
+    ],
+    [
+     36.771637,
+     31.391349
+    ],
+    [
+     36.7817,
+     31.384908
+    ],
+    [
+     36.761671,
+     31.407597
+    ],
+    [
+     36.761012,
+     31.408479
+    ],
+    [
+     36.769664,
+     31.390208
+    ],
+    [
+     36.770826,
+     31.390566
+    ],
+    [
+     36.778388,
+     31.388763
+    ],
+    [
+     36.772654,
+     31.391571
+    ],
+    [
+     36.78103,
+     31.385852
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Nar Beach 3",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "strände": 4,
+   "osm_treffer": [
+    "Nar Beach 3"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:14Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n13959289401",
+   "name": "Tropic On The Beach",
+   "typ": "Hotel",
+   "lat": 36.775263,
+   "lon": 31.391255,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 19,
+     "fuss": {
+      "m": 15,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w664889156",
+   "name": "Nova Beach",
+   "typ": "Hotel",
+   "lat": 36.775842,
+   "lon": 31.391513,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 62,
+     "fuss": {
+      "m": 41,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1548427711",
+   "name": "Linda Beach Hotel Side",
+   "typ": "Hotel",
+   "lat": 36.783239,
+   "lon": 31.383974,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 52,
+     "fuss": {
+      "m": 61,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w514116104",
+   "name": "Özlem Garden Hotel",
+   "typ": "Hotel",
+   "lat": 36.775381,
+   "lon": 31.391436,
+   "sterne": null,
+   "marke": null,
+   "website": "https://ozlemgardenhotel.com/",
+   "adresse": "Side",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 38,
+     "fuss": {
+      "m": 62,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6727006385",
+   "name": "kale beach otel (Andiz)",
+   "typ": "Hotel",
+   "lat": 36.776406,
+   "lon": 31.391482,
+   "sterne": null,
+   "marke": null,
+   "website": "http://kalebeachotel.com",
+   "adresse": "Kiremithane Sokak, 07330",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 75,
+     "fuss": {
+      "m": 75,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7831229985",
+   "name": "Antonios Motel",
+   "typ": "Motel",
+   "lat": 36.766004,
+   "lon": 31.389582,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "07330",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 59,
+     "fuss": {
+      "m": 78,
+      "min": 1,
+      "ziel": "Nar Beach 3"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w440855556",
+   "name": "Side Bay Hotel",
+   "typ": "Hotel",
+   "lat": 36.777331,
+   "lon": 31.390928,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.sunbeachside.com/",
+   "adresse": "Kiremithane Sokak 8, 07330 Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 80,
+     "fuss": {
+      "m": 79,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8871607335",
+   "name": "Altinkum Park Hotel",
+   "typ": "Hotel",
+   "lat": 36.776367,
+   "lon": 31.391651,
+   "sterne": null,
+   "marke": null,
+   "website": "https://altinkumparkhotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 85,
+     "fuss": {
+      "m": 85,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1312694288",
+   "name": "Nomad Boutique Hotel Side",
+   "typ": "Hotel",
+   "lat": 36.766368,
+   "lon": 31.39062,
+   "sterne": null,
+   "marke": null,
+   "website": "https://nomadhotelside.com/",
+   "adresse": "Lale Sokak 7, 07330 Antalya",
+   "zimmer": "21",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 88,
+     "fuss": {
+      "m": 100,
+      "min": 1,
+      "ziel": "Nar Beach 3"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w440838310",
+   "name": "Hotel Side Star Beach",
+   "typ": "Hotel",
+   "lat": 36.777714,
+   "lon": 31.390917,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.sidestarhotels.com/beach",
+   "adresse": "07330 Side",
+   "zimmer": "266",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 93,
+     "fuss": {
+      "m": 115,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n392943035",
+   "name": "Sandy Beach",
+   "typ": "Hotel",
+   "lat": 36.783634,
+   "lon": 31.384625,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 103,
+     "fuss": {
+      "m": 139,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w466644148",
+   "name": "Side Altınkum Hotel",
+   "typ": "Hotel",
+   "lat": 36.772994,
+   "lon": 31.392454,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Side Caddesi 86, 07330 Side",
+   "zimmer": "100",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 67,
+     "fuss": {
+      "m": 151,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n392942073",
+   "name": "Can Garden Beach",
+   "typ": "Hotel",
+   "lat": 36.770708,
+   "lon": 31.392665,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 156,
+     "fuss": {
+      "m": 178,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5257930121",
+   "name": "Tuana Otel",
+   "typ": "Hotel",
+   "lat": 36.766776,
+   "lon": 31.390868,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 131,
+     "fuss": {
+      "m": 181,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1776321123",
+   "name": "Horus Paradise",
+   "typ": "Hotel",
+   "lat": 36.782909,
+   "lon": 31.385996,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 112,
+     "fuss": {
+      "m": 189,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n392942028",
+   "name": "Neptun",
+   "typ": "Hotel",
+   "lat": 36.770288,
+   "lon": 31.391213,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 44,
+     "fuss": {
+      "m": 195,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w440958694",
+   "name": "Sun Club Side",
+   "typ": "Hotel",
+   "lat": 36.777328,
+   "lon": 31.392439,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sunclubhotelside.com/",
+   "adresse": "Kiremithane Sokak 65/1, 07600 Side",
+   "zimmer": "146",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 202,
+     "fuss": {
+      "m": 200,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w187936008",
+   "name": "Hotel Acanthus & Cennet Barut Collection",
+   "typ": "Hotel",
+   "lat": 36.78133,
+   "lon": 31.387746,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 121,
+     "fuss": {
+      "m": 216,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w454890045",
+   "name": "Hotel Hera Beach",
+   "typ": "Hotel",
+   "lat": 36.778143,
+   "lon": 31.392195,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://hotelherabeach.com",
+   "adresse": "Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 212,
+     "fuss": {
+      "m": 223,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4992835121",
+   "name": "Side Miami Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.773648,
+   "lon": 31.39309,
+   "sterne": null,
+   "marke": "Side Miami Beach Hotel",
+   "website": null,
+   "adresse": "Sarmaşık Sokak 21, 07330 Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 136,
+     "fuss": {
+      "m": 228,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w429931124",
+   "name": "TUI BLUE Barut Andiz",
+   "typ": "Hotel",
+   "lat": 36.78106,
+   "lon": 31.389985,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.tui.com/hotels/tui-blue-barut-andiz-302411/hotelinformation/",
+   "adresse": "Özal Cd. 31",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 219,
+     "fuss": {
+      "m": 249,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1868707739",
+   "name": "Leda Beach",
+   "typ": "Hotel",
+   "lat": 36.769761,
+   "lon": 31.392076,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 141,
+     "fuss": {
+      "m": 250,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w187619566",
+   "name": "Ali Bey Resort Side",
+   "typ": "Hotel",
+   "lat": 36.761957,
+   "lon": 31.412586,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Adnan Menderes Bulvarı 26/A",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 313,
+     "fuss": {
+      "m": 252,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w215036087",
+   "name": "Hotel Sueno Beach Side",
+   "typ": "Hotel",
+   "lat": 36.7628,
+   "lon": 31.409581,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 217,
+     "fuss": {
+      "m": 254,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w453366412",
+   "name": "Selge Hotel",
+   "typ": "Hotel",
+   "lat": 36.780902,
+   "lon": 31.402584,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Kazım Karabekir Caddesi 21, 07330 Side",
+   "zimmer": "49",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 207,
+     "fuss": {
+      "m": 271,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w726059170",
+   "name": "Nerton",
+   "typ": "Hotel",
+   "lat": 36.779028,
+   "lon": 31.38985,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 68,
+     "fuss": {
+      "m": 278,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w443480275",
+   "name": "Gazipaşa Star Hotel",
+   "typ": "Hotel",
+   "lat": 36.781102,
+   "lon": 31.401155,
+   "sterne": 2.5,
+   "marke": null,
+   "website": "https://www.gazipasastar.com/",
+   "adresse": "1011. Sokak 4, 07600 Side",
+   "zimmer": "90",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 173,
+     "fuss": {
+      "m": 286,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10177681119",
+   "name": "Side Beachway Butik Otel",
+   "typ": "Hotel",
+   "lat": 36.773403,
+   "lon": 31.394,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 206,
+     "fuss": {
+      "m": 313,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w440865202",
+   "name": "Hotel Side Star Park",
+   "typ": "Hotel",
+   "lat": 36.77876,
+   "lon": 31.392659,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.sidestarhotels.com/park",
+   "adresse": "Özal Caddesi, 07330 Side",
+   "zimmer": "212",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 273,
+     "fuss": {
+      "m": 315,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14025207801",
+   "name": "Side Temple Hotel",
+   "typ": "Hotel",
+   "lat": 36.774589,
+   "lon": 31.393686,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.booking.com/hotel/tr/temple-side.html?aid=808251#availability_target",
+   "adresse": "Begonya Sokak 6, 07600",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 227,
+     "fuss": {
+      "m": 321,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w440859960",
+   "name": "Sun Beach Park & Spa",
+   "typ": "Hotel",
+   "lat": 36.778542,
+   "lon": 31.391912,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.sunbeachside.com/Sunbeachpark",
+   "adresse": "Denizbükü Mevkii, 07330 Side",
+   "zimmer": "121",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 202,
+     "fuss": {
+      "m": 332,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4473257793",
+   "name": "Zum Fritz Gasthaus",
+   "typ": "Pension",
+   "lat": 36.780468,
+   "lon": 31.401358,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "1011. Sokak, 07330 Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 240,
+     "fuss": {
+      "m": 334,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1475111543",
+   "name": "Side Zeugma Hotel",
+   "typ": "Hotel",
+   "lat": 36.779346,
+   "lon": 31.392383,
+   "sterne": null,
+   "marke": null,
+   "website": "https://sidezeugma.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 286,
+     "fuss": {
+      "m": 354,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1109597653",
+   "name": "Side Golden Rock",
+   "typ": "Hotel",
+   "lat": 36.783355,
+   "lon": 31.388371,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://sidegoldenrock.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 306,
+     "fuss": {
+      "m": 375,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w445351758",
+   "name": "Hulusi Hotel",
+   "typ": "Hotel",
+   "lat": 36.778137,
+   "lon": 31.393607,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "http://www.hulusihotel.com",
+   "adresse": "Kiremithane Sokak 13, 07330 Side",
+   "zimmer": "24",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 331,
+     "fuss": {
+      "m": 382,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1981645769",
+   "name": "Sirma",
+   "typ": "Hotel",
+   "lat": 36.781592,
+   "lon": 31.386511,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 51,
+     "fuss": {
+      "m": 382,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w327943908",
+   "name": "Akdora Elite",
+   "typ": "Hotel",
+   "lat": 36.782695,
+   "lon": 31.390159,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 370,
+     "fuss": {
+      "m": 400,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10973302605",
+   "name": "Akdore Elite & Spa",
+   "typ": "Hotel",
+   "lat": 36.78279,
+   "lon": 31.390312,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 386,
+     "fuss": {
+      "m": 444,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w466642431",
+   "name": "Sunberk",
+   "typ": "Hotel",
+   "lat": 36.775887,
+   "lon": 31.394483,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Begonya Sokak 5, Side",
+   "zimmer": "94",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 306,
+     "fuss": {
+      "m": 476,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1183641537",
+   "name": "Side Su Hotel",
+   "typ": "Hotel",
+   "lat": 36.78302,
+   "lon": 31.389851,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Özal Caddesi 46, Manavgat",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 380,
+     "fuss": {
+      "m": 488,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1072328586",
+   "name": "Side Town Hotel Z'hotels",
+   "typ": "Hotel",
+   "lat": 36.782278,
+   "lon": 31.390559,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.sidetownhotel.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 352,
+     "fuss": {
+      "m": 488,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10991800520",
+   "name": "Side Su",
+   "typ": "Hotel",
+   "lat": 36.783116,
+   "lon": 31.38998,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelsidesu.com/en",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 395,
+     "fuss": {
+      "m": 491,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1290829613",
+   "name": "Sayanora hotel",
+   "typ": "Hotel",
+   "lat": 36.776121,
+   "lon": 31.393638,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.sayanorahotel.com/",
+   "adresse": "Begonya Sokak 15, Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 246,
+     "fuss": {
+      "m": 507,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7110666524",
+   "name": "Side Center",
+   "typ": "Hotel",
+   "lat": 36.784349,
+   "lon": 31.389924,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 480,
+     "fuss": {
+      "m": 543,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1548930838",
+   "name": "Side Erenler Hotel",
+   "typ": "Hotel",
+   "lat": 36.776479,
+   "lon": 31.393239,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 544,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3565861134",
+   "name": "Horus Paradise",
+   "typ": "Hotel",
+   "lat": 36.784479,
+   "lon": 31.387372,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 324,
+     "fuss": {
+      "m": 553,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450255377",
+   "name": "Kervan Hotel",
+   "typ": "Hotel",
+   "lat": 36.77733,
+   "lon": 31.395416,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.sidekervanhotel.com/",
+   "adresse": "Atatürk Bulvarı 1, 07330 Side",
+   "zimmer": "60",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 435,
+     "fuss": {
+      "m": 570,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450078102",
+   "name": "Hotel Palmiye",
+   "typ": "Hotel",
+   "lat": 36.778954,
+   "lon": 31.398779,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Kazım Karabekir Cad., 07330 Side",
+   "zimmer": "140",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 480,
+     "fuss": {
+      "m": 594,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w476981097",
+   "name": "Side Prenses",
+   "typ": "Hotel",
+   "lat": 36.784372,
+   "lon": 31.388487,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.sideprenses.com.tr/index_de.html",
+   "adresse": "Manavgat",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 387,
+     "fuss": {
+      "m": 595,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w427609972",
+   "name": "Barut GOIA",
+   "typ": "Hotel",
+   "lat": 36.767844,
+   "lon": 31.40696,
+   "sterne": null,
+   "marke": "Barut",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 562,
+     "fuss": {
+      "m": 628,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6455410485",
+   "name": "Lotus Hotel",
+   "typ": "Hotel",
+   "lat": 36.779032,
+   "lon": 31.398073,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 510,
+     "fuss": {
+      "m": 651,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14203008601",
+   "name": "Begonville Apart Hotel",
+   "typ": "Hotel",
+   "lat": 36.779859,
+   "lon": 31.39589,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kenan Evren Mimar Si Caddesi 4, 07330",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 585,
+     "fuss": {
+      "m": 699,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w726052445",
+   "name": "Life Elite",
+   "typ": "Hotel",
+   "lat": 36.781165,
+   "lon": 31.395813,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kenan Evren Mimar Si Caddesi, Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 545,
+     "fuss": {
+      "m": 736,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10285520509",
+   "name": "Side Günes Hotel",
+   "typ": "Hotel",
+   "lat": 36.778287,
+   "lon": 31.397266,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "1002. Sokak 15, 07380",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 620,
+     "fuss": {
+      "m": 761,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5692530421",
+   "name": "Selenium",
+   "typ": "Hotel",
+   "lat": 36.781461,
+   "lon": 31.395225,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.seleniumhotel.com",
+   "adresse": "1056. Sokak",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 587,
+     "fuss": {
+      "m": 778,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14295669504",
+   "name": "Prive Side Suite & Spa",
+   "typ": "Hotel",
+   "lat": 36.782379,
+   "lon": 31.395031,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 591,
+     "fuss": {
+      "m": 803,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1124100181",
+   "name": "Wonder Life",
+   "typ": "Hotel",
+   "lat": 36.779721,
+   "lon": 31.397369,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.wonderlifehotel.com/",
+   "adresse": "1008 Sokak 8, 07260",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 499,
+     "fuss": {
+      "m": 852,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1285089442",
+   "name": "Vox Maris Resort",
+   "typ": "Hotel",
+   "lat": 36.771022,
+   "lon": 31.404017,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 780,
+     "fuss": {
+      "m": 860,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w441045114",
+   "name": "Risus Hotel",
+   "typ": "Hotel",
+   "lat": 36.778205,
+   "lon": 31.401728,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.risushotel.com/",
+   "adresse": "528. Sokak 16, Side",
+   "zimmer": "52",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 490,
+     "fuss": {
+      "m": 874,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w852658741",
+   "name": "Side Square",
+   "typ": "Hotel",
+   "lat": 36.776458,
+   "lon": 31.398633,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "501. Sokak, Manavgat",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 680,
+     "fuss": {
+      "m": 895,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w60437899",
+   "name": "Sunlight Garden",
+   "typ": "Hotel",
+   "lat": 36.784214,
+   "lon": 31.392799,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 645,
+     "fuss": {
+      "m": 954,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w441828048",
+   "name": "İrem Garden Hotel & Apartments (B)",
+   "typ": "Hotel",
+   "lat": 36.771252,
+   "lon": 31.405997,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Fatih Sultan Mehmet Bulvarı 6, 07600 Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 863,
+     "fuss": {
+      "m": 980,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450258157",
+   "name": "Bellissima Hotel",
+   "typ": "Hotel",
+   "lat": 36.778722,
+   "lon": 31.403267,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "533 Sokak 2, 07330 Side",
+   "zimmer": "36",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 455,
+     "fuss": {
+      "m": 1076,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w441761983",
+   "name": "İrem Garden Hotel & Apartments (A)",
+   "typ": "Hotel",
+   "lat": 36.771684,
+   "lon": 31.405141,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "513. Sokak 6, 07600 Side",
+   "zimmer": "81",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 884,
+     "fuss": {
+      "m": 1079,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450323289",
+   "name": "Özgürhan Otel",
+   "typ": "Hotel",
+   "lat": 36.779135,
+   "lon": 31.403981,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Cennetler Caddesi 13, 07330 Side",
+   "zimmer": "37",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 438,
+     "fuss": {
+      "m": 1083,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w441528318",
+   "name": "Hotel Sahara",
+   "typ": "Hotel",
+   "lat": 36.772058,
+   "lon": 31.40246,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "511. Sokak 29, 07330 Side",
+   "zimmer": "32",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 821,
+     "fuss": {
+      "m": 1086,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w441501565",
+   "name": "Conny's Boutiquehotel",
+   "typ": "Hotel",
+   "lat": 36.772205,
+   "lon": 31.402701,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.connys-side.net/",
+   "adresse": "511. Sokak 4, 07600 Side",
+   "zimmer": "12",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 844,
+     "fuss": {
+      "m": 1113,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w441247303",
+   "name": "Löwe Hotel",
+   "typ": "Hotel",
+   "lat": 36.775118,
+   "lon": 31.40122,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "505. Sokak, 07330 Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 834,
+     "fuss": {
+      "m": 1113,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w441240505",
+   "name": "Arnor De Luxe Hotel & Spa",
+   "typ": "Hotel",
+   "lat": 36.77293,
+   "lon": 31.402122,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "509. Sokak 2, Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 903,
+     "fuss": {
+      "m": 1133,
+      "min": 16
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5736227422",
+   "name": "Сан",
+   "typ": "Pension",
+   "lat": 36.778032,
+   "lon": 31.406423,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 663,
+     "fuss": {
+      "m": 1164,
+      "min": 16
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5003638921",
+   "name": "Side World Star Hotel",
+   "typ": "Hotel",
+   "lat": 36.774963,
+   "lon": 31.402071,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 851,
+     "fuss": {
+      "m": 1178,
+      "min": 16
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w449115163",
+   "name": "Grand Naz Garden Hotel",
+   "typ": "Hotel",
+   "lat": 36.77779,
+   "lon": 31.403866,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Cennetler Caddesi 20, Side",
+   "zimmer": "88",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 571,
+     "fuss": {
+      "m": 1196,
+      "min": 16
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w441744944",
+   "name": "Anka Butik Hotel",
+   "typ": "Hotel",
+   "lat": 36.773026,
+   "lon": 31.405306,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1028,
+     "fuss": {
+      "m": 1242,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4391568985",
+   "name": "Side Amour Hotel",
+   "typ": "Hotel",
+   "lat": 36.774119,
+   "lon": 31.402132,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 934,
+     "fuss": {
+      "m": 1244,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w683656038",
+   "name": "Side Virgin",
+   "typ": "Hotel",
+   "lat": 36.773173,
+   "lon": 31.407535,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Fatih Sultan Mehmet Bulvarı 67/A, 07330 Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1111,
+     "fuss": {
+      "m": 1252,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w451773868",
+   "name": "Gözde Otel",
+   "typ": "Hotel",
+   "lat": 36.773347,
+   "lon": 31.408047,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "1526. Sokak, 07330 Side",
+   "zimmer": "32",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1146,
+     "fuss": {
+      "m": 1278,
+      "min": 18
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w451778861",
+   "name": "Royal Apart Otel",
+   "typ": "Hotel",
+   "lat": 36.774072,
+   "lon": 31.406913,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "511. Sokak 22, 07330 Side",
+   "zimmer": "21",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1058,
+     "fuss": {
+      "m": 1312,
+      "min": 18
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w441747294",
+   "name": "Truva Family Club",
+   "typ": "Hotel",
+   "lat": 36.77338,
+   "lon": 31.405188,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.sidetruvafamilyclub.com",
+   "adresse": "520. Sokak 7, 07330 Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1059,
+     "fuss": {
+      "m": 1333,
+      "min": 18
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w443588616",
+   "name": "Semoris Hotel",
+   "typ": "Hotel",
+   "lat": 36.773751,
+   "lon": 31.404449,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.semoris-hotel.com",
+   "adresse": "512. Sokak, 07600 Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1016,
+     "fuss": {
+      "m": 1341,
+      "min": 18
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w442327932",
+   "name": "Papaya Apart Hotel",
+   "typ": "Hotel",
+   "lat": 36.77421,
+   "lon": 31.404149,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.tropical.com.tr/",
+   "adresse": "512. Sokak, 07330 Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 960,
+     "fuss": {
+      "m": 1387,
+      "min": 18
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w441413473",
+   "name": "Park Side Hotel",
+   "typ": "Hotel",
+   "lat": 36.773699,
+   "lon": 31.403624,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotelparkside.com.tr/",
+   "adresse": "Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1006,
+     "fuss": {
+      "m": 1399,
+      "min": 19
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4386995560",
+   "name": "Side Paradise Apart",
+   "typ": "Hotel",
+   "lat": 36.774857,
+   "lon": 31.407058,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Fatih Sultan Mehmet Bulvarı 48, Side",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 987,
+     "fuss": {
+      "m": 1402,
+      "min": 19
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w443644307",
+   "name": "Sun King Apart Hotel",
+   "typ": "Hotel",
+   "lat": 36.774535,
+   "lon": 31.406844,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "511. Sokak 50, 07600 Side",
+   "zimmer": "23",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1010,
+     "fuss": {
+      "m": 1470,
+      "min": 20
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4453897027",
+   "name": "Hotel Summer Rose",
+   "typ": "Hotel",
+   "lat": 36.776809,
+   "lon": 31.408238,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.hotelsummerrose.com",
+   "adresse": "Fatih Sultan Mehmet Bulvarı 57, 07330 Side",
+   "zimmer": "43",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 872,
+     "fuss": {
+      "m": 1496,
+      "min": 20
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4379759689",
+   "name": "The Hill Side",
+   "typ": "Hotel",
+   "lat": 36.776073,
+   "lon": 31.409354,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "1531. Sokak",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 999,
+     "fuss": {
+      "m": 1599,
+      "min": 21
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

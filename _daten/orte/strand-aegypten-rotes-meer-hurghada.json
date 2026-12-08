@@ -1,0 +1,1566 @@
+{
+ "anker": {
+  "id": "aegypten-rotes-meer-hurghada",
+  "nische": "strand",
+  "name": "Hurghada",
+  "ort": "Ägypten (Rotes Meer)",
+  "ziel": "aegypten-rotes-meer",
+  "land": "Ägypten"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 27.2,
+   "lon": 33.835,
+   "gefunden": true,
+   "lat_osm": 27.194311,
+   "lon_osm": 33.839897,
+   "ziele": [
+    [
+     27.195457,
+     33.841324
+    ],
+    [
+     27.196059,
+     33.844183
+    ],
+    [
+     27.21616,
+     33.841278
+    ],
+    [
+     27.211471,
+     33.8426
+    ],
+    [
+     27.212597,
+     33.841553
+    ],
+    [
+     27.215883,
+     33.841875
+    ],
+    [
+     27.191124,
+     33.835956
+    ],
+    [
+     27.182755,
+     33.828492
+    ],
+    [
+     27.211471,
+     33.8426
+    ],
+    [
+     27.213074,
+     33.841599
+    ],
+    [
+     27.187122,
+     33.833014
+    ],
+    [
+     27.194311,
+     33.839897
+    ],
+    [
+     27.196371,
+     33.844344
+    ],
+    [
+     27.197786,
+     33.844877
+    ],
+    [
+     27.212597,
+     33.841553
+    ],
+    [
+     27.186879,
+     33.832903
+    ],
+    [
+     27.190799,
+     33.835592
+    ],
+    [
+     27.183239,
+     33.829518
+    ],
+    [
+     27.210933,
+     33.843202
+    ],
+    [
+     27.19828,
+     33.846084
+    ],
+    [
+     27.21067,
+     33.844019
+    ],
+    [
+     27.199979,
+     33.851202
+    ],
+    [
+     27.217375,
+     33.84117
+    ],
+    [
+     27.209701,
+     33.845851
+    ],
+    [
+     27.191739,
+     33.836836
+    ],
+    [
+     27.182353,
+     33.828368
+    ],
+    [
+     27.214029,
+     33.842115
+    ],
+    [
+     27.213085,
+     33.84225
+    ],
+    [
+     27.183945,
+     33.830795
+    ],
+    [
+     27.183483,
+     33.829992
+    ],
+    [
+     27.21481,
+     33.842061
+    ],
+    [
+     27.193438,
+     33.838912
+    ],
+    [
+     27.192937,
+     33.838341
+    ],
+    [
+     27.194311,
+     33.839897
+    ],
+    [
+     27.211444,
+     33.844156
+    ],
+    [
+     27.211716,
+     33.844008
+    ],
+    [
+     27.199205,
+     33.850606
+    ],
+    [
+     27.199345,
+     33.850182
+    ],
+    [
+     27.188666,
+     33.834062
+    ],
+    [
+     27.184555,
+     33.831789
+    ],
+    [
+     27.185869,
+     33.832665
+    ],
+    [
+     27.210087,
+     33.844989
+    ],
+    [
+     27.209701,
+     33.845851
+    ],
+    [
+     27.21067,
+     33.844019
+    ],
+    [
+     27.205196,
+     33.848728
+    ],
+    [
+     27.205196,
+     33.848728
+    ]
+   ],
+   "ziel_namen": [
+    "Old Vic",
+    "",
+    "",
+    "New Ramoza Beach",
+    "Mojito Beach",
+    "",
+    "",
+    "",
+    "New Ramoza Beach",
+    "Public Beach No. 3",
+    "",
+    "Old Vic",
+    "",
+    "Sheraton beach 2",
+    "Mojito Beach",
+    "",
+    "",
+    "",
+    "Moon Valley Beach",
+    "Sheraton beach 2",
+    "",
+    "Sheraton Beach",
+    "Общественный пляж Эль-Файроз",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Old Vic",
+    "",
+    "",
+    "Sheraton Beach",
+    "Sheraton Beach",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "The View",
+    "The View"
+   ],
+   "strände": 40,
+   "osm_treffer": [
+    "El Sakia Beach",
+    "Mojito Beach",
+    "Moon Valley Beach",
+    "New Ramoza Beach",
+    "Old Vic",
+    "Public Beach No. 3",
+    "Sheraton Beach",
+    "Sheraton beach 2"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:12Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n13960250451",
+   "name": "Hun summer",
+   "typ": "Hotel",
+   "lat": 27.21296,
+   "lon": 33.841863,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 29,
+     "fuss": {
+      "m": 14,
+      "min": 1,
+      "ziel": "Mojito Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w171371044",
+   "name": "Tabia Hotel",
+   "typ": "Hotel",
+   "lat": 27.21117,
+   "lon": 33.841887,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 78,
+     "fuss": {
+      "m": 16,
+      "min": 1,
+      "ziel": "New Ramoza Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99799877",
+   "name": "Paradiana Lagune Hotel",
+   "typ": "Hotel",
+   "lat": 27.211311,
+   "lon": 33.843728,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 45,
+     "fuss": {
+      "m": 34,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12397317701",
+   "name": "Redcon Suites",
+   "typ": "Hotel",
+   "lat": 27.212579,
+   "lon": 33.841041,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 51,
+     "fuss": {
+      "m": 36,
+      "min": 1,
+      "ziel": "Public Beach No. 3"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99799895",
+   "name": "Roma Beach Club",
+   "typ": "Hotel",
+   "lat": 27.212499,
+   "lon": 33.84212,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 57,
+     "fuss": {
+      "m": 42,
+      "min": 1,
+      "ziel": "Mojito Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99799878",
+   "name": "Seagull Beach Club",
+   "typ": "Hotel",
+   "lat": 27.216475,
+   "lon": 33.840569,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 78,
+     "fuss": {
+      "m": 42,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13962076109",
+   "name": "The View",
+   "typ": "Hotel",
+   "lat": 27.204655,
+   "lon": 33.848575,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://ekd.com.eg/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 62,
+     "fuss": {
+      "m": 42,
+      "min": 1,
+      "ziel": "The View"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5284497",
+   "name": "Sunrise Holidаys Resort",
+   "typ": "Hotel",
+   "lat": 27.209043,
+   "lon": 33.845916,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.sunrise-resorts.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 73,
+     "fuss": {
+      "m": 59,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13977659424",
+   "name": "Shellghada",
+   "typ": "Hotel",
+   "lat": 27.200292,
+   "lon": 33.85056,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 60,
+      "min": 1,
+      "ziel": "Sheraton Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13977659421",
+   "name": "Elaria",
+   "typ": "Hotel",
+   "lat": 27.195993,
+   "lon": 33.840435,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 106,
+     "fuss": {
+      "m": 61,
+      "min": 1,
+      "ziel": "Old Vic"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99771307",
+   "name": "Hurghada Marriott Beach Resort",
+   "typ": "Hotel",
+   "lat": 27.197319,
+   "lon": 33.844497,
+   "sterne": 5.0,
+   "marke": "Marriott",
+   "website": "https://www.marriott.com/en-us/hotels/hrgeg-hurghada-marriott-beach-resort/overview/",
+   "adresse": "Hurghada",
+   "zimmer": "281",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 62,
+      "min": 1,
+      "ziel": "Sheraton beach 2"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w171375107",
+   "name": "Old Vic Village Hotel",
+   "typ": "Hotel",
+   "lat": 27.194479,
+   "lon": 33.83966,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 30,
+     "fuss": {
+      "m": 64,
+      "min": 1,
+      "ziel": "Old Vic"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13977659422",
+   "name": "Diamond Resort",
+   "typ": "Hotel",
+   "lat": 27.196352,
+   "lon": 33.841612,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 104,
+     "fuss": {
+      "m": 67,
+      "min": 1,
+      "ziel": "Old Vic"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99799889",
+   "name": "Seagull Beach Resort",
+   "typ": "Hotel",
+   "lat": 27.215803,
+   "lon": 33.841093,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 44,
+     "fuss": {
+      "m": 69,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w171371035",
+   "name": "Roma Hotel managed by DEXON Hotel",
+   "typ": "Hotel",
+   "lat": 27.211802,
+   "lon": 33.841531,
+   "sterne": 3.0,
+   "marke": "Hotel Accomodation",
+   "website": "https://dexonhotels.com/",
+   "adresse": "شارع الشيراتون, 84511 Hurghada",
+   "zimmer": "147",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 88,
+     "fuss": {
+      "m": 70,
+      "min": 1,
+      "ziel": "Mojito Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99885209",
+   "name": "Grand Solei Moon Valley Hotel",
+   "typ": "Hotel",
+   "lat": 27.210502,
+   "lon": 33.842504,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 84,
+     "fuss": {
+      "m": 75,
+      "min": 1,
+      "ziel": "Moon Valley Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w171375108",
+   "name": "Palma House Hotel",
+   "typ": "Hotel",
+   "lat": 27.196287,
+   "lon": 33.843053,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 115,
+     "fuss": {
+      "m": 82,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99885247",
+   "name": "Sun & Sea Hotel",
+   "typ": "Hotel",
+   "lat": 27.208997,
+   "lon": 33.844745,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 124,
+     "fuss": {
+      "m": 89,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w171371047",
+   "name": "Paradiana Lagune Village Hotel",
+   "typ": "Hotel",
+   "lat": 27.210172,
+   "lon": 33.84282,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 93,
+     "fuss": {
+      "m": 94,
+      "min": 1,
+      "ziel": "Moon Valley Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13974965805",
+   "name": "Dream Beach",
+   "typ": "Hotel",
+   "lat": 27.196187,
+   "lon": 33.842061,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 109,
+     "fuss": {
+      "m": 100,
+      "min": 1,
+      "ziel": "Old Vic"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99799891",
+   "name": "Sea Shell",
+   "typ": "Hotel",
+   "lat": 27.200904,
+   "lon": 33.851323,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.safirhotels.com",
+   "adresse": "Sheraton Road 76, 84511 Hurghada",
+   "zimmer": "141",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 104,
+     "fuss": {
+      "m": 102,
+      "min": 1,
+      "ziel": "Sheraton Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r21259425",
+   "name": "سيجل بيتش ريزورت",
+   "typ": "Hotel",
+   "lat": 27.215604,
+   "lon": 33.84038,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 108,
+     "fuss": {
+      "m": 108,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13977719562",
+   "name": "Hurghada porto view",
+   "typ": "Hotel",
+   "lat": 27.184667,
+   "lon": 33.830008,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hurghadaportoview.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 112,
+     "fuss": {
+      "m": 110,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13974965804",
+   "name": "Al Mashrabiya",
+   "typ": "Hotel",
+   "lat": 27.192457,
+   "lon": 33.836279,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 97,
+     "fuss": {
+      "m": 111,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99771311",
+   "name": "منتجع جيفتون آزور",
+   "typ": "Hotel",
+   "lat": 27.184022,
+   "lon": 33.828265,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.azurhospitality.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 143,
+     "fuss": {
+      "m": 118,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1149724524",
+   "name": "La Rosa waves beach",
+   "typ": "Hotel",
+   "lat": 27.21503,
+   "lon": 33.841316,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 78,
+     "fuss": {
+      "m": 123,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13962544584",
+   "name": "Elysees Dream Beach",
+   "typ": "Hotel",
+   "lat": 27.196338,
+   "lon": 33.84233,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 140,
+     "fuss": {
+      "m": 130,
+      "min": 2,
+      "ziel": "Old Vic"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w171234578",
+   "name": "Elysees Hotel",
+   "typ": "Hotel",
+   "lat": 27.197035,
+   "lon": 33.842592,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 132,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14241377301",
+   "name": "Сиагулл новый",
+   "typ": "Motel",
+   "lat": 27.215963,
+   "lon": 33.839786,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 149,
+     "fuss": {
+      "m": 138,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1551313082",
+   "name": "Seagull",
+   "typ": "Hotel",
+   "lat": 27.216101,
+   "lon": 33.83959,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 167,
+     "fuss": {
+      "m": 147,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99771315",
+   "name": "Siva Grand Beach",
+   "typ": "Hotel",
+   "lat": 27.185772,
+   "lon": 33.830957,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 158,
+     "fuss": {
+      "m": 149,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10216506608",
+   "name": "Swiss Wellnes Dive Resort",
+   "typ": "Hotel",
+   "lat": 27.209292,
+   "lon": 33.8434,
+   "sterne": null,
+   "marke": null,
+   "website": "https://swisswellnessdive.ch/#",
+   "adresse": "Old Sheraton Rd Serafy Village, 84517 Hurghada",
+   "zimmer": "33",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 165,
+     "fuss": {
+      "m": 184,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99771305",
+   "name": "Marlin Inn",
+   "typ": "Hotel",
+   "lat": 27.191798,
+   "lon": 33.835691,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 196,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1469188097",
+   "name": "Andrea's Residence",
+   "typ": "Hotel",
+   "lat": 27.211271,
+   "lon": 33.841552,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 106,
+     "fuss": {
+      "m": 224,
+      "min": 3,
+      "ziel": "Public Beach No. 3"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1551359578",
+   "name": "Aqua Fun",
+   "typ": "Hotel",
+   "lat": 27.213932,
+   "lon": 33.841365,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 75,
+     "fuss": {
+      "m": 276,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8984112787",
+   "name": "Giftun Azur Resort Hotel",
+   "typ": "Hotel",
+   "lat": 27.184973,
+   "lon": 33.826965,
+   "sterne": null,
+   "marke": "Azur",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 289,
+     "fuss": {
+      "m": 278,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99771285",
+   "name": "La Perla",
+   "typ": "Hotel",
+   "lat": 27.197001,
+   "lon": 33.840069,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 212,
+     "fuss": {
+      "m": 317,
+      "min": 4,
+      "ziel": "Old Vic"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w171371048",
+   "name": "New Ramoza Hotel",
+   "typ": "Hotel",
+   "lat": 27.210659,
+   "lon": 33.842127,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 102,
+     "fuss": {
+      "m": 356,
+      "min": 5,
+      "ziel": "Public Beach No. 3"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99771286",
+   "name": "Les Rois",
+   "typ": "Hotel",
+   "lat": 27.200071,
+   "lon": 33.842008,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 381,
+     "fuss": {
+      "m": 376,
+      "min": 5,
+      "ziel": "Sheraton beach 2"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9839515842",
+   "name": "Sindbad Club",
+   "typ": "Hotel",
+   "lat": 27.189309,
+   "lon": 33.83134,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.sindbadclub.com/",
+   "adresse": null,
+   "zimmer": "731",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 279,
+     "fuss": {
+      "m": 479,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1054478798",
+   "name": "Luxury Hurghada Self-Catering Apartments & Studios, Al Dau Heights",
+   "typ": "Hotel",
+   "lat": 27.196022,
+   "lon": 33.835939,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 411,
+     "fuss": {
+      "m": 550,
+      "min": 7,
+      "ziel": "Old Vic"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99771290",
+   "name": "Serry Beach Resort",
+   "typ": "Hotel",
+   "lat": 27.186883,
+   "lon": 33.832404,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.theserry.com/en",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 49,
+     "fuss": {
+      "m": 561,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8405655107",
+   "name": "Czech House",
+   "typ": "Pension",
+   "lat": 27.213517,
+   "lon": 33.836625,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 494,
+     "fuss": {
+      "m": 607,
+      "min": 8,
+      "ziel": "Public Beach No. 3"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99771317",
+   "name": "Tiba Hotel",
+   "typ": "Hotel",
+   "lat": 27.200545,
+   "lon": 33.841108,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 483,
+     "fuss": {
+      "m": 813,
+      "min": 11,
+      "ziel": "Old Vic"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w171494886",
+   "name": "Desert Pearl",
+   "typ": "Hotel",
+   "lat": 27.190219,
+   "lon": 33.827104,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 678,
+     "fuss": {
+      "m": 893,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w171754550",
+   "name": "Ambassadorf Club",
+   "typ": "Hotel",
+   "lat": 27.189518,
+   "lon": 33.822198,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 976,
+     "fuss": {
+      "m": 1362,
+      "min": 18
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7151219385",
+   "name": "El Kawser private hospital",
+   "typ": "Hostel",
+   "lat": 27.197156,
+   "lon": 33.828045,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1028,
+     "fuss": {
+      "m": 1395,
+      "min": 19,
+      "ziel": "Old Vic"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

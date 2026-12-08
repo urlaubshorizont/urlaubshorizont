@@ -1,0 +1,1858 @@
+{
+ "anker": {
+  "id": "muenchen",
+  "nische": "flughafen",
+  "name": "Flughafen München",
+  "ort": "München",
+  "code": "MUC"
+ },
+ "punkte": [
+  {
+   "name": "Terminals",
+   "osm": "nwr[\"aeroway\"=\"terminal\"]",
+   "lat": 48.3537,
+   "lon": 11.786,
+   "gefunden": true,
+   "lat_osm": 48.355086,
+   "lon_osm": 11.79064,
+   "ziele": [
+    [
+     48.352649,
+     11.791884
+    ],
+    [
+     48.353333,
+     11.790667
+    ],
+    [
+     48.354853,
+     11.790125
+    ],
+    [
+     48.354855,
+     11.790161
+    ],
+    [
+     48.354884,
+     11.790563
+    ],
+    [
+     48.354886,
+     11.790598
+    ]
+   ],
+   "osm_treffer": [
+    "Terminal F",
+    "Terminal 2",
+    "Terminal 2 Satellit",
+    "Terminal 1"
+   ]
+  }
+ ],
+ "radius_m": 8000,
+ "verkehr": "auto",
+ "abruf": "2026-12-07T16:07Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w4447196",
+   "name": "Hilton Munich Airport",
+   "typ": "Hotel",
+   "lat": 48.355627,
+   "lon": 11.788724,
+   "sterne": 5.0,
+   "marke": "Hilton",
+   "website": "https://www.hilton.com/en/hotels/muctmhi-hilton-munich-airport/",
+   "adresse": "Terminalstraße Mitte 20, 85356 Freising",
+   "zimmer": "551",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 135,
+     "fuss": {
+      "m": 366,
+      "min": 5
+     },
+     "auto": {
+      "m": 283,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4810055846",
+   "name": "VIP Wing",
+   "typ": "Hotel",
+   "lat": 48.348953,
+   "lon": 11.784841,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.munich-airport.de/vip",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 650,
+     "fuss": {
+      "m": 939,
+      "min": 13
+     },
+     "auto": {
+      "m": 1255,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r3251110",
+   "name": "Novotel München Airport",
+   "typ": "Hotel",
+   "lat": 48.354659,
+   "lon": 11.758993,
+   "sterne": 3.5,
+   "marke": "Novotel",
+   "website": "https://all.accor.com/hotel/6711/index.de.shtml",
+   "adresse": "Nordallee 29, 85356 Freising",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2300,
+     "fuss": {
+      "m": 3345,
+      "min": 33
+     },
+     "auto": {
+      "m": 3893,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1300934949",
+   "name": "Ibis Styles München Airport",
+   "typ": "Hotel",
+   "lat": 48.354058,
+   "lon": 11.759106,
+   "sterne": null,
+   "marke": "Ibis Styles",
+   "website": "https://all.accor.com/hotel/B1M9/index.de.shtml",
+   "adresse": "Nordallee 31, 85356 München-Flughafen",
+   "zimmer": "358",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2294,
+     "fuss": {
+      "m": 3368,
+      "min": 33
+     },
+     "auto": {
+      "m": 3902,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w38378941",
+   "name": "NH München Airport",
+   "typ": "Hotel",
+   "lat": 48.351899,
+   "lon": 11.82929,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.nh-hotels.de/hotel/nh-munchen-airport",
+   "adresse": "Lohstraße 21, 85445 Oberding",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2765,
+     "fuss": {
+      "m": 5178,
+      "min": 56
+     },
+     "auto": {
+      "m": 4953,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w447867744",
+   "name": "Moxy Hotel Munich Airport",
+   "typ": "Hotel",
+   "lat": 48.352465,
+   "lon": 11.831812,
+   "sterne": null,
+   "marke": "Moxy Hotels",
+   "website": "https://www.marriott.de/hotels/travel/mucox-moxy-munich-airport/",
+   "adresse": "Eichenstraße 1, 85445 Oberding",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2951,
+     "fuss": {
+      "m": 5251,
+      "min": 57
+     },
+     "auto": {
+      "m": 4972,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w216999663",
+   "name": "Premier Inn München Airport Ost",
+   "typ": "Hotel",
+   "lat": 48.345018,
+   "lon": 11.831543,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": null,
+   "adresse": "Freisinger Straße 94, 85445 Oberding",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3051,
+     "fuss": {
+      "m": 5698,
+      "min": 62
+     },
+     "auto": {
+      "m": 5707,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w383255139",
+   "name": "Grand Excelsior Hotel München Airport",
+   "typ": "Hotel",
+   "lat": 48.342242,
+   "lon": 11.833137,
+   "sterne": null,
+   "marke": "Grand Excelsior",
+   "website": "https://www.grandexcelsiormunich.com/",
+   "adresse": "Freisinger Straße 80, 85445 Oberding",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3261,
+     "fuss": {
+      "m": 5984,
+      "min": 66
+     },
+     "auto": {
+      "m": 5977,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w454857445",
+   "name": "Ramada München Airport",
+   "typ": "Hotel",
+   "lat": 48.340953,
+   "lon": 11.832651,
+   "sterne": null,
+   "marke": "Ramada by Wyndham",
+   "website": "https://www.wyndhamhotels.com/de-de/ramada/schwaig-ot-oberding-germany/ramada-by-wyndham-muenchen-airport/overview?CID=LC:RA::GGL:RIO:National:52520&iata=00093796",
+   "adresse": "Freisinger Straße 77, 85445 Oberding",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3281,
+     "fuss": {
+      "m": 6163,
+      "min": 68
+     },
+     "auto": {
+      "m": 6156,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5240854990",
+   "name": "Gästehaus am Flughafen",
+   "typ": "Hotel",
+   "lat": 48.341395,
+   "lon": 11.731976,
+   "sterne": null,
+   "marke": null,
+   "website": "http://gaestehaus-flughafen.de/",
+   "adresse": "Ismaninger Straße 98, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4536,
+     "fuss": {
+      "m": 6397,
+      "min": 76
+     },
+     "auto": {
+      "m": 6167,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n849656655",
+   "name": "Gästehaus Huber",
+   "typ": "Pension",
+   "lat": 48.337854,
+   "lon": 11.836331,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3674,
+     "fuss": {
+      "m": 6693,
+      "min": 75
+     },
+     "auto": {
+      "m": 6701,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6675037964",
+   "name": "Hotel Regent",
+   "typ": "Hotel",
+   "lat": 48.342143,
+   "lon": 11.839428,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3703,
+     "fuss": {
+      "m": 6806,
+      "min": 77
+     },
+     "auto": {
+      "m": 6718,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6675037965",
+   "name": "Joes Polo Ranch Hostel",
+   "typ": "Hostel",
+   "lat": 48.342035,
+   "lon": 11.839735,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3728,
+     "fuss": {
+      "m": 6804,
+      "min": 77
+     },
+     "auto": {
+      "m": 6720,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w200206963",
+   "name": "B&B Munich Airport Hotel",
+   "typ": "Hotel",
+   "lat": 48.330584,
+   "lon": 11.729699,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-bb.com/de/hotel/muenchen-airport",
+   "adresse": "Messerschmittstraße 1, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5168,
+     "fuss": {
+      "m": 7764,
+      "min": 88
+     },
+     "auto": {
+      "m": 7439,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12688729864",
+   "name": "Flightgate Munich Airport",
+   "typ": "Hotel",
+   "lat": 48.331855,
+   "lon": 11.737652,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.radissonhotels.com/de-de/hotels/radisson-individuals-munich-airport",
+   "adresse": "Zeppelinstraße 1, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4589,
+     "fuss": {
+      "m": 7758,
+      "min": 88
+     },
+     "auto": {
+      "m": 7570,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w802142922",
+   "name": "prizotel München-Airport",
+   "typ": "Hotel",
+   "lat": 48.330009,
+   "lon": 11.735079,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.prizeotel.com/de/hotel-munchen-airport/",
+   "adresse": "Lilienthalstraße 13, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4859,
+     "fuss": {
+      "m": 7920,
+      "min": 90
+     },
+     "auto": {
+      "m": 7629,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1157597099",
+   "name": "ibis München Airport Süd",
+   "typ": "Hotel",
+   "lat": 48.33283,
+   "lon": 11.741173,
+   "sterne": null,
+   "marke": "Accor",
+   "website": null,
+   "adresse": "Ludwigstraße 42, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4310,
+     "fuss": {
+      "m": 8067,
+      "min": 92
+     },
+     "auto": {
+      "m": 7792,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1156543599",
+   "name": "Arthotel ANA Munich Airport",
+   "typ": "Hotel",
+   "lat": 48.329522,
+   "lon": 11.736372,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Lilienthalstraße 9, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4808,
+     "fuss": {
+      "m": 8067,
+      "min": 92
+     },
+     "auto": {
+      "m": 7798,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1150166455",
+   "name": "Soller Business Hotel",
+   "typ": "Hotel",
+   "lat": 48.328823,
+   "lon": 11.738373,
+   "sterne": null,
+   "marke": "Soller Business Hotel",
+   "website": "https://soller-businesshotel.de/",
+   "adresse": "Lilienthalstraße 1-3, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4729,
+     "fuss": {
+      "m": 8200,
+      "min": 94
+     },
+     "auto": {
+      "m": 7874,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7083550817",
+   "name": "Mühle Attaching",
+   "typ": "Hotel",
+   "lat": 48.371269,
+   "lon": 11.773586,
+   "sterne": null,
+   "marke": null,
+   "website": "https://monteurzimmer-freising.de/",
+   "adresse": "Zur Mühle 9, 85356 Freising",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2197,
+     "fuss": {
+      "m": 7955,
+      "min": 94
+     },
+     "auto": {
+      "m": 9052,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w26805386",
+   "name": "Mövenpick Hotel München Airport",
+   "typ": "Hotel",
+   "lat": 48.331454,
+   "lon": 11.742379,
+   "sterne": 4.0,
+   "marke": "Mövenpick",
+   "website": "https://www.movenpick.com/en/europe/germany/munich/hotel-munich-airport/overview/",
+   "adresse": "Ludwigstraße 43, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4319,
+     "fuss": {
+      "m": 8192,
+      "min": 93
+     },
+     "auto": {
+      "m": 8016,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12688729862",
+   "name": "Hampton by Hilton Munich Airport South",
+   "typ": "Hotel",
+   "lat": 48.331594,
+   "lon": 11.740349,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hilton.com/en/hotels/muchohx-hampton-munich-airport-south/",
+   "adresse": "Am Söldnermoos 2, 85399 Hallbergmoos",
+   "zimmer": "240",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4436,
+     "fuss": {
+      "m": 8269,
+      "min": 95
+     },
+     "auto": {
+      "m": 8097,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8604109684",
+   "name": "Gasthof Schredl",
+   "typ": "Pension",
+   "lat": 48.343219,
+   "lon": 11.708772,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gasthof-schredl.de/",
+   "adresse": "Acheringer Hauptstraße 34, 85354 Freising",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6150,
+     "fuss": {
+      "m": 8464,
+      "min": 109
+     },
+     "auto": {
+      "m": 10013,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w125200073",
+   "name": "Gästehaus Buchner",
+   "typ": "Hotel",
+   "lat": 48.341767,
+   "lon": 11.709239,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Jägersteig 3, 85354 Freising",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6152,
+     "fuss": {
+      "m": 8515,
+      "min": 110
+     },
+     "auto": {
+      "m": 10057,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r15552078",
+   "name": "Premier Inn Munich Airport Süd",
+   "typ": "Hotel",
+   "lat": 48.329819,
+   "lon": 11.753037,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ludwigstraße 2, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3817,
+     "fuss": {
+      "m": 9036,
+      "min": 105
+     },
+     "auto": {
+      "m": 9379,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r6793936",
+   "name": "Airport Hotel Regentpark",
+   "typ": "Hotel",
+   "lat": 48.326171,
+   "lon": 11.749411,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.airport-hotel-regent.com/",
+   "adresse": "Wilhelmstraße 1;5, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4292,
+     "fuss": {
+      "m": 9288,
+      "min": 108
+     },
+     "auto": {
+      "m": 9099,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8213792355",
+   "name": "Landgasthof Constantin",
+   "typ": "Pension",
+   "lat": 48.321275,
+   "lon": 11.847185,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.landgasthof-constantin.de/g%C3%A4stezimmer",
+   "adresse": null,
+   "zimmer": "5",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5374,
+     "fuss": {
+      "m": 9200,
+      "min": 108
+     },
+     "auto": {
+      "m": 9131,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8350077031",
+   "name": "Regent Park Appartements",
+   "typ": "Hotel",
+   "lat": 48.327076,
+   "lon": 11.746579,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Karlstraße 5, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4375,
+     "fuss": {
+      "m": 9176,
+      "min": 107
+     },
+     "auto": {
+      "m": 9379,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8457163018",
+   "name": "We Jo",
+   "typ": "Hotel",
+   "lat": 48.387851,
+   "lon": 11.761236,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4245,
+     "fuss": {
+      "m": 9425,
+      "min": 114
+     },
+     "auto": {
+      "m": 10484,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2288391429",
+   "name": "Hotel Garni »Haus zum Gutenberg«",
+   "typ": "Hotel",
+   "lat": 48.326579,
+   "lon": 11.754625,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.haus-zum-gutenberg.de/",
+   "adresse": "Tassiloweg 18, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3993,
+     "fuss": {
+      "m": 9437,
+      "min": 110
+     },
+     "auto": {
+      "m": 9866,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8637936856",
+   "name": "Haus Brandmayerhof",
+   "typ": "Hotel",
+   "lat": 48.322429,
+   "lon": 11.862812,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://brandmayerhof.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6227,
+     "fuss": {
+      "m": 9480,
+      "min": 112
+     },
+     "auto": {
+      "m": 9454,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1375996064",
+   "name": "Grüner Hof",
+   "typ": "Hotel",
+   "lat": 48.394512,
+   "lon": 11.758536,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gasthof-gruenerhof.de/",
+   "adresse": "Erdinger Straße 42, 85356 Freising",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4989,
+     "fuss": {
+      "m": 9551,
+      "min": 115
+     },
+     "auto": {
+      "m": 10868,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13656994210",
+   "name": "Haus Willer",
+   "typ": "Pension",
+   "lat": 48.342879,
+   "lon": 11.863589,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Von-Eberspeck-Straße 25, 85462 Eitting",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5409,
+     "fuss": {
+      "m": 9638,
+      "min": 121
+     },
+     "auto": {
+      "m": 13668,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8342799747",
+   "name": "Hallbergerhof",
+   "typ": "Hotel",
+   "lat": 48.321933,
+   "lon": 11.747546,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hallbergerhof.de/",
+   "adresse": "Theresienstraße 50, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4728,
+     "fuss": {
+      "m": 9945,
+      "min": 117
+     },
+     "auto": {
+      "m": 9778,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n29985663",
+   "name": "Isarhotel",
+   "typ": "Hotel",
+   "lat": 48.39688,
+   "lon": 11.756239,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.isarhotel.de/",
+   "adresse": null,
+   "zimmer": "50",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5301,
+     "fuss": {
+      "m": 9837,
+      "min": 119
+     },
+     "auto": {
+      "m": 13087,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w116767264",
+   "name": "Kleines Gästehaus",
+   "typ": "Pension",
+   "lat": 48.391667,
+   "lon": 11.740408,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Seilerbrücklstraße 38a, 85354 Freising",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5499,
+     "fuss": {
+      "m": 11337,
+      "min": 139
+     },
+     "auto": {
+      "m": 9926,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w116767331",
+   "name": "Monteurhaus",
+   "typ": "Pension",
+   "lat": 48.391827,
+   "lon": 11.740679,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Seilerbrücklstraße 40, 85354 Freising",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5499,
+     "fuss": {
+      "m": 11084,
+      "min": 136
+     },
+     "auto": {
+      "m": 9945,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w116767278",
+   "name": "Gästehaus Villa Florian",
+   "typ": "Pension",
+   "lat": 48.390769,
+   "lon": 11.741532,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Seilerbrücklstraße 52, 85354 Freising",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5370,
+     "fuss": {
+      "m": 10962,
+      "min": 134
+     },
+     "auto": {
+      "m": 9971,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n831352530",
+   "name": "Mercure Hotel München Freising Airport",
+   "typ": "Hotel",
+   "lat": 48.400176,
+   "lon": 11.750552,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": "https://all.accor.com/hotel/A0Q8/index.de.shtml",
+   "adresse": "Dr.-von-Daller-Straße 1-3, 85356 Freising",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5826,
+     "fuss": {
+      "m": 10092,
+      "min": 123
+     },
+     "auto": {
+      "m": 11160,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1580903748",
+   "name": "Gasthaus Zur Post",
+   "typ": "Hotel",
+   "lat": 48.360607,
+   "lon": 11.890066,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-postwirt.com/",
+   "adresse": "Sankt-Georg-Straße 4, 85462 Eitting",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7308,
+     "fuss": {
+      "m": 11920,
+      "min": 153
+     },
+     "auto": {
+      "m": 10525,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11987884486",
+   "name": "Hotel Bayerischer Hof",
+   "typ": "Hotel",
+   "lat": 48.401381,
+   "lon": 11.744631,
+   "sterne": null,
+   "marke": null,
+   "website": "https://movenpick.accor.com/en/europe/germany/munich/hotel-munich-airport.html",
+   "adresse": "Untere Hauptstraße 3, 85354 Freising",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6169,
+     "fuss": {
+      "m": 10578,
+      "min": 129
+     },
+     "auto": {
+      "m": 11181,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w283724686",
+   "name": "Gasthaus Strasserwirt",
+   "typ": "Hotel",
+   "lat": 48.359779,
+   "lon": 11.890036,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gasthaus-strasserwirt.de/",
+   "adresse": "Obere Hauptstraße 2, 85462 Eitting",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7296,
+     "fuss": {
+      "m": 11937,
+      "min": 153
+     },
+     "auto": {
+      "m": 10624,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7056244458",
+   "name": "Der Heurige",
+   "typ": "Hotel",
+   "lat": 48.40528,
+   "lon": 11.757676,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.der-heurige.de/hotel",
+   "adresse": "Landshuter Straße 66, 85356 Freising",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6098,
+     "fuss": {
+      "m": 10879,
+      "min": 133
+     },
+     "auto": {
+      "m": 14566,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w767521791",
+   "name": "Munich Airport Hotel",
+   "typ": "Hotel",
+   "lat": 48.404021,
+   "lon": 11.742983,
+   "sterne": null,
+   "marke": "Marriott",
+   "website": "https://www.marriott.com/de/hotels/mucfr-munich-airport-marriott-hotel/",
+   "adresse": "Alois-Steinecker-Straße 20, 85354 Freising",
+   "zimmer": "250",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6482,
+     "fuss": {
+      "m": 10895,
+      "min": 133
+     },
+     "auto": {
+      "m": 11821,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2077964142",
+   "name": "Hotel Corbin",
+   "typ": "Hotel",
+   "lat": 48.399626,
+   "lon": 11.737682,
+   "sterne": null,
+   "marke": "Achat",
+   "website": "https://achat-hotels.com/hotels/corbin-muenchen-airport",
+   "adresse": "Wippenhauser Straße 7, 85354 Freising",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6308,
+     "fuss": {
+      "m": 11163,
+      "min": 137
+     },
+     "auto": {
+      "m": 10981,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1420860491",
+   "name": "Neuwirt",
+   "typ": "Hotel",
+   "lat": 48.309043,
+   "lon": 11.741531,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.neuwirt-goldach.de/",
+   "adresse": "Hauptstraße 51, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6113,
+     "fuss": {
+      "m": 11025,
+      "min": 131
+     },
+     "auto": {
+      "m": 11880,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12643392111",
+   "name": "Bob W.",
+   "typ": "Hotel",
+   "lat": 48.407496,
+   "lon": 11.746779,
+   "sterne": null,
+   "marke": null,
+   "website": "https://booking.bobw.co/?property=freising-mai36",
+   "adresse": "Mainburger Straße 36, 85356 Freising",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6672,
+     "fuss": {
+      "m": 11032,
+      "min": 135
+     },
+     "auto": {
+      "m": 12184,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2381820663",
+   "name": "Alter Wirt Hotel",
+   "typ": "Hotel",
+   "lat": 48.30999,
+   "lon": 11.74628,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.alterwirt-goldach.de/",
+   "adresse": "Hauptstraße 66, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5819,
+     "fuss": {
+      "m": 11082,
+      "min": 132
+     },
+     "auto": {
+      "m": 12200,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w194909123",
+   "name": "Am Klostergarten",
+   "typ": "Hotel",
+   "lat": 48.407065,
+   "lon": 11.757202,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-am-klostergarten.de/",
+   "adresse": "Alte Poststraße 97, 85356 Freising",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6294,
+     "fuss": {
+      "m": 11091,
+      "min": 136
+     },
+     "auto": {
+      "m": 14551,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1580903746",
+   "name": "Hotel Am Moosrain",
+   "typ": "Hotel",
+   "lat": 48.355157,
+   "lon": 11.895828,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Erdinger Straße 42, 85462 Eitting",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7686,
+     "fuss": {
+      "m": 12385,
+      "min": 156
+     },
+     "auto": {
+      "m": 11202,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w125344334",
+   "name": "Hotel Daniel´s",
+   "typ": "Hotel",
+   "lat": 48.311076,
+   "lon": 11.752085,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-daniels.de/",
+   "adresse": "Hauptstraße 11, 85399 Hallbergmoos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5480,
+     "fuss": {
+      "m": 11374,
+      "min": 136
+     },
+     "auto": {
+      "m": 12653,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8726166173",
+   "name": "Hotel Claro garni",
+   "typ": "Hotel",
+   "lat": 48.354931,
+   "lon": 11.887995,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-claro.de",
+   "adresse": "Reisener Straße 23a, 85462 Eitting",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7106,
+     "fuss": {
+      "m": 11610,
+      "min": 146
+     },
+     "auto": {
+      "m": 11377,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8726166155",
+   "name": "Pension Lenz",
+   "typ": "Pension",
+   "lat": 48.354689,
+   "lon": 11.888606,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pensionlenz.de/",
+   "adresse": "Reisener Straße 27, 85462 Eitting",
+   "zimmer": "8",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7151,
+     "fuss": {
+      "m": 11598,
+      "min": 146
+     },
+     "auto": {
+      "m": 11406,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n284435325",
+   "name": "Akzent Hotel Aufkirchen",
+   "typ": "Hotel",
+   "lat": 48.30827,
+   "lon": 11.86452,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.akzent.de/hotels/aufkirchen/willkommen",
+   "adresse": "Dorfstraße 15a, 85445 Oberding",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7293,
+     "fuss": {
+      "m": 11607,
+      "min": 145
+     },
+     "auto": {
+      "m": 13915,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3046464616",
+   "name": "Pension Dangl",
+   "typ": "Pension",
+   "lat": 48.307639,
+   "lon": 11.86715,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Dorfstraße 33, 85445 Oberding",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7484,
+     "fuss": {
+      "m": 11849,
+      "min": 149
+     },
+     "auto": {
+      "m": 13675,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n643614851",
+   "name": "Gasthof Lerner",
+   "typ": "Hotel",
+   "lat": 48.396099,
+   "lon": 11.719108,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gasthof-lerner.de/",
+   "adresse": "Vöttinger Straße 60, 85354 Freising",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6968,
+     "fuss": {
+      "m": 12600,
+      "min": 156
+     },
+     "auto": {
+      "m": 12363,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n643615414",
+   "name": "Pension Pflügler",
+   "typ": "Hotel",
+   "lat": 48.395833,
+   "lon": 11.719888,
+   "sterne": null,
+   "marke": null,
+   "website": "https://pension-pfluegler.de/",
+   "adresse": "Weihenstephaner Steig 1, 85354 Freising",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6905,
+     "fuss": {
+      "m": 12630,
+      "min": 156
+     },
+     "auto": {
+      "m": 12399,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14031978574",
+   "name": "Nagerl Landgasthof & Hotel",
+   "typ": "Hotel",
+   "lat": 48.408133,
+   "lon": 11.796009,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.nagerl.de/hotel/",
+   "adresse": "Bahnhofstraße 6, 85417 Marzling",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5934,
+     "fuss": {
+      "m": 13579,
+      "min": 173
+     },
+     "auto": {
+      "m": 14909,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w39038385",
+   "name": "Landgasthof Nagerl",
+   "typ": "Hotel",
+   "lat": 48.40808,
+   "lon": 11.795996,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.nagerl.de/restaurant/",
+   "adresse": "Bahnhofstraße 6, 85417 Marzling",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5928,
+     "fuss": {
+      "m": 13609,
+      "min": 174
+     },
+     "auto": {
+      "m": 14939,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w33764549",
+   "name": "Schranner's Hotel + Cafe",
+   "typ": "Hotel",
+   "lat": 48.41087,
+   "lon": 11.833507,
+   "sterne": null,
+   "marke": null,
+   "website": "https://schranners-hotel.de/",
+   "adresse": "Hangenham 27, 85417 Marzling",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-07T16:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6985,
+     "fuss": {
+      "m": 16092,
+      "min": 208
+     },
+     "auto": {
+      "m": 18029,
+      "min": 22
+     }
+    }
+   ]
+  }
+ ]
+}

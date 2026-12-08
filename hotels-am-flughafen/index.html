@@ -21,13 +21,13 @@ document.querySelectorAll("[data-einwilligung]").forEach(function(x){x.addEventL
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hotels am Flughafen: alle Orte im Vergleich | Urlaubsweiser</title>
-<meta name="description" content="Hotels am Flughafen: Für alle, die vor einem frühen Flug in der Nähe übernachten oder das Auto während des Urlaubs am Hotel lassen wollen. 1 Orte mit berechneten Wegen.">
+<meta name="description" content="Hotels am Flughafen: Für alle, die vor einem frühen Flug in der Nähe übernachten oder das Auto während des Urlaubs am Hotel lassen wollen. 4 Orte mit berechneten Wegen.">
 
 <link rel="canonical" href="https://urlaubsweiser.de/hotels-am-flughafen/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Urlaubsweiser">
 <meta property="og:title" content="Hotels am Flughafen: alle Orte im Vergleich | Urlaubsweiser">
-<meta property="og:description" content="Hotels am Flughafen: Für alle, die vor einem frühen Flug in der Nähe übernachten oder das Auto während des Urlaubs am Hotel lassen wollen. 1 Orte mit berechneten Wegen.">
+<meta property="og:description" content="Hotels am Flughafen: Für alle, die vor einem frühen Flug in der Nähe übernachten oder das Auto während des Urlaubs am Hotel lassen wollen. 4 Orte mit berechneten Wegen.">
 <meta property="og:url" content="https://urlaubsweiser.de/hotels-am-flughafen/">
 <meta property="og:locale" content="de_DE">
 
@@ -124,6 +124,13 @@ main > section.start.nah { margin-top: 1.75rem; }
 .anlass .bald { margin: auto 0 0; color: var(--muted); font-size: .9rem; font-style: italic; }
 body.n-wellness, .n-wellness { --akzent: #7A5C99; }
 body.n-hund, .n-hund { --akzent: #9A6B2F; }
+body.n-strand, .n-strand { --akzent: #1F7FA0; }
+body.n-reisezeit, .n-reisezeit { --akzent: #C0612B; }
+.tabelle { overflow-x: auto; }
+table.klima td { white-space: nowrap; }
+table.klima th small { display: block; color: var(--muted); font-weight: 400; font-size: .85rem; }
+.monate { display: flex; flex-wrap: wrap; gap: .3rem .8rem; }
+.monate a[aria-current] { font-weight: 700; text-decoration: none; color: var(--ink, inherit); }
 
 /* Ortsliste (Start und Übersicht) */
 .orte { list-style: none; margin: .5rem 0 0; padding: 0; border-top: 1px solid var(--line); }
@@ -246,17 +253,17 @@ footer.site .note { color: #a9bcc7; }
   <p class="lead">Für alle, die vor einem frühen Flug in der Nähe übernachten oder das Auto während des Urlaubs am Hotel lassen wollen.</p>
 </div></section>
 <section class="plain">
-  <ul class="orte"><li><div><a href="hamburg/">Flughafen Hamburg</a><small>143 Unterkünfte, am nächsten: Radisson Blu Hotel, Hamburg Airport</small></div><span class="mono">4 Min. zu Fuß</span></li></ul>
+  <ul class="orte"><li><div><a href="duesseldorf/">Flughafen Düsseldorf</a><small>237 Unterkünfte, am nächsten: Sheraton Düsseldorf Airport Hotel</small></div><span class="mono">3 Min. zu Fuß</span></li><li><div><a href="frankfurt/">Flughafen Frankfurt</a><small>82 Unterkünfte, am nächsten: MY CLOUD Transit Hotel</small></div><span class="mono">5 Min. zu Fuß</span></li><li><div><a href="hamburg/">Flughafen Hamburg</a><small>143 Unterkünfte, am nächsten: Radisson Blu Hotel, Hamburg Airport</small></div><span class="mono">4 Min. zu Fuß</span></li><li><div><a href="muenchen/">Flughafen München</a><small>59 Unterkünfte, am nächsten: Hilton Munich Airport</small></div><span class="mono">1 Min. mit dem Auto</span></li></ul>
 </section>
 </main>
 <footer class="site"><div class="innen">
   <div class="foot-grid">
     <div>
       <p class="foot-brand"><img src="../logo/logo-hell.svg" alt="Urlaubsweiser" width="176" height="40"></p>
-      <p class="note">Hotels für den Anlass: Flughafen, Kreuzfahrt, Konzert und Messe.</p>
+      <p class="note">Hotels mit kurzen Wegen zu Strand, Flughafen, Schiff und Arena.</p>
       <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de. Fotos bereitgestellt von <a href="https://www.pexels.com" rel="noopener">Pexels</a> (Photos provided by Pexels).</p>
     </div>
-    <nav aria-label="Anlässe"><a href="../hotels-am-flughafen/">Hotels am Flughafen</a><a href="../hotel-vor-der-kreuzfahrt/">Hotel vor der Kreuzfahrt</a><a href="../hotels-fuer-konzerte-und-messen/">Hotels für Konzerte und Messen</a></nav>
+    <nav aria-label="Anlässe"><a href="../hotels-am-flughafen/">Hotels am Flughafen</a><a href="../hotel-vor-der-kreuzfahrt/">Hotel vor der Kreuzfahrt</a><a href="../hotels-fuer-konzerte-und-messen/">Hotels für Konzerte und Messen</a><a href="../hotels-am-strand/">Hotels am Strand</a></nav>
     <nav aria-label="Rechtliches">
       <a href="../ratgeber/">Ratgeber</a>
       <a href="../ueber-mich/">Über mich</a>

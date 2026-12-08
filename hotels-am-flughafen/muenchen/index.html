@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="de">
+<head>
+<script>(function(){var ID="GTM-WSHGZLHQ",K="uh_einwilligung";
+function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+function set(v){try{localStorage.setItem(K,v)}catch(e){}}
+function laden(){if(window.__uhGtm)return;window.__uhGtm=1;window.dataLayer=window.dataLayer||[];
+window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());
+var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id="+ID;document.head.appendChild(s);}
+function loeschen(){document.cookie.split(";").forEach(function(c){var n=c.split("=")[0].trim();
+if(/^(_ga|_gid|_gat|_gcl)/.test(n)){var h=location.hostname.replace(/^www\./,"");
+["","; domain="+h,"; domain=."+h].forEach(function(d){document.cookie=n+"=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/"+d;});}});}
+if(get()==="ja")laden();
+document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("consent");if(!b)return;
+var v=get();if(v!=="ja"&&v!=="nein")b.hidden=false;
+b.querySelector(".ja").addEventListener("click",function(){set("ja");b.hidden=true;laden();});
+b.querySelector(".nein").addEventListener("click",function(){var vorher=get();set("nein");b.hidden=true;
+if(vorher==="ja"){loeschen();location.reload();}});
+document.querySelectorAll("[data-einwilligung]").forEach(function(x){x.addEventListener("click",function(){b.hidden=false;b.querySelector(".ja").focus();});});
+});})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotels am Flughafen München: Entfernung, Shuttle und Parken | Urlaubsweiser</title>
+<meta name="description" content="59 Unterkünfte nahe Flughafen München im Vergleich: berechnete Geh- und Fahrzeit, Lage auf der Karte, nächstes Hotel: Hilton Munich Airport.">
+
+<link rel="canonical" href="https://urlaubsweiser.de/hotels-am-flughafen/muenchen/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Urlaubsweiser">
+<meta property="og:title" content="Hotels am Flughafen München: Entfernung, Shuttle und Parken | Urlaubsweiser">
+<meta property="og:description" content="59 Unterkünfte nahe Flughafen München im Vergleich: berechnete Geh- und Fahrzeit, Lage auf der Karte, nächstes Hotel: Hilton Munich Airport.">
+<meta property="og:url" content="https://urlaubsweiser.de/hotels-am-flughafen/muenchen/">
+<meta property="og:locale" content="de_DE">
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="theme-color" content="#0F2D3F">
+<style>
+/* Urlaubsweiser: Systemschrift, blauer Kopf, Boxen mit Icon je Anlass, Linien in Tabellen.
+   Farben aus dem Logo: Tiefsee-Tinte, Seegras, Leuchtfeuer-Magenta (nur für Buchungslinks). */
+:root {
+  --bg: #fff;
+  --ink: #1d2730;
+  --muted: #5b6770;
+  --line: #d9dfe3;
+  --soft: #f2f4f5;
+  --head: #0F2D3F;
+  --link: #1a5e8a;
+  --sea: #2C6966;
+  --book: #A8235F;
+  --sun: #E0679B;
+  --akzent: var(--sea);
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --wrap: 68rem;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.55 var(--font); }
+a { color: var(--link); text-underline-offset: .15em; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff; padding: .5rem 1rem; z-index: 10; }
+.skip:focus { left: 1rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+body.n-flughafen, .n-flughafen { --akzent: #2F6FA3; }
+body.n-kreuzfahrt, .n-kreuzfahrt { --akzent: #2C6966; }
+body.n-event, .n-event { --akzent: #B5485F; }
+
+h1, h2, h3 { line-height: 1.2; margin: 0 0 .5em; font-weight: 700; letter-spacing: -.01em; }
+h1 { font-size: 2rem; letter-spacing: -.02em; }
+h2 { font-size: 1.35rem; }
+h3 { font-size: 1.1rem; }
+p { margin: 0 0 1em; }
+.lead { font-size: 1.125rem; max-width: 60ch; }
+.note { color: var(--muted); font-size: .9rem; max-width: 70ch; }
+.mono { font-variant-numeric: tabular-nums; }
+
+header.site, footer.site .innen, main > section:not(.band), .band > .innen { width: min(100% - 2rem, var(--wrap)); margin-inline: auto; }
+
+/* Kopf */
+.kopfleiste { background: var(--head); }
+header.site { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .8rem 0; }
+.brand { display: block; line-height: 0; }
+.brand img { height: 3rem; width: auto; }
+header.site nav { display: flex; gap: 1.4rem; flex-wrap: wrap; font-size: .95rem; }
+header.site nav a { color: #dfe8ed; text-decoration: none; padding: .25rem 0; }
+header.site nav a:hover { color: #fff; }
+header.site nav a[aria-current] { color: #fff; box-shadow: inset 0 -2px 0 var(--sun); }
+
+main > section { margin-top: 2.5rem; }
+main > section:first-child { margin-top: 1.5rem; }
+main > section.band:first-child { margin-top: 0; }
+
+/* Farbige Bänder */
+.band.hero { background: var(--head); color: #fff; padding: 2.75rem 0 5.5rem; }
+.hero h1 { font-size: clamp(1.9rem, 4.2vw, 2.9rem); max-width: 24ch; line-height: 1.12; }
+.hero .lead { color: #c5d3db; max-width: 56ch; margin-bottom: 0; }
+.band.kopf { background: color-mix(in srgb, var(--akzent) 10%, #fff); border-bottom: 1px solid color-mix(in srgb, var(--akzent) 25%, #fff); padding: 1.25rem 0 1.1rem; }
+.kopf .titel { display: flex; align-items: center; gap: .8rem; }
+.kopf h1 { margin: 0; }
+.kopf .stand, .kopf .lead { margin: .6rem 0 0; }
+.symbol { width: 2.6rem; height: 2.6rem; padding: .5rem; flex: none; border-radius: 50%; background: var(--akzent); color: #fff; }
+.section-head { display: flex; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; flex-wrap: wrap; }
+.section-head h2 { margin: 0 0 .4rem; }
+.section-head .note { margin: 0 0 .4rem; }
+
+/* Startseite: Anlass-Boxen, ragen in den blauen Kopf hinein */
+main > section.start { margin-top: -3.5rem; position: relative; z-index: 5; }
+main > section.start.nah { margin-top: 1.75rem; }
+.zweispaltig { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 0 2.5rem; }
+.zweispaltig h2 { margin-top: 0; }
+.anlaesse { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 1.25rem; }
+.anlass { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1.25rem 1.35rem 1.1rem; box-shadow: 0 1px 2px rgba(15,45,63,.06), 0 4px 14px rgba(15,45,63,.07); }
+.anlass-kopf { display: flex; align-items: center; gap: .75rem; margin-bottom: .6rem; }
+.anlass h2 { font-size: 1.2rem; margin: 0; }
+.anlass h2 a { color: var(--ink); text-decoration: none; }
+.anlass h2 a:hover { color: var(--akzent); text-decoration: underline; }
+.anlass > p { color: var(--muted); font-size: .95rem; margin-bottom: .9rem; }
+.anlass .orte { margin-top: auto; }
+.anlass .orte li:last-child { border-bottom: 0; }
+.anlass .alle { margin-top: .6rem; font-weight: 600; font-size: .95rem; color: var(--akzent); }
+.anlass.leise { background: var(--soft); box-shadow: none; }
+.anlass.leise .symbol { background: #9aa6ae; }
+.anlass .bald { margin: auto 0 0; color: var(--muted); font-size: .9rem; font-style: italic; }
+body.n-wellness, .n-wellness { --akzent: #7A5C99; }
+body.n-hund, .n-hund { --akzent: #9A6B2F; }
+body.n-strand, .n-strand { --akzent: #1F7FA0; }
+body.n-reisezeit, .n-reisezeit { --akzent: #C0612B; }
+.tabelle { overflow-x: auto; }
+table.klima td { white-space: nowrap; }
+table.klima th small { display: block; color: var(--muted); font-weight: 400; font-size: .85rem; }
+.monate { display: flex; flex-wrap: wrap; gap: .3rem .8rem; }
+.monate a[aria-current] { font-weight: 700; text-decoration: none; color: var(--ink, inherit); }
+
+/* Ortsliste (Start und Übersicht) */
+.orte { list-style: none; margin: .5rem 0 0; padding: 0; border-top: 1px solid var(--line); }
+.orte li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 1rem; padding: .6rem 0; border-bottom: 1px solid var(--line); }
+.orte a { font-weight: 600; }
+.orte small { display: block; color: var(--muted); font-size: .875rem; }
+.orte .mono { align-self: center; color: var(--muted); font-size: .9rem; white-space: nowrap; }
+
+/* Finder-Seite */
+.crumbs { font-size: .875rem; color: var(--muted); margin: 0 0 .6rem; }
+.crumbs a { color: var(--muted); }
+.stand { color: var(--muted); font-size: .9rem; }
+.finder-kopf .prose { margin-top: 1rem; }
+.finder-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2rem; align-items: start; margin-top: 1.5rem; }
+.kurz { margin: 0; border-top: 2px solid var(--akzent); }
+.kurz div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: .75rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.kurz dt { color: var(--muted); font-size: .9rem; }
+.kurz dd { margin: 0; }
+.kurz dd span { display: block; color: var(--muted); font-size: .9rem; }
+.karte { margin: 0; border: 1px solid var(--line); }
+.karte svg { display: block; width: 100%; height: auto; }
+.karte figcaption { font-size: .8rem; color: var(--muted); padding: .35rem .6rem; border-top: 1px solid var(--line); background: var(--soft); }
+
+.table-wrap { overflow-x: auto; margin: .25rem 0 1rem; }
+table.vergleich { border-collapse: collapse; width: 100%; min-width: 36rem; font-size: .9375rem; font-variant-numeric: tabular-nums; }
+.vergleich th, .vergleich td { padding: .5rem .6rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.vergleich thead th { background: var(--soft); border-top: 2px solid var(--akzent); border-bottom-color: #c3ccd2; font-size: .85rem; white-space: nowrap; }
+.vergleich tbody tr:nth-child(even) { background: #fafbfb; }
+.vergleich tbody tr:hover { background: #eef3f6; }
+.vergleich .nr { color: var(--akzent); font-weight: 700; width: 2rem; text-align: right; }
+.vergleich .hotel { font-weight: 600; }
+.vergleich .hotel small { display: block; font-weight: 400; color: var(--muted); font-size: .85rem; }
+.vergleich .weg { white-space: nowrap; }
+.vergleich .weg small { display: block; color: var(--muted); font-size: .85rem; }
+.vergleich .links a { white-space: nowrap; display: inline-block; margin: 0 .6rem .2rem 0; }
+.vergleich .links a.buchen { background: var(--book); color: #fff; text-decoration: none; padding: .2rem .55rem; border-radius: 3px; font-weight: 600; font-size: .875rem; }
+.vergleich .links a.buchen:hover { background: var(--ink); }
+
+.box { margin: 1.5rem 0 0; }
+.box h2, .box h3 { font-size: 1.05rem; margin-bottom: .35rem; }
+.box ul { margin: 0; padding-left: 1.2rem; }
+.box p:last-child { margin-bottom: 0; }
+.faq dt { font-weight: 700; margin-top: 1rem; }
+.faq dd { margin: .2rem 0 0; }
+.verwandt { columns: 2 16rem; column-gap: 2rem; padding-left: 1.2rem; margin: .5rem 0 0; }
+.verwandt li { margin-bottom: .3rem; break-inside: avoid; }
+
+/* Textseiten */
+.prose { max-width: 68ch; }
+.plain h1 { font-size: 1.9rem; }
+.plain.prose h2 { font-size: 1.2rem; margin-top: 1.75rem; }
+
+/* Buttons (Einwilligung) */
+.btn, .btn-2 { display: inline-block; padding: .5rem 1rem; border-radius: 3px; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.btn { background: var(--head); color: #fff; border: 1px solid var(--head); }
+.btn-2 { background: #fff; color: var(--ink); border: 1px solid #9aa6ae; }
+
+/* Fuß */
+footer.site { margin-top: 4.5rem; padding: 2.5rem 0 2.5rem; background: var(--head); color: #a9bcc7; font-size: .9rem; }
+footer.site .note { color: #a9bcc7; }
+.foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
+.foot-grid nav { display: flex; flex-direction: column; gap: .3rem; align-items: flex-start; }
+.foot-grid a, .linkbtn, footer.site a { color: #dfe8ed; }
+.linkbtn { background: none; border: 0; padding: 0; font: inherit; text-decoration: underline; text-underline-offset: .15em; cursor: pointer; }
+.foot-brand { margin: 0 0 .75rem; line-height: 0; }
+.foot-brand img { height: 2.5rem; width: auto; }
+.disclosure { margin-top: 1.5rem; }
+.copy { margin: 0; }
+
+/* Einwilligungs-Banner (Google-Tag lädt erst nach „Akzeptieren“) */
+.consent { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: #fff; border-top: 1px solid #9aa6ae; box-shadow: 0 -2px 10px rgba(0,0,0,.08); padding: 1rem; font-size: .9rem; }
+.consent > * { max-width: var(--wrap); margin-inline: auto; }
+.consent[hidden] { display: none; }
+.consent p { margin: 0 auto .75rem; }
+.consent .knoepfe { display: flex; flex-wrap: wrap; gap: .5rem; }
+.consent button { font: inherit; font-weight: 600; padding: .45rem 1rem; border-radius: 3px; cursor: pointer; border: 1px solid #9aa6ae; background: #fff; color: var(--ink); }
+.consent button.ja { background: var(--head); border-color: var(--head); color: #fff; }
+
+@media (max-width: 56rem) {
+  .finder-grid, .foot-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 34rem) {
+  h1, .plain h1 { font-size: 1.55rem; }
+  .symbol { width: 2.2rem; height: 2.2rem; padding: .4rem; }
+  header.site { flex-direction: column; align-items: flex-start; gap: .3rem; }
+  header.site nav { gap: .2rem .9rem; }
+  .kurz div { grid-template-columns: 1fr; gap: 0; }
+}
+.start > .note { margin-top: 1.75rem; }
+
+/* Kopfbild: Foto als abgedunkelter Hintergrund des Bandes */
+.band.mit-bild { position: relative; overflow: hidden; isolation: isolate; background: var(--head); color: #fff; border-bottom: 0; }
+.band.mit-bild .kopfbild { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.band.mit-bild::before { content: ""; position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(90deg, rgba(15,45,63,.86) 0%, rgba(15,45,63,.62) 50%, rgba(15,45,63,.2) 100%); }
+.band.mit-bild > .innen { position: relative; z-index: 2; }
+.band.kopf.mit-bild { padding: clamp(5rem, 13vw, 9.5rem) 0 1.6rem; }
+.band.mit-bild .crumbs, .band.mit-bild .crumbs a, .band.mit-bild .stand, .band.mit-bild .lead { color: #dfe8ed; }
+.band.mit-bild .symbol { box-shadow: 0 0 0 2px rgba(255,255,255,.85); }
+.band.hero.mit-bild { padding-bottom: 6rem; }
+@media (max-width: 34rem) {
+  .band.mit-bild::before { background: rgba(15,45,63,.72); }
+  .band.kopf.mit-bild { padding-top: 3.5rem; }
+}
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://urlaubsweiser.de/"}, {"@type": "ListItem", "position": 2, "name": "Hotels am Flughafen", "item": "https://urlaubsweiser.de/hotels-am-flughafen/"}, {"@type": "ListItem", "position": 3, "name": "Flughafen München", "item": "https://urlaubsweiser.de/hotels-am-flughafen/muenchen/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Welches Hotel liegt am nächsten am Flughafen München?", "acceptedAnswer": {"@type": "Answer", "text": "Hilton Munich Airport, 1 Min. mit dem Auto entfernt (berechnet)."}}, {"@type": "Question", "name": "Wie viele Hotels gibt es in der Nähe?", "acceptedAnswer": {"@type": "Answer", "text": "Im Umkreis von 8 km liegen 59 Unterkünfte mit Namen in den Kartendaten, davon 48 in höchstens 15 Minuten zu Fuß oder mit dem Auto."}}, {"@type": "Question", "name": "Gibt es Hotels direkt am Terminal?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 1 Unterkünfte liegen weniger als 1 km Luftlinie von den Terminals entfernt, zum Beispiel Hilton Munich Airport."}}, {"@type": "Question", "name": "Kann das Auto während des Urlaubs am Hotel parken?", "acceptedAnswer": {"@type": "Answer", "text": "Viele Flughafenhotels bieten Pakete aus Übernachtung, Parken für die Reisedauer und Shuttle an („Park, Sleep & Fly“). Ob und zu welchen Bedingungen, ist je Hotel verschieden und steht beim jeweiligen Angebot."}}, {"@type": "Question", "name": "Wie aktuell sind die Angaben?", "acceptedAnswer": {"@type": "Answer", "text": "Die Kartendaten stammen vom 7. Dezember 2026. Preise und freie Zimmer siehst du beim Buchungsportal."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Hotels am Flughafen München", "numberOfItems": 25, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Hotel", "name": "Hilton Munich Airport", "address": "Terminalstraße Mitte 20, 85356 Freising", "geo": {"@type": "GeoCoordinates", "latitude": 48.355627, "longitude": 11.788724}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Hotel", "name": "Novotel München Airport", "address": "Nordallee 29, 85356 Freising", "geo": {"@type": "GeoCoordinates", "latitude": 48.354659, "longitude": 11.758993}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Hotel", "name": "Ibis Styles München Airport", "address": "Nordallee 31, 85356 München-Flughafen", "geo": {"@type": "GeoCoordinates", "latitude": 48.354058, "longitude": 11.759106}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Hotel", "name": "NH München Airport", "address": "Lohstraße 21, 85445 Oberding", "geo": {"@type": "GeoCoordinates", "latitude": 48.351899, "longitude": 11.82929}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Hotel", "name": "Moxy Hotel Munich Airport", "address": "Eichenstraße 1, 85445 Oberding", "geo": {"@type": "GeoCoordinates", "latitude": 48.352465, "longitude": 11.831812}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Hotel", "name": "Premier Inn München Airport Ost", "address": "Freisinger Straße 94, 85445 Oberding", "geo": {"@type": "GeoCoordinates", "latitude": 48.345018, "longitude": 11.831543}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Hotel", "name": "Grand Excelsior Hotel München Airport", "address": "Freisinger Straße 80, 85445 Oberding", "geo": {"@type": "GeoCoordinates", "latitude": 48.342242, "longitude": 11.833137}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Hotel", "name": "Ramada München Airport", "address": "Freisinger Straße 77, 85445 Oberding", "geo": {"@type": "GeoCoordinates", "latitude": 48.340953, "longitude": 11.832651}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Hotel", "name": "Gästehaus am Flughafen", "address": "Ismaninger Straße 98, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.341395, "longitude": 11.731976}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "LodgingBusiness", "name": "Gästehaus Huber", "geo": {"@type": "GeoCoordinates", "latitude": 48.337854, "longitude": 11.836331}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Hotel", "name": "Hotel Regent", "geo": {"@type": "GeoCoordinates", "latitude": 48.342143, "longitude": 11.839428}}}, {"@type": "ListItem", "position": 12, "item": {"@type": "LodgingBusiness", "name": "Joes Polo Ranch Hostel", "geo": {"@type": "GeoCoordinates", "latitude": 48.342035, "longitude": 11.839735}}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Hotel", "name": "B&B Munich Airport Hotel", "address": "Messerschmittstraße 1, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.330584, "longitude": 11.729699}}}, {"@type": "ListItem", "position": 14, "item": {"@type": "Hotel", "name": "Flightgate Munich Airport", "address": "Zeppelinstraße 1, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.331855, "longitude": 11.737652}}}, {"@type": "ListItem", "position": 15, "item": {"@type": "Hotel", "name": "prizotel München-Airport", "address": "Lilienthalstraße 13, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.330009, "longitude": 11.735079}}}, {"@type": "ListItem", "position": 16, "item": {"@type": "Hotel", "name": "ibis München Airport Süd", "address": "Ludwigstraße 42, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.33283, "longitude": 11.741173}}}, {"@type": "ListItem", "position": 17, "item": {"@type": "Hotel", "name": "Arthotel ANA Munich Airport", "address": "Lilienthalstraße 9, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.329522, "longitude": 11.736372}}}, {"@type": "ListItem", "position": 18, "item": {"@type": "Hotel", "name": "Soller Business Hotel", "address": "Lilienthalstraße 1-3, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.328823, "longitude": 11.738373}}}, {"@type": "ListItem", "position": 19, "item": {"@type": "Hotel", "name": "Mövenpick Hotel München Airport", "address": "Ludwigstraße 43, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.331454, "longitude": 11.742379}}}, {"@type": "ListItem", "position": 20, "item": {"@type": "Hotel", "name": "Hampton by Hilton Munich Airport South", "address": "Am Söldnermoos 2, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.331594, "longitude": 11.740349}}}, {"@type": "ListItem", "position": 21, "item": {"@type": "Hotel", "name": "Mühle Attaching", "address": "Zur Mühle 9, 85356 Freising", "geo": {"@type": "GeoCoordinates", "latitude": 48.371269, "longitude": 11.773586}}}, {"@type": "ListItem", "position": 22, "item": {"@type": "Hotel", "name": "Airport Hotel Regentpark", "address": "Wilhelmstraße 1;5, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.326171, "longitude": 11.749411}}}, {"@type": "ListItem", "position": 23, "item": {"@type": "LodgingBusiness", "name": "Landgasthof Constantin", "geo": {"@type": "GeoCoordinates", "latitude": 48.321275, "longitude": 11.847185}}}, {"@type": "ListItem", "position": 24, "item": {"@type": "Hotel", "name": "Premier Inn Munich Airport Süd", "address": "Ludwigstraße 2, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.329819, "longitude": 11.753037}}}, {"@type": "ListItem", "position": 25, "item": {"@type": "Hotel", "name": "Regent Park Appartements", "address": "Karlstraße 5, 85399 Hallbergmoos", "geo": {"@type": "GeoCoordinates", "latitude": 48.327076, "longitude": 11.746579}}}]}</script>
+</head>
+<body class="n-flughafen">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="kopfleiste"><header class="site">
+  <a class="brand" href="../../"><img src="../../logo/logo-hell.svg" alt="Urlaubsweiser" width="211" height="48"></a>
+  <nav aria-label="Hauptnavigation"><a href="../../reiseziele/">Reiseziele</a><a href="../../hotels-nach-anlass/" aria-current="page">Hotels nach Anlass</a><a href="../../ratgeber/">Ratgeber</a><a href="../../ueber-mich/">Über mich</a></nav>
+</header></div>
+<main id="inhalt">
+
+<section class="band kopf"><div class="innen">
+  <p class="crumbs"><a href="../../">Start</a> / <a href="../">Hotels am Flughafen</a></p>
+  <div class="titel"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12c0-1-.8-1.6-1.8-1.6h-4.7L9.6 3H7.7l2.6 7.4H5.6L4 8.2H2.6l1 3.8-1 3.8H4l1.6-2.2h4.7L7.7 21h1.9l4.9-7.4h4.7c1 0 1.8-.6 1.8-1.6z"/></svg><h1>Hotels am Flughafen München</h1></div>
+  <p class="stand">59 Unterkünfte im Umkreis von 8 km, Datenstand 7. Dezember 2026</p>
+</div></section>
+<section class="finder-kopf">
+  <div class="prose"><p>Im Umkreis von 8 km um den Flughafen München gibt es 59 Hotels und Pensionen. Am nächsten liegt Hilton Munich Airport (1 Min. mit dem Auto). 48 Unterkünfte sind in höchstens 15 Minuten zu Fuß oder mit dem Auto erreichbar.</p><p>Liegt ein Hotel in Laufweite, steht der Fußweg vorn, sonst die Fahrzeit zum Terminal. Für frühe Flüge zählt vor allem der kurze Weg; ob ein Hotel Parken für die Urlaubsdauer oder einen Shuttle anbietet, steht beim jeweiligen Angebot.</p></div>
+  <div class="finder-grid">
+    <figure class="karte"><svg viewBox="0 0 640 440" role="img" aria-label="Lageskizze: Flughafen München und die 25 nächsten Unterkünfte"><rect width="640" height="440" fill="#F3F6F7"/><circle cx="330.5" cy="157.2" r="128.9" fill="none" stroke="#BFD9E6" stroke-width="1.5" stroke-dasharray="4 4"/><text x="425.6" y="62.1" font-size="11" fill="#4F6672" font-family="system-ui, sans-serif">2 km</text><circle cx="330.5" cy="157.2" r="193.3" fill="none" stroke="#BFD9E6" stroke-width="1.5" stroke-dasharray="4 4"/><text x="471.1" y="16.6" font-size="11" fill="#4F6672" font-family="system-ui, sans-serif">3 km</text><circle cx="330.5" cy="157.2" r="322.2" fill="none" stroke="#BFD9E6" stroke-width="1.5" stroke-dasharray="4 4"/><text x="562.3" y="-74.6" font-size="11" fill="#4F6672" font-family="system-ui, sans-serif">5 km</text><g><circle cx="321.3" cy="153.4" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="321.3" y="156.9" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">1</text><title>1. Hilton Munich Airport</title></g><g><circle cx="179.6" cy="160.3" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="179.6" y="163.8" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">2</text><title>2. Novotel München Airport</title></g><g><circle cx="180.2" cy="164.5" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="180.2" y="168.0" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">3</text><title>3. Ibis Styles München Airport</title></g><g><circle cx="514.7" cy="179.9" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="514.7" y="183.4" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">4</text><title>4. NH München Airport</title></g><g><circle cx="526.7" cy="175.9" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="526.7" y="179.4" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">5</text><title>5. Moxy Hotel Munich Airport</title></g><g><circle cx="525.4" cy="228.9" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="525.4" y="232.4" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">6</text><title>6. Premier Inn München Airport Ost</title></g><g><circle cx="533.0" cy="248.7" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="533.0" y="252.2" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">7</text><title>7. Grand Excelsior Hotel München Airport</title></g><g><circle cx="530.7" cy="257.9" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="530.7" y="261.4" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">8</text><title>8. Ramada München Airport</title></g><g><circle cx="50.9" cy="254.7" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="50.9" y="258.2" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">9</text><title>9. Gästehaus am Flughafen</title></g><g><circle cx="548.3" cy="280.0" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="548.3" y="283.5" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">10</text><title>10. Gästehaus Huber</title></g><g><circle cx="563.0" cy="249.4" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="563.0" y="252.9" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">11</text><title>11. Hotel Regent</title></g><g><circle cx="564.5" cy="250.2" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="564.5" y="253.7" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">12</text><title>12. Joes Polo Ranch Hostel</title></g><g><circle cx="40.0" cy="331.7" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="40.0" y="335.2" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">13</text><title>13. B&amp;B Munich Airport Hotel</title></g><g><circle cx="77.9" cy="322.7" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="77.9" y="326.2" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">14</text><title>14. Flightgate Munich Airport</title></g><g><circle cx="65.6" cy="335.8" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="65.6" y="339.3" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">15</text><title>15. prizotel München-Airport</title></g><g><circle cx="94.7" cy="315.7" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="94.7" y="319.2" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">16</text><title>16. ibis München Airport Süd</title></g><g><circle cx="71.8" cy="339.3" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="71.8" y="342.8" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">17</text><title>17. Arthotel ANA Munich Airport</title></g><g><circle cx="81.3" cy="344.3" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="81.3" y="347.8" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">18</text><title>18. Soller Business Hotel</title></g><g><circle cx="100.4" cy="325.5" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="100.4" y="329.0" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">19</text><title>19. Mövenpick Hotel München Airport</title></g><g><circle cx="90.8" cy="324.5" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="90.8" y="328.0" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">20</text><title>20. Hampton by Hilton Munich Airport South</title></g><g><circle cx="249.2" cy="42.0" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="249.2" y="45.5" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">21</text><title>21. Mühle Attaching</title></g><g><circle cx="134.0" cy="363.2" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="134.0" y="366.7" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">22</text><title>22. Airport Hotel Regentpark</title></g><g><circle cx="600.0" cy="398.0" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="600.0" y="401.5" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">23</text><title>23. Landgasthof Constantin</title></g><g><circle cx="151.2" cy="337.2" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="151.2" y="340.7" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">24</text><title>24. Premier Inn Munich Airport Süd</title></g><g><circle cx="120.5" cy="356.7" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="120.5" y="360.2" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">25</text><title>25. Regent Park Appartements</title></g><rect x="323.5" y="150.2" width="14" height="14" fill="#0F2D3F" transform="rotate(45 330.5 157.2)"/><text x="342.5" y="161.2" font-size="12" font-weight="700" fill="#0F2D3F" font-family="system-ui, sans-serif" paint-order="stroke" stroke="#F3F6F7" stroke-width="3">Terminals</text></svg><figcaption>Lageskizze, nicht maßstabsgetreu im Detail. Ringe: Luftlinie. Kartendaten © OpenStreetMap-Mitwirkende.</figcaption></figure>
+    <div><h2 class="sr">Auf einen Blick</h2><dl class="kurz"><div><dt>Kürzester Weg</dt><dd>Hilton Munich Airport<span>1 Min. mit dem Auto</span></dd></div><div><dt>Nächstes Haus mit 4+ Sternen</dt><dd>Mövenpick Hotel München Airport<span>10 Min. mit dem Auto</span></dd></div><div><dt>Nächstes Markenhotel</dt><dd>Novotel München Airport<span>5 Min. mit dem Auto, Novotel</span></dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="h-vergleich">
+  <div class="section-head"><h2 id="h-vergleich">Alle Unterkünfte im Vergleich</h2>
+  <p class="note">Sortiert nach Weglänge, Fußweg zuerst, wenn er kürzer ist als die Autofahrt, die 25 nächsten von 59. Nummern wie in der Skizze.</p></div>
+  <div class="table-wrap"><table class="vergleich">
+    <thead><tr><th scope="col">Nr.</th><th scope="col">Unterkunft</th><th scope="col">Weg</th><th scope="col">Ansehen</th></tr></thead>
+    <tbody><tr><td class="nr">1</td><td class="hotel">Hilton Munich Airport<small>Hotel, ★★★★★, Hilton</small><small>Terminalstraße Mitte 20, 85356 Freising</small></td><td class="weg">1 Min.<small>280 m mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hilton%20Munich%20Airport%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.hilton.com/en/hotels/muctmhi-hilton-munich-airport/" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">2</td><td class="hotel">Novotel München Airport<small>Hotel, ★★★½, Novotel</small><small>Nordallee 29, 85356 Freising</small></td><td class="weg">5 Min.<small>3,9 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Novotel%20M%C3%BCnchen%20Airport%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://all.accor.com/hotel/6711/index.de.shtml" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">3</td><td class="hotel">Ibis Styles München Airport<small>Hotel, Ibis Styles</small><small>Nordallee 31, 85356 München-Flughafen</small></td><td class="weg">5 Min.<small>3,9 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Ibis%20Styles%20M%C3%BCnchen%20Airport%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://all.accor.com/hotel/B1M9/index.de.shtml" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">4</td><td class="hotel">NH München Airport<small>Hotel</small><small>Lohstraße 21, 85445 Oberding</small></td><td class="weg">7 Min.<small>5,0 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=NH%20M%C3%BCnchen%20Airport%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.nh-hotels.de/hotel/nh-munchen-airport" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">5</td><td class="hotel">Moxy Hotel Munich Airport<small>Hotel, Moxy Hotels</small><small>Eichenstraße 1, 85445 Oberding</small></td><td class="weg">7 Min.<small>5,0 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Moxy%20Hotel%20Munich%20Airport%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.marriott.de/hotels/travel/mucox-moxy-munich-airport/" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">6</td><td class="hotel">Premier Inn München Airport Ost<small>Hotel, Premier Inn</small><small>Freisinger Straße 94, 85445 Oberding</small></td><td class="weg">8 Min.<small>5,7 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Premier%20Inn%20M%C3%BCnchen%20Airport%20Ost%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">7</td><td class="hotel">Grand Excelsior Hotel München Airport<small>Hotel, Grand Excelsior</small><small>Freisinger Straße 80, 85445 Oberding</small></td><td class="weg">8 Min.<small>6,0 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Grand%20Excelsior%20Hotel%20M%C3%BCnchen%20Airport%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.grandexcelsiormunich.com/" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">8</td><td class="hotel">Ramada München Airport<small>Hotel, Ramada by Wyndham</small><small>Freisinger Straße 77, 85445 Oberding</small></td><td class="weg">8 Min.<small>6,2 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Ramada%20M%C3%BCnchen%20Airport%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.wyndhamhotels.com/de-de/ramada/schwaig-ot-oberding-germany/ramada-by-wyndham-muenchen-airport/overview?CID=LC:RA::GGL:RIO:National:52520&amp;iata=00093796" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">9</td><td class="hotel">Gästehaus am Flughafen<small>Hotel</small><small>Ismaninger Straße 98, 85399 Hallbergmoos</small></td><td class="weg">7 Min.<small>6,2 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=G%C3%A4stehaus%20am%20Flughafen%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="http://gaestehaus-flughafen.de/" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">10</td><td class="hotel">Gästehaus Huber<small>Pension</small></td><td class="weg">9 Min.<small>6,7 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=G%C3%A4stehaus%20Huber%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">11</td><td class="hotel">Hotel Regent<small>Hotel</small></td><td class="weg">9 Min.<small>6,7 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hotel%20Regent%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">12</td><td class="hotel">Joes Polo Ranch Hostel<small>Hostel</small></td><td class="weg">9 Min.<small>6,7 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Joes%20Polo%20Ranch%20Hostel%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">13</td><td class="hotel">B&amp;B Munich Airport Hotel<small>Hotel</small><small>Messerschmittstraße 1, 85399 Hallbergmoos</small></td><td class="weg">9 Min.<small>7,4 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=B%26B%20Munich%20Airport%20Hotel%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.hotel-bb.com/de/hotel/muenchen-airport" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">14</td><td class="hotel">Flightgate Munich Airport<small>Hotel</small><small>Zeppelinstraße 1, 85399 Hallbergmoos</small></td><td class="weg">9 Min.<small>7,6 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Flightgate%20Munich%20Airport%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.radissonhotels.com/de-de/hotels/radisson-individuals-munich-airport" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">15</td><td class="hotel">prizotel München-Airport<small>Hotel</small><small>Lilienthalstraße 13, 85399 Hallbergmoos</small></td><td class="weg">10 Min.<small>7,6 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=prizotel%20M%C3%BCnchen-Airport%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.prizeotel.com/de/hotel-munchen-airport/" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">16</td><td class="hotel">ibis München Airport Süd<small>Hotel, Accor</small><small>Ludwigstraße 42, 85399 Hallbergmoos</small></td><td class="weg">9 Min.<small>7,8 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=ibis%20M%C3%BCnchen%20Airport%20S%C3%BCd%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">17</td><td class="hotel">Arthotel ANA Munich Airport<small>Hotel</small><small>Lilienthalstraße 9, 85399 Hallbergmoos</small></td><td class="weg">10 Min.<small>7,8 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Arthotel%20ANA%20Munich%20Airport%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">18</td><td class="hotel">Soller Business Hotel<small>Hotel, Soller Business Hotel</small><small>Lilienthalstraße 1-3, 85399 Hallbergmoos</small></td><td class="weg">10 Min.<small>7,9 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Soller%20Business%20Hotel%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://soller-businesshotel.de/" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">19</td><td class="hotel">Mövenpick Hotel München Airport<small>Hotel, ★★★★, Mövenpick</small><small>Ludwigstraße 43, 85399 Hallbergmoos</small></td><td class="weg">10 Min.<small>8,0 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=M%C3%B6venpick%20Hotel%20M%C3%BCnchen%20Airport%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.movenpick.com/en/europe/germany/munich/hotel-munich-airport/overview/" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">20</td><td class="hotel">Hampton by Hilton Munich Airport South<small>Hotel</small><small>Am Söldnermoos 2, 85399 Hallbergmoos</small></td><td class="weg">10 Min.<small>8,1 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hampton%20by%20Hilton%20Munich%20Airport%20South%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.hilton.com/en/hotels/muchohx-hampton-munich-airport-south/" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">21</td><td class="hotel">Mühle Attaching<small>Hotel</small><small>Zur Mühle 9, 85356 Freising</small></td><td class="weg">11 Min.<small>9,1 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=M%C3%BChle%20Attaching%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://monteurzimmer-freising.de/" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">22</td><td class="hotel">Airport Hotel Regentpark<small>Hotel, ★★★★</small><small>Wilhelmstraße 1;5, 85399 Hallbergmoos</small></td><td class="weg">12 Min.<small>9,1 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Airport%20Hotel%20Regentpark%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.airport-hotel-regent.com/" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">23</td><td class="hotel">Landgasthof Constantin<small>Pension</small></td><td class="weg">13 Min.<small>9,1 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Landgasthof%20Constantin%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a><a href="https://www.landgasthof-constantin.de/g%C3%A4stezimmer" rel="nofollow noopener" target="_blank">Website</a></td></tr><tr><td class="nr">24</td><td class="hotel">Premier Inn Munich Airport Süd<small>Hotel</small><small>Ludwigstraße 2, 85399 Hallbergmoos</small></td><td class="weg">11 Min.<small>9,4 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Premier%20Inn%20Munich%20Airport%20S%C3%BCd%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">25</td><td class="hotel">Regent Park Appartements<small>Hotel, ★★★</small><small>Karlstraße 5, 85399 Hallbergmoos</small></td><td class="weg">12 Min.<small>9,4 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Regent%20Park%20Appartements%2C%20M%C3%BCnchen" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr></tbody>
+  </table></div>
+  <p class="note">So entsteht der Vergleich: Alle Unterkünfte stammen aus OpenStreetMap, die Wege berechnet der Routenplaner von routing.openstreetmap.de (Fußweg und Autofahrt). Sterne stehen nur dort, wo sie in den Kartendaten eingetragen sind. Preise folgen, sobald die Partnerdaten angebunden sind.</p>
+</section>
+
+<section class="prose" aria-labelledby="h-faq">
+  <h2 id="h-faq">Häufige Fragen</h2>
+  <dl class="faq"><dt>Welches Hotel liegt am nächsten am Flughafen München?</dt><dd>Hilton Munich Airport, 1 Min. mit dem Auto entfernt (berechnet).</dd><dt>Wie viele Hotels gibt es in der Nähe?</dt><dd>Im Umkreis von 8 km liegen 59 Unterkünfte mit Namen in den Kartendaten, davon 48 in höchstens 15 Minuten zu Fuß oder mit dem Auto.</dd><dt>Gibt es Hotels direkt am Terminal?</dt><dd>Ja, 1 Unterkünfte liegen weniger als 1 km Luftlinie von den Terminals entfernt, zum Beispiel Hilton Munich Airport.</dd><dt>Kann das Auto während des Urlaubs am Hotel parken?</dt><dd>Viele Flughafenhotels bieten Pakete aus Übernachtung, Parken für die Reisedauer und Shuttle an („Park, Sleep &amp; Fly“). Ob und zu welchen Bedingungen, ist je Hotel verschieden und steht beim jeweiligen Angebot.</dd><dt>Wie aktuell sind die Angaben?</dt><dd>Die Kartendaten stammen vom 7. Dezember 2026. Preise und freie Zimmer siehst du beim Buchungsportal.</dd></dl>
+</section>
+<section aria-labelledby="h-verw"><h2 id="h-verw">Passende Seiten</h2><ul class="verwandt"><li><a href="../../hotels-am-flughafen/duesseldorf/">Flughafen Düsseldorf</a></li><li><a href="../../hotels-am-flughafen/frankfurt/">Flughafen Frankfurt</a></li><li><a href="../../hotels-am-flughafen/hamburg/">Flughafen Hamburg</a></li><li><a href="../../ratgeber/park-sleep-fly/">Was ist Park, Sleep &amp; Fly?</a></li><li><a href="../../ratgeber/parken-am-flughafen/">Parken am Flughafen im Vergleich</a></li><li><a href="../../ratgeber/wie-wege-berechnet-werden/">Wie die Geh- und Fahrzeiten auf Urlaubsweiser berechnet werden</a></li></ul></section>
+
+</main>
+<footer class="site"><div class="innen">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-brand"><img src="../../logo/logo-hell.svg" alt="Urlaubsweiser" width="176" height="40"></p>
+      <p class="note">Hotels mit kurzen Wegen zu Strand, Flughafen, Schiff und Arena.</p>
+      <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de. Fotos bereitgestellt von <a href="https://www.pexels.com" rel="noopener">Pexels</a> (Photos provided by Pexels).</p>
+    </div>
+    <nav aria-label="Anlässe"><a href="../../hotels-am-flughafen/">Hotels am Flughafen</a><a href="../../hotel-vor-der-kreuzfahrt/">Hotel vor der Kreuzfahrt</a><a href="../../hotels-fuer-konzerte-und-messen/">Hotels für Konzerte und Messen</a><a href="../../hotels-am-strand/">Hotels am Strand</a></nav>
+    <nav aria-label="Rechtliches">
+      <a href="../../ratgeber/">Ratgeber</a>
+      <a href="../../ueber-mich/">Über mich</a>
+      <a href="../../impressum/">Impressum</a><a href="../../impressum/#bildnachweise">Bildnachweise</a>
+      <a href="../../datenschutz/">Datenschutz</a>
+      <button type="button" class="linkbtn" data-einwilligung>Cookie-Einstellungen</button>
+      <a href="https://de.pinterest.com/Urlaubsweiser/" rel="noopener" target="_blank">Pinterest</a>
+    </nav>
+  </div>
+  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Bei einer Buchung darüber erhält Urlaubsweiser eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
+  <p class="copy">© 2026 Urlaubsweiser</p>
+</div></footer>
+
+<div class="consent" id="consent" role="dialog" aria-labelledby="consent-h" hidden>
+  <p id="consent-h"><strong>Google Analytics erlauben?</strong> Damit lässt sich auswerten, welche Seiten gelesen werden.
+  Dabei setzt Google Cookies und verarbeitet Daten auch in den USA. Ohne Zustimmung wird nichts geladen.
+  Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
+  <div class="knoepfe"><button type="button" class="nein">Ablehnen</button><button type="button" class="ja">Akzeptieren</button></div>
+</div>
+</body>
+</html>
