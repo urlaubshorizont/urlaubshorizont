@@ -34,6 +34,10 @@ jobs:
         continue-on-error: true
         run: python _src/pipeline/aktualisieren.py
 
+      - name: Kartengrund holen (nur neue Seiten oder geänderter Ausschnitt)
+        continue-on-error: true
+        run: python _src/pipeline/kartengrund.py
+
       - name: Website bauen und lokal prüfen
         run: |
           python _src/build.py

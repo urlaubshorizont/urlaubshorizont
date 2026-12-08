@@ -430,8 +430,17 @@ def karten_rahmen(o, hotels):
         """(süd, west, nord, ost) des Ausschnitts, rand = Zuschlag je Seite als Anteil."""
         hx, hy = W / 2 / s * (1 + rand), H / 2 / s * (1 + rand)
         return (lat0 + (cy - hy) / ky, lon0 + (cx - hx) / kx, lat0 + (cy + hy) / ky, lon0 + (cx + hx) / kx)
-    return {"W": W, "H": H, "s": s, "pts": pts, "alle": alle, "xy": xy, "px": px, "bbox": bbox,
+    return {"W": W, "H": H, "s": s, "pts": pts, "alle": alle, "xy": xy, "px": px, "bbox": bbox, "mitte": (cx, cy),
             "breite_m": W / s}
+
+
+def karten_grund(o, hotels):
+    """Schreibt karte.svg neben die Seite, wenn Kartendaten da sind. Gibt die relative Adresse zurück."""
+    grund = lade_grund(o)
+    if not grund:
+        return None
+    write(o["url"] + "karte.svg", grund_svg(karten_rahmen(o, hotels), grund))
+    return "karte.svg?v=" + "".join(c for c in grund["abruf"] if c.isdigit())
 
 
 def karte(o, hotels, grund=None):
@@ -447,8 +456,8 @@ def karte(o, hotels, grund=None):
                 for x, y in alle)
     ringe = [r for r in (250, 500, 1000, 2000, 3000, 5000, 8000) if r <= max_r * 1.05][-3:]
     for r in ringe:
-        teile.append(f'<circle cx="{p0[0]:.1f}" cy="{p0[1]:.1f}" r="{r * s:.1f}" fill="none" stroke="#BFD9E6" stroke-width="1.5" stroke-dasharray="4 4"/>')
-        teile.append(f'<text x="{p0[0] + r * s * 0.707 + 4:.1f}" y="{p0[1] - r * s * 0.707 - 4:.1f}" font-size="11" fill="#4F6672" font-family="system-ui, sans-serif">{km(r)}</text>')
+        teile.append(f'<circle cx="{p0[0]:.1f}" cy="{p0[1]:.1f}" r="{r * s:.1f}" fill="none" stroke="#4F7F99" stroke-opacity=".75" stroke-width="1.5" stroke-dasharray="5 4"/>')
+        teile.append(f'<text x="{p0[0] + r * s * 0.707 + 4:.1f}" y="{p0[1] - r * s * 0.707 - 4:.1f}" font-size="11" font-weight="600" fill="#33505F" font-family="system-ui, sans-serif" paint-order="stroke" stroke="#fff" stroke-width="3" stroke-linejoin="round">{km(r)}</text>')
     for i, h in enumerate(hotels, 1):
         x, y = px(*xy(h["lat"], h["lon"]))
         teile.append(f'<g><circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="{farbe}" stroke="#fff" stroke-width="1.5"/>'
@@ -458,11 +467,217 @@ def karte(o, hotels, grund=None):
         x, y = px(*xy(p["lat_osm"], p["lon_osm"]))
         teile.append(f'<rect x="{x - 7:.1f}" y="{y - 7:.1f}" width="14" height="14" fill="#0F2D3F" transform="rotate(45 {x:.1f} {y:.1f})"/>'
                      f'<text x="{x + 12:.1f}" y="{y + 4:.1f}" font-size="12" font-weight="700" fill="#0F2D3F" font-family="system-ui, sans-serif" paint-order="stroke" stroke="#F3F6F7" stroke-width="3">{E(p["name"])}</text>')
-    svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Lageskizze: {E(o["a"]["name"])} und die {len(hotels)} nächsten Unterkünfte">'
+    svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{"Karte" if grund else "Lageskizze"}: {E(o["a"]["name"])} und die {len(hotels)} nächsten Unterkünfte">'
            + "".join(teile) + "</svg>")
     unter = ("Ringe: Luftlinie. Kartendaten © OpenStreetMap-Mitwirkende (ODbL)." if grund else
              "Lageskizze, nicht maßstabsgetreu im Detail. Ringe: Luftlinie. Kartendaten © OpenStreetMap-Mitwirkende.")
     return f'<figure class="karte">{svg}<figcaption>{unter}</figcaption></figure>'
+
+
+# ---------------------------------------------------------------- Kartengrund (aus pipeline/kartengrund.py)
+KARTEN = os.path.join(OUT, "_daten", "karten")
+GRUND_STIL = {   # Zeichenreihenfolge = Reihenfolge hier
+    "gruen": ("flaeche", "#DCE8D3", None),
+    "strand": ("flaeche", "#F2E4BC", None),
+    "vorfeld": ("flaeche", "#E2E4E7", None),
+    "wasser": ("flaeche", "#C6DDEA", None),
+    "fluss": ("linie", "#C6DDEA", 2.4),
+    "rollweg": ("linie", "#D2D6DA", ("m", 23, 1.2)),
+    "rollbahn": ("linie", "#BDC4CA", ("m", 45, 3)),
+    "bahn": ("linie", "#AEB6BC", 1.1),
+    "nebenstrasse": ("strasse", "#FFFFFF", (1.3, "#DDE1E4", 2.1)),
+    "strasse": ("strasse", "#FFFFFF", (2.0, "#D2D7DB", 3.0)),
+    "hauptstrasse": ("strasse", "#FFFFFF", (2.8, "#C9CFD4", 4.0)),
+    "autobahn": ("strasse", "#F6DCAA", (3.4, "#DDB878", 4.8)),
+}
+LAND, MEER = "#F1EFE9", "#C6DDEA"
+
+
+def lade_grund(o):
+    p = os.path.join(KARTEN, f"{o['a']['nische']}-{o['a']['id']}.json")
+    if not os.path.exists(p):
+        return None
+    with open(p, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def pfad(punkte, zu):
+    """SVG-Pfad mit relativen Schritten, eine Nachkommastelle."""
+    out, lx, ly = [], None, None
+    for i, (la, lo) in enumerate(punkte):
+        x, y = zu(la, lo)
+        x, y = round(x, 1), round(y, 1)
+        if i == 0:
+            out.append(f"M{x:g} {y:g}")
+        else:
+            dx, dy = round(x - lx, 1), round(y - ly, 1)
+            if dx == 0 and dy == 0:
+                continue
+            out.append(f"l{dx:g} {dy:g}")
+        lx, ly = x, y
+    return "".join(out)
+
+
+def linie_im_rechteck(pts, x0, y0, x1, y1):
+    """Polylinie (Meter, y nach Norden) auf das Rechteck kürzen; Schnittpunkte liegen genau auf dem Rand."""
+    teile, akt = [], []
+    for p, q in zip(pts, pts[1:]):
+        t0, t1 = 0.0, 1.0
+        dx, dy = q[0] - p[0], q[1] - p[1]
+        ok = True
+        for pp, qq in ((-dx, p[0] - x0), (dx, x1 - p[0]), (-dy, p[1] - y0), (dy, y1 - p[1])):
+            if pp == 0:
+                if qq < 0:
+                    ok = False
+                    break
+            else:
+                t = qq / pp
+                if pp < 0:
+                    t0 = max(t0, t)
+                else:
+                    t1 = min(t1, t)
+        if not ok or t0 > t1:
+            if akt:
+                teile.append(akt)
+                akt = []
+            continue
+        a = (p[0] + t0 * dx, p[1] + t0 * dy)
+        b = (p[0] + t1 * dx, p[1] + t1 * dy)
+        if not akt:
+            akt = [a]
+        akt.append(b)
+        if t1 < 1.0:
+            teile.append(akt)
+            akt = []
+    if akt:
+        teile.append(akt)
+    return [t for t in teile if len(t) >= 2]
+
+
+def meer_flaechen(kueste, x0, y0, x1, y1):
+    """Meer aus Küstenlinien (Land links, Meer rechts). Gibt (Meer-Polygone, Inseln, Hintergrund ist Meer) zurück
+    oder None, wenn die Linien nicht sauber am Rand enden (dann nur Linie zeichnen)."""
+    w, h = x1 - x0, y1 - y0
+    eps = max(w, h) * 1e-6
+
+    def t_von(p):   # Umfang im Uhrzeigersinn ab links oben (y nach Norden)
+        x, y = p
+        if abs(y - y1) <= eps:
+            return x - x0
+        if abs(x - x1) <= eps:
+            return w + (y1 - y)
+        if abs(y - y0) <= eps:
+            return w + h + (x1 - x)
+        if abs(x - x0) <= eps:
+            return 2 * w + h + (y - y0)
+        return None
+    ecken = [(0.0, (x0, y1)), (w, (x1, y1)), (w + h, (x1, y0)), (2 * w + h, (x0, y0))]
+    U = 2 * (w + h)
+    offen, inseln = [], []
+    for k in kueste:
+        if len(k) >= 4 and math.hypot(k[0][0] - k[-1][0], k[0][1] - k[-1][1]) <= eps * 10:
+            if all(x0 <= x <= x1 and y0 <= y <= y1 for x, y in k):
+                inseln.append(k)
+                continue
+        for teil in linie_im_rechteck(k, x0, y0, x1, y1):
+            te, tx = t_von(teil[0]), t_von(teil[-1])
+            if te is None or tx is None:
+                return None
+            offen.append({"pts": teil, "te": te, "tx": tx})
+    # geschlossene Ringe: Insel (Land innen, gegen den Uhrzeigersinn) oder Meer innen (im Uhrzeigersinn)
+    land = [r for r in inseln if flaeche_m(r) > 0]
+    see = [r for r in inseln if flaeche_m(r) <= 0]
+    if not offen:
+        return see, land, bool(land)
+    polys, frei = [], list(range(len(offen)))
+    while frei:
+        start = frei.pop(0)
+        poly, akt = list(offen[start]["pts"]), start
+        for _ in range(len(offen) + 1):
+            t = offen[akt]["tx"]
+            # nächster Eintritt im Uhrzeigersinn
+            kand = sorted(((offen[j]["te"] - t) % U, j) for j in frei + [start])
+            d, nxt = kand[0]
+            for et, ep in sorted(ecken, key=lambda e: (e[0] - t) % U):
+                if 0 < (et - t) % U < d:
+                    poly.append(ep)
+            if nxt == start:
+                break
+            frei.remove(nxt)
+            poly += offen[nxt]["pts"]
+            akt = nxt
+        polys.append(poly)
+    return polys + see, land, False
+
+
+def kuesten_verbinden(linien):
+    """Küstenstücke, deren Ende genau auf den Anfang eines anderen trifft, zu einer Linie verbinden."""
+    linien = [[tuple(p) for p in l] for l in linien if len(l) >= 2]
+    while True:
+        anfang = {l[0]: i for i, l in enumerate(linien)}
+        for i, l in enumerate(linien):
+            j = anfang.get(l[-1])
+            if j is not None and j != i:
+                l.extend(linien[j][1:])
+                del linien[j]
+                break
+        else:
+            return linien
+
+
+def flaeche_m(pts):
+    return sum(pts[i - 1][0] * p[1] - p[0] * pts[i - 1][1] for i, p in enumerate(pts)) / 2
+
+
+def grund_svg(r, grund):
+    """Kartengrund als eigenes SVG im Format der Karte (gleiche Projektion wie die Punkte darauf)."""
+    W, H, s, xy, px = r["W"], r["H"], r["s"], r["xy"], r["px"]
+
+    def zu(la, lo):
+        return px(*xy(la, lo))
+    e = grund["ebenen"]
+    teile = [f'<rect width="{W}" height="{H}" fill="{LAND}"/>']
+    # Meer: Rechteck etwas größer als das Bild, damit am Rand nichts blitzt
+    rx, ry = W / 2 / s * 1.02, H / 2 / s * 1.02
+    cx, cy = r["mitte"]
+    x0, x1, y0, y1 = cx - rx, cx + rx, cy - ry, cy + ry
+    kueste_m = [[xy(la, lo) for la, lo in k] for k in kuesten_verbinden(e.get("kueste", []))]
+
+    def zu_m(p):
+        return px(*p)
+
+    def pfad_m(pts, zu_):
+        return "M" + "L".join(f"{round(zu_(p)[0], 1):g} {round(zu_(p)[1], 1):g}" for p in pts) + "Z"
+    meer = meer_flaechen(kueste_m, x0, y0, x1, y1) if kueste_m else ([], [], False)
+    if meer is not None:
+        polys, inseln, alles_meer = meer
+        if alles_meer:
+            teile.append(f'<rect width="{W}" height="{H}" fill="{MEER}"/>')
+        if polys:
+            teile.append(f'<path fill="{MEER}" d="{"".join(pfad_m(p, zu_m) for p in polys)}"/>')
+        if inseln:
+            teile.append(f'<path fill="{LAND}" d="{"".join(pfad_m(p, zu_m) for p in inseln)}"/>')
+    for name, (art, farbe, breite) in GRUND_STIL.items():
+        feat = e.get(name) or []
+        if not feat:
+            continue
+        if art == "flaeche":
+            d = "".join(pfad(ring, zu) + "Z" for feld in feat for ring in feld)
+            teile.append(f'<path fill="{farbe}" fill-rule="evenodd" d="{d}"/>')
+            continue
+        d = "".join(pfad(l, zu) for l in feat)
+        if art == "strasse":
+            b, rand, b_rand = breite
+            teile.append(f'<path fill="none" stroke="{rand}" stroke-width="{b_rand}" stroke-linecap="round" stroke-linejoin="round" d="{d}"/>')
+            teile.append(f'<path fill="none" stroke="{farbe}" stroke-width="{b}" stroke-linecap="round" stroke-linejoin="round" d="{d}"/>')
+        else:
+            b = max(breite[2], breite[1] * s) if isinstance(breite, tuple) else breite
+            teile.append(f'<path fill="none" stroke="{farbe}" stroke-width="{b:.1f}" stroke-linecap="round" stroke-linejoin="round" d="{d}"/>')
+    if meer is None and e.get("kueste"):
+        d = "".join(pfad(l, zu) for l in e["kueste"])
+        teile.append(f'<path fill="none" stroke="#9DC3D8" stroke-width="1.5" d="{d}"/>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">'
+            + "".join(teile) + "</svg>")
 
 
 # ---------------------------------------------------------------- Finder-Seite
@@ -607,14 +822,14 @@ def baue_finder(o, alle):
 <section class="finder-kopf">
   <div class="prose">{intro}</div>
   <div class="finder-grid">
-    {karte(o, hotels)}
+    {karte(o, hotels, karten_grund(o, hotels))}
     <div><h2 class="sr">Auf einen Blick</h2><dl class="kurz">{tipps(o, o['hotels'], verkehr)}</dl>{kriterien}{fakten}</div>
   </div>
 </section>
 
 <section aria-labelledby="h-vergleich">
   <div class="section-head"><h2 id="h-vergleich">Alle Unterkünfte im Vergleich</h2>
-  <p class="note">Sortiert nach Weglänge{", Fußweg zuerst, wenn er kürzer ist als die Autofahrt" if verkehr == "auto" else ""}{"" if len(o["hotels"]) <= len(hotels) else f", die {len(hotels)} nächsten von {len(o['hotels'])}"}. Nummern wie in der Skizze.</p></div>
+  <p class="note">Sortiert nach Weglänge{", Fußweg zuerst, wenn er kürzer ist als die Autofahrt" if verkehr == "auto" else ""}{"" if len(o["hotels"]) <= len(hotels) else f", die {len(hotels)} nächsten von {len(o['hotels'])}"}. Nummern wie auf der Karte.</p></div>
   <div class="table-wrap"><table class="vergleich">
     <thead><tr><th scope="col">Nr.</th><th scope="col">Unterkunft</th>{kopf_wege}<th scope="col">Ansehen</th></tr></thead>
     <tbody>{zeilen}</tbody>

@@ -6,7 +6,7 @@ Stimme (Entscheidung 07.12.2026): alle Texte allgemein, ohne Ich und ohne Wir. N
 """
 
 STARTSEITE = {
-    "titel": "Hotels mit kurzen Wegen zum Strand, zum Flughafen, zum Schiff und zur Arena",
+    "titel": "Hotels mit kurzen Wegen",
     "lead": ("Hotels im Vergleich danach, wie weit sie vom Strand, vom Terminal, vom Hafen oder von der Halle entfernt "
              "sind. Fußweg und Fahrzeit sind aus Kartendaten berechnet, nicht aus Angaben der Hotels übernommen."),
     "methode": ("Alle Hotels stammen aus OpenStreetMap, jede Seite nennt ihren Datenstand. "
