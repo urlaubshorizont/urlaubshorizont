@@ -44,7 +44,7 @@ header.site, footer.site .innen, main > section:not(.band), .band > .innen { wid
 .kopfleiste { background: var(--head); }
 header.site { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .8rem 0; }
 .brand { display: block; line-height: 0; }
-.brand img { height: 2.4rem; width: auto; }
+.brand img { height: 3rem; width: auto; }
 header.site nav { display: flex; gap: 1.4rem; flex-wrap: wrap; font-size: .95rem; }
 header.site nav a { color: #dfe8ed; text-decoration: none; padding: .25rem 0; }
 header.site nav a:hover { color: #fff; }
@@ -152,7 +152,7 @@ footer.site .note { color: #a9bcc7; }
 .foot-grid a, .linkbtn, footer.site a { color: #dfe8ed; }
 .linkbtn { background: none; border: 0; padding: 0; font: inherit; text-decoration: underline; text-underline-offset: .15em; cursor: pointer; }
 .foot-brand { margin: 0 0 .75rem; line-height: 0; }
-.foot-brand img { height: 2rem; width: auto; }
+.foot-brand img { height: 2.5rem; width: auto; }
 .disclosure { margin-top: 1.5rem; }
 .copy { margin: 0; }
 

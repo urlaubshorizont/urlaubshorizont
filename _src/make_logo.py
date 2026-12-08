@@ -34,14 +34,15 @@ NAME = "Urlaubsweiser"
 PAPER, INK, MAG, MAG_HELL = "#F4F7F6", "#0F2D3F", "#A8235F", "#E0679B"
 
 # ---------------------------------------------------------------- Zeichen (Raster 64 × 64)
+# Koordinaten möglichst auf Vielfachen von 4: Bei 48 px Höhe (Kopfleiste) liegen die Kanten dann auf ganzen Pixeln.
 # Pfosten, oberes Schild nach rechts (Dunkelblau), unteres Schild nach links (Magenta), Sonne oben rechts,
 # Sockel und ein gestrichelter Reiseweg, der zum Wegweiser führt.
-PFOSTEN = (29.75, 8, 34.25, 56)
-SCHILD_OBEN = [(12, 14), (42, 14), (48, 20.5), (42, 27), (12, 27)]
-SCHILD_UNTEN = [(52, 32), (22, 32), (16, 38.5), (22, 45), (52, 45)]
-SONNE = (52, 10, 5.5)
-SOCKEL = (22, 57, 42, 57)
-WEG = ((6, 58), (18, 58), (20, 48), (32, 52))
+PFOSTEN = (28, 8, 32, 56)
+SCHILD_OBEN = [(12, 12), (40, 12), (48, 20), (40, 28), (12, 28)]
+SCHILD_UNTEN = [(52, 32), (22, 32), (16, 38), (22, 44), (52, 44)]
+SONNE = (55, 8, 5)
+SOCKEL = (20, 56, 40, 56)
+WEG = ((4, 58), (14, 58), (16, 48), (28, 52))
 
 
 def mark_svg(fg=INK, akzent=MAG, weg=True):

@@ -310,7 +310,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None, farbe=None
 <body class="n-{farbe or active or 'none'}">
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <div class="kopfleiste"><header class="site">
-  <a class="brand" href="{root}"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="167" height="38"></a>
+  <a class="brand" href="{root}"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="211" height="48"></a>
   <nav aria-label="Hauptnavigation">{nav}</nav>
 </header></div>
 <main id="inhalt">
@@ -319,7 +319,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None, farbe=None
 <footer class="site"><div class="innen">
   <div class="foot-grid">
     <div>
-      <p class="foot-brand"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="141" height="32"></p>
+      <p class="foot-brand"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="176" height="40"></p>
       <p class="note">{E(SITE['claim'])}.</p>
       <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de.{PEXELS}</p>
     </div>
