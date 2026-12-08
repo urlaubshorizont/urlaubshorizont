@@ -21,13 +21,13 @@ document.querySelectorAll("[data-einwilligung]").forEach(function(x){x.addEventL
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hotels am Strand: alle Orte im Vergleich | Urlaubsweiser</title>
-<meta name="description" content="Hotels am Strand: Hotels in klassischen Urlaubsorten, sortiert nach dem Fußweg zum nächsten Strand. 16 Orte mit berechneten Wegen.">
+<meta name="description" content="Hotels am Strand: Hotels in klassischen Urlaubsorten, sortiert nach dem Fußweg zum nächsten Strand. 31 Orte mit berechneten Wegen.">
 
 <link rel="canonical" href="https://urlaubsweiser.de/hotels-am-strand/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Urlaubsweiser">
 <meta property="og:title" content="Hotels am Strand: alle Orte im Vergleich | Urlaubsweiser">
-<meta property="og:description" content="Hotels am Strand: Hotels in klassischen Urlaubsorten, sortiert nach dem Fußweg zum nächsten Strand. 16 Orte mit berechneten Wegen.">
+<meta property="og:description" content="Hotels am Strand: Hotels in klassischen Urlaubsorten, sortiert nach dem Fußweg zum nächsten Strand. 31 Orte mit berechneten Wegen.">
 <meta property="og:url" content="https://urlaubsweiser.de/hotels-am-strand/">
 <meta property="og:locale" content="de_DE">
 
@@ -87,7 +87,8 @@ header.site, footer.site .innen, main > section:not(.band), .band > .innen { wid
 .kopfleiste { background: var(--head); }
 header.site { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .8rem 0; }
 .brand { display: block; line-height: 0; }
-.brand img { height: 3rem; width: auto; }
+.brand img { height: 4.5rem; width: auto; }
+@media (max-width: 40rem) { .brand img { height: 3.4rem; } }
 header.site nav { display: flex; gap: 1.4rem; flex-wrap: wrap; font-size: .95rem; }
 header.site nav a { color: #dfe8ed; text-decoration: none; padding: .25rem 0; }
 header.site nav a:hover { color: #fff; }
@@ -264,6 +265,26 @@ main a.ziel:hover { background: #fff; color: var(--ink); border-color: #9fb6c4; 
 .mini { width: 1.6rem; height: 1.6rem; padding: .3rem; border-radius: 50%; background: var(--akzent); color: #fff; display: block; }
 
 
+/* Bilder in Kacheln und Hotelzeilen (Platzhalter, bis Bilder eingetragen sind) */
+.anlass, main a.ziel { overflow: hidden; }
+.bildfeld { display: block; width: calc(100% + 2.7rem); max-width: none; aspect-ratio: 16 / 9; margin: -1.25rem -1.35rem 1rem; object-fit: cover; }
+main a.ziel .bildfeld { width: calc(100% + 2.2rem); margin: -1rem -1.1rem .5rem; }
+.platzhalter { display: grid; place-items: center; background: linear-gradient(135deg, color-mix(in srgb, var(--akzent) 12%, #fff), color-mix(in srgb, var(--akzent) 26%, #fff)); color: color-mix(in srgb, var(--akzent) 60%, #fff); }
+.anlass.leise .platzhalter { filter: grayscale(1); opacity: .7; }
+.platz-symbol { width: 2.4rem; height: 2.4rem; }
+.hotel-zeile { display: flex; align-items: flex-start; gap: .75rem; }
+.hotelbild { display: grid; flex: none; width: 4.5rem; height: 3.4rem; border-radius: 4px; object-fit: cover; }
+.hotelbild .platz-symbol { width: 1.4rem; height: 1.4rem; }
+@media (max-width: 40rem) { .hotelbild { width: 2.8rem; height: 2.2rem; } .hotel-zeile { gap: .5rem; } }
+/* Startseite: Reiseziele kompakt, Ratgeber darunter */
+.start-ziele .region-kopf h2 { margin: 0; }
+.start-ziele .region-kopf a { font-weight: 600; }
+.ziele.kompakt { grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); gap: .9rem; }
+.ziele.kompakt main a.ziel, main .ziele.kompakt a.ziel { padding: .8rem .9rem .75rem; gap: .25rem; }
+main .ziele.kompakt a.ziel .bildfeld { width: calc(100% + 1.8rem); margin: -.8rem -.9rem .45rem; aspect-ratio: 2 / 1; }
+.ziele.kompakt .ziel-inhalt { font-size: .88rem; }
+.start-ratgeber h2 { margin-top: 0; }
+
 </style>
 
 </head>
@@ -281,7 +302,7 @@ main a.ziel:hover { background: #fff; color: var(--ink); border-color: #9fb6c4; 
   <p class="lead">Hotels in klassischen Urlaubsorten, sortiert nach dem Fußweg zum nächsten Strand.</p>
 </div></section>
 <section class="plain">
-  <ul class="orte"><li><div><a href="tuerkische-riviera-alanya/">Alanya</a><small>128 Unterkünfte, am nächsten: Sun Hotel by En Vie Beach</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="mallorca-alcudia/">Alcúdia</a><small>57 Unterkünfte, am nächsten: Botel Alcudiamar Club</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="mallorca-cala-millor/">Cala Millor</a><small>77 Unterkünfte, am nächsten: Hotel La Luna</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="sizilien-giardini-naxos/">Giardini Naxos</a><small>37 Unterkünfte, am nächsten: Delta Hotels Giardini Naxos</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="mauritius-grand-baie/">Grand Baie</a><small>61 Unterkünfte, am nächsten: Coconuts</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="aegypten-rotes-meer-hurghada/">Hurghada</a><small>44 Unterkünfte, am nächsten: Hun summer</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="costa-brava-lloret-de-mar/">Lloret de Mar</a><small>76 Unterkünfte, am nächsten: Rosamar Maxim</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="costa-del-sol-marbella/">Marbella</a><small>34 Unterkünfte, am nächsten: Aparthotel Puerto Azul</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="sansibar-nungwi/">Nungwi</a><small>88 Unterkünfte, am nächsten: Safaya Luxury Villas</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="ibiza-platja-den-bossa/">Platja d&#x27;en Bossa</a><small>23 Unterkünfte, am nächsten: The Ibiza Twins</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="mallorca-playa-de-palma/">Playa de Palma</a><small>86 Unterkünfte, am nächsten: Marena Beach</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="algarve-praia-da-rocha/">Praia da Rocha</a><small>23 Unterkünfte, am nächsten: Casa Sol</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="ibiza-sant-antoni/">Sant Antoni de Portmany</a><small>122 Unterkünfte, am nächsten: Hotel Tagomago</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="kapverden-santa-maria/">Santa Maria (Sal)</a><small>43 Unterkünfte, am nächsten: ROYAL Horizon Ponta Sino - Santa Maria</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="tuerkische-riviera-side/">Side</a><small>84 Unterkünfte, am nächsten: Tropic On The Beach</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="costa-del-sol-torremolinos/">Torremolinos</a><small>46 Unterkünfte, am nächsten: Hotel Mediterráneo</small></div><span class="mono">1 Min. zu Fuß</span></li></ul>
+  <ul class="orte"><li><div><a href="tuerkische-riviera-alanya/">Alanya</a><small>128 Unterkünfte, am nächsten: Sun Hotel by En Vie Beach</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="mallorca-alcudia/">Alcúdia</a><small>57 Unterkünfte, am nächsten: Botel Alcudiamar Club</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="mallorca-cala-millor/">Cala Millor</a><small>77 Unterkünfte, am nächsten: Hotel La Luna</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="kreta-chania/">Chania</a><small>130 Unterkünfte, am nächsten: Christina Beach Hotel</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="fuerteventura-costa-calma/">Costa Calma</a><small>29 Unterkünfte, am nächsten: SBH Crystal Beach Hotel &amp; Suites</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="kenia-diani-beach/">Diani Beach</a><small>25 Unterkünfte, am nächsten: Diani Blue</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="aegypten-rotes-meer-el-gouna/">El Gouna</a><small>16 Unterkünfte, am nächsten: Cook&#x27;s Club El Gouna</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="rhodos-faliraki/">Faliraki</a><small>107 Unterkünfte, am nächsten: Elpida Beach House</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="sizilien-giardini-naxos/">Giardini Naxos</a><small>37 Unterkünfte, am nächsten: Delta Hotels Giardini Naxos</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="bulgarische-schwarzmeerkueste-goldstrand/">Goldstrand</a><small>107 Unterkünfte, am nächsten: Berlin Golden Sands</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="mauritius-grand-baie/">Grand Baie</a><small>61 Unterkünfte, am nächsten: Coconuts</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="tunesien-hammamet/">Hammamet</a><small>19 Unterkünfte, am nächsten: Dar Hayet</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="kreta-hersonissos/">Hersonissos</a><small>74 Unterkünfte, am nächsten: Maragakis Hotel</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="aegypten-rotes-meer-hurghada/">Hurghada</a><small>44 Unterkünfte, am nächsten: Hun summer</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="kos-kardamena/">Kardamena</a><small>34 Unterkünfte, am nächsten: AEGEAN VILLAGE (LAGAS)</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="tuerkische-riviera-lara/">Lara</a><small>31 Unterkünfte, am nächsten: TRT Lara</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="costa-brava-lloret-de-mar/">Lloret de Mar</a><small>76 Unterkünfte, am nächsten: Rosamar Maxim</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="dalmatien-makarska/">Makarska</a><small>38 Unterkünfte, am nächsten: Hotel Park</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="costa-del-sol-marbella/">Marbella</a><small>34 Unterkünfte, am nächsten: Aparthotel Puerto Azul</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="sansibar-nungwi/">Nungwi</a><small>88 Unterkünfte, am nächsten: Safaya Luxury Villas</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="ibiza-platja-den-bossa/">Platja d&#x27;en Bossa</a><small>23 Unterkünfte, am nächsten: The Ibiza Twins</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="mallorca-playa-de-palma/">Playa de Palma</a><small>86 Unterkünfte, am nächsten: Marena Beach</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="teneriffa-playa-de-las-americas/">Playa de las Américas</a><small>93 Unterkünfte, am nächsten: Vistasur</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="algarve-praia-da-rocha/">Praia da Rocha</a><small>23 Unterkünfte, am nächsten: Casa Sol</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="ibiza-sant-antoni/">Sant Antoni de Portmany</a><small>122 Unterkünfte, am nächsten: Hotel Tagomago</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="kapverden-santa-maria/">Santa Maria (Sal)</a><small>43 Unterkünfte, am nächsten: ROYAL Horizon Ponta Sino - Santa Maria</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="korfu-sidari/">Sidari</a><small>52 Unterkünfte, am nächsten: Beach Star</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="tuerkische-riviera-side/">Side</a><small>84 Unterkünfte, am nächsten: Tropic On The Beach</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="tunesien-sousse/">Sousse</a><small>43 Unterkünfte, am nächsten: La Gondole</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="malta-st-julians/">St. Julian&#x27;s</a><small>83 Unterkünfte, am nächsten: Beach Garden Hotel</small></div><span class="mono">1 Min. zu Fuß</span></li><li><div><a href="costa-del-sol-torremolinos/">Torremolinos</a><small>46 Unterkünfte, am nächsten: Hotel Mediterráneo</small></div><span class="mono">1 Min. zu Fuß</span></li></ul>
 </section>
 </main>
 <footer class="site"><div class="innen">

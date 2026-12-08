@@ -39,6 +39,17 @@ def bild(*schluessel):
     return None
 
 
+def bildfeld(schluessel, nische=None, root="", cls="bildfeld"):
+    """Bild für Kachel oder Hotelzeile. Ohne Bild ein Platzhalter mit dem Anlass-Zeichen;
+    data-bild nennt den Schlüssel, unter dem das Bild später in _daten/bilder.json eingetragen wird."""
+    b = bild(schluessel)
+    if b:
+        return f'<img class="{cls}" src="{root}{b["klein"]}" alt="{E(b.get("alt", ""))}" loading="lazy">'
+    n = f" n-{nische}" if nische else ""
+    return (f'<span class="{cls} platzhalter{n}" data-bild="{E(schluessel)}" aria-hidden="true">'
+            f'{symbol(nische or "", "platz-symbol")}</span>')
+
+
 def bildnachweise():
     """Abschnitt fürs Impressum: alle verwendeten Bilder mit Motiv, Fotograf, Quelle und Lizenz."""
     if not BILDER:
@@ -809,8 +820,9 @@ def baue_finder(o, alle):
         links = f'<a class="buchen" href="{E(link)}" {SPONSORED}>{E(label)}</a>'   # keine Hotel-Websites (Direktbuchung)
         info = ", ".join(x for x in (h["typ"], sterne(h), h.get("marke") or "") if x)
         zellen = "".join(f'<td class="weg">{weg_html(h["wege"][i], verkehr)}</td>' for i in gef)
-        zeilen += (f'<tr><td class="nr">{nr}</td><td class="hotel">{E(h["name"])}<small>{E(info)}</small>'
-                   f'{"<small>" + E(h["adresse"]) + "</small>" if h.get("adresse") else ""}</td>{zellen}'
+        zeilen += (f'<tr><td class="nr">{nr}</td><td class="hotel"><div class="hotel-zeile">'
+                   f'{bildfeld("hotel:" + h["id"], a["nische"], "../../", "hotelbild")}<div>{E(h["name"])}<small>{E(info)}</small>'
+                   f'{"<small>" + E(h["adresse"]) + "</small>" if h.get("adresse") else ""}</div></div></td>{zellen}'
                    f'<td class="links">{links}</td></tr>')
 
     kriterien = ""
@@ -925,11 +937,11 @@ def anlass_boxen(orte, aktive, root=""):
         eigene = sorted([o for o in orte if o["ok"] and o["a"]["nische"] == k], key=lambda o: o["a"]["name"])
         if k in aktive and eigene:
             pf = f'{root}{n["slug"]}/'
-            teile += (f'<li class="anlass n-{k}"><div class="anlass-kopf">{symbol(k)}<h2><a href="{pf}">{E(n["titel"])}</a></h2></div>'
+            teile += (f'<li class="anlass n-{k}">{bildfeld("anlass:" + k, k, root)}<div class="anlass-kopf">{symbol(k)}<h2><a href="{pf}">{E(n["titel"])}</a></h2></div>'
                       f'<p>{E(n["kurz"])}</p><ul class="orte">{"".join(orts_zeile(o, pf) for o in eigene[:5])}</ul>'
                       f'<a class="alle" href="{pf}">Alle Orte ansehen</a></li>')
         else:
-            teile += (f'<li class="anlass leise n-{k}"><div class="anlass-kopf">{symbol(k)}<h2>{E(n["titel"])}</h2></div>'
+            teile += (f'<li class="anlass leise n-{k}">{bildfeld("anlass:" + k, k, root)}<div class="anlass-kopf">{symbol(k)}<h2>{E(n["titel"])}</h2></div>'
                       f'<p>{E(n["kurz"])}</p><p class="bald">Seiten in Arbeit</p></li>')
     return f'<ul class="anlaesse">{teile}</ul>'
 
@@ -942,7 +954,10 @@ def ratgeber_liste(root, nur=None, ohne=None):
 def baue_start(orte, aktive):
     st = texte.STARTSEITE
     teile = anlass_boxen(orte, aktive)
-    ziele = "".join(f'<li><a href="{reiseziel_link(ort, "")}">{E(ort)}</a></li>' for ort in sorted(REISEZIELE))
+    # Startseite: die Ziele mit den meisten Hotels, kompakt als Kacheln; alle unter /reiseziele/
+    gewicht = {ort: sum(len(o["hotels"]) for o in REISEZIELE[ort]) for ort in REISEZIELE}
+    top = sorted(REISEZIELE, key=lambda o: (o not in ZIEL_NACH_NAME, -gewicht[o]))[:8]
+    ziele = "".join(ziel_kachel(ort, "") for ort in top)
     body = f"""
 {kopf_band("hero", f"""
   <h1>{E(st['titel'])}</h1>
@@ -952,9 +967,12 @@ def baue_start(orte, aktive):
   {teile}
   <p class="note">{E(st['methode'])} <a href="ueber-mich/">Mehr zur Methode</a></p>
 </section>
-<section class="zweispaltig">
-  <div><h2>Reiseziele</h2><ul class="verwandt">{ziele}</ul><p><a href="reiseziele/">Alle Reiseziele</a></p></div>
-  <div><h2>Ratgeber</h2><ul class="orte">{ratgeber_liste("")}</ul></div>
+<section class="start-ziele">
+  <div class="region-kopf"><h2>Reiseziele</h2><a href="reiseziele/">Alle {len(REISEZIELE)} Reiseziele</a></div>
+  <ul class="ziele kompakt">{ziele}</ul>
+</section>
+<section class="start-ratgeber">
+  <h2>Ratgeber</h2><ul class="orte">{ratgeber_liste("")}</ul>
 </section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/",
            "inLanguage": "de-DE", "description": st["seo_beschreibung"]},
@@ -1212,6 +1230,22 @@ def klima_box(ort, root):
             f'<p>{E(fakten)}</p><a class="alle" href="{root}reisezeit/{ziel_slug(ort)}/">Klimatabelle für alle Monate</a></li>')
 
 
+def ziel_kachel(ort, root):
+    """Kachel für ein Reiseziel (Übersicht Reiseziele und Startseite)."""
+    seiten = sorted(REISEZIELE[ort], key=lambda o: (list(NISCHEN).index(o["a"]["nische"]), o["a"]["name"]))
+    z = ZIEL_NACH_NAME.get(ort)
+    zeichen = "".join(f'<span class="n-{k}">{symbol(k, "mini")}</span>'
+                      for k in dict.fromkeys(o["a"]["nische"] for o in seiten))
+    if klima_von(ort):
+        zeichen += f'<span class="n-reisezeit">{symbol("reisezeit", "mini")}</span>'
+    land = f'<span class="ziel-land">{E(z["land"])}</span>' if z else ""
+    return (f'<li><a class="ziel" href="{reiseziel_link(ort, root)}">'
+            f'{bildfeld("ziel:" + ort, seiten[0]["a"]["nische"], root)}'
+            f'<span class="ziel-kopf"><strong>{E(ort)}</strong>{land}</span>'
+            f'<span class="ziel-inhalt">{E(inhalt_text(ort))}</span>'
+            f'<span class="ziel-zeichen">{zeichen}</span></a></li>')
+
+
 def baue_reiseziele():
     urls = ["reiseziele/"]
     gueltig = set()
@@ -1219,15 +1253,7 @@ def baue_reiseziele():
     for ort in sorted(REISEZIELE):
         seiten = sorted(REISEZIELE[ort], key=lambda o: (list(NISCHEN).index(o["a"]["nische"]), o["a"]["name"]))
         z = ZIEL_NACH_NAME.get(ort)
-        zeichen = "".join(f'<span class="n-{k}">{symbol(k, "mini")}</span>'
-                          for k in dict.fromkeys(o["a"]["nische"] for o in seiten))
-        if klima_von(ort):
-            zeichen += f'<span class="n-reisezeit">{symbol("reisezeit", "mini")}</span>'
-        gruppen[gruppe_von(ort)].append(
-            f'<li><a class="ziel" href="{reiseziel_link(ort, "../")}">'
-            f'<span class="ziel-kopf"><strong>{E(ort)}</strong>{f'<span class="ziel-land">{E(z["land"])}</span>' if z else ""}</span>'
-            f'<span class="ziel-inhalt">{E(inhalt_text(ort))}</span>'
-            f'<span class="ziel-zeichen">{zeichen}</span></a></li>')
+        gruppen[gruppe_von(ort)].append(ziel_kachel(ort, "../"))
         if not hat_hub(ort):
             continue
         slug = ziel_slug(ort)

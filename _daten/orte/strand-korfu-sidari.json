@@ -1,0 +1,1523 @@
+{
+ "anker": {
+  "id": "korfu-sidari",
+  "nische": "strand",
+  "name": "Sidari",
+  "ort": "Korfu",
+  "ziel": "korfu",
+  "land": "Griechenland"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 39.792,
+   "lon": 19.7,
+   "gefunden": true,
+   "lat_osm": 39.794281,
+   "lon_osm": 19.702392,
+   "ziele": [
+    [
+     39.789321,
+     19.713986
+    ],
+    [
+     39.78996,
+     19.71101
+    ],
+    [
+     39.789571,
+     19.712402
+    ],
+    [
+     39.789211,
+     19.71484
+    ],
+    [
+     39.790226,
+     19.710077
+    ],
+    [
+     39.796004,
+     19.699573
+    ],
+    [
+     39.791068,
+     19.709258
+    ],
+    [
+     39.790931,
+     19.709183
+    ],
+    [
+     39.795809,
+     19.701114
+    ],
+    [
+     39.789462,
+     19.7136
+    ],
+    [
+     39.79191,
+     19.709114
+    ],
+    [
+     39.792909,
+     19.704659
+    ],
+    [
+     39.796731,
+     19.698875
+    ],
+    [
+     39.793266,
+     19.70352
+    ],
+    [
+     39.794281,
+     19.702392
+    ],
+    [
+     39.792909,
+     19.704659
+    ],
+    [
+     39.792966,
+     19.708022
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "strände": 9,
+   "osm_treffer": []
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:32Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w472940230",
+   "name": "Beach Star",
+   "typ": "Hotel",
+   "lat": 39.788836,
+   "lon": 19.714422,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "25",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 55,
+     "fuss": {
+      "m": 53,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608199",
+   "name": "Marie",
+   "typ": "Hotel",
+   "lat": 39.788561,
+   "lon": 19.715036,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 74,
+     "fuss": {
+      "m": 75,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608187",
+   "name": "Perros apartments",
+   "typ": "Hotel",
+   "lat": 39.788624,
+   "lon": 19.713872,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 78,
+     "fuss": {
+      "m": 76,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5045490314",
+   "name": "Akti Aphrodite Hotel",
+   "typ": "Hotel",
+   "lat": 39.791457,
+   "lon": 19.708302,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 86,
+     "fuss": {
+      "m": 78,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5045490312",
+   "name": "Three Brothers Hotel",
+   "typ": "Hotel",
+   "lat": 39.791822,
+   "lon": 19.708038,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 92,
+     "fuss": {
+      "m": 94,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608200",
+   "name": "Patriki Apartments Sidari Corfu",
+   "typ": "Hotel",
+   "lat": 39.788545,
+   "lon": 19.712839,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 120,
+     "fuss": {
+      "m": 133,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608184",
+   "name": "Megali Beach Nikos",
+   "typ": "Hotel",
+   "lat": 39.789172,
+   "lon": 19.710039,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 117,
+     "fuss": {
+      "m": 143,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608186",
+   "name": "La Palma Studios & Apartments",
+   "typ": "Hotel",
+   "lat": 39.788489,
+   "lon": 19.711817,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 130,
+     "fuss": {
+      "m": 147,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608198",
+   "name": "Monika Hotel",
+   "typ": "Hotel",
+   "lat": 39.787902,
+   "lon": 19.71508,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 147,
+     "fuss": {
+      "m": 147,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608185",
+   "name": "Villa Agiolina",
+   "typ": "Hotel",
+   "lat": 39.788599,
+   "lon": 19.711371,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 139,
+     "fuss": {
+      "m": 150,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10066778322",
+   "name": "Hotel Trivizas",
+   "typ": "Hotel",
+   "lat": 39.793115,
+   "lon": 19.702041,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 127,
+     "fuss": {
+      "m": 152,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608188",
+   "name": "Orestis Apartments",
+   "typ": "Hotel",
+   "lat": 39.78844,
+   "lon": 19.713429,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 109,
+     "fuss": {
+      "m": 152,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608189",
+   "name": "Nikos Apartments",
+   "typ": "Hotel",
+   "lat": 39.787905,
+   "lon": 19.713946,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 157,
+     "fuss": {
+      "m": 155,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w430772769",
+   "name": "Natural Blue Apartments",
+   "typ": "Hotel",
+   "lat": 39.794842,
+   "lon": 19.699911,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 132,
+     "fuss": {
+      "m": 166,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12974150400",
+   "name": "Oceanis",
+   "typ": "Hotel",
+   "lat": 39.794948,
+   "lon": 19.700367,
+   "sterne": null,
+   "marke": null,
+   "website": "https://oceaniscorfu.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 115,
+     "fuss": {
+      "m": 172,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608192",
+   "name": "Megali Luxuries",
+   "typ": "Hotel",
+   "lat": 39.787511,
+   "lon": 19.714773,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 189,
+     "fuss": {
+      "m": 202,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608191",
+   "name": "Jasmine Apartments",
+   "typ": "Hotel",
+   "lat": 39.787478,
+   "lon": 19.71399,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 205,
+     "fuss": {
+      "m": 203,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w826118636",
+   "name": "Katerina Studios & Apartments",
+   "typ": "Hotel",
+   "lat": 39.789957,
+   "lon": 19.706916,
+   "sterne": null,
+   "marke": "Katerina Studios & Apartments",
+   "website": "https://katerinastudio.com/",
+   "adresse": "Σιδάρι, 49081 Κέρκυρα",
+   "zimmer": "10",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 222,
+     "fuss": {
+      "m": 217,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9948841817",
+   "name": "Angelina",
+   "typ": "Hotel",
+   "lat": 39.794344,
+   "lon": 19.699617,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "ΕΞΩΚΑΣΤΡΙΝΩΝ    (1)",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 185,
+     "fuss": {
+      "m": 224,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608182",
+   "name": "Botzoris Apartments",
+   "typ": "Hotel",
+   "lat": 39.78863,
+   "lon": 19.710442,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 156,
+     "fuss": {
+      "m": 231,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5790638053",
+   "name": "Olive grove Hotel",
+   "typ": "Hotel",
+   "lat": 39.791015,
+   "lon": 19.70587,
+   "sterne": null,
+   "marke": null,
+   "website": "https://olivegrovehotel.com/",
+   "adresse": "49081",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 235,
+     "fuss": {
+      "m": 252,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608202",
+   "name": "ALEXIS Pool Apartments",
+   "typ": "Hotel",
+   "lat": 39.790656,
+   "lon": 19.70629,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 249,
+     "fuss": {
+      "m": 278,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608181",
+   "name": "Anemona Apartments Sidari",
+   "typ": "Hotel",
+   "lat": 39.787826,
+   "lon": 19.71011,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 249,
+     "fuss": {
+      "m": 298,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608196",
+   "name": "Villa Del Sol Corfu",
+   "typ": "Hotel",
+   "lat": 39.786352,
+   "lon": 19.714907,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 318,
+     "fuss": {
+      "m": 333,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608193",
+   "name": "Stemma hotel",
+   "typ": "Hotel",
+   "lat": 39.786612,
+   "lon": 19.713825,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 302,
+     "fuss": {
+      "m": 356,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608194",
+   "name": "Adonis Apartment",
+   "typ": "Hotel",
+   "lat": 39.785711,
+   "lon": 19.71419,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 393,
+     "fuss": {
+      "m": 365,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608195",
+   "name": "Yiannis Apartments",
+   "typ": "Hotel",
+   "lat": 39.785668,
+   "lon": 19.714595,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 395,
+     "fuss": {
+      "m": 365,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11081492405",
+   "name": "Sidari Beach Hotel",
+   "typ": "Hotel",
+   "lat": 39.789572,
+   "lon": 19.71934,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelsidari.com/",
+   "adresse": "Agios Ioannis, Karousades 490 81, Grèce",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 387,
+     "fuss": {
+      "m": 400,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9008318983",
+   "name": "Tondoris Apartments & Studios in Canal D'Amour Corfu",
+   "typ": "Hotel",
+   "lat": 39.794101,
+   "lon": 19.698753,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.tondorisapartments.com/",
+   "adresse": "Canal D'Amour, 49081 Peroulades",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 223,
+     "fuss": {
+      "m": 414,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4793666922",
+   "name": "Sidari studios",
+   "typ": "Hotel",
+   "lat": 39.786032,
+   "lon": 19.713332,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sidaristudios.com/",
+   "adresse": "49081",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 370,
+     "fuss": {
+      "m": 416,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9935572790",
+   "name": "Corfu SunGate",
+   "typ": "Hotel",
+   "lat": 39.793922,
+   "lon": 19.698062,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 265,
+     "fuss": {
+      "m": 480,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w697940157",
+   "name": "Sausan Hotel",
+   "typ": "Hotel",
+   "lat": 39.785924,
+   "lon": 19.717587,
+   "sterne": 1.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "9",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 434,
+     "fuss": {
+      "m": 521,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608179",
+   "name": "Sidari Waterpark Hotel",
+   "typ": "Hotel",
+   "lat": 39.785552,
+   "lon": 19.70996,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 493,
+     "fuss": {
+      "m": 629,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w630272790",
+   "name": "V - Hotels Group Sidari Panorama",
+   "typ": "Hotel",
+   "lat": 39.788993,
+   "lon": 19.705606,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 374,
+     "fuss": {
+      "m": 739,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629608180",
+   "name": "Chrysanthy Apartments",
+   "typ": "Hotel",
+   "lat": 39.784667,
+   "lon": 19.710943,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 559,
+     "fuss": {
+      "m": 830,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629188113",
+   "name": "Angelo Studios",
+   "typ": "Hotel",
+   "lat": 39.782354,
+   "lon": 19.707318,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 903,
+     "fuss": {
+      "m": 984,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629188110",
+   "name": "Domenico Hotel",
+   "typ": "Hotel",
+   "lat": 39.781736,
+   "lon": 19.708271,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 940,
+     "fuss": {
+      "m": 1029,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629188108",
+   "name": "Louvros Apartments",
+   "typ": "Hotel",
+   "lat": 39.781731,
+   "lon": 19.709023,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 918,
+     "fuss": {
+      "m": 1044,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629188112",
+   "name": "Ektor Apartments",
+   "typ": "Hotel",
+   "lat": 39.781537,
+   "lon": 19.706924,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1000,
+     "fuss": {
+      "m": 1080,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629188111",
+   "name": "Hotel Kantarellis",
+   "typ": "Hotel",
+   "lat": 39.781114,
+   "lon": 19.708147,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1008,
+     "fuss": {
+      "m": 1093,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629197555",
+   "name": "Sidari Inn Aparthotel",
+   "typ": "Hotel",
+   "lat": 39.780954,
+   "lon": 19.708485,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1015,
+     "fuss": {
+      "m": 1117,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629188107",
+   "name": "Eleni Apartments",
+   "typ": "Hotel",
+   "lat": 39.780953,
+   "lon": 19.709787,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 984,
+     "fuss": {
+      "m": 1143,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629188109",
+   "name": "Christinas Apartments",
+   "typ": "Hotel",
+   "lat": 39.780405,
+   "lon": 19.708113,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1083,
+     "fuss": {
+      "m": 1164,
+      "min": 16
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629188106",
+   "name": "Sunflower Apartments",
+   "typ": "Hotel",
+   "lat": 39.780481,
+   "lon": 19.709348,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1044,
+     "fuss": {
+      "m": 1188,
+      "min": 16
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4270535093",
+   "name": "Marina studio",
+   "typ": "Hotel",
+   "lat": 39.785923,
+   "lon": 19.702571,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 793,
+     "fuss": {
+      "m": 1282,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629188101",
+   "name": "Corfu Inn Apartments",
+   "typ": "Hotel",
+   "lat": 39.779572,
+   "lon": 19.709103,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1147,
+     "fuss": {
+      "m": 1286,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629197560",
+   "name": "Erifili Apartments",
+   "typ": "Hotel",
+   "lat": 39.779368,
+   "lon": 19.70665,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1235,
+     "fuss": {
+      "m": 1309,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629197556",
+   "name": "Esperides Studios",
+   "typ": "Hotel",
+   "lat": 39.778719,
+   "lon": 19.704863,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1355,
+     "fuss": {
+      "m": 1440,
+      "min": 19
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629197562",
+   "name": "Loula Apartments",
+   "typ": "Hotel",
+   "lat": 39.777965,
+   "lon": 19.709456,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1315,
+     "fuss": {
+      "m": 1451,
+      "min": 19
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629197558",
+   "name": "Yiannis Village",
+   "typ": "Hotel",
+   "lat": 39.777563,
+   "lon": 19.706102,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1440,
+     "fuss": {
+      "m": 1518,
+      "min": 20
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629197559",
+   "name": "Spiros Apartments",
+   "typ": "Hotel",
+   "lat": 39.777901,
+   "lon": 19.704924,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1438,
+     "fuss": {
+      "m": 1520,
+      "min": 20
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w629197563",
+   "name": "Palm Grove Corfu",
+   "typ": "Hotel",
+   "lat": 39.77779,
+   "lon": 19.711032,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1307,
+     "fuss": {
+      "m": 1551,
+      "min": 21
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

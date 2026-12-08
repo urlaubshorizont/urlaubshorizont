@@ -1,0 +1,3173 @@
+{
+ "anker": {
+  "id": "bulgarische-schwarzmeerkueste-goldstrand",
+  "nische": "strand",
+  "name": "Goldstrand",
+  "ort": "Bulgarische Schwarzmeerküste",
+  "ziel": "bulgarische-schwarzmeerkueste",
+  "land": "Bulgarien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 43.284,
+   "lon": 28.043,
+   "gefunden": true,
+   "lat_osm": 43.28365,
+   "lon_osm": 28.043901,
+   "ziele": [
+    [
+     43.28365,
+     28.043901
+    ],
+    [
+     43.282477,
+     28.043733
+    ],
+    [
+     43.286214,
+     28.045009
+    ],
+    [
+     43.279429,
+     28.043355
+    ],
+    [
+     43.278524,
+     28.043305
+    ],
+    [
+     43.287084,
+     28.045555
+    ],
+    [
+     43.280622,
+     28.043376
+    ],
+    [
+     43.275524,
+     28.042276
+    ],
+    [
+     43.276807,
+     28.043018
+    ],
+    [
+     43.278304,
+     28.043361
+    ],
+    [
+     43.290352,
+     28.046326
+    ],
+    [
+     43.288934,
+     28.046159
+    ],
+    [
+     43.270864,
+     28.03928
+    ],
+    [
+     43.291376,
+     28.046587
+    ],
+    [
+     43.2939,
+     28.047186
+    ],
+    [
+     43.294828,
+     28.047385
+    ],
+    [
+     43.276643,
+     28.043119
+    ],
+    [
+     43.274961,
+     28.041933
+    ],
+    [
+     43.272159,
+     28.039972
+    ],
+    [
+     43.284391,
+     28.044671
+    ],
+    [
+     43.292433,
+     28.046806
+    ],
+    [
+     43.295945,
+     28.047809
+    ],
+    [
+     43.296869,
+     28.048162
+    ],
+    [
+     43.285296,
+     28.045052
+    ],
+    [
+     43.287924,
+     28.046019
+    ],
+    [
+     43.281543,
+     28.04398
+    ],
+    [
+     43.300302,
+     28.049393
+    ],
+    [
+     43.297976,
+     28.048569
+    ],
+    [
+     43.299728,
+     28.049021
+    ],
+    [
+     43.299269,
+     28.048893
+    ],
+    [
+     43.27291,
+     28.040725
+    ],
+    [
+     43.273956,
+     28.041197
+    ],
+    [
+     43.27796,
+     28.043605
+    ],
+    [
+     43.272159,
+     28.039972
+    ],
+    [
+     43.270036,
+     28.039207
+    ],
+    [
+     43.280397,
+     28.044227
+    ],
+    [
+     43.275533,
+     28.043602
+    ],
+    [
+     43.30062,
+     28.05051
+    ],
+    [
+     43.296326,
+     28.048476
+    ],
+    [
+     43.269154,
+     28.038381
+    ],
+    [
+     43.269154,
+     28.038381
+    ],
+    [
+     43.272962,
+     28.040878
+    ],
+    [
+     43.300139,
+     28.050036
+    ],
+    [
+     43.293665,
+     28.047592
+    ],
+    [
+     43.297331,
+     28.048817
+    ],
+    [
+     43.271732,
+     28.040011
+    ],
+    [
+     43.267185,
+     28.037574
+    ],
+    [
+     43.266012,
+     28.037379
+    ],
+    [
+     43.292597,
+     28.047335
+    ],
+    [
+     43.28916,
+     28.046658
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "strände": 13,
+   "osm_treffer": []
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:42Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w251113673",
+   "name": "Berlin Golden Sands",
+   "typ": "Hotel",
+   "lat": 43.300433,
+   "lon": 28.049021,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 33,
+     "fuss": {
+      "m": 4,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1295703120",
+   "name": "GRIFID Noa",
+   "typ": "Hotel",
+   "lat": 43.296928,
+   "lon": 28.047437,
+   "sterne": null,
+   "marke": "GRIFID HOTELS",
+   "website": "https://grifidhotels.com/index.php?page=noa",
+   "adresse": "Варна, 9007 Варна",
+   "zimmer": "500",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 59,
+     "fuss": {
+      "m": 10,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w828840014",
+   "name": "LTI Berlin Golden Beach",
+   "typ": "Hotel",
+   "lat": 43.300592,
+   "lon": 28.04916,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 37,
+     "fuss": {
+      "m": 13,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229635908",
+   "name": "Hotel Imperial",
+   "typ": "Hotel",
+   "lat": 43.276681,
+   "lon": 28.042458,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 47,
+     "fuss": {
+      "m": 18,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w702968334",
+   "name": "Restaurant Nympha",
+   "typ": "Hotel",
+   "lat": 43.278006,
+   "lon": 28.043094,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 40,
+     "fuss": {
+      "m": 32,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w702968332",
+   "name": "Coffe Garden Imperial",
+   "typ": "Hotel",
+   "lat": 43.276289,
+   "lon": 28.042612,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 57,
+     "fuss": {
+      "m": 38,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w703255234",
+   "name": "Хотел Ривиера Бийч II",
+   "typ": "Hotel",
+   "lat": 43.270677,
+   "lon": 28.038786,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 45,
+     "fuss": {
+      "m": 48,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w262020659",
+   "name": "Bonita",
+   "typ": "Hotel",
+   "lat": 43.279313,
+   "lon": 28.042544,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 67,
+     "fuss": {
+      "m": 58,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w703255235",
+   "name": "Хотел Ривиера Бийч I",
+   "typ": "Hotel",
+   "lat": 43.272109,
+   "lon": 28.039236,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 60,
+     "fuss": {
+      "m": 59,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w702968329",
+   "name": "Beach Bar Imperial",
+   "typ": "Hotel",
+   "lat": 43.275904,
+   "lon": 28.042833,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 62,
+     "fuss": {
+      "m": 66,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w767817673",
+   "name": "Izvora",
+   "typ": "Hotel",
+   "lat": 43.287161,
+   "lon": 28.044553,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 82,
+     "fuss": {
+      "m": 69,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229635906",
+   "name": "Hotel Nympha",
+   "typ": "Hotel",
+   "lat": 43.27765,
+   "lon": 28.042987,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 61,
+     "fuss": {
+      "m": 72,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w702968331",
+   "name": "Conference Center Imperial",
+   "typ": "Hotel",
+   "lat": 43.276893,
+   "lon": 28.04256,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 38,
+     "fuss": {
+      "m": 90,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229516412",
+   "name": "Zlatna kotva",
+   "typ": "Hotel",
+   "lat": 43.288947,
+   "lon": 28.044984,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 95,
+     "fuss": {
+      "m": 90,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w184444524",
+   "name": "Metropol",
+   "typ": "Hotel",
+   "lat": 43.293649,
+   "lon": 28.046091,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 93,
+     "fuss": {
+      "m": 93,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w226092352",
+   "name": "International",
+   "typ": "Hotel",
+   "lat": 43.28361,
+   "lon": 28.042778,
+   "sterne": 5.0,
+   "marke": "BT Hotels",
+   "website": "https://www.hotelcasinointernational.com/",
+   "adresse": null,
+   "zimmer": "325",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 91,
+     "fuss": {
+      "m": 101,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w304985653",
+   "name": "Astoria",
+   "typ": "Hotel",
+   "lat": 43.291253,
+   "lon": 28.045268,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 108,
+     "fuss": {
+      "m": 110,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w702968333",
+   "name": "SPA Center Imperial",
+   "typ": "Hotel",
+   "lat": 43.27635,
+   "lon": 28.042036,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 94,
+     "fuss": {
+      "m": 117,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113692",
+   "name": "Palm Beach",
+   "typ": "Hotel",
+   "lat": 43.295408,
+   "lon": 28.046265,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 111,
+     "fuss": {
+      "m": 121,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229635909",
+   "name": "Hotel Lotos",
+   "typ": "Hotel",
+   "lat": 43.275473,
+   "lon": 28.041389,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 128,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113682",
+   "name": "Grifid Encanto Beach",
+   "typ": "Hotel",
+   "lat": 43.299185,
+   "lon": 28.048343,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 45,
+     "fuss": {
+      "m": 133,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113670",
+   "name": "Berlin Golden Beach Hotel",
+   "typ": "Hotel",
+   "lat": 43.301098,
+   "lon": 28.049542,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.berlingoldenbeach.com",
+   "adresse": "9007 Golden Sands",
+   "zimmer": "438",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 89,
+     "fuss": {
+      "m": 138,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w184444516",
+   "name": "Lilia",
+   "typ": "Hotel",
+   "lat": 43.294378,
+   "lon": 28.04608,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 104,
+     "fuss": {
+      "m": 138,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w250996054",
+   "name": "Strandzha Hotel",
+   "typ": "Hotel",
+   "lat": 43.267082,
+   "lon": 28.035021,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 207,
+     "fuss": {
+      "m": 146,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w703255241",
+   "name": "Restaurant Lotos",
+   "typ": "Hotel",
+   "lat": 43.275805,
+   "lon": 28.041628,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 61,
+     "fuss": {
+      "m": 149,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w184444523",
+   "name": "Vistamar",
+   "typ": "Hotel",
+   "lat": 43.292998,
+   "lon": 28.046119,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 84,
+     "fuss": {
+      "m": 164,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113674",
+   "name": "Admiral",
+   "typ": "Hotel",
+   "lat": 43.28634,
+   "lon": 28.044149,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 71,
+     "fuss": {
+      "m": 170,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4324124392",
+   "name": "bona vita spa hotel",
+   "typ": "Hotel",
+   "lat": 43.279498,
+   "lon": 28.041174,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 177,
+     "fuss": {
+      "m": 176,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w243313749",
+   "name": "Astera",
+   "typ": "Hotel",
+   "lat": 43.280701,
+   "lon": 28.042148,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 100,
+     "fuss": {
+      "m": 186,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503446",
+   "name": "Luna",
+   "typ": "Hotel",
+   "lat": 43.296478,
+   "lon": 28.04664,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelluna.bg/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 112,
+     "fuss": {
+      "m": 189,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2380749504",
+   "name": "Gladiola",
+   "typ": "Hotel",
+   "lat": 43.282291,
+   "lon": 28.042145,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 130,
+     "fuss": {
+      "m": 193,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503432",
+   "name": "Grifid Hotel Arabella",
+   "typ": "Hotel",
+   "lat": 43.282938,
+   "lon": 28.041784,
+   "sterne": null,
+   "marke": "Grifid",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 166,
+     "fuss": {
+      "m": 197,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229635907",
+   "name": "Hotel Oasis",
+   "typ": "Hotel",
+   "lat": 43.273298,
+   "lon": 28.040346,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 53,
+     "fuss": {
+      "m": 202,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4232369889",
+   "name": "Sofia",
+   "typ": "Hotel",
+   "lat": 43.279579,
+   "lon": 28.040633,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 206,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w301680527",
+   "name": "Erma",
+   "typ": "Hotel",
+   "lat": 43.286485,
+   "lon": 28.043195,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 150,
+     "fuss": {
+      "m": 215,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w241494903",
+   "name": "Marina Grand Beach",
+   "typ": "Hotel",
+   "lat": 43.280028,
+   "lon": 28.042128,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 120,
+     "fuss": {
+      "m": 230,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2380749469",
+   "name": "Odessos Park",
+   "typ": "Hotel",
+   "lat": 43.279034,
+   "lon": 28.040763,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 213,
+     "fuss": {
+      "m": 231,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w184444518",
+   "name": "Park Hotel Golden Beach",
+   "typ": "Hotel",
+   "lat": 43.294386,
+   "lon": 28.044425,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.parkhotelgoldenbeach.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 230,
+     "fuss": {
+      "m": 248,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w184444522",
+   "name": "Kaliakra Palace",
+   "typ": "Hotel",
+   "lat": 43.292,
+   "lon": 28.045853,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 91,
+     "fuss": {
+      "m": 249,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12596102275",
+   "name": "Hotal Pier",
+   "typ": "Hotel",
+   "lat": 43.269211,
+   "lon": 28.036631,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 142,
+     "fuss": {
+      "m": 265,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w243313751",
+   "name": "SENTIDO Marea",
+   "typ": "Hotel",
+   "lat": 43.297937,
+   "lon": 28.047876,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 56,
+     "fuss": {
+      "m": 271,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w184444519",
+   "name": "Bolero",
+   "typ": "Hotel",
+   "lat": 43.293589,
+   "lon": 28.044716,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 203,
+     "fuss": {
+      "m": 289,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2381042872",
+   "name": "Sirena Sea View Apartments",
+   "typ": "Hotel",
+   "lat": 43.28816,
+   "lon": 28.045104,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 289,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229635904",
+   "name": "Ambassador",
+   "typ": "Hotel",
+   "lat": 43.278408,
+   "lon": 28.041743,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 127,
+     "fuss": {
+      "m": 293,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4234197190",
+   "name": "Ibis Styles Roomer Hotel",
+   "typ": "Hotel",
+   "lat": 43.284633,
+   "lon": 28.041085,
+   "sterne": null,
+   "marke": "Ibis Styles",
+   "website": "https://roomerhotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 253,
+     "fuss": {
+      "m": 294,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13972044605",
+   "name": "La Vue",
+   "typ": "Hotel",
+   "lat": 43.271899,
+   "lon": 28.037275,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 199,
+     "fuss": {
+      "m": 309,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w184444517",
+   "name": "Meliá Grand Hermitage",
+   "typ": "Hotel",
+   "lat": 43.290012,
+   "lon": 28.043791,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.melia.com/en/hotels/bulgaria/varna/melia-grand-hermitage/index.htm",
+   "adresse": null,
+   "zimmer": "727",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 209,
+     "fuss": {
+      "m": 315,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w262020673",
+   "name": "Malina",
+   "typ": "Hotel",
+   "lat": 43.284028,
+   "lon": 28.041089,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 231,
+     "fuss": {
+      "m": 318,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229516401",
+   "name": "Apart-hotel Golden Line",
+   "typ": "Hotel",
+   "lat": 43.288066,
+   "lon": 28.043391,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.goldenline.bg/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 206,
+     "fuss": {
+      "m": 324,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113676",
+   "name": "Arabella",
+   "typ": "Hotel",
+   "lat": 43.285148,
+   "lon": 28.042182,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 217,
+     "fuss": {
+      "m": 325,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w713508238",
+   "name": "Astoria Mare",
+   "typ": "Hotel",
+   "lat": 43.291712,
+   "lon": 28.044983,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 135,
+     "fuss": {
+      "m": 327,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503381",
+   "name": "Perunika",
+   "typ": "Hotel",
+   "lat": 43.280542,
+   "lon": 28.040649,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 343,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w208511996",
+   "name": "Tintyava",
+   "typ": "Hotel",
+   "lat": 43.282158,
+   "lon": 28.040853,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://tintyava.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 236,
+     "fuss": {
+      "m": 361,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503415",
+   "name": "Prestige Hotel & Aquapark",
+   "typ": "Hotel",
+   "lat": 43.28729,
+   "lon": 28.042552,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 232,
+     "fuss": {
+      "m": 390,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w208511075",
+   "name": "Preslav",
+   "typ": "Hotel",
+   "lat": 43.277108,
+   "lon": 28.040322,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 393,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229516410",
+   "name": "Kamchia Park",
+   "typ": "Hotel",
+   "lat": 43.280322,
+   "lon": 28.039795,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 292,
+     "fuss": {
+      "m": 394,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w303926268",
+   "name": "Aphrodite Hotel",
+   "typ": "Hotel",
+   "lat": 43.281957,
+   "lon": 28.039718,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 330,
+     "fuss": {
+      "m": 398,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113684",
+   "name": "Party",
+   "typ": "Hotel",
+   "lat": 43.283199,
+   "lon": 28.040655,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 262,
+     "fuss": {
+      "m": 410,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503387",
+   "name": "Odessos",
+   "typ": "Hotel",
+   "lat": 43.278358,
+   "lon": 28.040263,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 247,
+     "fuss": {
+      "m": 421,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w241442557",
+   "name": "Kini Park",
+   "typ": "Hotel",
+   "lat": 43.272886,
+   "lon": 28.036705,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 277,
+     "fuss": {
+      "m": 444,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503440",
+   "name": "Prestige Deluxe Hotel Aquapark Club",
+   "typ": "Hotel",
+   "lat": 43.287619,
+   "lon": 28.041865,
+   "sterne": 4.0,
+   "marke": "Prestige Travel and Tourism",
+   "website": "https://www.prestigedeluxeaquapark.com/",
+   "adresse": "Golden Sands, 9007 Варна",
+   "zimmer": "156",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 299,
+     "fuss": {
+      "m": 454,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503448",
+   "name": "Allegra",
+   "typ": "Hotel",
+   "lat": 43.285071,
+   "lon": 28.039232,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 410,
+     "fuss": {
+      "m": 481,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w262020662",
+   "name": "Elena",
+   "typ": "Hotel",
+   "lat": 43.277845,
+   "lon": 28.039205,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 330,
+     "fuss": {
+      "m": 495,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113668",
+   "name": "MiRaBelle",
+   "typ": "Hotel",
+   "lat": 43.297996,
+   "lon": 28.044509,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 321,
+     "fuss": {
+      "m": 499,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113687",
+   "name": "Horizont",
+   "typ": "Hotel",
+   "lat": 43.296765,
+   "lon": 28.044286,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 299,
+     "fuss": {
+      "m": 503,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1085353072",
+   "name": "Hotel Regina",
+   "typ": "Hotel",
+   "lat": 43.280238,
+   "lon": 28.038414,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Golden Sands 9007",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 404,
+     "fuss": {
+      "m": 503,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w250996049",
+   "name": "Nikea Park",
+   "typ": "Hotel",
+   "lat": 43.272161,
+   "lon": 28.03535,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 349,
+     "fuss": {
+      "m": 503,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w243313753",
+   "name": "Zdravets",
+   "typ": "Hotel",
+   "lat": 43.286752,
+   "lon": 28.041772,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 269,
+     "fuss": {
+      "m": 504,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w208511083",
+   "name": "Dolce Vita Sunshine",
+   "typ": "Hotel",
+   "lat": 43.275745,
+   "lon": 28.038361,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 302,
+     "fuss": {
+      "m": 506,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113683",
+   "name": "Slavey",
+   "typ": "Hotel",
+   "lat": 43.28494,
+   "lon": 28.040417,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelslavey.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 316,
+     "fuss": {
+      "m": 506,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w243313750",
+   "name": "Green Park",
+   "typ": "Hotel",
+   "lat": 43.289712,
+   "lon": 28.041601,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 379,
+     "fuss": {
+      "m": 508,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113675",
+   "name": "Berlin Park",
+   "typ": "Hotel",
+   "lat": 43.298921,
+   "lon": 28.046397,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 205,
+     "fuss": {
+      "m": 510,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w368122018",
+   "name": "Tango",
+   "typ": "Hotel",
+   "lat": 43.27272,
+   "lon": 28.034834,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 415,
+     "fuss": {
+      "m": 517,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229516408",
+   "name": "Shipka",
+   "typ": "Hotel",
+   "lat": 43.279442,
+   "lon": 28.039381,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 322,
+     "fuss": {
+      "m": 524,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2380749500",
+   "name": "Varshava",
+   "typ": "Hotel",
+   "lat": 43.281911,
+   "lon": 28.038371,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 430,
+     "fuss": {
+      "m": 536,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113693",
+   "name": "Diana",
+   "typ": "Hotel",
+   "lat": 43.289968,
+   "lon": 28.040699,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 457,
+     "fuss": {
+      "m": 539,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229516405",
+   "name": "Tsarevets",
+   "typ": "Hotel",
+   "lat": 43.280727,
+   "lon": 28.03818,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 421,
+     "fuss": {
+      "m": 540,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2407752417",
+   "name": "Sunny Warzava",
+   "typ": "Hotel",
+   "lat": 43.28179,
+   "lon": 28.038294,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 431,
+     "fuss": {
+      "m": 547,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229635896",
+   "name": "SPA Center Riviera Beach",
+   "typ": "Hotel",
+   "lat": 43.271479,
+   "lon": 28.038819,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 78,
+     "fuss": {
+      "m": 558,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w208511078",
+   "name": "Pliska",
+   "typ": "Hotel",
+   "lat": 43.277382,
+   "lon": 28.038743,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 352,
+     "fuss": {
+      "m": 568,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113678",
+   "name": "Mimosa",
+   "typ": "Hotel",
+   "lat": 43.283977,
+   "lon": 28.040472,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 280,
+     "fuss": {
+      "m": 571,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w313133708",
+   "name": "Riva",
+   "typ": "Hotel",
+   "lat": 43.282755,
+   "lon": 28.03888,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 394,
+     "fuss": {
+      "m": 580,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229516414",
+   "name": "Atlas",
+   "typ": "Hotel",
+   "lat": 43.281341,
+   "lon": 28.039163,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 350,
+     "fuss": {
+      "m": 586,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503385",
+   "name": "Ljuljak",
+   "typ": "Hotel",
+   "lat": 43.28929,
+   "lon": 28.040874,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 430,
+     "fuss": {
+      "m": 590,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4232342693",
+   "name": "Central",
+   "typ": "Hotel",
+   "lat": 43.28767,
+   "lon": 28.04047,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 401,
+     "fuss": {
+      "m": 595,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w313376673",
+   "name": "Havana",
+   "typ": "Hotel",
+   "lat": 43.282716,
+   "lon": 28.03793,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 470,
+     "fuss": {
+      "m": 595,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113689",
+   "name": "Dana Palace",
+   "typ": "Hotel",
+   "lat": 43.288386,
+   "lon": 28.040588,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 427,
+     "fuss": {
+      "m": 596,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w250996056",
+   "name": "Spa hotel Orchid",
+   "typ": "Hotel",
+   "lat": 43.271576,
+   "lon": 28.035089,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 348,
+     "fuss": {
+      "m": 611,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w251113665",
+   "name": "Briz",
+   "typ": "Hotel",
+   "lat": 43.295994,
+   "lon": 28.043895,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 311,
+     "fuss": {
+      "m": 618,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2380749554",
+   "name": "Excelsior",
+   "typ": "Hotel",
+   "lat": 43.287592,
+   "lon": 28.039724,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 454,
+     "fuss": {
+      "m": 619,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503401",
+   "name": "Centeral Hotel",
+   "typ": "Hotel",
+   "lat": 43.287489,
+   "lon": 28.040512,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 391,
+     "fuss": {
+      "m": 626,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w208511077",
+   "name": "Gradina",
+   "typ": "Hotel",
+   "lat": 43.276527,
+   "lon": 28.038488,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotelgradina.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 326,
+     "fuss": {
+      "m": 627,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2380749547",
+   "name": "Sunrise",
+   "typ": "Hotel",
+   "lat": 43.286807,
+   "lon": 28.040645,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 359,
+     "fuss": {
+      "m": 627,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2380749558",
+   "name": "Joya Park",
+   "typ": "Hotel",
+   "lat": 43.287737,
+   "lon": 28.03907,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 510,
+     "fuss": {
+      "m": 648,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r3078658",
+   "name": "Chaika",
+   "typ": "Hotel",
+   "lat": 43.273969,
+   "lon": 28.038213,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 235,
+     "fuss": {
+      "m": 659,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w208511085",
+   "name": "Holiday Park",
+   "typ": "Hotel",
+   "lat": 43.276706,
+   "lon": 28.037764,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 388,
+     "fuss": {
+      "m": 670,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4234317390",
+   "name": "Kristal",
+   "typ": "Hotel",
+   "lat": 43.283693,
+   "lon": 28.038526,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 435,
+     "fuss": {
+      "m": 706,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4212363289",
+   "name": "Kristal, Nisipurile de Aur",
+   "typ": "Hotel",
+   "lat": 43.283938,
+   "lon": 28.0384,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 446,
+     "fuss": {
+      "m": 733,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w232422920",
+   "name": "Perla",
+   "typ": "Hotel",
+   "lat": 43.284007,
+   "lon": 28.037656,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 507,
+     "fuss": {
+      "m": 774,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503422",
+   "name": "Madara",
+   "typ": "Hotel",
+   "lat": 43.284931,
+   "lon": 28.038179,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 485,
+     "fuss": {
+      "m": 780,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503427",
+   "name": "Viva club",
+   "typ": "Hotel",
+   "lat": 43.277979,
+   "lon": 28.038191,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 412,
+     "fuss": {
+      "m": 838,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w316129903",
+   "name": "Golden Horn",
+   "typ": "Hotel",
+   "lat": 43.29125,
+   "lon": 28.038771,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 620,
+     "fuss": {
+      "m": 904,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w208627106",
+   "name": "Zora",
+   "typ": "Hotel",
+   "lat": 43.294943,
+   "lon": 28.042158,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "160",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 423,
+     "fuss": {
+      "m": 904,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w259503411",
+   "name": "Paradise Green Park",
+   "typ": "Hotel",
+   "lat": 43.286774,
+   "lon": 28.036707,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 675,
+     "fuss": {
+      "m": 927,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229516413",
+   "name": "Helios Spa & resort",
+   "typ": "Hotel",
+   "lat": 43.279411,
+   "lon": 28.037841,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 446,
+     "fuss": {
+      "m": 954,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229516409",
+   "name": "DoubleTree by Hilton Hotel Varna - Golden Sands",
+   "typ": "Hotel",
+   "lat": 43.278792,
+   "lon": 28.038336,
+   "sterne": 5.0,
+   "marke": "DoubleTree",
+   "website": "https://doubletree3.hilton.com/en/hotels/bulgaria/doubletree-by-hilton-hotel-varna-golden-sands-VARGSDI/index.html?WT.mc_id=zELWAKN0EMEA1DT2DMH3LocalSearch4DGGenericx6VARGSDI",
+   "adresse": "Alley 3, 9007 Златни пясъци",
+   "zimmer": "196",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 403,
+     "fuss": {
+      "m": 973,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w488668786",
+   "name": "Oasis",
+   "typ": "Hotel",
+   "lat": 43.291876,
+   "lon": 28.042032,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 373,
+     "fuss": {
+      "m": 1078,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

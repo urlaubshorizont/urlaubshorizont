@@ -1,0 +1,681 @@
+{
+ "anker": {
+  "id": "tunesien-hammamet",
+  "nische": "strand",
+  "name": "Hammamet",
+  "ort": "Tunesien",
+  "ziel": "tunesien",
+  "land": "Tunesien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 36.395,
+   "lon": 10.59,
+   "gefunden": true,
+   "lat_osm": 36.401684,
+   "lon_osm": 10.586654,
+   "ziele": [
+    [
+     36.403601,
+     10.59928
+    ],
+    [
+     36.39946,
+     10.57936
+    ],
+    [
+     36.399929,
+     10.580706
+    ],
+    [
+     36.399231,
+     10.608335
+    ],
+    [
+     36.399231,
+     10.608335
+    ],
+    [
+     36.403653,
+     10.598047
+    ],
+    [
+     36.397874,
+     10.574394
+    ],
+    [
+     36.400621,
+     10.60618
+    ],
+    [
+     36.39905,
+     10.578166
+    ],
+    [
+     36.39492,
+     10.611743
+    ],
+    [
+     36.395536,
+     10.611828
+    ],
+    [
+     36.403372,
+     10.600664
+    ],
+    [
+     36.401864,
+     10.585422
+    ],
+    [
+     36.401429,
+     10.584176
+    ],
+    [
+     36.403397,
+     10.597601
+    ],
+    [
+     36.402502,
+     10.588346
+    ],
+    [
+     36.401952,
+     10.586562
+    ],
+    [
+     36.400302,
+     10.581867
+    ],
+    [
+     36.398372,
+     10.575435
+    ],
+    [
+     36.400022,
+     10.606751
+    ],
+    [
+     36.400965,
+     10.605007
+    ],
+    [
+     36.402617,
+     10.602059
+    ],
+    [
+     36.402856,
+     10.601302
+    ],
+    [
+     36.40344,
+     10.598829
+    ],
+    [
+     36.397413,
+     10.573306
+    ],
+    [
+     36.400863,
+     10.582763
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Plage Jinene Hammamet",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Plage Jinene Hammamet",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Plage Jinene Hammamet",
+    ""
+   ],
+   "strände": 6,
+   "osm_treffer": [
+    "Plage Jinene Hammamet"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:48Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w227755692",
+   "name": "Hôtel Sindbad",
+   "typ": "Hotel",
+   "lat": 36.404449,
+   "lon": 10.597982,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 89,
+     "fuss": {
+      "m": 0,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1850186444",
+   "name": "Dar Hayet",
+   "typ": "Hotel",
+   "lat": 36.399656,
+   "lon": 10.608954,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 73,
+     "fuss": {
+      "m": 9,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w671357296",
+   "name": "Les Orangers Garden Villas & Bungalows",
+   "typ": "Hotel",
+   "lat": 36.401128,
+   "lon": 10.581138,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 113,
+     "fuss": {
+      "m": 20,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w671357295",
+   "name": "Hôtel Les Citronniers Hammamet Tunisia",
+   "typ": "Hotel",
+   "lat": 36.402649,
+   "lon": 10.584777,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 105,
+     "fuss": {
+      "m": 25,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6296568522",
+   "name": "Résidence Leila",
+   "typ": "Hotel",
+   "lat": 36.400223,
+   "lon": 10.608383,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 110,
+     "fuss": {
+      "m": 64,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6297472070",
+   "name": "Plague Citronniers",
+   "typ": "Hotel",
+   "lat": 36.401633,
+   "lon": 10.607712,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 177,
+     "fuss": {
+      "m": 71,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6297472072",
+   "name": "Résidence de la Paix",
+   "typ": "Hotel",
+   "lat": 36.40387,
+   "lon": 10.602315,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 141,
+     "fuss": {
+      "m": 72,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6256031452",
+   "name": "Dar Biba",
+   "typ": "Hotel",
+   "lat": 36.394366,
+   "lon": 10.612075,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 68,
+     "fuss": {
+      "m": 86,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4753862821",
+   "name": "Phenicia Hotel",
+   "typ": "Hotel",
+   "lat": 36.399554,
+   "lon": 10.574735,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 146,
+     "fuss": {
+      "m": 132,
+      "min": 2,
+      "ziel": "Plage Jinene Hammamet"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4747599522",
+   "name": "Rent villa chaker 52283818",
+   "typ": "Pension",
+   "lat": 36.402297,
+   "lon": 10.606427,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 141,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6769317985",
+   "name": "Résidence Mahmоud",
+   "typ": "Hotel",
+   "lat": 36.405529,
+   "lon": 10.599435,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 215,
+     "fuss": {
+      "m": 159,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1196468346",
+   "name": "The Orangers Beach Resort & Bungalows",
+   "typ": "Hotel",
+   "lat": 36.400751,
+   "lon": 10.57698,
+   "sterne": null,
+   "marke": null,
+   "website": "https://orangershotel.com/",
+   "adresse": null,
+   "zimmer": "391",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 217,
+     "fuss": {
+      "m": 284,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6287074336",
+   "name": "Le rossignol",
+   "typ": "Hotel",
+   "lat": 36.40574,
+   "lon": 10.586312,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 403,
+     "fuss": {
+      "m": 318,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6297475990",
+   "name": "Hôtel Arabesque 2",
+   "typ": "Hotel",
+   "lat": 36.406532,
+   "lon": 10.600373,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 340,
+     "fuss": {
+      "m": 371,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6297475992",
+   "name": "Résidence Baraca",
+   "typ": "Hotel",
+   "lat": 36.406384,
+   "lon": 10.599564,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 310,
+     "fuss": {
+      "m": 391,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6183621085",
+   "name": "Steigenberger Marhaba Thalasso",
+   "typ": "Hotel",
+   "lat": 36.399162,
+   "lon": 10.573023,
+   "sterne": null,
+   "marke": "Steigenberger",
+   "website": "https://hrewards.com/de/steigenberger-marhaba-thalasso-hammamet",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 189,
+     "fuss": {
+      "m": 449,
+      "min": 6,
+      "ziel": "Plage Jinene Hammamet"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w238304714",
+   "name": "Le Hammamet Hotel & Spa",
+   "typ": "Hotel",
+   "lat": 36.402396,
+   "lon": 10.578481,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 336,
+     "fuss": {
+      "m": 512,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w671357300",
+   "name": "Villa Sindbad",
+   "typ": "Hotel",
+   "lat": 36.40645,
+   "lon": 10.578129,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 747,
+     "fuss": {
+      "m": 540,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6287074335",
+   "name": "Résidence MAMI",
+   "typ": "Hotel",
+   "lat": 36.403621,
+   "lon": 10.57677,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:48Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 518,
+     "fuss": {
+      "m": 680,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

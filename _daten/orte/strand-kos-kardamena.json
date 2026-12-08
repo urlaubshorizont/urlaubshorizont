@@ -1,0 +1,1066 @@
+{
+ "anker": {
+  "id": "kos-kardamena",
+  "nische": "strand",
+  "name": "Kardamena",
+  "ort": "Kos",
+  "ziel": "kos",
+  "land": "Griechenland"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 36.783,
+   "lon": 27.145,
+   "gefunden": true,
+   "lat_osm": 36.78079,
+   "lon_osm": 27.143237,
+   "ziele": [
+    [
+     36.780892,
+     27.142924
+    ],
+    [
+     36.78079,
+     27.143237
+    ],
+    [
+     36.787627,
+     27.14942
+    ],
+    [
+     36.787607,
+     27.149436
+    ],
+    [
+     36.77986,
+     27.141956
+    ],
+    [
+     36.780131,
+     27.142195
+    ],
+    [
+     36.777855,
+     27.13967
+    ],
+    [
+     36.774078,
+     27.134843
+    ],
+    [
+     36.77986,
+     27.141956
+    ],
+    [
+     36.770438,
+     27.129652
+    ],
+    [
+     36.770438,
+     27.129652
+    ],
+    [
+     36.793566,
+     27.153848
+    ],
+    [
+     36.794285,
+     27.154602
+    ],
+    [
+     36.777165,
+     27.138803
+    ],
+    [
+     36.774731,
+     27.135579
+    ],
+    [
+     36.773799,
+     27.134305
+    ],
+    [
+     36.789441,
+     27.150588
+    ],
+    [
+     36.788526,
+     27.149967
+    ],
+    [
+     36.773212,
+     27.133439
+    ],
+    [
+     36.773208,
+     27.133723
+    ],
+    [
+     36.796209,
+     27.157006
+    ],
+    [
+     36.795718,
+     27.156455
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Malibu Beach",
+    "Malibu Beach",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Malibu Beach"
+   ],
+   "strände": 5,
+   "osm_treffer": [
+    "Malibu Beach"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:53Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n4692519736",
+   "name": "AEGEAN VILLAGE (LAGAS)",
+   "typ": "Hotel",
+   "lat": 36.771314,
+   "lon": 27.129199,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.aegeanvillage.com/en",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 105,
+     "fuss": {
+      "m": 26,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4884146423",
+   "name": "valynakis beach island hotel",
+   "typ": "Hotel",
+   "lat": 36.779659,
+   "lon": 27.141493,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 47,
+     "fuss": {
+      "m": 28,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436094889",
+   "name": "Valynakis Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.779725,
+   "lon": 27.141493,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 44,
+     "fuss": {
+      "m": 31,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8968609120",
+   "name": "Fania 2",
+   "typ": "Pension",
+   "lat": 36.778005,
+   "lon": 27.139529,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 21,
+     "fuss": {
+      "m": 35,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436092567",
+   "name": "ladikos beach",
+   "typ": "Hotel",
+   "lat": 36.787294,
+   "lon": 27.148979,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 54,
+     "fuss": {
+      "m": 82,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n405249146",
+   "name": "Mikri Poli",
+   "typ": "Hotel",
+   "lat": 36.774344,
+   "lon": 27.133707,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 81,
+     "fuss": {
+      "m": 129,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4133251109",
+   "name": "Argiri Hotel",
+   "typ": "Hotel",
+   "lat": 36.778913,
+   "lon": 27.140223,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 128,
+     "fuss": {
+      "m": 143,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4133242237",
+   "name": "Sentido Carda Beach",
+   "typ": "Hotel",
+   "lat": 36.773606,
+   "lon": 27.132885,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sentidohotels.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 66,
+     "fuss": {
+      "m": 186,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436689272",
+   "name": "Cleopatra Kris Mari Hotel",
+   "typ": "Hotel",
+   "lat": 36.786799,
+   "lon": 27.147542,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 191,
+     "fuss": {
+      "m": 200,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12981682759",
+   "name": "Kyma Rooms & Suites",
+   "typ": "Hotel",
+   "lat": 36.786586,
+   "lon": 27.148422,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.kymarooms-suites.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 145,
+     "fuss": {
+      "m": 203,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4695672013",
+   "name": "ΖOUBOULIA",
+   "typ": "Hotel",
+   "lat": 36.782278,
+   "lon": 27.142163,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Δωδεκανήσου",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 168,
+     "fuss": {
+      "m": 219,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436094895",
+   "name": "Origin",
+   "typ": "Hotel",
+   "lat": 36.782323,
+   "lon": 27.141649,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 195,
+     "fuss": {
+      "m": 225,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436092577",
+   "name": "Cleopatra Superior Hotel",
+   "typ": "Hotel",
+   "lat": 36.787552,
+   "lon": 27.147572,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 165,
+     "fuss": {
+      "m": 252,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436092532",
+   "name": "CAPTAIN SUN",
+   "typ": "Hotel",
+   "lat": 36.787741,
+   "lon": 27.147127,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 205,
+     "fuss": {
+      "m": 294,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436094851",
+   "name": "SEVA",
+   "typ": "Hotel",
+   "lat": 36.782257,
+   "lon": 27.140663,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 252,
+     "fuss": {
+      "m": 312,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436689256",
+   "name": "Nissia & Kamares",
+   "typ": "Hotel",
+   "lat": 36.781857,
+   "lon": 27.140634,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 230,
+     "fuss": {
+      "m": 318,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4695780914",
+   "name": "ΜINA STUDIOS",
+   "typ": "Hotel",
+   "lat": 36.78377,
+   "lon": 27.144478,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "I. KANARI",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 349,
+     "fuss": {
+      "m": 423,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436158228",
+   "name": "AMFIS",
+   "typ": "Hotel",
+   "lat": 36.78395,
+   "lon": 27.143562,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 345,
+     "fuss": {
+      "m": 442,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4695782215",
+   "name": "LYDIA APARTMENTS",
+   "typ": "Hotel",
+   "lat": 36.783918,
+   "lon": 27.144643,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "I. KANARI",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 370,
+     "fuss": {
+      "m": 445,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4695747767",
+   "name": "KALLISTI APARTMENTS",
+   "typ": "Hotel",
+   "lat": 36.783988,
+   "lon": 27.143911,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 355,
+     "fuss": {
+      "m": 457,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436092588",
+   "name": "ANDAVIS",
+   "typ": "Hotel",
+   "lat": 36.786886,
+   "lon": 27.145703,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 341,
+     "fuss": {
+      "m": 479,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n428074858",
+   "name": "Sovereign Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.79824,
+   "lon": 27.155056,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sovereign-kos.com/",
+   "adresse": "85302 Kardamena",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 285,
+     "fuss": {
+      "m": 482,
+      "min": 6,
+      "ziel": "Malibu Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436092530",
+   "name": "Agrellis Apartments",
+   "typ": "Hotel",
+   "lat": 36.787074,
+   "lon": 27.145395,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 364,
+     "fuss": {
+      "m": 483,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436689202",
+   "name": "KALOXENIA",
+   "typ": "Hotel",
+   "lat": 36.783635,
+   "lon": 27.141099,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 346,
+     "fuss": {
+      "m": 492,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w436689142",
+   "name": "KARMELINA",
+   "typ": "Hotel",
+   "lat": 36.783755,
+   "lon": 27.1408,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 370,
+     "fuss": {
+      "m": 492,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4695706400",
+   "name": "ELGA",
+   "typ": "Hotel",
+   "lat": 36.784038,
+   "lon": 27.141127,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Sokratous",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 385,
+     "fuss": {
+      "m": 494,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4695764877",
+   "name": "VERGINA",
+   "typ": "Hotel",
+   "lat": 36.784193,
+   "lon": 27.143952,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 378,
+     "fuss": {
+      "m": 503,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4533197964",
+   "name": "nikos 2",
+   "typ": "Hotel",
+   "lat": 36.790968,
+   "lon": 27.146585,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "kardamena",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 395,
+     "fuss": {
+      "m": 514,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4695748472",
+   "name": "DAPHNE APARTMENTS BLUE POOL",
+   "typ": "Hotel",
+   "lat": 36.784414,
+   "lon": 27.144435,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 414,
+     "fuss": {
+      "m": 523,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4699365504",
+   "name": "VILLA MARIA",
+   "typ": "Hotel",
+   "lat": 36.788299,
+   "lon": 27.145631,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Πυλί - Καρδάμαινα",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 346,
+     "fuss": {
+      "m": 527,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4695730315",
+   "name": "STEFANOS APARTMENTS",
+   "typ": "Hotel",
+   "lat": 36.784973,
+   "lon": 27.143844,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Δωδεκανήσου",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 461,
+     "fuss": {
+      "m": 555,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4695689016",
+   "name": "PARASCHOS STUDIOS",
+   "typ": "Hotel",
+   "lat": 36.783145,
+   "lon": 27.139374,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 403,
+     "fuss": {
+      "m": 587,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4133243126",
+   "name": "Grand Blue Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.776258,
+   "lon": 27.133169,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.grandbluehotel.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 274,
+     "fuss": {
+      "m": 705,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4348358565",
+   "name": "Asteras Resort",
+   "typ": "Hotel",
+   "lat": 36.795305,
+   "lon": 27.151205,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.asteras-resort.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 305,
+     "fuss": {
+      "m": 1113,
+      "min": 15,
+      "ziel": "Malibu Beach"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

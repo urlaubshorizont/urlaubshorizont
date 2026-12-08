@@ -1,0 +1,2418 @@
+{
+ "anker": {
+  "id": "malta-st-julians",
+  "nische": "strand",
+  "name": "St. Julian's",
+  "ort": "Malta",
+  "ziel": "malta",
+  "land": "Malta"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 35.92,
+   "lon": 14.49,
+   "gefunden": true,
+   "lat_osm": 35.925312,
+   "lon_osm": 14.488186,
+   "ziele": [
+    [
+     35.926287,
+     14.48772
+    ],
+    [
+     35.925312,
+     14.488186
+    ],
+    [
+     35.915145,
+     14.496831
+    ],
+    [
+     35.914524,
+     14.493659
+    ],
+    [
+     35.915603,
+     14.504533
+    ],
+    [
+     35.914653,
+     14.506821
+    ],
+    [
+     35.914459,
+     14.507171
+    ],
+    [
+     35.91508,
+     14.505843
+    ],
+    [
+     35.926287,
+     14.48772
+    ],
+    [
+     35.916485,
+     14.504303
+    ],
+    [
+     35.915698,
+     14.505125
+    ]
+   ],
+   "ziel_namen": [
+    "Ramla ta' San Ġorġ",
+    "Ramla ta' San Ġorġ",
+    "Sliema Bay",
+    "Il-Bajja tal-Balluta",
+    "Il-Bajja ta' Fond Għadir",
+    "Il-Bajja ta' Fond Għadir",
+    "Il-Bajja ta' Fond Għadir",
+    "Il-Bajja ta' Fond Għadir",
+    "Ramla ta' San Ġorġ",
+    "Il-Bajja ta' Fond Għadir",
+    "Il-Bajja ta' Fond Għadir"
+   ],
+   "strände": 4,
+   "osm_treffer": [
+    "Il-Bajja ta' Fond Għadir",
+    "Il-Bajja tal-Balluta",
+    "Ramla ta' San Ġorġ",
+    "Sliema Bay"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:34Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n5422678789",
+   "name": "Beach Garden Hotel",
+   "typ": "Hotel",
+   "lat": 35.925065,
+   "lon": 14.488053,
+   "sterne": null,
+   "marke": null,
+   "website": "https://beachgardenhotel.com-malta.com/en/",
+   "adresse": "St. George's Bay, STJ 3302 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 30,
+     "fuss": {
+      "m": 64,
+      "min": 1,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9196214618",
+   "name": "Hugo's Hotel",
+   "typ": "Hotel",
+   "lat": 35.924811,
+   "lon": 14.488554,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 65,
+     "fuss": {
+      "m": 80,
+      "min": 1,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1501849408",
+   "name": "Europa Hotel",
+   "typ": "Hotel",
+   "lat": 35.914573,
+   "lon": 14.506276,
+   "sterne": null,
+   "marke": null,
+   "website": "http://europahotelmalta.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 50,
+     "fuss": {
+      "m": 100,
+      "min": 1,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2563788299",
+   "name": "Carlton Hotel",
+   "typ": "Hotel",
+   "lat": 35.914467,
+   "lon": 14.496739,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq it-Torri 261, Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 76,
+     "fuss": {
+      "m": 113,
+      "min": 2,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9196185513",
+   "name": "Hugo's Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 35.924562,
+   "lon": 14.488783,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 99,
+     "fuss": {
+      "m": 117,
+      "min": 2,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n301355391",
+   "name": "Saint Julians Bay Hotel",
+   "typ": "Hotel",
+   "lat": 35.915048,
+   "lon": 14.493185,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 153,
+      "min": 2,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w197890548",
+   "name": "Plaza Regency Hotel",
+   "typ": "Hotel",
+   "lat": 35.914555,
+   "lon": 14.497531,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.plazahotelsmalta.com/",
+   "adresse": "Tower Road 251, Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 91,
+     "fuss": {
+      "m": 156,
+      "min": 2,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11290623469",
+   "name": "Sliema Studios",
+   "typ": "Hotel",
+   "lat": 35.914167,
+   "lon": 14.497064,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq in-Nazzarenu 60",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 111,
+     "fuss": {
+      "m": 156,
+      "min": 2,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1617005599",
+   "name": "Courtyard by Marriott Sliema",
+   "typ": "Hotel",
+   "lat": 35.914037,
+   "lon": 14.506108,
+   "sterne": 4.0,
+   "marke": "Courtyard",
+   "website": "https://www.marriott.com/en-us/hotels/mlasc-courtyard-sliema/overview/",
+   "adresse": "Triq L. Graham, SLM 1712 Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 94,
+     "fuss": {
+      "m": 157,
+      "min": 2,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5635910122",
+   "name": "Holiday Inn Express",
+   "typ": "Hotel",
+   "lat": 35.923979,
+   "lon": 14.4881,
+   "sterne": null,
+   "marke": "Holiday Inn Express",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 148,
+     "fuss": {
+      "m": 178,
+      "min": 2,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5509427285",
+   "name": "be.Hotel",
+   "typ": "Hotel",
+   "lat": 35.924767,
+   "lon": 14.487555,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://behotelmalta.com",
+   "adresse": "Sqaq Lourdes, STJ 3311 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 83,
+     "fuss": {
+      "m": 188,
+      "min": 3,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1617005581",
+   "name": "New Tower Palace",
+   "typ": "Hotel",
+   "lat": 35.915502,
+   "lon": 14.503887,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 59,
+     "fuss": {
+      "m": 201,
+      "min": 3,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w33569238",
+   "name": "InterContinental",
+   "typ": "Hotel",
+   "lat": 35.923559,
+   "lon": 14.488109,
+   "sterne": null,
+   "marke": "InterContinental",
+   "website": "https://www.ihg.com/intercontinental/hotels/gb/en/malta/malha/hoteldetail",
+   "adresse": "Triq San Ġorġ, STJ 3310 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 195,
+     "fuss": {
+      "m": 212,
+      "min": 3,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131338192",
+   "name": "Marina Hotel Corinthia Beach Resort",
+   "typ": "Hotel",
+   "lat": 35.927477,
+   "lon": 14.489537,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 210,
+     "fuss": {
+      "m": 215,
+      "min": 3,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6037246304",
+   "name": "Seven Apartments",
+   "typ": "Hotel",
+   "lat": 35.923739,
+   "lon": 14.489233,
+   "sterne": null,
+   "marke": null,
+   "website": "https://thesevenapartments.eurorentals.info/en/",
+   "adresse": "Triq San Gorg, STJ3200",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 199,
+     "fuss": {
+      "m": 215,
+      "min": 3,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12954670659",
+   "name": "Sliema Chalet Hotel",
+   "typ": "Hotel",
+   "lat": 35.91266,
+   "lon": 14.506629,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 206,
+     "fuss": {
+      "m": 233,
+      "min": 3,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w33808531",
+   "name": "Malta Marriott Hotel & Spa",
+   "typ": "Hotel",
+   "lat": 35.91403,
+   "lon": 14.492968,
+   "sterne": 5.0,
+   "marke": "Marriott",
+   "website": "https://www.marriott.com/hotels/travel/mlamc-malta-marriott-hotel-and-spa/",
+   "adresse": "Main Street 39, STJ 1017 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 83,
+     "fuss": {
+      "m": 262,
+      "min": 3,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r7422171",
+   "name": "Hyatt Regency Malta",
+   "typ": "Hotel",
+   "lat": 35.924192,
+   "lon": 14.486892,
+   "sterne": 5.0,
+   "marke": "Hyatt Regency",
+   "website": "https://www.hyatt.com/hyatt-regency/en-US/mlarm-hyatt-regency-malta",
+   "adresse": "San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 171,
+     "fuss": {
+      "m": 266,
+      "min": 4,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4373975289",
+   "name": "PV Hostel",
+   "typ": "Hostel",
+   "lat": 35.923647,
+   "lon": 14.489814,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq il-Wilġa",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 236,
+     "fuss": {
+      "m": 267,
+      "min": 4,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w339450810",
+   "name": "Preluna Hotel",
+   "typ": "Hotel",
+   "lat": 35.913441,
+   "lon": 14.506272,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.preluna.com/",
+   "adresse": "Tower Road 124, SLM 1605 Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 139,
+     "fuss": {
+      "m": 279,
+      "min": 4,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5074394429",
+   "name": "Hotel Roma",
+   "typ": "Hotel",
+   "lat": 35.912296,
+   "lon": 14.506537,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelroma.com.mt",
+   "adresse": "Għar il-Lembi Street",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 247,
+     "fuss": {
+      "m": 296,
+      "min": 4,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14395161072",
+   "name": "Amery House",
+   "typ": "Hotel",
+   "lat": 35.914176,
+   "lon": 14.504587,
+   "sterne": null,
+   "marke": null,
+   "website": "https://ameryhouse.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 151,
+     "fuss": {
+      "m": 313,
+      "min": 4,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w754405634",
+   "name": "Hyatt Centric Malta",
+   "typ": "Hotel",
+   "lat": 35.923364,
+   "lon": 14.486763,
+   "sterne": 4.0,
+   "marke": "Hyatt Centric",
+   "website": "https://www.hyatt.com/hyatt-centric/mlact-hyatt-centric-malta",
+   "adresse": "Triq Santu Wistin, SWQ3312 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 252,
+     "fuss": {
+      "m": 320,
+      "min": 4,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4911634058",
+   "name": "The District Hotel",
+   "typ": "Hotel",
+   "lat": 35.923213,
+   "lon": 14.486861,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq Santu Wistin, San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 262,
+     "fuss": {
+      "m": 336,
+      "min": 4,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1086233178",
+   "name": "Follow the Sun",
+   "typ": "Hostel",
+   "lat": 35.912614,
+   "lon": 14.493294,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.followthesunmalta.com/malta/about",
+   "adresse": "Telgħet San Ġiljan, San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 215,
+     "fuss": {
+      "m": 342,
+      "min": 5,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1489802294",
+   "name": "ASTE Hotel",
+   "typ": "Hotel",
+   "lat": 35.923369,
+   "lon": 14.490609,
+   "sterne": null,
+   "marke": null,
+   "website": "https://astehotelmalta.com/",
+   "adresse": "Triq il-Wilġa, STJ3123 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 307,
+     "fuss": {
+      "m": 345,
+      "min": 5,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r20145834",
+   "name": "Blue Sea Saint George's Park",
+   "typ": "Hotel",
+   "lat": 35.924495,
+   "lon": 14.489641,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq id-Dragunara, STJ 3140 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 159,
+     "fuss": {
+      "m": 354,
+      "min": 5,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11509584690",
+   "name": "Mercury Residence",
+   "typ": "Hotel",
+   "lat": 35.912739,
+   "lon": 14.497077,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 268,
+     "fuss": {
+      "m": 368,
+      "min": 5,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1907656159",
+   "name": "Corner Hostel",
+   "typ": "Hostel",
+   "lat": 35.914793,
+   "lon": 14.499518,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 245,
+     "fuss": {
+      "m": 400,
+      "min": 5,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1316077749",
+   "name": "Alborada Aparthotel",
+   "typ": "Hotel",
+   "lat": 35.911661,
+   "lon": 14.505566,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq il-Kbira, Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 343,
+     "fuss": {
+      "m": 401,
+      "min": 5,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1551052829",
+   "name": "ME Malta",
+   "typ": "Hotel",
+   "lat": 35.92255,
+   "lon": 14.489067,
+   "sterne": 5.0,
+   "marke": "ME by Meliá",
+   "website": "https://www.melia.com/en/hotels/malta/st-julians/me-malta",
+   "adresse": "Triq Sant' Andrija, STJ 3202 San Ġiljan",
+   "zimmer": "83",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 317,
+     "fuss": {
+      "m": 404,
+      "min": 5,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4244968791",
+   "name": "The Diplomat Hotel",
+   "typ": "Hotel",
+   "lat": 35.916433,
+   "lon": 14.502524,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.diplomat.com.mt/",
+   "adresse": "Tower Road 173, SLM 1609 Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 160,
+     "fuss": {
+      "m": 417,
+      "min": 6,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1617005600",
+   "name": "Windsor Hotel",
+   "typ": "Hotel",
+   "lat": 35.915984,
+   "lon": 14.50209,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.windsorhotelmalta.com/index.asp",
+   "adresse": "Triq Windsor, SLM 1854 Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 207,
+     "fuss": {
+      "m": 421,
+      "min": 6,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11530731474",
+   "name": "Holiday - Malta Balluta Beach",
+   "typ": "Hotel",
+   "lat": 35.912031,
+   "lon": 14.493744,
+   "sterne": null,
+   "marke": "Italy development Limited",
+   "website": null,
+   "adresse": "Triq il-Kulleġġ l-Antik 174, SLM 1372 Tas-Sliema",
+   "zimmer": "1",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 277,
+     "fuss": {
+      "m": 427,
+      "min": 6,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9198329771",
+   "name": "Holm Hotel",
+   "typ": "Hotel",
+   "lat": 35.912318,
+   "lon": 14.493275,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ikonikacollection.com/holmboutique/",
+   "adresse": "Sqaq Fabri, STJ1330",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 248,
+     "fuss": {
+      "m": 427,
+      "min": 6,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2479873930",
+   "name": "The George",
+   "typ": "Hotel",
+   "lat": 35.923006,
+   "lon": 14.490882,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.thegeorgemalta.com/",
+   "adresse": "Triq Paceville, STJ3103 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 353,
+     "fuss": {
+      "m": 432,
+      "min": 6,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1613076836",
+   "name": "Howard Hotel",
+   "typ": "Hotel",
+   "lat": 35.915217,
+   "lon": 14.499725,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.howardhotelmalta.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 261,
+     "fuss": {
+      "m": 433,
+      "min": 6,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12071992169",
+   "name": "Fitch Hotel",
+   "typ": "Hotel",
+   "lat": 35.923369,
+   "lon": 14.491706,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq il-Wilġa 58, 3116",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 384,
+     "fuss": {
+      "m": 440,
+      "min": 6,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131354712",
+   "name": "The Westin Dragonara Resort",
+   "typ": "Hotel",
+   "lat": 35.925467,
+   "lon": 14.49233,
+   "sterne": null,
+   "marke": "Westin",
+   "website": "https://www.marriott.com/en-us/hotels/mlawi-the-westin-dragonara-resort-malta/",
+   "adresse": "Triq Dragunara, STJ 3143 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 374,
+     "fuss": {
+      "m": 442,
+      "min": 6,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8046249114",
+   "name": "Luma Residence",
+   "typ": "Hotel",
+   "lat": 35.923316,
+   "lon": 14.491812,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq il-Wilġa 60, STJ3117 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 395,
+     "fuss": {
+      "m": 450,
+      "min": 6,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131338188",
+   "name": "Corinthia (Saint George's Bay)",
+   "typ": "Hotel",
+   "lat": 35.928741,
+   "lon": 14.490531,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.corinthia.com/en/Malta_StGeorgesBay/home/",
+   "adresse": "Ix-Xatt ta' San Ġorġ, STJ 3301 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 372,
+     "fuss": {
+      "m": 458,
+      "min": 6,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9196089913",
+   "name": "Golden Tulip Vivaldi",
+   "typ": "Hotel",
+   "lat": 35.92409,
+   "lon": 14.491644,
+   "sterne": null,
+   "marke": null,
+   "website": "https://vivaldi.goldentulip.com",
+   "adresse": "Triq Dragonara",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 340,
+     "fuss": {
+      "m": 470,
+      "min": 6,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478245086",
+   "name": "Alexandra Hotel",
+   "typ": "Hotel",
+   "lat": 35.922855,
+   "lon": 14.491796,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.alexandrahotelmalta.com/",
+   "adresse": "Triq Schreiber, STJ3081 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 425,
+     "fuss": {
+      "m": 501,
+      "min": 7,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1332708982",
+   "name": "Valentina Hotel",
+   "typ": "Hotel",
+   "lat": 35.922649,
+   "lon": 14.491328,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelvalentina.com/",
+   "adresse": "Triq Dobbie, STJ 3070 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 410,
+     "fuss": {
+      "m": 507,
+      "min": 7,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1888679689",
+   "name": "Hostel Malti",
+   "typ": "Hostel",
+   "lat": 35.913773,
+   "lon": 14.490098,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 331,
+     "fuss": {
+      "m": 532,
+      "min": 7,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5182448716",
+   "name": "Marco Polo Hostel",
+   "typ": "Hostel",
+   "lat": 35.92131,
+   "lon": 14.490351,
+   "sterne": null,
+   "marke": null,
+   "website": "https://marcopolomalta.com/",
+   "adresse": "Triq Ross",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 486,
+     "fuss": {
+      "m": 533,
+      "min": 7,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w33426682",
+   "name": "AX Palazzo Capua",
+   "typ": "Hotel",
+   "lat": 35.91283,
+   "lon": 14.503029,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://palazzocapuamalta.com/",
+   "adresse": "Gorg Borg Olivier Street, SLM 1807 Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 337,
+     "fuss": {
+      "m": 586,
+      "min": 8,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2805530151",
+   "name": "Onyx Hotel",
+   "typ": "Hotel",
+   "lat": 35.921438,
+   "lon": 14.491395,
+   "sterne": null,
+   "marke": null,
+   "website": "https://onyxhotel.mt/",
+   "adresse": "Triq Ross 3, STJ 3246",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 519,
+     "fuss": {
+      "m": 594,
+      "min": 8,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11333543869",
+   "name": "Mercure Hotel",
+   "typ": "Hotel",
+   "lat": 35.920827,
+   "lon": 14.489918,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": "https://all.accor.com/hotel/B667/index.en.shtml",
+   "adresse": "Triq Il-Qaliet, STJ 3257",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 523,
+     "fuss": {
+      "m": 626,
+      "min": 8,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5923649288",
+   "name": "Sogdiana",
+   "typ": "Pension",
+   "lat": 35.921263,
+   "lon": 14.489586,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 468,
+     "fuss": {
+      "m": 628,
+      "min": 8,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w33425527",
+   "name": "AX The Victoria Hotel",
+   "typ": "Hotel",
+   "lat": 35.912572,
+   "lon": 14.502992,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://victoriahotel.com/",
+   "adresse": "Gorg Borg Olivier Street, SLM 1807 Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 364,
+     "fuss": {
+      "m": 631,
+      "min": 8,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8747294499",
+   "name": "248 Boutique Studios",
+   "typ": "Hotel",
+   "lat": 35.910869,
+   "lon": 14.497017,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 476,
+     "fuss": {
+      "m": 636,
+      "min": 8,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4256196489",
+   "name": "The Residence Saint Julians",
+   "typ": "Hotel",
+   "lat": 35.920723,
+   "lon": 14.489137,
+   "sterne": null,
+   "marke": null,
+   "website": "https://theresidencestjulians.com/",
+   "adresse": "Triq Luigi Apap, STJ3325",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 517,
+     "fuss": {
+      "m": 651,
+      "min": 9,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9809548650",
+   "name": "Dean Hamlet Hotel",
+   "typ": "Hotel",
+   "lat": 35.920428,
+   "lon": 14.489296,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 552,
+     "fuss": {
+      "m": 665,
+      "min": 9,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w33425525",
+   "name": "AX The Palace Hotel",
+   "typ": "Hotel",
+   "lat": 35.912407,
+   "lon": 14.503592,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": "High Street, SLM 1542 Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 360,
+     "fuss": {
+      "m": 666,
+      "min": 9,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5533346225",
+   "name": "Days Inn",
+   "typ": "Hotel",
+   "lat": 35.910599,
+   "lon": 14.505188,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 465,
+     "fuss": {
+      "m": 670,
+      "min": 9,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1416924121",
+   "name": "Hotel Argento",
+   "typ": "Hotel",
+   "lat": 35.920611,
+   "lon": 14.489642,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelargentomalta.com/",
+   "adresse": "Triq Il-Qaliet, STJ 3255",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 539,
+     "fuss": {
+      "m": 672,
+      "min": 9,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12071953369",
+   "name": "Quadro Hotel",
+   "typ": "Hotel",
+   "lat": 35.920757,
+   "lon": 14.489618,
+   "sterne": null,
+   "marke": null,
+   "website": "https://quadrohotel.com/",
+   "adresse": "Triq Il-Qaliet, STJ 3254",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 523,
+     "fuss": {
+      "m": 674,
+      "min": 9,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w138395846",
+   "name": "Radisson Blu",
+   "typ": "Hotel",
+   "lat": 35.929944,
+   "lon": 14.490719,
+   "sterne": 5.0,
+   "marke": "Radisson Blu",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 488,
+     "fuss": {
+      "m": 696,
+      "min": 9,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2023865722",
+   "name": "Sliema Marina Hotel",
+   "typ": "Hotel",
+   "lat": 35.908595,
+   "lon": 14.506451,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 655,
+     "fuss": {
+      "m": 747,
+      "min": 10,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13506058923",
+   "name": "123 Main Street Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 35.91868,
+   "lon": 14.490697,
+   "sterne": null,
+   "marke": null,
+   "website": "https://123mainstreethotel.com/",
+   "adresse": "Triq il-Kbira 123, STJ 1011 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 534,
+     "fuss": {
+      "m": 748,
+      "min": 10,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w33569420",
+   "name": "Hilton Malta",
+   "typ": "Hotel",
+   "lat": 35.922136,
+   "lon": 14.493625,
+   "sterne": 5.0,
+   "marke": "Hilton",
+   "website": "https://www.hilton.com/en/hotels/mlahitw-hilton-malta/",
+   "adresse": "Vjal Portomaso, STJ 4012 San Ġiljan",
+   "zimmer": "413",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 604,
+     "fuss": {
+      "m": 748,
+      "min": 10,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9288466251",
+   "name": "Two Pillows",
+   "typ": "Hostel",
+   "lat": 35.910399,
+   "lon": 14.503239,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 571,
+     "fuss": {
+      "m": 766,
+      "min": 10,
+      "ziel": "Il-Bajja ta' Fond Għadir"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11305283778",
+   "name": "The Rose Hostel",
+   "typ": "Hostel",
+   "lat": 35.918762,
+   "lon": 14.490411,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.therosehostel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 555,
+     "fuss": {
+      "m": 777,
+      "min": 10,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9830917702",
+   "name": "Palazzo Violetta",
+   "typ": "Hotel",
+   "lat": 35.910462,
+   "lon": 14.495289,
+   "sterne": null,
+   "marke": null,
+   "website": "https://palazzovioletta.com/",
+   "adresse": "Triq Tonna 85, Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 475,
+     "fuss": {
+      "m": 778,
+      "min": 10,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10743338750",
+   "name": "Hotel Juliani",
+   "typ": "Hotel",
+   "lat": 35.919354,
+   "lon": 14.489683,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hoteljuliani.com",
+   "adresse": "Triq San Ġorġ 25, San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 645,
+     "fuss": {
+      "m": 809,
+      "min": 11,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w33569535",
+   "name": "Cavalieri Art Hotel",
+   "typ": "Hotel",
+   "lat": 35.919352,
+   "lon": 14.494423,
+   "sterne": 4.0,
+   "marke": "Radisson Individuals",
+   "website": "https://www.cavalierihotel.com/the-hotel/",
+   "adresse": "Triq Spinola, STJ 3019 San Ġiljan",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 516,
+     "fuss": {
+      "m": 981,
+      "min": 13,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10839291323",
+   "name": "Lady Todd",
+   "typ": "Hotel",
+   "lat": 35.909317,
+   "lon": 14.50136,
+   "sterne": null,
+   "marke": null,
+   "website": "http://lady-todd.sliema-hotels.com/de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 755,
+     "fuss": {
+      "m": 1039,
+      "min": 14,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4245071988",
+   "name": "Pace's Guest House",
+   "typ": "Hostel",
+   "lat": 35.908813,
+   "lon": 14.50092,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq Sant' Agata 10",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 795,
+     "fuss": {
+      "m": 1074,
+      "min": 14,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12300343041",
+   "name": "Verdi Gzira Promenade",
+   "typ": "Hotel",
+   "lat": 35.907452,
+   "lon": 14.498496,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelverdimalta.com/",
+   "adresse": "The Strand 113, GZR 1028 Gżira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 868,
+     "fuss": {
+      "m": 1134,
+      "min": 15,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9631676265",
+   "name": "115 The Strand Hotel & Suites",
+   "typ": "Hotel",
+   "lat": 35.907208,
+   "lon": 14.498282,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "The Strand 115",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 892,
+     "fuss": {
+      "m": 1136,
+      "min": 15,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12049464269",
+   "name": "The Londoner Hotel Sliema",
+   "typ": "Hotel",
+   "lat": 35.908117,
+   "lon": 14.500602,
+   "sterne": null,
+   "marke": null,
+   "website": "https://thelondonerhotels.mt/the-londoner-hotel-sliema/",
+   "adresse": "Triq Ix-Xatt 82, 1022",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 852,
+     "fuss": {
+      "m": 1149,
+      "min": 15,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5352795850",
+   "name": "The Waterfront Hotel",
+   "typ": "Hotel",
+   "lat": 35.907617,
+   "lon": 14.498723,
+   "sterne": null,
+   "marke": null,
+   "website": "https://waterfronthotelmalta.com/",
+   "adresse": "Triq Ix-Xatt, GZR 1028 Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 854,
+     "fuss": {
+      "m": 1152,
+      "min": 15,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5047217421",
+   "name": "Osprey House",
+   "typ": "Pension",
+   "lat": 35.92928,
+   "lon": 14.477865,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq G henin 45",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 948,
+     "fuss": {
+      "m": 1248,
+      "min": 17,
+      "ziel": "Ramla ta' San Ġorġ"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6650174185",
+   "name": "Azur Hotel",
+   "typ": "Hotel",
+   "lat": 35.906945,
+   "lon": 14.497484,
+   "sterne": null,
+   "marke": null,
+   "website": "https://sthotelsmalta.com/azur-hotel/",
+   "adresse": "Triq Belvedere 50, GZR 1117 Il-Gżira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 910,
+     "fuss": {
+      "m": 1255,
+      "min": 17,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2471609507",
+   "name": "Bayview Hotel & Apartments",
+   "typ": "Hotel",
+   "lat": 35.906351,
+   "lon": 14.497409,
+   "sterne": null,
+   "marke": "ST Hotels",
+   "website": "https://sthotelsmalta.com/bayview-hotel-apartments/",
+   "adresse": "The Strand 143, Tas-Sliema",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 970,
+     "fuss": {
+      "m": 1259,
+      "min": 17,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12189841323",
+   "name": "Hotel Urban Isle",
+   "typ": "Hotel",
+   "lat": 35.905346,
+   "lon": 14.49291,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Tirq d’Argens 311",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1023,
+     "fuss": {
+      "m": 1280,
+      "min": 17,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12977601101",
+   "name": "Alavits Hotel by ST Hotels",
+   "typ": "Hotel",
+   "lat": 35.906224,
+   "lon": 14.496564,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 959,
+     "fuss": {
+      "m": 1326,
+      "min": 18,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5094599147",
+   "name": "Euro Guest House",
+   "typ": "Pension",
+   "lat": 35.906171,
+   "lon": 14.496803,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq Sir Frederick Ponsonby 6",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 971,
+     "fuss": {
+      "m": 1349,
+      "min": 18,
+      "ziel": "Sliema Bay"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11540441455",
+   "name": "Grands Suites",
+   "typ": "Hotel",
+   "lat": 35.904229,
+   "lon": 14.493419,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.grandssuites.com.mt",
+   "adresse": "Triq in-Rebha c/o Sliema road",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1145,
+     "fuss": {
+      "m": 1405,
+      "min": 19,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14175334202",
+   "name": "Regional Hotel",
+   "typ": "Hotel",
+   "lat": 35.904665,
+   "lon": 14.492705,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1100,
+     "fuss": {
+      "m": 1468,
+      "min": 20,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w770073862",
+   "name": "Valley Views",
+   "typ": "Pension",
+   "lat": 35.915222,
+   "lon": 14.479743,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Triq Il-Baltiku 36, SGN 1881 Is-Swieqi",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1256,
+     "fuss": {
+      "m": 1693,
+      "min": 23,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4344017995",
+   "name": "Bryan Sullivan",
+   "typ": "Hotel",
+   "lat": 35.906316,
+   "lon": 14.480377,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1505,
+     "fuss": {
+      "m": 1967,
+      "min": 26,
+      "ziel": "Il-Bajja tal-Balluta"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

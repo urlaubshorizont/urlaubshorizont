@@ -1,0 +1,868 @@
+{
+ "anker": {
+  "id": "kenia-diani-beach",
+  "nische": "strand",
+  "name": "Diani Beach",
+  "ort": "Kenia (Diani Beach)",
+  "ziel": "kenia",
+  "land": "Kenia"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": -4.31,
+   "lon": 39.58,
+   "gefunden": true,
+   "lat_osm": -4.310549,
+   "lon_osm": 39.579846,
+   "ziele": [
+    [
+     -4.311793,
+     39.575458
+    ],
+    [
+     -4.313049,
+     39.574676
+    ],
+    [
+     -4.30586,
+     39.582142
+    ],
+    [
+     -4.30586,
+     39.582142
+    ],
+    [
+     -4.297194,
+     39.585747
+    ],
+    [
+     -4.32248,
+     39.574742
+    ],
+    [
+     -4.313174,
+     39.578792
+    ],
+    [
+     -4.302107,
+     39.583563
+    ],
+    [
+     -4.302107,
+     39.583563
+    ],
+    [
+     -4.29871,
+     39.58501
+    ],
+    [
+     -4.293893,
+     39.587541
+    ],
+    [
+     -4.294894,
+     39.587035
+    ],
+    [
+     -4.320037,
+     39.575816
+    ],
+    [
+     -4.324199,
+     39.574064
+    ],
+    [
+     -4.308498,
+     39.581427
+    ],
+    [
+     -4.309421,
+     39.580495
+    ],
+    [
+     -4.310549,
+     39.579846
+    ],
+    [
+     -4.311123,
+     39.579636
+    ],
+    [
+     -4.311123,
+     39.579636
+    ],
+    [
+     -4.312118,
+     39.579272
+    ],
+    [
+     -4.318722,
+     39.576367
+    ],
+    [
+     -4.318722,
+     39.576367
+    ],
+    [
+     -4.314182,
+     39.57888
+    ],
+    [
+     -4.296505,
+     39.586209
+    ],
+    [
+     -4.320037,
+     39.575816
+    ],
+    [
+     -4.304431,
+     39.582753
+    ]
+   ],
+   "ziel_namen": [
+    "Ali barbours cave",
+    "Zebra africa safaris",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach",
+    "Diani Beach"
+   ],
+   "strände": 3,
+   "osm_treffer": [
+    "Ali barbours cave",
+    "Diani Beach",
+    "Zebra africa safaris"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:11Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n957885425",
+   "name": "Diani Sea Lodge",
+   "typ": "Hotel",
+   "lat": -4.317985,
+   "lon": 39.575355,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 139,
+     "fuss": {
+      "m": 0,
+      "min": 1,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060338186",
+   "name": "Diani Blue",
+   "typ": "Hotel",
+   "lat": -4.308562,
+   "lon": 39.58058,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 94,
+     "fuss": {
+      "m": 29,
+      "min": 1,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060520665",
+   "name": "Kaskazi Beach Hotel",
+   "typ": "Hotel",
+   "lat": -4.29352,
+   "lon": 39.586018,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.kaskazibeachhotel.co.ke/index.html",
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 174,
+     "fuss": {
+      "m": 58,
+      "min": 1,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060255338",
+   "name": "Marula Park",
+   "typ": "Hotel",
+   "lat": -4.311591,
+   "lon": 39.576117,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Forty Thives Acces Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 76,
+     "fuss": {
+      "m": 85,
+      "min": 1,
+      "ziel": "Ali barbours cave"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2518857599",
+   "name": "Stilts Tree Houses",
+   "typ": "Hostel",
+   "lat": -4.312322,
+   "lon": 39.574009,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.stiltsdianibeach.com/",
+   "adresse": "Forty Thives Acces Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 110,
+     "fuss": {
+      "m": 117,
+      "min": 2,
+      "ziel": "Zebra africa safaris"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060333679",
+   "name": "Diani Place Fully Furnished Apartments",
+   "typ": "Hotel",
+   "lat": -4.310904,
+   "lon": 39.575147,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 105,
+     "fuss": {
+      "m": 124,
+      "min": 2,
+      "ziel": "Ali barbours cave"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2601021675",
+   "name": "Diani Marine Divers Village",
+   "typ": "Hotel",
+   "lat": -4.312462,
+   "lon": 39.577387,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Forty Thives Acces Road, Ukunda",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 175,
+     "fuss": {
+      "m": 169,
+      "min": 3,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060333680",
+   "name": "Akiki Apartments & Villa",
+   "typ": "Hotel",
+   "lat": -4.310455,
+   "lon": 39.575367,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 149,
+     "fuss": {
+      "m": 218,
+      "min": 3,
+      "ziel": "Ali barbours cave"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1888089365",
+   "name": "Kaskazi Beach",
+   "typ": "Hotel",
+   "lat": -4.293054,
+   "lon": 39.584968,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 300,
+     "fuss": {
+      "m": 269,
+      "min": 4,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5301215687",
+   "name": "Footprints House",
+   "typ": "Hotel",
+   "lat": -4.302254,
+   "lon": 39.581112,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 272,
+     "fuss": {
+      "m": 285,
+      "min": 4,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060333681",
+   "name": "Diani Breeze Villas",
+   "typ": "Hotel",
+   "lat": -4.30946,
+   "lon": 39.576338,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 277,
+     "fuss": {
+      "m": 310,
+      "min": 4,
+      "ziel": "Ali barbours cave"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8254621043",
+   "name": "Two Fishes Hotel",
+   "typ": "Hotel",
+   "lat": -4.320368,
+   "lon": 39.573346,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 276,
+     "fuss": {
+      "m": 330,
+      "min": 4,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060243070",
+   "name": "Oasis Diani Villas",
+   "typ": "Hotel",
+   "lat": -4.321552,
+   "lon": 39.571554,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Baech",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 368,
+     "fuss": {
+      "m": 372,
+      "min": 6,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060383918",
+   "name": "Kivulini Beach Villa",
+   "typ": "Hotel",
+   "lat": -4.302571,
+   "lon": 39.581482,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 236,
+     "fuss": {
+      "m": 399,
+      "min": 5,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060333678",
+   "name": "Diani House,Diani Beach Kenya",
+   "typ": "Hotel",
+   "lat": -4.31112,
+   "lon": 39.57861,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 114,
+     "fuss": {
+      "m": 400,
+      "min": 5,
+      "ziel": "Ali barbours cave"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w244585364",
+   "name": "Flamboyant Boutique Hotel",
+   "typ": "Hotel",
+   "lat": -4.313579,
+   "lon": 39.577664,
+   "sterne": null,
+   "marke": null,
+   "website": "https://flamboyantdiani.com/",
+   "adresse": "Ali Barbours Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 133,
+     "fuss": {
+      "m": 407,
+      "min": 5,
+      "ziel": "Zebra africa safaris"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060520664",
+   "name": "The Bright Star Resort",
+   "typ": "Hotel",
+   "lat": -4.295506,
+   "lon": 39.580416,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 620,
+     "fuss": {
+      "m": 532,
+      "min": 7,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2705339344",
+   "name": "Cinders House",
+   "typ": "Pension",
+   "lat": -4.303508,
+   "lon": 39.5784,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 490,
+     "fuss": {
+      "m": 565,
+      "min": 8,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1457718092",
+   "name": "Simba apartments",
+   "typ": "Pension",
+   "lat": -4.304588,
+   "lon": 39.578876,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 389,
+     "fuss": {
+      "m": 575,
+      "min": 8,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060520662",
+   "name": "Golden Duranta Villas",
+   "typ": "Hotel",
+   "lat": -4.294727,
+   "lon": 39.579647,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 730,
+     "fuss": {
+      "m": 657,
+      "min": 9,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060520663",
+   "name": "HAMI Diani (Paradise) Villas",
+   "typ": "Hotel",
+   "lat": -4.29455,
+   "lon": 39.580055,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 696,
+     "fuss": {
+      "m": 675,
+      "min": 9,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6060243069",
+   "name": "Oasis Diani Villas",
+   "typ": "Hotel",
+   "lat": -4.319451,
+   "lon": 39.56938,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Diani Beach Road, Diani Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 683,
+     "fuss": {
+      "m": 726,
+      "min": 10,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5291962222",
+   "name": "Villa Baobab",
+   "typ": "Hotel",
+   "lat": -4.318947,
+   "lon": 39.566142,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1031,
+     "fuss": {
+      "m": 1112,
+      "min": 16,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10562061751",
+   "name": "Villa Bahati Sun Dream",
+   "typ": "Hotel",
+   "lat": -4.301014,
+   "lon": 39.573688,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1075,
+     "fuss": {
+      "m": 1216,
+      "min": 16,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1132379558",
+   "name": "Pepo huro hostel",
+   "typ": "Hostel",
+   "lat": -4.300989,
+   "lon": 39.572639,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:11Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1185,
+     "fuss": {
+      "m": 1378,
+      "min": 18,
+      "ziel": "Diani Beach"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

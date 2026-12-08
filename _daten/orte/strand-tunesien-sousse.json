@@ -1,0 +1,1360 @@
+{
+ "anker": {
+  "id": "tunesien-sousse",
+  "nische": "strand",
+  "name": "Sousse",
+  "ort": "Tunesien",
+  "ziel": "tunesien",
+  "land": "Tunesien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 35.84,
+   "lon": 10.63,
+   "gefunden": true,
+   "lat_osm": 35.84058,
+   "lon_osm": 10.631774,
+   "ziele": [
+    [
+     35.830616,
+     10.643019
+    ],
+    [
+     35.836475,
+     10.636956
+    ],
+    [
+     35.829888,
+     10.644304
+    ],
+    [
+     35.831467,
+     10.642264
+    ],
+    [
+     35.835505,
+     10.638186
+    ],
+    [
+     35.848313,
+     10.623542
+    ],
+    [
+     35.847386,
+     10.62413
+    ],
+    [
+     35.846144,
+     10.625021
+    ],
+    [
+     35.84261,
+     10.629068
+    ],
+    [
+     35.843715,
+     10.627621
+    ],
+    [
+     35.84058,
+     10.631774
+    ],
+    [
+     35.844349,
+     10.626662
+    ],
+    [
+     35.845247,
+     10.626103
+    ],
+    [
+     35.836918,
+     10.636926
+    ],
+    [
+     35.84058,
+     10.631774
+    ],
+    [
+     35.839052,
+     10.633684
+    ],
+    [
+     35.838986,
+     10.634351
+    ],
+    [
+     35.831784,
+     10.642376
+    ],
+    [
+     35.849472,
+     10.622703
+    ],
+    [
+     35.842124,
+     10.630616
+    ],
+    [
+     35.852246,
+     10.621216
+    ],
+    [
+     35.851375,
+     10.621866
+    ],
+    [
+     35.835601,
+     10.638656
+    ],
+    [
+     35.837326,
+     10.635885
+    ],
+    [
+     35.855317,
+     10.619611
+    ],
+    [
+     35.85517,
+     10.619899
+    ],
+    [
+     35.83064,
+     10.643412
+    ],
+    [
+     35.834815,
+     10.639055
+    ],
+    [
+     35.833876,
+     10.640239
+    ],
+    [
+     35.841464,
+     10.631374
+    ],
+    [
+     35.840122,
+     10.632316
+    ],
+    [
+     35.836289,
+     10.637907
+    ],
+    [
+     35.844474,
+     10.6269
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "strände": 5,
+   "osm_treffer": []
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:49Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n6171645478",
+   "name": "La Gondole",
+   "typ": "Hotel",
+   "lat": 35.835403,
+   "lon": 10.637823,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 35,
+     "fuss": {
+      "m": 32,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w28369634",
+   "name": "Hôtel Marhaba Beach",
+   "typ": "Hotel",
+   "lat": 35.848245,
+   "lon": 10.622845,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.marhabahotels.tn/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 63,
+     "fuss": {
+      "m": 44,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w100439304",
+   "name": "Justinia",
+   "typ": "Hotel",
+   "lat": 35.835183,
+   "lon": 10.637678,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.justinia.com.tn/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 58,
+     "fuss": {
+      "m": 49,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w524912980",
+   "name": "Le Monaco Hôtel & Thalasso",
+   "typ": "Hotel",
+   "lat": 35.845221,
+   "lon": 10.624889,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 103,
+     "fuss": {
+      "m": 68,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w100439289",
+   "name": "Prima Life Karawan",
+   "typ": "Hotel",
+   "lat": 35.835914,
+   "lon": 10.636653,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.primalife-hotels.com/fr/index.php?ids=3&idpd=con&id=3&id_left=8",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 68,
+     "fuss": {
+      "m": 71,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1228056587",
+   "name": "lti El Ksar Resort & Thalasso",
+   "typ": "Hotel",
+   "lat": 35.85106,
+   "lon": 10.620622,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "سوسة",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 117,
+     "fuss": {
+      "m": 98,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6171645479",
+   "name": "Résidence Boujaafar",
+   "typ": "Hotel",
+   "lat": 35.835718,
+   "lon": 10.637476,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 68,
+     "fuss": {
+      "m": 104,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w110566776",
+   "name": "Mövenpick Resort & Marine Spa",
+   "typ": "Hotel",
+   "lat": 35.842962,
+   "lon": 10.626978,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 102,
+     "fuss": {
+      "m": 119,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w100439291",
+   "name": "Tej Marhaba",
+   "typ": "Hotel",
+   "lat": 35.841239,
+   "lon": 10.626245,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelscombined.fr/Hotel/Tej_Marhaba_Hotel_Sousse.htm",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 297,
+     "fuss": {
+      "m": 126,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w524789707",
+   "name": "Hôtel Riadh Palms",
+   "typ": "Hotel",
+   "lat": 35.841371,
+   "lon": 10.629655,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelriadhpalms.com/info/Contact.aspx?user=1066&curr=1&ilng=1&fromdate=06/03/2011&todate=27/03/2011&id=897&idsection=651",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 120,
+     "fuss": {
+      "m": 134,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w111316857",
+   "name": "Hôtel Hill Diar",
+   "typ": "Hotel",
+   "lat": 35.854211,
+   "lon": 10.61855,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 156,
+     "fuss": {
+      "m": 193,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6171645726",
+   "name": "Nawres Beach",
+   "typ": "Hotel",
+   "lat": 35.835501,
+   "lon": 10.636017,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 137,
+     "fuss": {
+      "m": 195,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w106793343",
+   "name": "Jaz Tour Khalef",
+   "typ": "Hotel",
+   "lat": 35.848779,
+   "lon": 10.620302,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.marhabahotels.tn/",
+   "adresse": "سوسة",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 230,
+     "fuss": {
+      "m": 196,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w100439307",
+   "name": "Abou Nawas Nejma Hotel",
+   "typ": "Hotel",
+   "lat": 35.836507,
+   "lon": 10.635673,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.abounawas.com.tn/site/fr/home.php?id_article=1",
+   "adresse": "سوسة",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 93,
+     "fuss": {
+      "m": 198,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4751166923",
+   "name": "Hôtel Royal",
+   "typ": "Hotel",
+   "lat": 35.83387,
+   "lon": 10.638403,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "سوسة",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 120,
+     "fuss": {
+      "m": 201,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6171645476",
+   "name": "Karawan",
+   "typ": "Hotel",
+   "lat": 35.835676,
+   "lon": 10.636329,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 105,
+     "fuss": {
+      "m": 201,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n722309548",
+   "name": "Samara Hotel",
+   "typ": "Hotel",
+   "lat": 35.84278,
+   "lon": 10.623752,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 315,
+     "fuss": {
+      "m": 223,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6171645471",
+   "name": "Riadh Palms",
+   "typ": "Hotel",
+   "lat": 35.840777,
+   "lon": 10.629285,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 192,
+     "fuss": {
+      "m": 233,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6171645470",
+   "name": "El Hana Beach",
+   "typ": "Hotel",
+   "lat": 35.838507,
+   "lon": 10.633156,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.elhana-hotels.com/fr/beach/detail_hb.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 77,
+     "fuss": {
+      "m": 238,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w252745968",
+   "name": "Jungle park",
+   "typ": "Hotel",
+   "lat": 35.851311,
+   "lon": 10.619192,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 210,
+     "fuss": {
+      "m": 242,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w100439296",
+   "name": "Le Printemps",
+   "typ": "Hotel",
+   "lat": 35.83862,
+   "lon": 10.633106,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.travelpod.com/hotel/Le_Printemps-Sousse.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 71,
+     "fuss": {
+      "m": 244,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6171645763",
+   "name": "El Faracha",
+   "typ": "Hotel",
+   "lat": 35.835228,
+   "lon": 10.636343,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 149,
+     "fuss": {
+      "m": 246,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4348338990",
+   "name": "Claridge",
+   "typ": "Hotel",
+   "lat": 35.830064,
+   "lon": 10.640372,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "سوسة",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 231,
+     "fuss": {
+      "m": 311,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w357284885",
+   "name": "Sousse Pearl Marriott Resort & Spa",
+   "typ": "Hotel",
+   "lat": 35.839827,
+   "lon": 10.630625,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.marriott.com/fr/hotels/mirms-sousse-pearl-marriott-resort-and-spa",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 133,
+     "fuss": {
+      "m": 325,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6171645469",
+   "name": "Chems el Hana",
+   "typ": "Hotel",
+   "lat": 35.839712,
+   "lon": 10.630619,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 142,
+     "fuss": {
+      "m": 328,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w524912514",
+   "name": "Hôtel Marabout",
+   "typ": "Hotel",
+   "lat": 35.844307,
+   "lon": 10.625454,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 109,
+     "fuss": {
+      "m": 335,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w524914091",
+   "name": "Royal Beach",
+   "typ": "Hotel",
+   "lat": 35.845162,
+   "lon": 10.625454,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 59,
+     "fuss": {
+      "m": 338,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11965351798",
+   "name": "Hotel Residence Momia",
+   "typ": "Hotel",
+   "lat": 35.830715,
+   "lon": 10.639837,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "نهج الرمادة, Sousse",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 234,
+     "fuss": {
+      "m": 398,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6171645468",
+   "name": "Résidence",
+   "typ": "Hotel",
+   "lat": 35.83939,
+   "lon": 10.631643,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 102,
+     "fuss": {
+      "m": 398,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w659189632",
+   "name": "Sousse Palace",
+   "typ": "Hotel",
+   "lat": 35.830914,
+   "lon": 10.641609,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.shdthotels.com/index.php/soussepalace",
+   "adresse": "سوسة",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 85,
+     "fuss": {
+      "m": 462,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2587787100",
+   "name": "Hôtel Tej Marhaba",
+   "typ": "Hotel",
+   "lat": 35.840589,
+   "lon": 10.625775,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.marhabahotels.tn/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 372,
+     "fuss": {
+      "m": 606,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w252745978",
+   "name": "Hôtel Marhaba Club",
+   "typ": "Hotel",
+   "lat": 35.845206,
+   "lon": 10.622974,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.marhabahotels.tn/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 212,
+     "fuss": {
+      "m": 607,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2510597551",
+   "name": "Hotel Medina",
+   "typ": "Hotel",
+   "lat": 35.826423,
+   "lon": 10.639409,
+   "sterne": null,
+   "marke": null,
+   "website": "hotel-Medina.com",
+   "adresse": "نهج عثمان عثمان 15, 4000 سوسة",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 569,
+     "fuss": {
+      "m": 656,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w28241342",
+   "name": "Hôtel Marhaba",
+   "typ": "Hotel",
+   "lat": 35.846971,
+   "lon": 10.621617,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.marhabahotels.tn/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 229,
+     "fuss": {
+      "m": 675,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6835538786",
+   "name": "Hotel Gabes",
+   "typ": "Hotel",
+   "lat": 35.826137,
+   "lon": 10.639177,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 607,
+     "fuss": {
+      "m": 702,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11141704906",
+   "name": "emira hotel",
+   "typ": "Hotel",
+   "lat": 35.825533,
+   "lon": 10.639866,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 628,
+     "fuss": {
+      "m": 709,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9316117718",
+   "name": "Hôtel Paris",
+   "typ": "Hotel",
+   "lat": 35.828166,
+   "lon": 10.639723,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 403,
+     "fuss": {
+      "m": 741,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141257763",
+   "name": "Kaiser",
+   "typ": "Hotel",
+   "lat": 35.839739,
+   "lon": 10.624328,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 533,
+     "fuss": {
+      "m": 744,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r20400406",
+   "name": "Dar Shams",
+   "typ": "Pension",
+   "lat": 35.826992,
+   "lon": 10.638267,
+   "sterne": null,
+   "marke": null,
+   "website": "https://darshamsde.hotelsousse.net/fr/",
+   "adresse": null,
+   "zimmer": "7",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 588,
+     "fuss": {
+      "m": 777,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3416129100",
+   "name": "Emira",
+   "typ": "Hotel",
+   "lat": 35.824994,
+   "lon": 10.639672,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "نهج فرنسا 52, سوسة",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 686,
+     "fuss": {
+      "m": 794,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7053499385",
+   "name": "Occidental Sousse Marhaba",
+   "typ": "Hotel",
+   "lat": 35.847156,
+   "lon": 10.621229,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.barcelo.com/fr/occidental-hotels/hotels/tunisie/sousse/occidental-sousse-marhaba/",
+   "adresse": "2011 شارع 14 جانفي",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 245,
+     "fuss": {
+      "m": 807,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12261070101",
+   "name": "Dar Antonia",
+   "typ": "Hotel",
+   "lat": 35.823687,
+   "lon": 10.639326,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 823,
+     "fuss": {
+      "m": 941,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4593505590",
+   "name": "Résidence Bel Air",
+   "typ": "Hotel",
+   "lat": 35.842343,
+   "lon": 10.61767,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 786,
+     "fuss": {
+      "m": 964,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

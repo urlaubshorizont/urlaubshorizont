@@ -1,0 +1,2227 @@
+{
+ "anker": {
+  "id": "kreta-hersonissos",
+  "nische": "strand",
+  "name": "Hersonissos",
+  "ort": "Kreta",
+  "ziel": "kreta",
+  "land": "Griechenland"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 35.318,
+   "lon": 25.388,
+   "gefunden": true,
+   "lat_osm": 35.318732,
+   "lon_osm": 25.391727,
+   "ziele": [
+    [
+     35.3131,
+     25.398825
+    ],
+    [
+     35.313535,
+     25.397969
+    ],
+    [
+     35.316344,
+     25.394549
+    ],
+    [
+     35.316337,
+     25.394648
+    ],
+    [
+     35.3131,
+     25.398825
+    ],
+    [
+     35.309057,
+     25.404464
+    ],
+    [
+     35.316802,
+     25.39331
+    ],
+    [
+     35.312718,
+     25.399832
+    ],
+    [
+     35.318732,
+     25.391727
+    ],
+    [
+     35.308346,
+     25.405171
+    ],
+    [
+     35.309057,
+     25.404464
+    ],
+    [
+     35.317895,
+     25.392198
+    ],
+    [
+     35.323206,
+     25.389512
+    ],
+    [
+     35.323154,
+     25.389913
+    ],
+    [
+     35.335295,
+     25.384205
+    ],
+    [
+     35.333979,
+     25.384474
+    ],
+    [
+     35.322806,
+     25.390665
+    ],
+    [
+     35.322901,
+     25.391039
+    ],
+    [
+     35.31876,
+     25.391734
+    ],
+    [
+     35.3378,
+     25.381022
+    ],
+    [
+     35.324261,
+     25.387585
+    ],
+    [
+     35.329321,
+     25.386944
+    ],
+    [
+     35.330848,
+     25.385556
+    ],
+    [
+     35.322279,
+     25.391855
+    ],
+    [
+     35.328057,
+     25.386525
+    ],
+    [
+     35.308063,
+     25.406118
+    ],
+    [
+     35.337579,
+     25.382175
+    ],
+    [
+     35.331658,
+     25.385025
+    ],
+    [
+     35.331658,
+     25.385025
+    ],
+    [
+     35.325096,
+     25.387163
+    ],
+    [
+     35.323739,
+     25.388522
+    ],
+    [
+     35.338303,
+     25.376701
+    ],
+    [
+     35.338412,
+     25.376711
+    ],
+    [
+     35.337872,
+     25.379838
+    ],
+    [
+     35.339006,
+     25.370214
+    ],
+    [
+     35.339346,
+     25.371891
+    ],
+    [
+     35.307952,
+     25.406212
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Star Beach",
+    "",
+    "",
+    "",
+    "Star Beach",
+    "Star Beach",
+    "",
+    "",
+    "",
+    "",
+    "Saradari Nude Beach",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "strände": 22,
+   "osm_treffer": [
+    "Saradari Nude Beach",
+    "Star Beach"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:15Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n3687000022",
+   "name": "Maragakis Hotel",
+   "typ": "Hotel",
+   "lat": 35.317754,
+   "lon": 25.391928,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 29,
+     "fuss": {
+      "m": 19,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1621612224",
+   "name": "Villa Sonia",
+   "typ": "Hotel",
+   "lat": 35.32264,
+   "lon": 25.390629,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.villa-sonia.com/",
+   "adresse": "Navarchou Nearchou 18, 70014",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 19,
+     "fuss": {
+      "m": 21,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w444122582",
+   "name": "Star Beach Village",
+   "typ": "Hotel",
+   "lat": 35.307665,
+   "lon": 25.405956,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 39,
+     "fuss": {
+      "m": 36,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w555720259",
+   "name": "Zorbas",
+   "typ": "Hotel",
+   "lat": 35.322446,
+   "lon": 25.391397,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 46,
+     "fuss": {
+      "m": 39,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1769833409",
+   "name": "Alia Club",
+   "typ": "Hotel",
+   "lat": 35.322437,
+   "lon": 25.390757,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.aliaclub.gr/",
+   "adresse": "Navarchou Nearchou 20, 70014",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 42,
+     "fuss": {
+      "m": 40,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1109176621",
+   "name": "Glaros Beach Hotel",
+   "typ": "Hotel",
+   "lat": 35.312987,
+   "lon": 25.397852,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.glaroshotel.com",
+   "adresse": "Μπουμπουλίνας 5, 70014",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 62,
+     "fuss": {
+      "m": 49,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w301061161",
+   "name": "Kahlua Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 35.316264,
+   "lon": 25.393847,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 64,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1967388189",
+   "name": "Hersonissos Maris",
+   "typ": "Hotel",
+   "lat": 35.328405,
+   "lon": 25.386226,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.hersotels.gr/hotels/hersonissos-maris",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 47,
+     "fuss": {
+      "m": 70,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7781391751",
+   "name": "Arlen Beach Hotel",
+   "typ": "Hotel",
+   "lat": 35.313882,
+   "lon": 25.397266,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 75,
+     "fuss": {
+      "m": 83,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w613104802",
+   "name": "Kassavetis Center - Hotel Studios & Apartments",
+   "typ": "Hotel",
+   "lat": 35.318217,
+   "lon": 25.391122,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 86,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4677999894",
+   "name": "Infinity Blue Boutique Hotel and Spa",
+   "typ": "Hotel",
+   "lat": 35.322429,
+   "lon": 25.389035,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Dedalou 9, 70014 Hersonissos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 97,
+     "fuss": {
+      "m": 94,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5373613288",
+   "name": "Evelin Beach",
+   "typ": "Hotel",
+   "lat": 35.312216,
+   "lon": 25.398613,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 100,
+     "fuss": {
+      "m": 95,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w241556681",
+   "name": "Creta Maris Beach Resort",
+   "typ": "Hotel",
+   "lat": 35.323696,
+   "lon": 25.387618,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.cretamaris.gr",
+   "adresse": "70014 Hersonissos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 63,
+     "fuss": {
+      "m": 102,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4451357589",
+   "name": "Pela Maria",
+   "typ": "Hotel",
+   "lat": 35.312575,
+   "lon": 25.397385,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pelamariahotel.com/",
+   "adresse": "Ελευθερίου Βενιζέλου 177, 70014",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 119,
+     "fuss": {
+      "m": 106,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4230466327",
+   "name": "Golden Beach Hotel",
+   "typ": "Hotel",
+   "lat": 35.312,
+   "lon": 25.398698,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 123,
+     "fuss": {
+      "m": 109,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4349060594",
+   "name": "Heraklion Diving Center",
+   "typ": "Pension",
+   "lat": 35.329703,
+   "lon": 25.386481,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 60,
+     "fuss": {
+      "m": 120,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r6953770",
+   "name": "Creta Maris Beach Resort",
+   "typ": "Hotel",
+   "lat": 35.324247,
+   "lon": 25.385999,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "http://www.maris.gr/creta.aspx",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 142,
+     "fuss": {
+      "m": 128,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4391423791",
+   "name": "Neptune apts",
+   "typ": "Hotel",
+   "lat": 35.311547,
+   "lon": 25.400463,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 142,
+     "fuss": {
+      "m": 130,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5576982106",
+   "name": "Mari Kristin",
+   "typ": "Hotel",
+   "lat": 35.312383,
+   "lon": 25.397801,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 122,
+     "fuss": {
+      "m": 131,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w242404441",
+   "name": "Aquis Silva Beach Hotel",
+   "typ": "Hotel",
+   "lat": 35.311857,
+   "lon": 25.399564,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Eleftheriou Venizelou 193, 70014",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 99,
+     "fuss": {
+      "m": 134,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5949542485",
+   "name": "Star Beach Village & Water Park",
+   "typ": "Hotel",
+   "lat": 35.307339,
+   "lon": 25.404712,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 119,
+     "fuss": {
+      "m": 138,
+      "min": 2,
+      "ziel": "Star Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3070296937",
+   "name": "Dimitrion",
+   "typ": "Hotel",
+   "lat": 35.315588,
+   "lon": 25.393191,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 135,
+     "fuss": {
+      "m": 145,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n417582584",
+   "name": "Aldemar Knossos Royal",
+   "typ": "Hotel",
+   "lat": 35.335276,
+   "lon": 25.383332,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 155,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14287327858",
+   "name": "Harma Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 35.313881,
+   "lon": 25.396532,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.harmahotel.com/",
+   "adresse": "NAVARINOU 10, 70014 CHERSONISSOS",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 136,
+     "fuss": {
+      "m": 178,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4243485023",
+   "name": "Heronissos Hotel",
+   "typ": "Hotel",
+   "lat": 35.321168,
+   "lon": 25.390569,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.hersotels.gr/hotels/heronissos-hotel",
+   "adresse": "Filonidou Zotou 14, 70014",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 170,
+     "fuss": {
+      "m": 183,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n915930998",
+   "name": "Albatros Spa & Resort Hotel",
+   "typ": "Hotel",
+   "lat": 35.322143,
+   "lon": 25.38852,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.albatros.gr/",
+   "adresse": null,
+   "zimmer": "206",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 149,
+     "fuss": {
+      "m": 185,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1945325118",
+   "name": "Sergios",
+   "typ": "Hotel",
+   "lat": 35.311875,
+   "lon": 25.397686,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ελευθερίου Βενιζέλου 180, 70014 Λιμένας Χερσονήσου",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 171,
+     "fuss": {
+      "m": 203,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w555186488",
+   "name": "Thalia Hotel",
+   "typ": "Hotel",
+   "lat": 35.312015,
+   "lon": 25.397407,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 176,
+     "fuss": {
+      "m": 206,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4230466911",
+   "name": "Hotel Evelyn",
+   "typ": "Hotel",
+   "lat": 35.312185,
+   "lon": 25.398165,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 118,
+     "fuss": {
+      "m": 215,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w767531066",
+   "name": "Porto Greco Village Beach Hotel",
+   "typ": "Hotel",
+   "lat": 35.310794,
+   "lon": 25.400909,
+   "sterne": 4.0,
+   "marke": "Cosmhotel",
+   "website": "https://www.portogrecovillage.com",
+   "adresse": "Kolokotroni 1, 70014 Hersonissos",
+   "zimmer": "316",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 235,
+     "fuss": {
+      "m": 219,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4986210221",
+   "name": "Serenity Spritz",
+   "typ": "Hotel",
+   "lat": 35.31523,
+   "lon": 25.396585,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 215,
+     "fuss": {
+      "m": 221,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3089032792",
+   "name": "Velissarios Hotel",
+   "typ": "Hotel",
+   "lat": 35.31177,
+   "lon": 25.397844,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 173,
+     "fuss": {
+      "m": 222,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13042567800",
+   "name": "Voula",
+   "typ": "Hotel",
+   "lat": 35.314895,
+   "lon": 25.393216,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 201,
+     "fuss": {
+      "m": 222,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4243478891",
+   "name": "Indigo Inn Casa Hotel",
+   "typ": "Hotel",
+   "lat": 35.313043,
+   "lon": 25.395953,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.indigoinncasa.gr/",
+   "adresse": "Eleftheriou Venizelou 1, 70014",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 191,
+     "fuss": {
+      "m": 224,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14287327871",
+   "name": "Indigo Suites Collection Adults Only",
+   "typ": "Hotel",
+   "lat": 35.31273,
+   "lon": 25.39627,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.indigosuitescollection.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 178,
+     "fuss": {
+      "m": 232,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1913671524",
+   "name": "Floral",
+   "typ": "Hotel",
+   "lat": 35.31281,
+   "lon": 25.396074,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 190,
+     "fuss": {
+      "m": 234,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w472887495",
+   "name": "Elmi Suites Beach Hotel",
+   "typ": "Hotel",
+   "lat": 35.310661,
+   "lon": 25.400641,
+   "sterne": 4.0,
+   "marke": "CosmHotel",
+   "website": "https://www.elmisuites.com",
+   "adresse": "Kolokotroni 2, 70014 Hersonissos",
+   "zimmer": "38",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 240,
+     "fuss": {
+      "m": 236,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w472821040",
+   "name": "Iro",
+   "typ": "Hotel",
+   "lat": 35.311762,
+   "lon": 25.397224,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 208,
+     "fuss": {
+      "m": 238,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12864092624",
+   "name": "Petra Beach Hotel",
+   "typ": "Hotel",
+   "lat": 35.314898,
+   "lon": 25.396092,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.petrabeach.gr",
+   "adresse": "70014 CHERSONISSOS",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 207,
+     "fuss": {
+      "m": 245,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14249653452",
+   "name": "San Antonio Boutique Hotel & Spa",
+   "typ": "Hotel",
+   "lat": 35.314448,
+   "lon": 25.395661,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Eleftheriou Venizelou 137",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 229,
+     "fuss": {
+      "m": 269,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5161704021",
+   "name": "Serenity Blue Hotel",
+   "typ": "Hotel",
+   "lat": 35.315036,
+   "lon": 25.396538,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.serenitybluehotel.com",
+   "adresse": "Machis Kritis street 60, 70014",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 211,
+     "fuss": {
+      "m": 271,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1973040458",
+   "name": "Central Hotel Hersonissos",
+   "typ": "Hotel",
+   "lat": 35.314312,
+   "lon": 25.39281,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 276,
+     "fuss": {
+      "m": 296,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13042567799",
+   "name": "Agrabella",
+   "typ": "Hotel",
+   "lat": 35.316242,
+   "lon": 25.38984,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 282,
+     "fuss": {
+      "m": 304,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1973040455",
+   "name": "Adamakis",
+   "typ": "Hotel",
+   "lat": 35.314128,
+   "lon": 25.392778,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 294,
+     "fuss": {
+      "m": 315,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12219121601",
+   "name": "Cook's Club Hersonisos",
+   "typ": "Hotel",
+   "lat": 35.314262,
+   "lon": 25.394328,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 232,
+     "fuss": {
+      "m": 317,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6738886512",
+   "name": "Marianna Hotel",
+   "typ": "Hotel",
+   "lat": 35.321231,
+   "lon": 25.388518,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 237,
+     "fuss": {
+      "m": 322,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6854587342",
+   "name": "Haris apartments",
+   "typ": "Hotel",
+   "lat": 35.318558,
+   "lon": 25.388634,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 281,
+     "fuss": {
+      "m": 328,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n960306230",
+   "name": "Anna Maria Apartments",
+   "typ": "Hotel",
+   "lat": 35.334443,
+   "lon": 25.381474,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 265,
+     "fuss": {
+      "m": 354,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4265118890",
+   "name": "Athina Inn",
+   "typ": "Hotel",
+   "lat": 35.314107,
+   "lon": 25.396162,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Theotokopoulou 8, 70014",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 176,
+     "fuss": {
+      "m": 360,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1973040461",
+   "name": "Michalis Apts",
+   "typ": "Hotel",
+   "lat": 35.313921,
+   "lon": 25.394915,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 270,
+     "fuss": {
+      "m": 363,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n923957784",
+   "name": "Chrysalis Apartments",
+   "typ": "Hotel",
+   "lat": 35.331398,
+   "lon": 25.383914,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 105,
+     "fuss": {
+      "m": 367,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w471591035",
+   "name": "Eri Beach & Village",
+   "typ": "Hotel",
+   "lat": 35.309511,
+   "lon": 25.403425,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 107,
+     "fuss": {
+      "m": 412,
+      "min": 5,
+      "ziel": "Star Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n417575916",
+   "name": "Mitsis Royal Mare",
+   "typ": "Hotel",
+   "lat": 35.334613,
+   "lon": 25.379716,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.mitsis.com/en/hotels/royal-mare",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 363,
+     "fuss": {
+      "m": 438,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8361140096",
+   "name": "Elina Apartments",
+   "typ": "Hotel",
+   "lat": 35.318809,
+   "lon": 25.38752,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 382,
+     "fuss": {
+      "m": 448,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1553370492",
+   "name": "Star Beach City",
+   "typ": "Hotel",
+   "lat": 35.306789,
+   "lon": 25.403376,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 238,
+     "fuss": {
+      "m": 450,
+      "min": 6,
+      "ziel": "Star Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4231935796",
+   "name": "Hersonissos Village",
+   "typ": "Hotel",
+   "lat": 35.328373,
+   "lon": 25.382803,
+   "sterne": null,
+   "marke": "Hersonissos Group Hotels",
+   "website": "https://www.hersotels.gr/",
+   "adresse": "Solomou 12, 700 14 Χερσόνησος",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 339,
+     "fuss": {
+      "m": 484,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w377944552",
+   "name": "Annabelle Beach Resort",
+   "typ": "Hotel",
+   "lat": 35.336035,
+   "lon": 25.381396,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.annabellebeachresort.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 186,
+     "fuss": {
+      "m": 543,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w444122586",
+   "name": "Imperial Belvedere",
+   "typ": "Hotel",
+   "lat": 35.304789,
+   "lon": 25.401346,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.belvederehotels.net/imperial-belvedere-3/",
+   "adresse": null,
+   "zimmer": "341",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 526,
+     "fuss": {
+      "m": 711,
+      "min": 9,
+      "ziel": "Star Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w444156463",
+   "name": "Adams",
+   "typ": "Hotel",
+   "lat": 35.308133,
+   "lon": 25.400493,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 375,
+     "fuss": {
+      "m": 747,
+      "min": 10,
+      "ziel": "Star Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w471652469",
+   "name": "Nikolas Villas",
+   "typ": "Hotel",
+   "lat": 35.305894,
+   "lon": 25.401256,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 448,
+     "fuss": {
+      "m": 749,
+      "min": 10,
+      "ziel": "Star Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4239913589",
+   "name": "Golden Dream Apartments",
+   "typ": "Hotel",
+   "lat": 35.333566,
+   "lon": 25.3799,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Anissaras, 70014",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 417,
+     "fuss": {
+      "m": 759,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5969030581",
+   "name": "Casa Bianca Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 35.306844,
+   "lon": 25.393076,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Agiou Vasileiou",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 866,
+     "fuss": {
+      "m": 974,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7975014790",
+   "name": "Villa Elite",
+   "typ": "Hotel",
+   "lat": 35.306862,
+   "lon": 25.392202,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 908,
+     "fuss": {
+      "m": 1034,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w557141344",
+   "name": "Galaxy Villas",
+   "typ": "Hotel",
+   "lat": 35.306756,
+   "lon": 25.394147,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "70014 Koutouloufari",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 823,
+     "fuss": {
+      "m": 1127,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w623042483",
+   "name": "Evalia Apartments",
+   "typ": "Hotel",
+   "lat": 35.330058,
+   "lon": 25.373279,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.evalia.gr",
+   "adresse": "70014",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 968,
+     "fuss": {
+      "m": 1158,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2360693215",
+   "name": "The Village Holiday Club",
+   "typ": "Hotel",
+   "lat": 35.306433,
+   "lon": 25.391263,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 997,
+     "fuss": {
+      "m": 1168,
+      "min": 16
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w623042481",
+   "name": "Panorama Sea View Studio & Apartments",
+   "typ": "Hotel",
+   "lat": 35.330711,
+   "lon": 25.371541,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 930,
+     "fuss": {
+      "m": 1238,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1635176330",
+   "name": "Astra Village",
+   "typ": "Hotel",
+   "lat": 35.307029,
+   "lon": 25.390513,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 990,
+     "fuss": {
+      "m": 1278,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4217155991",
+   "name": "Dream Apartments",
+   "typ": "Hotel",
+   "lat": 35.307578,
+   "lon": 25.38873,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1068,
+     "fuss": {
+      "m": 1361,
+      "min": 18
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w472073349",
+   "name": "Marni village",
+   "typ": "Hotel",
+   "lat": 35.304458,
+   "lon": 25.395864,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.marnivillage.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 933,
+     "fuss": {
+      "m": 1478,
+      "min": 20,
+      "ziel": "Star Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w971988185",
+   "name": "Amazones Village Suites",
+   "typ": "Hotel",
+   "lat": 35.307598,
+   "lon": 25.383907,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1332,
+     "fuss": {
+      "m": 1542,
+      "min": 21
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w971988188",
+   "name": "Kalimera Village",
+   "typ": "Hotel",
+   "lat": 35.307492,
+   "lon": 25.384661,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1299,
+     "fuss": {
+      "m": 1568,
+      "min": 21
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1635176353",
+   "name": "Asterias Village Resort",
+   "typ": "Hotel",
+   "lat": 35.307885,
+   "lon": 25.386867,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Europis 59, 70014 Piskopiano",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1151,
+     "fuss": {
+      "m": 1586,
+      "min": 21
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8996119091",
+   "name": "Driades Piskopiano",
+   "typ": "Hotel",
+   "lat": 35.30689,
+   "lon": 25.383949,
+   "sterne": 4.0,
+   "marke": "Checkin",
+   "website": "https://www.driadesapts.gr/en/",
+   "adresse": "Πισκοπιανό",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:15Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1391,
+     "fuss": {
+      "m": 1612,
+      "min": 21
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

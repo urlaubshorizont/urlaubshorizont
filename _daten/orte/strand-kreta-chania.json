@@ -1,0 +1,3720 @@
+{
+ "anker": {
+  "id": "kreta-chania",
+  "nische": "strand",
+  "name": "Chania",
+  "ort": "Kreta",
+  "ziel": "kreta",
+  "land": "Griechenland"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 35.517,
+   "lon": 24.017,
+   "gefunden": true,
+   "lat_osm": 35.517474,
+   "lon_osm": 24.010442,
+   "ziele": [
+    [
+     35.517474,
+     24.010442
+    ],
+    [
+     35.519728,
+     24.023047
+    ],
+    [
+     35.515141,
+     24.008239
+    ],
+    [
+     35.519848,
+     24.02383
+    ],
+    [
+     35.513257,
+     24.00551
+    ],
+    [
+     35.515906,
+     24.027908
+    ],
+    [
+     35.513473,
+     24.005525
+    ],
+    [
+     35.515912,
+     24.028039
+    ],
+    [
+     35.514372,
+     24.007311
+    ],
+    [
+     35.515405,
+     24.008011
+    ],
+    [
+     35.513995,
+     24.006529
+    ],
+    [
+     35.516591,
+     24.03117
+    ],
+    [
+     35.514641,
+     24.007428
+    ],
+    [
+     35.516655,
+     24.032278
+    ],
+    [
+     35.516002,
+     24.029201
+    ],
+    [
+     35.512988,
+     24.002917
+    ],
+    [
+     35.513114,
+     24.004414
+    ],
+    [
+     35.511403,
+     23.995982
+    ],
+    [
+     35.511131,
+     23.994901
+    ],
+    [
+     35.511371,
+     23.997716
+    ],
+    [
+     35.511725,
+     23.998362
+    ],
+    [
+     35.513195,
+     24.003304
+    ],
+    [
+     35.512972,
+     24.002909
+    ],
+    [
+     35.521694,
+     24.040977
+    ],
+    [
+     35.516591,
+     24.03117
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "Nea Chora beach",
+    "",
+    "Nea Chora beach",
+    "Παραλία Κούμ Καπί (Kum Kapisi)",
+    "Nea Chora beach",
+    "Παραλία Κούμ Καπί (Kum Kapisi)",
+    "Nea Chora beach",
+    "Nea Chora beach",
+    "Nea Chora beach",
+    "",
+    "Nea Chora beach",
+    "",
+    "Παραλία Κούμ Καπί (Kum Kapisi)",
+    "",
+    "Nea Chora beach",
+    "",
+    "Aptera",
+    "",
+    "",
+    "Nea Chora beach",
+    "",
+    "",
+    ""
+   ],
+   "strände": 16,
+   "osm_treffer": [
+    "Aptera",
+    "Nea Chora beach",
+    "Παραλία Κούμ Καπί (Kum Kapisi)"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:19Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w156835970",
+   "name": "Christina Beach Hotel",
+   "typ": "Hotel",
+   "lat": 35.512864,
+   "lon": 24.005221,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 51,
+     "fuss": {
+      "m": 36,
+      "min": 1,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7666952743",
+   "name": "Magia Apartments",
+   "typ": "Hotel",
+   "lat": 35.512896,
+   "lon": 24.005688,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Αντώνη Αρετάκη 6",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 43,
+     "fuss": {
+      "m": 40,
+      "min": 1,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165559",
+   "name": "Katerina",
+   "typ": "Pension",
+   "lat": 35.513334,
+   "lon": 24.006336,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 75,
+     "fuss": {
+      "m": 67,
+      "min": 1,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165551",
+   "name": "Hotel Frini",
+   "typ": "Hotel",
+   "lat": 35.513198,
+   "lon": 24.00621,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 80,
+      "min": 1,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165561",
+   "name": "Klinakis Hotel",
+   "typ": "Hotel",
+   "lat": 35.512823,
+   "lon": 24.003443,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 43,
+     "fuss": {
+      "m": 84,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165523",
+   "name": "Candia Hotel",
+   "typ": "Hotel",
+   "lat": 35.514674,
+   "lon": 24.008846,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 76,
+     "fuss": {
+      "m": 93,
+      "min": 1,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w376825946",
+   "name": "Melani Apartments",
+   "typ": "Hotel",
+   "lat": 35.512632,
+   "lon": 24.002727,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Σελίνου Τέρμα(End)",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 41,
+     "fuss": {
+      "m": 93,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3802090156",
+   "name": "Elena Beach",
+   "typ": "Hotel",
+   "lat": 35.513177,
+   "lon": 24.005969,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 42,
+     "fuss": {
+      "m": 97,
+      "min": 1,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165589",
+   "name": "Posidonio Hotel",
+   "typ": "Hotel",
+   "lat": 35.513087,
+   "lon": 24.006064,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 54,
+     "fuss": {
+      "m": 98,
+      "min": 1,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w984828898",
+   "name": "Chania Flair Boutique Hotel, Tapestry Collection by Hilton",
+   "typ": "Hotel",
+   "lat": 35.515198,
+   "lon": 24.00895,
+   "sterne": null,
+   "marke": "Tapestry Collection by Hilton",
+   "website": "https://www.hilton.com/en/hotels/herchup-chania-flair-boutique-hotel",
+   "adresse": "Petrof 61, 731 31 Nea Chora, Chania",
+   "zimmer": "34",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 65,
+     "fuss": {
+      "m": 100,
+      "min": 1,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165585",
+   "name": "Pandohio studios",
+   "typ": "Hotel",
+   "lat": 35.514578,
+   "lon": 24.008185,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 63,
+     "fuss": {
+      "m": 108,
+      "min": 1,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165594",
+   "name": "Semeli studios",
+   "typ": "Hotel",
+   "lat": 35.515867,
+   "lon": 24.009209,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 119,
+     "fuss": {
+      "m": 118,
+      "min": 2,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3802084694",
+   "name": "Christina Beach",
+   "typ": "Hotel",
+   "lat": 35.512596,
+   "lon": 24.0051,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 82,
+     "fuss": {
+      "m": 130,
+      "min": 2,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165511",
+   "name": "Arocaria luxe rooms",
+   "typ": "Hotel",
+   "lat": 35.51598,
+   "lon": 24.009196,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 125,
+     "fuss": {
+      "m": 131,
+      "min": 2,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165550",
+   "name": "Hotel Danaos",
+   "typ": "Hotel",
+   "lat": 35.513781,
+   "lon": 24.00691,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 42,
+     "fuss": {
+      "m": 138,
+      "min": 2,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2297728360",
+   "name": "Porto Veneziano Hotel",
+   "typ": "Hotel",
+   "lat": 35.518866,
+   "lon": 24.022863,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 97,
+     "fuss": {
+      "m": 151,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165571",
+   "name": "Minos Studios",
+   "typ": "Hotel",
+   "lat": 35.514298,
+   "lon": 24.008864,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 109,
+     "fuss": {
+      "m": 153,
+      "min": 2,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165507",
+   "name": "Anika Apartment",
+   "typ": "Hotel",
+   "lat": 35.513952,
+   "lon": 24.007061,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 48,
+     "fuss": {
+      "m": 161,
+      "min": 2,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w563646808",
+   "name": "Youth Hostel Chania",
+   "typ": "Hostel",
+   "lat": 35.515786,
+   "lon": 24.031692,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.chaniahostel.gr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 101,
+     "fuss": {
+      "m": 162,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11067528206",
+   "name": "Riviera Suites",
+   "typ": "Hotel",
+   "lat": 35.518558,
+   "lon": 24.022626,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 136,
+     "fuss": {
+      "m": 164,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3802093590",
+   "name": "Iro Appartments",
+   "typ": "Pension",
+   "lat": 35.513622,
+   "lon": 24.007114,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 67,
+     "fuss": {
+      "m": 192,
+      "min": 3,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5011935121",
+   "name": "Ontas",
+   "typ": "Hotel",
+   "lat": 35.518062,
+   "lon": 24.023401,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 202,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6631387296",
+   "name": "Evelyn’s House",
+   "typ": "Pension",
+   "lat": 35.516072,
+   "lon": 24.032768,
+   "sterne": null,
+   "marke": null,
+   "website": "http://evelyns-house-apartment-chania.chania-crete-hotels.com",
+   "adresse": "Ερυθρού Σταυρού 5",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 214,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3645165553",
+   "name": "Ideon family Hotel",
+   "typ": "Hotel",
+   "lat": 35.515591,
+   "lon": 24.010243,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 220,
+      "min": 3,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w907479757",
+   "name": "Domes Zeen Chania, a Luxury Collection Resort, Crete",
+   "typ": "Hotel",
+   "lat": 35.509505,
+   "lon": 23.996297,
+   "sterne": null,
+   "marke": "The Luxury Collection",
+   "website": "https://domesresorts.com/domeszeenchania/",
+   "adresse": "Απτερων, 73100 Chania",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 213,
+     "fuss": {
+      "m": 248,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1356368089",
+   "name": "Constantino's Studios",
+   "typ": "Pension",
+   "lat": 35.513365,
+   "lon": 24.008329,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 145,
+     "fuss": {
+      "m": 270,
+      "min": 4,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5046634064",
+   "name": "Blue Studios",
+   "typ": "Pension",
+   "lat": 35.515698,
+   "lon": 24.028168,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Πάροδος Αγίας Λαύρας 9-11",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 27,
+     "fuss": {
+      "m": 271,
+      "min": 4,
+      "ziel": "Παραλία Κούμ Καπί (Kum Kapisi)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13243037327",
+   "name": "Hyperion",
+   "typ": "Hotel",
+   "lat": 35.515138,
+   "lon": 24.02931,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ελευθερίου Βενιζέλου 75-79, 73132 Χανιά",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 97,
+     "fuss": {
+      "m": 290,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5046632204",
+   "name": "Julies Studios",
+   "typ": "Pension",
+   "lat": 35.515323,
+   "lon": 24.028243,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "1ο πάροδος Αγίας Λαύρας 9-11",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 68,
+     "fuss": {
+      "m": 291,
+      "min": 4,
+      "ziel": "Παραλία Κούμ Καπί (Kum Kapisi)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4946166521",
+   "name": "Evans House",
+   "typ": "Hotel",
+   "lat": 35.515066,
+   "lon": 24.027319,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 108,
+     "fuss": {
+      "m": 321,
+      "min": 4,
+      "ziel": "Παραλία Κούμ Καπί (Kum Kapisi)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3113277738",
+   "name": "Falassarna Hotel Φαλάσαρνα",
+   "typ": "Hotel",
+   "lat": 35.512088,
+   "lon": 24.006962,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Οδός Μονής ωνιάς, 73100",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 185,
+     "fuss": {
+      "m": 321,
+      "min": 4,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w506009024",
+   "name": "Kriti Hotel",
+   "typ": "Hotel",
+   "lat": 35.51544,
+   "lon": 24.024907,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "98",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 277,
+     "fuss": {
+      "m": 340,
+      "min": 5,
+      "ziel": "Παραλία Κούμ Καπί (Kum Kapisi)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10926388807",
+   "name": "Tasos Seagull Apartments",
+   "typ": "Pension",
+   "lat": 35.511383,
+   "lon": 24.00722,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Λαφονησίου 15, Χανιά",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 260,
+     "fuss": {
+      "m": 343,
+      "min": 5,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2000783415",
+   "name": "Argo Beach",
+   "typ": "Pension",
+   "lat": 35.517117,
+   "lon": 24.024764,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.argo-beach.gr/index.php/en/",
+   "adresse": "Ακτή Μιαούλη 1, 73100",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 315,
+     "fuss": {
+      "m": 352,
+      "min": 5,
+      "ziel": "Παραλία Κούμ Καπί (Kum Kapisi)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w876311477",
+   "name": "SanSal Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 35.517612,
+   "lon": 24.012847,
+   "sterne": null,
+   "marke": null,
+   "website": "https://sansal.gr",
+   "adresse": "Akti Kanari, 73131 Chania",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 218,
+     "fuss": {
+      "m": 352,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13962826001",
+   "name": "Hilton Chania Old Town Resort & Spa",
+   "typ": "Hotel",
+   "lat": 35.517511,
+   "lon": 24.012125,
+   "sterne": 5.0,
+   "marke": "Hilton",
+   "website": "https://www.hilton.com/en/hotels/chqiahi-hilton-chania/",
+   "adresse": "Akti Kanari, Nea Chora, 731 31 Chania",
+   "zimmer": "85",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 152,
+     "fuss": {
+      "m": 357,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3804084006",
+   "name": "To Spiti",
+   "typ": "Pension",
+   "lat": 35.516765,
+   "lon": 24.021315,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 365,
+     "fuss": {
+      "m": 442,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1527332435",
+   "name": "Marika's Guest House",
+   "typ": "Pension",
+   "lat": 35.512091,
+   "lon": 24.009329,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Φούμηδων 4",
+   "zimmer": "10",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 313,
+     "fuss": {
+      "m": 457,
+      "min": 6,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12655962508",
+   "name": "Casa Kasteli",
+   "typ": "Pension",
+   "lat": 35.517426,
+   "lon": 24.02035,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 354,
+     "fuss": {
+      "m": 467,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12318780401",
+   "name": "Kumba Hostel",
+   "typ": "Hostel",
+   "lat": 35.512296,
+   "lon": 24.031035,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 444,
+     "fuss": {
+      "m": 476,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5027611221",
+   "name": "Nikos apartment",
+   "typ": "Pension",
+   "lat": 35.516275,
+   "lon": 24.014593,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 399,
+     "fuss": {
+      "m": 508,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13061359801",
+   "name": "The Tanneries Hotel & Spa",
+   "typ": "Hotel",
+   "lat": 35.519499,
+   "lon": 24.037004,
+   "sterne": null,
+   "marke": "Design Hotels",
+   "website": "https://thetannerieshotel.gr",
+   "adresse": "Βυβιλάκη 19-25, 73133",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 435,
+     "fuss": {
+      "m": 511,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10090068423",
+   "name": "Casa dei Miracoli",
+   "typ": "Pension",
+   "lat": 35.517806,
+   "lon": 24.019797,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 364,
+     "fuss": {
+      "m": 520,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1329577469",
+   "name": "Pension Nora",
+   "typ": "Pension",
+   "lat": 35.518115,
+   "lon": 24.015092,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pension-nora.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 427,
+     "fuss": {
+      "m": 522,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9993045252",
+   "name": "Casa Veneta",
+   "typ": "Hotel",
+   "lat": 35.517928,
+   "lon": 24.015006,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.casa-veneta.gr/",
+   "adresse": "Θεοτοκοπούλου 55–57, 73131",
+   "zimmer": "9",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 416,
+     "fuss": {
+      "m": 536,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9993045251",
+   "name": "Hera",
+   "typ": "Pension",
+   "lat": 35.518015,
+   "lon": 24.015169,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 432,
+     "fuss": {
+      "m": 538,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3605412370",
+   "name": "Palazzo",
+   "typ": "Hotel",
+   "lat": 35.517933,
+   "lon": 24.015162,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 430,
+     "fuss": {
+      "m": 540,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9819405575",
+   "name": "Katrina Chania Studios & Apartments",
+   "typ": "Hotel",
+   "lat": 35.510431,
+   "lon": 24.009771,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.apartmentschania.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 492,
+     "fuss": {
+      "m": 545,
+      "min": 7,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12750515401",
+   "name": "Halepa Hotel",
+   "typ": "Hotel",
+   "lat": 35.517917,
+   "lon": 24.036186,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ελευθερίου Βενιζέλου 164, 73133 Χανιά",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 381,
+     "fuss": {
+      "m": 558,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4446273578",
+   "name": "El Greco",
+   "typ": "Hotel",
+   "lat": 35.517715,
+   "lon": 24.015085,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 421,
+     "fuss": {
+      "m": 561,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10899635668",
+   "name": "Akali",
+   "typ": "Hotel",
+   "lat": 35.511545,
+   "lon": 24.011805,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 514,
+     "fuss": {
+      "m": 567,
+      "min": 8,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11075450905",
+   "name": "Splanzia",
+   "typ": "Hotel",
+   "lat": 35.515777,
+   "lon": 24.021713,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 456,
+     "fuss": {
+      "m": 573,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11075450808",
+   "name": "Odos Oneiron",
+   "typ": "Hotel",
+   "lat": 35.515722,
+   "lon": 24.021743,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 461,
+     "fuss": {
+      "m": 580,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13752007701",
+   "name": "Casa Modiano Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 35.51757,
+   "lon": 24.015257,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.casamodiano.gr/",
+   "adresse": "Θεοτοκοπούλου 42, 731 00",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 436,
+     "fuss": {
+      "m": 581,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2499321949",
+   "name": "Iason",
+   "typ": "Hotel",
+   "lat": 35.518011,
+   "lon": 24.015336,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 447,
+     "fuss": {
+      "m": 588,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10771689226",
+   "name": "Hamam Suites Sifaka",
+   "typ": "Pension",
+   "lat": 35.5163,
+   "lon": 24.019638,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ιωσήφ Σήφακα 19, 73100 Χανιά",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 490,
+     "fuss": {
+      "m": 596,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14228176947",
+   "name": "Hotel Off",
+   "typ": "Hotel",
+   "lat": 35.517855,
+   "lon": 24.015617,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 470,
+     "fuss": {
+      "m": 596,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11075422005",
+   "name": "Nobili",
+   "typ": "Hotel",
+   "lat": 35.515461,
+   "lon": 24.022312,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 479,
+     "fuss": {
+      "m": 599,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1306200855",
+   "name": "Hotel Alexis",
+   "typ": "Hotel",
+   "lat": 35.507445,
+   "lon": 23.998489,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kallergidon 99, 73100 Chania",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 442,
+     "fuss": {
+      "m": 610,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4362347509",
+   "name": "La Maison Ottomane",
+   "typ": "Hotel",
+   "lat": 35.51791,
+   "lon": 24.019438,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 384,
+     "fuss": {
+      "m": 614,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9993045255",
+   "name": "Talos Rooms",
+   "typ": "Pension",
+   "lat": 35.517295,
+   "lon": 24.015365,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 446,
+     "fuss": {
+      "m": 614,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1448144673",
+   "name": "Ifigenia Rooms and Studios",
+   "typ": "Hotel",
+   "lat": 35.517531,
+   "lon": 24.015572,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 464,
+     "fuss": {
+      "m": 620,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2297728361",
+   "name": "Alcanea Hotel",
+   "typ": "Hotel",
+   "lat": 35.518057,
+   "lon": 24.015817,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 491,
+     "fuss": {
+      "m": 621,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3103917932",
+   "name": "Silde Studios & Apartments",
+   "typ": "Hotel",
+   "lat": 35.517486,
+   "lon": 24.015496,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.silde-apts.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 457,
+     "fuss": {
+      "m": 625,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11951805885",
+   "name": "Casa Ntore Luxury Apartments",
+   "typ": "Hotel",
+   "lat": 35.509447,
+   "lon": 24.009124,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 535,
+     "fuss": {
+      "m": 626,
+      "min": 8,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9993045256",
+   "name": "Casa Latina Rooms",
+   "typ": "Pension",
+   "lat": 35.517178,
+   "lon": 24.015418,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 452,
+     "fuss": {
+      "m": 632,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3605412368",
+   "name": "Casa Delfino",
+   "typ": "Hotel",
+   "lat": 35.517115,
+   "lon": 24.015437,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 454,
+     "fuss": {
+      "m": 635,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1270357567",
+   "name": "Casa Leone",
+   "typ": "Hotel",
+   "lat": 35.517739,
+   "lon": 24.015907,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 495,
+     "fuss": {
+      "m": 642,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5795531999",
+   "name": "Captain Vasilis",
+   "typ": "Hotel",
+   "lat": 35.51755,
+   "lon": 24.015793,
+   "sterne": null,
+   "marke": null,
+   "website": "https://captain-vasilis.gr/",
+   "adresse": "12",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 484,
+     "fuss": {
+      "m": 644,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12253585013",
+   "name": "Hotel Amphora",
+   "typ": "Hotel",
+   "lat": 35.517355,
+   "lon": 24.015817,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 487,
+     "fuss": {
+      "m": 652,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12253585012",
+   "name": "Contessa",
+   "typ": "Hotel",
+   "lat": 35.517248,
+   "lon": 24.015839,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 489,
+     "fuss": {
+      "m": 660,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14265293001",
+   "name": "Madame Hortense",
+   "typ": "Hotel",
+   "lat": 35.515506,
+   "lon": 24.020008,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.madamehortense.gr/en",
+   "adresse": "Γαβαλάδων 37",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 544,
+     "fuss": {
+      "m": 672,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14266998201",
+   "name": "Casa Bene Suites",
+   "typ": "Hotel",
+   "lat": 35.515406,
+   "lon": 24.020037,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 552,
+     "fuss": {
+      "m": 684,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2171145090",
+   "name": "Room Honeymoon",
+   "typ": "Hotel",
+   "lat": 35.516686,
+   "lon": 24.015468,
+   "sterne": null,
+   "marke": null,
+   "website": "https://roomhoneymoon.com/",
+   "adresse": "Ζαμπελίου Σπυρίδωνος 85",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 463,
+     "fuss": {
+      "m": 684,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12253585015",
+   "name": "Fivis Pension",
+   "typ": "Hotel",
+   "lat": 35.516668,
+   "lon": 24.0156,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ζαμπελίου Σπυρίδωνος 77, 731 31",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 475,
+     "fuss": {
+      "m": 688,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14243985847",
+   "name": "Amphitrite Hotel",
+   "typ": "Hotel",
+   "lat": 35.517364,
+   "lon": 24.01853,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 486,
+     "fuss": {
+      "m": 704,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12253920569",
+   "name": "Eλia Daliani",
+   "typ": "Pension",
+   "lat": 35.515208,
+   "lon": 24.020113,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.eliahotels.com/elia-daliani/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 568,
+     "fuss": {
+      "m": 704,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1448302304",
+   "name": "Hotel Porto del Colombo",
+   "typ": "Hotel",
+   "lat": 35.516933,
+   "lon": 24.015757,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.portodelcolombo.gr/",
+   "adresse": "Μόσχων 7, 731 31 Χανιά",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 485,
+     "fuss": {
+      "m": 706,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5940503530",
+   "name": "Cocoon City Hostel",
+   "typ": "Hostel",
+   "lat": 35.512182,
+   "lon": 24.013765,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 599,
+     "fuss": {
+      "m": 708,
+      "min": 9,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12253585016",
+   "name": "Azade",
+   "typ": "Hotel",
+   "lat": 35.516657,
+   "lon": 24.015828,
+   "sterne": null,
+   "marke": null,
+   "website": "https://azade-chania.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 496,
+     "fuss": {
+      "m": 709,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12253585011",
+   "name": "Domus Renier",
+   "typ": "Hotel",
+   "lat": 35.516947,
+   "lon": 24.015905,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.domusrenier.gr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 498,
+     "fuss": {
+      "m": 711,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9850623629",
+   "name": "Aelios hotel",
+   "typ": "Hotel",
+   "lat": 35.516809,
+   "lon": 24.015291,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.aelioshotel.gr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 445,
+     "fuss": {
+      "m": 712,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12886450193",
+   "name": "Anemones Rooms",
+   "typ": "Pension",
+   "lat": 35.516884,
+   "lon": 24.015628,
+   "sterne": null,
+   "marke": null,
+   "website": "https://anemones-chania.com",
+   "adresse": "Θεοφάνους 5, 73100 Χανιά",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 474,
+     "fuss": {
+      "m": 712,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12253585010",
+   "name": "Domus Secreto",
+   "typ": "Hotel",
+   "lat": 35.516828,
+   "lon": 24.01589,
+   "sterne": null,
+   "marke": null,
+   "website": "https://domussecreto.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 498,
+     "fuss": {
+      "m": 720,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3541803523",
+   "name": "Villa Venezia",
+   "typ": "Hotel",
+   "lat": 35.516803,
+   "lon": 24.016165,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Chania",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 523,
+     "fuss": {
+      "m": 739,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12253920577",
+   "name": "Eλia Dorotheou",
+   "typ": "Hotel",
+   "lat": 35.515695,
+   "lon": 24.018636,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.eliahotels.com/elia-dorotheou/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 600,
+     "fuss": {
+      "m": 740,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3541803522",
+   "name": "Nostos Hotel",
+   "typ": "Hotel",
+   "lat": 35.516693,
+   "lon": 24.016196,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.nostos-hotel.com/",
+   "adresse": "Zambeliou 42-46, Chania",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 528,
+     "fuss": {
+      "m": 742,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14102480901",
+   "name": "Boho City Hostel",
+   "typ": "Hostel",
+   "lat": 35.515763,
+   "lon": 24.018378,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Αγίων Δέκα 22",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 611,
+     "fuss": {
+      "m": 752,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10830099306",
+   "name": "Morum",
+   "typ": "Hotel",
+   "lat": 35.512673,
+   "lon": 24.014964,
+   "sterne": null,
+   "marke": null,
+   "website": "https://chaniamorum.gr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 668,
+     "fuss": {
+      "m": 753,
+      "min": 10,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12253920576",
+   "name": "Hanim",
+   "typ": "Hotel",
+   "lat": 35.515748,
+   "lon": 24.018451,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.chaniastudios.com",
+   "adresse": "Αγίων Δέκα 19",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 607,
+     "fuss": {
+      "m": 755,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9850615071",
+   "name": "Hotel Lucia",
+   "typ": "Hotel",
+   "lat": 35.516681,
+   "lon": 24.01639,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.luciachania.gr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 546,
+     "fuss": {
+      "m": 769,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4410962327",
+   "name": "Pia Rooms",
+   "typ": "Pension",
+   "lat": 35.516051,
+   "lon": 24.017967,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 615,
+     "fuss": {
+      "m": 771,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n538052544",
+   "name": "Vranas Suites",
+   "typ": "Hotel",
+   "lat": 35.515589,
+   "lon": 24.01849,
+   "sterne": null,
+   "marke": null,
+   "website": "https://vranas.gr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 618,
+     "fuss": {
+      "m": 773,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9164541524",
+   "name": "Camere Maritima",
+   "typ": "Pension",
+   "lat": 35.516481,
+   "lon": 24.016499,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "47",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 559,
+     "fuss": {
+      "m": 776,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9850601576",
+   "name": "Elia Zampeliou",
+   "typ": "Hotel",
+   "lat": 35.516512,
+   "lon": 24.016634,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.eliahotels.com/elia-zampeliou/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 571,
+     "fuss": {
+      "m": 787,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2983761625",
+   "name": "Kydon",
+   "typ": "Hotel",
+   "lat": 35.513483,
+   "lon": 24.020516,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.kydonhotel.com",
+   "adresse": "73100 Chania",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 721,
+     "fuss": {
+      "m": 796,
+      "min": 11,
+      "ziel": "Παραλία Κούμ Καπί (Kum Kapisi)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9850616633",
+   "name": "Serenissima",
+   "typ": "Hotel",
+   "lat": 35.516347,
+   "lon": 24.016533,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 565,
+     "fuss": {
+      "m": 802,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3605345382",
+   "name": "Belmondo",
+   "typ": "Hotel",
+   "lat": 35.516323,
+   "lon": 24.017426,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 634,
+     "fuss": {
+      "m": 803,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5913731812",
+   "name": "Lidia Rooms",
+   "typ": "Pension",
+   "lat": 35.515408,
+   "lon": 24.01814,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 654,
+     "fuss": {
+      "m": 816,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4245133790",
+   "name": "Hotel Eλia",
+   "typ": "Hotel",
+   "lat": 35.514945,
+   "lon": 24.018794,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.eliahotels.com/elia-bettolo/",
+   "adresse": "Betolo 1, 73100",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 657,
+     "fuss": {
+      "m": 821,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4741923922",
+   "name": "Kydonia",
+   "typ": "Motel",
+   "lat": 35.515984,
+   "lon": 24.017549,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.kydonia.gr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 649,
+     "fuss": {
+      "m": 821,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5913731813",
+   "name": "Nikolas Rooms",
+   "typ": "Pension",
+   "lat": 35.515408,
+   "lon": 24.018031,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 661,
+     "fuss": {
+      "m": 825,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9164548930",
+   "name": "Central",
+   "typ": "Hotel",
+   "lat": 35.513364,
+   "lon": 24.016425,
+   "sterne": null,
+   "marke": null,
+   "website": "https://centralchania.gr/",
+   "adresse": "Skalidi 27",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 709,
+     "fuss": {
+      "m": 837,
+      "min": 11,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474792628",
+   "name": "Hotel Tina",
+   "typ": "Hotel",
+   "lat": 35.512319,
+   "lon": 24.022321,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 644,
+     "fuss": {
+      "m": 851,
+      "min": 11,
+      "ziel": "Παραλία Κούμ Καπί (Kum Kapisi)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13208881304",
+   "name": "metropolitan pearl boutique hotel",
+   "typ": "Hotel",
+   "lat": 35.515015,
+   "lon": 24.018356,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 674,
+     "fuss": {
+      "m": 854,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4484528390",
+   "name": "Doge",
+   "typ": "Hotel",
+   "lat": 35.516121,
+   "lon": 24.01701,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 613,
+     "fuss": {
+      "m": 857,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9993045275",
+   "name": "11 City Rooms",
+   "typ": "Pension",
+   "lat": 35.516083,
+   "lon": 24.01708,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 620,
+     "fuss": {
+      "m": 860,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9993045272",
+   "name": "ENA",
+   "typ": "Hotel",
+   "lat": 35.51535,
+   "lon": 24.01641,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 590,
+     "fuss": {
+      "m": 864,
+      "min": 12,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11380300146",
+   "name": "Santa Elena Boutique Rooms",
+   "typ": "Pension",
+   "lat": 35.516028,
+   "lon": 24.017075,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 621,
+     "fuss": {
+      "m": 866,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9993045274",
+   "name": "SantriVani Rooms",
+   "typ": "Pension",
+   "lat": 35.515971,
+   "lon": 24.01705,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 621,
+     "fuss": {
+      "m": 872,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w218554906",
+   "name": "Narkissos",
+   "typ": "Hotel",
+   "lat": 35.515956,
+   "lon": 24.017115,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kondilaki 15, 73100 Χανιά",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 627,
+     "fuss": {
+      "m": 873,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9993045269",
+   "name": "Elia Rooms",
+   "typ": "Pension",
+   "lat": 35.515444,
+   "lon": 24.016082,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.eliahotels.gr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 558,
+     "fuss": {
+      "m": 879,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13208876805",
+   "name": "Hammam Suites",
+   "typ": "Pension",
+   "lat": 35.51588,
+   "lon": 24.016178,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 549,
+     "fuss": {
+      "m": 879,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13208881506",
+   "name": "Mariviky Design Apartments",
+   "typ": "Pension",
+   "lat": 35.515841,
+   "lon": 24.01619,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 551,
+     "fuss": {
+      "m": 884,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13208881405",
+   "name": "Kon Mari Boutique Suites",
+   "typ": "Pension",
+   "lat": 35.515392,
+   "lon": 24.016164,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 567,
+     "fuss": {
+      "m": 887,
+      "min": 12,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2188879517",
+   "name": "Vilelmine Hotel",
+   "typ": "Hotel",
+   "lat": 35.514953,
+   "lon": 24.017941,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Bettolo 32, 73100 Chania",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 704,
+     "fuss": {
+      "m": 892,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13208881307",
+   "name": "Sette Venti Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 35.515754,
+   "lon": 24.016192,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 554,
+     "fuss": {
+      "m": 893,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13208881306",
+   "name": "Maro",
+   "typ": "Pension",
+   "lat": 35.515515,
+   "lon": 24.016231,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 567,
+     "fuss": {
+      "m": 897,
+      "min": 12,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12241561501",
+   "name": "Marron lifestyle hotel",
+   "typ": "Hotel",
+   "lat": 35.511894,
+   "lon": 24.015536,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ιωνίας 8",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 753,
+     "fuss": {
+      "m": 901,
+      "min": 12,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5975597367",
+   "name": "Chania Rooms",
+   "typ": "Pension",
+   "lat": 35.515619,
+   "lon": 24.017015,
+   "sterne": null,
+   "marke": null,
+   "website": "http://chania-rooms.com/",
+   "adresse": "Κονδυλάκη 29-31",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 630,
+     "fuss": {
+      "m": 911,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13208881404",
+   "name": "Oileas Art Hotel",
+   "typ": "Hotel",
+   "lat": 35.514958,
+   "lon": 24.01725,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 677,
+     "fuss": {
+      "m": 941,
+      "min": 13,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11144415105",
+   "name": "The Chania hotel",
+   "typ": "Hotel",
+   "lat": 35.51326,
+   "lon": 24.017194,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 770,
+     "fuss": {
+      "m": 951,
+      "min": 13,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w363523700",
+   "name": "Alena Apartments",
+   "typ": "Hotel",
+   "lat": 35.512765,
+   "lon": 24.017062,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "KORONEOU 13, 73136 Χανιά",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 796,
+     "fuss": {
+      "m": 959,
+      "min": 13,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9297636671",
+   "name": "Antel Suites",
+   "typ": "Pension",
+   "lat": 35.512502,
+   "lon": 24.016857,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.antelsuites.gr/",
+   "adresse": "Παρθενίου Κελαϊδή 34, Χανιά",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 802,
+     "fuss": {
+      "m": 1012,
+      "min": 14,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w95471668",
+   "name": "Samaria Hotel",
+   "typ": "Hotel",
+   "lat": 35.512274,
+   "lon": 24.017208,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.samariahotel.gr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 842,
+     "fuss": {
+      "m": 1027,
+      "min": 14,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1069963163",
+   "name": "M City Hotel",
+   "typ": "Hotel",
+   "lat": 35.511207,
+   "lon": 24.020552,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 846,
+     "fuss": {
+      "m": 1056,
+      "min": 14,
+      "ziel": "Παραλία Κούμ Καπί (Kum Kapisi)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11144415205",
+   "name": "Arkadi hotel",
+   "typ": "Hotel",
+   "lat": 35.513396,
+   "lon": 24.017151,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 758,
+     "fuss": {
+      "m": 1072,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1038067366",
+   "name": "Hilton Garden Inn Chania City",
+   "typ": "Hotel",
+   "lat": 35.512251,
+   "lon": 24.017714,
+   "sterne": 4.0,
+   "marke": "Hilton Garden Inn",
+   "website": "https://www.hilton.com/en/hotels/hergigi-hilton-garden-inn-chania/",
+   "adresse": "Kidonias 65, 731 35 Chania",
+   "zimmer": "48",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 878,
+     "fuss": {
+      "m": 1075,
+      "min": 14,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5894927660",
+   "name": "Mosaic urban rooms",
+   "typ": "Hotel",
+   "lat": 35.511624,
+   "lon": 24.018907,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mosaichania.gr/",
+   "adresse": "Mylonogianni st. 81",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 944,
+     "fuss": {
+      "m": 1197,
+      "min": 16,
+      "ziel": "Παραλία Κούμ Καπί (Kum Kapisi)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13909450933",
+   "name": "Lefka Ori",
+   "typ": "Hotel",
+   "lat": 35.510237,
+   "lon": 24.018207,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotellefkaori.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1054,
+     "fuss": {
+      "m": 1327,
+      "min": 18,
+      "ziel": "Nea Chora beach"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

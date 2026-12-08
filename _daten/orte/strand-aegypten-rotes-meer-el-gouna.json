@@ -1,0 +1,586 @@
+{
+ "anker": {
+  "id": "aegypten-rotes-meer-el-gouna",
+  "nische": "strand",
+  "name": "El Gouna",
+  "ort": "Ägypten (Rotes Meer)",
+  "ziel": "aegypten-rotes-meer",
+  "land": "Ägypten"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 27.395,
+   "lon": 33.678,
+   "gefunden": true,
+   "lat_osm": 27.394199,
+   "lon_osm": 33.676021,
+   "ziele": [
+    [
+     27.408981,
+     33.677276
+    ],
+    [
+     27.40769,
+     33.678384
+    ],
+    [
+     27.40998,
+     33.677172
+    ],
+    [
+     27.394199,
+     33.676021
+    ],
+    [
+     27.410912,
+     33.676785
+    ],
+    [
+     27.394795,
+     33.686242
+    ],
+    [
+     27.397444,
+     33.68028
+    ],
+    [
+     27.38488,
+     33.684233
+    ],
+    [
+     27.384797,
+     33.684516
+    ],
+    [
+     27.390351,
+     33.674866
+    ],
+    [
+     27.411045,
+     33.677229
+    ],
+    [
+     27.413219,
+     33.676939
+    ],
+    [
+     27.395005,
+     33.686448
+    ],
+    [
+     27.394774,
+     33.686312
+    ],
+    [
+     27.396433,
+     33.680673
+    ],
+    [
+     27.395945,
+     33.681601
+    ],
+    [
+     27.405238,
+     33.679
+    ],
+    [
+     27.405402,
+     33.678975
+    ],
+    [
+     27.38987,
+     33.677028
+    ],
+    [
+     27.389052,
+     33.676603
+    ],
+    [
+     27.397537,
+     33.680378
+    ],
+    [
+     27.400876,
+     33.679298
+    ],
+    [
+     27.400876,
+     33.679298
+    ],
+    [
+     27.406308,
+     33.67875
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "strände": 29,
+   "osm_treffer": []
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:52Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n493161457",
+   "name": "Sheraton Miramar Resort El Gouna",
+   "typ": "Hotel",
+   "lat": 27.404779,
+   "lon": 33.678021,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "339",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 109,
+     "fuss": {
+      "m": 0,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w258689867",
+   "name": "Three Corners Ocean View",
+   "typ": "Hotel",
+   "lat": 27.407384,
+   "lon": 33.677606,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://threecorners.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 84,
+     "fuss": {
+      "m": 0,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n308178426",
+   "name": "Cook's Club El Gouna",
+   "typ": "Hotel",
+   "lat": 27.394082,
+   "lon": 33.675498,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.cooksclub.com/en/cooks-club-el-gouna-egypt",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 53,
+     "fuss": {
+      "m": 3,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w258562677",
+   "name": "Steigenberger Golf Resort",
+   "typ": "Hotel",
+   "lat": 27.390362,
+   "lon": 33.67735,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 63,
+     "fuss": {
+      "m": 95,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1381240494",
+   "name": "Mövenpick Resort & Spa",
+   "typ": "Hotel",
+   "lat": 27.395374,
+   "lon": 33.684639,
+   "sterne": null,
+   "marke": "Mövenpick",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 171,
+     "fuss": {
+      "m": 208,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14409847602",
+   "name": "Panorama",
+   "typ": "Hotel",
+   "lat": 27.394549,
+   "lon": 33.679891,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.panorama-resorts.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 223,
+     "fuss": {
+      "m": 339,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14431367973",
+   "name": "Captain’s Inn",
+   "typ": "Hotel",
+   "lat": 27.408539,
+   "lon": 33.673871,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.elgouna.com/hotels/captains-inn",
+   "adresse": "El Gouna",
+   "zimmer": "48",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 340,
+     "fuss": {
+      "m": 346,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4377208163",
+   "name": "Movenpick",
+   "typ": "Hotel",
+   "lat": 27.395413,
+   "lon": 33.685845,
+   "sterne": null,
+   "marke": "Mövenpick",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 75,
+     "fuss": {
+      "m": 366,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14431367919",
+   "name": "Turtle's Inn",
+   "typ": "Hotel",
+   "lat": 27.407997,
+   "lon": 33.673969,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.elgouna.com/hotels/turtles-inn",
+   "adresse": "El Gouna",
+   "zimmer": "27",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 344,
+     "fuss": {
+      "m": 373,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n493160294",
+   "name": "Club Paradisio",
+   "typ": "Hotel",
+   "lat": 27.386053,
+   "lon": 33.682888,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "El Gouna",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 186,
+     "fuss": {
+      "m": 397,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w387444128",
+   "name": "Ali Pasha El Gouna",
+   "typ": "Hotel",
+   "lat": 27.406495,
+   "lon": 33.67393,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotels.elgouna.com/ali-pasha-hotel/",
+   "adresse": "Abu Tig Marina, El Gouna",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 431,
+     "fuss": {
+      "m": 406,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4273043493",
+   "name": "Villa Coconut Hotel",
+   "typ": "Hotel",
+   "lat": 27.396666,
+   "lon": 33.677016,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 291,
+     "fuss": {
+      "m": 434,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w504399339",
+   "name": "Fanadir Hotel",
+   "typ": "Hotel",
+   "lat": 27.411581,
+   "lon": 33.673155,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.elgouna.com/hotels/fanadir-hotel",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 366,
+     "fuss": {
+      "m": 528,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w387445603",
+   "name": "Mosaique Hotel",
+   "typ": "Hotel",
+   "lat": 27.412315,
+   "lon": 33.672594,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotels.elgouna.com/de/mosaique-hotel/",
+   "adresse": "Abu Tig Marina, El Gouna",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 441,
+     "fuss": {
+      "m": 528,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4377208498",
+   "name": "Sultan Bey",
+   "typ": "Hotel",
+   "lat": 27.397368,
+   "lon": 33.678369,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 189,
+     "fuss": {
+      "m": 542,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10857729029",
+   "name": "The Three Corners Rihanna Resort",
+   "typ": "Hotel",
+   "lat": 27.399508,
+   "lon": 33.673022,
+   "sterne": null,
+   "marke": null,
+   "website": "https://threecorners.com/de/red-sea/rihana-resort/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 638,
+     "fuss": {
+      "m": 751,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

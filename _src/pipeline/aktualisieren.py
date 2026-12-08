@@ -90,7 +90,7 @@ def strand_finden(p, radius):
     els = overpass(q)
     punkte = []
     for e in els:
-        name = e.get("tags", {}).get("name", "")
+        name = lesbarer_name(e.get("tags", {}))   # nur lateinische Schrift, sonst ohne Namen
         if e["type"] == "node":
             geo = [{"lat": e["lat"], "lon": e["lon"]}]
         elif e["type"] == "way":
@@ -108,7 +108,7 @@ def strand_finden(p, radius):
     auswahl = punkte[:40]
     if not auswahl:
         return {**p, "gefunden": False, "lat_osm": None, "lon_osm": None, "ziele": []}
-    namen = sorted({e.get("tags", {}).get("name", "") for e in els} - {""})
+    namen = sorted({lesbarer_name(e.get("tags", {})) for e in els} - {""})
     return {**p, "gefunden": True, "lat_osm": auswahl[0][0][0], "lon_osm": auswahl[0][0][1],
             "ziele": [a for a, _ in auswahl], "ziel_namen": [n for _, n in auswahl], "_alle": punkte,
             "strände": len(els), "osm_treffer": namen[:8]}

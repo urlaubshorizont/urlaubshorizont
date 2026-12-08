@@ -1,0 +1,964 @@
+{
+ "anker": {
+  "id": "fuerteventura-costa-calma",
+  "nische": "strand",
+  "name": "Costa Calma",
+  "ort": "Fuerteventura",
+  "ziel": "fuerteventura",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 28.16,
+   "lon": -14.228,
+   "gefunden": true,
+   "lat_osm": 28.158073,
+   "lon_osm": -14.227298,
+   "ziele": [
+    [
+     28.165718,
+     -14.219143
+    ],
+    [
+     28.165938,
+     -14.218044
+    ],
+    [
+     28.161216,
+     -14.225432
+    ],
+    [
+     28.162909,
+     -14.223985
+    ],
+    [
+     28.155627,
+     -14.228623
+    ],
+    [
+     28.156549,
+     -14.228094
+    ],
+    [
+     28.158073,
+     -14.227298
+    ],
+    [
+     28.164994,
+     -14.219881
+    ],
+    [
+     28.163307,
+     -14.222845
+    ],
+    [
+     28.154639,
+     -14.228331
+    ],
+    [
+     28.146629,
+     -14.233991
+    ],
+    [
+     28.146569,
+     -14.233649
+    ],
+    [
+     28.152181,
+     -14.229292
+    ],
+    [
+     28.151388,
+     -14.229908
+    ],
+    [
+     28.165753,
+     -14.217393
+    ],
+    [
+     28.158597,
+     -14.225509
+    ],
+    [
+     28.163619,
+     -14.221454
+    ],
+    [
+     28.160406,
+     -14.224374
+    ],
+    [
+     28.165947,
+     -14.216332
+    ],
+    [
+     28.149303,
+     -14.23082
+    ],
+    [
+     28.15044,
+     -14.22987
+    ],
+    [
+     28.167118,
+     -14.208572
+    ],
+    [
+     28.166231,
+     -14.210195
+    ]
+   ],
+   "ziel_namen": [
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Pájara",
+    "Playa de Pájara",
+    "",
+    "",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "Playa de Costa Calma",
+    "",
+    "",
+    "Rio Calma Artificial Beach",
+    "Playa de Costa Calma"
+   ],
+   "strände": 7,
+   "osm_treffer": [
+    "Playa El Rancho",
+    "Playa Esmeralda",
+    "Playa de Costa Calma",
+    "Playa de Pájara",
+    "Rio Calma Artificial Beach"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:43Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w44579495",
+   "name": "SBH Crystal Beach Hotel & Suites",
+   "typ": "Hotel",
+   "lat": 28.163969,
+   "lon": -14.223645,
+   "sterne": 4.0,
+   "marke": "SBH Hotels & Resorts",
+   "website": "https://www.sbhfue.com/hoteles/sbh-crystal-beach-hotel-suites",
+   "adresse": "Calle L.T.U. 3, 35627 Pájara",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 108,
+     "fuss": {
+      "m": 62,
+      "min": 1,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6699854389",
+   "name": "Barlovento",
+   "typ": "Hotel",
+   "lat": 28.165816,
+   "lon": -14.220795,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 128,
+     "fuss": {
+      "m": 121,
+      "min": 2,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n599976788",
+   "name": "Nautilus Beach",
+   "typ": "Hotel",
+   "lat": 28.167259,
+   "lon": -14.216754,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 152,
+     "fuss": {
+      "m": 135,
+      "min": 2,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n331892201",
+   "name": "Apt: Bahia Calma",
+   "typ": "Hotel",
+   "lat": 28.157334,
+   "lon": -14.229092,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 131,
+     "fuss": {
+      "m": 153,
+      "min": 2,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n289888795",
+   "name": "R2 Maryvent Beach Apartment",
+   "typ": "Hotel",
+   "lat": 28.15874,
+   "lon": -14.227322,
+   "sterne": null,
+   "marke": null,
+   "website": "https://r2hotels.com/es/hoteles-en-fuerteventura/costa-calma/maryvent-beach-apartament",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 74,
+     "fuss": {
+      "m": 184,
+      "min": 2,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2228986477",
+   "name": "SBH Fuerteventura Playa",
+   "typ": "Hotel",
+   "lat": 28.166937,
+   "lon": -14.220588,
+   "sterne": 4.0,
+   "marke": "SBH Hotels & Resorts",
+   "website": "https://www.sbhfue.com/hoteles/sbh-fuerteventura-playa",
+   "adresse": "Avenida de Jahn Reisen 1, 35627 Pájara",
+   "zimmer": "300",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 196,
+     "fuss": {
+      "m": 222,
+      "min": 3,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w553117432",
+   "name": "Bahia Calma Beach",
+   "typ": "Hotel",
+   "lat": 28.157965,
+   "lon": -14.229161,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 183,
+     "fuss": {
+      "m": 235,
+      "min": 3,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74331260",
+   "name": "R2 Rio Calma",
+   "typ": "Hotel",
+   "lat": 28.167292,
+   "lon": -14.209202,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://r2hotels.com/es/r2-rio-calma-hotel-fuerteventura-4-estrellas.html",
+   "adresse": "Calle Artistas Canarios 8, 35627 Costa Calma - Pájara",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 65,
+     "fuss": {
+      "m": 238,
+      "min": 3,
+      "ziel": "Rio Calma Artificial Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n568433395",
+   "name": "Apartementos Morasol",
+   "typ": "Hotel",
+   "lat": 28.15502,
+   "lon": -14.230131,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Baja de los Erizos, 35627 Costa Calma",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 163,
+     "fuss": {
+      "m": 282,
+      "min": 4,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n599975826",
+   "name": "SBH Hotel Costa Calma Beach Resort",
+   "typ": "Hotel",
+   "lat": 28.167131,
+   "lon": -14.217811,
+   "sterne": 4.0,
+   "marke": "SBH Hotels & Resorts",
+   "website": "https://www.sbhfue.com/hoteles/sbh-costa-calma-beach-resort",
+   "adresse": "Calle Agustín Millares 2, 35627 Pájara",
+   "zimmer": "556",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 135,
+     "fuss": {
+      "m": 283,
+      "min": 4,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w137025695",
+   "name": "SBH Hotel Taro Beach",
+   "typ": "Hotel",
+   "lat": 28.163998,
+   "lon": -14.222772,
+   "sterne": 4.0,
+   "marke": "SBH Hotels & Resorts",
+   "website": "https://www.sbhfue.com/hoteles/sbh-taro-beach",
+   "adresse": "Calle L.T.U. 1, 35627 Pájara",
+   "zimmer": "266",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 77,
+     "fuss": {
+      "m": 287,
+      "min": 4,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n175633781",
+   "name": "Costa Calma Palace",
+   "typ": "Hotel",
+   "lat": 28.160723,
+   "lon": -14.22731,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 192,
+     "fuss": {
+      "m": 291,
+      "min": 4,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w27291040",
+   "name": "SBH Costa Calma Palace",
+   "typ": "Hotel",
+   "lat": 28.160557,
+   "lon": -14.227176,
+   "sterne": 4.0,
+   "marke": "SBH Hotels & Resorts",
+   "website": "https://www.sbhfue.com/hoteles/sbh-costa-calma-palace",
+   "adresse": "Avenida de Jahn Reisen, 35627 Pájara",
+   "zimmer": "417",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 186,
+     "fuss": {
+      "m": 301,
+      "min": 4,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w698254284",
+   "name": "Morasol Atlantico",
+   "typ": "Hotel",
+   "lat": 28.155159,
+   "lon": -14.230185,
+   "sterne": null,
+   "marke": "Morasol Hoteles",
+   "website": "https://www.morasolhoteles.es/morasol-atlantico/",
+   "adresse": "Calle Baja de los Erizos 1, 35627 Costa Calma",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 162,
+     "fuss": {
+      "m": 333,
+      "min": 4,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n449489892",
+   "name": "Sotavento Beach Club",
+   "typ": "Hotel",
+   "lat": 28.165289,
+   "lon": -14.222654,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida Jahn Reisen 3",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 220,
+     "fuss": {
+      "m": 360,
+      "min": 5,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1068266662",
+   "name": "H10 Tindaya",
+   "typ": "Hotel",
+   "lat": 28.15259,
+   "lon": -14.230272,
+   "sterne": 4.0,
+   "marke": "H10 Hotels",
+   "website": "https://www.h10hotels.com",
+   "adresse": "Calle Punta del Roquito, 35627 Costa Calma",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 106,
+     "fuss": {
+      "m": 367,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n175644687",
+   "name": "R2 Pájara Beach",
+   "typ": "Hotel",
+   "lat": 28.150291,
+   "lon": -14.23297,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 238,
+     "fuss": {
+      "m": 389,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6349314543",
+   "name": "Hotel Esmeralda Maris",
+   "typ": "Hotel",
+   "lat": 28.149194,
+   "lon": -14.23571,
+   "sterne": null,
+   "marke": "Esmeralda Resorts",
+   "website": "https://www.esmeraldaresorts.com/",
+   "adresse": "C/ Punta del Roquito 1, 35627 Fuerteventura",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 331,
+     "fuss": {
+      "m": 481,
+      "min": 7,
+      "ziel": "Playa de Pájara"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n175645871",
+   "name": "H10 Playa Esmeralda",
+   "typ": "Hotel",
+   "lat": 28.149023,
+   "lon": -14.235231,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelh10playaesmeralda.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 293,
+     "fuss": {
+      "m": 502,
+      "min": 8,
+      "ziel": "Playa de Pájara"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w705375851",
+   "name": "Risco del Gato Suite Hotel",
+   "typ": "Hotel",
+   "lat": 28.152512,
+   "lon": -14.232001,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Sicasumbre 2, 35627 Costa Calma",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 240,
+     "fuss": {
+      "m": 511,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4924149449",
+   "name": "SBH Mónica Beach Resort",
+   "typ": "Hotel",
+   "lat": 28.162957,
+   "lon": -14.225149,
+   "sterne": 4.0,
+   "marke": "SBH Hotels & Resorts",
+   "website": "https://www.sbhfue.com/hoteles/sbh-monica-beach-resort",
+   "adresse": "Avenida de Jahn Reisen, 35627 Pájara",
+   "zimmer": "409",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 114,
+     "fuss": {
+      "m": 538,
+      "min": 7,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n175633797",
+   "name": "Sunrise Beach Hotel",
+   "typ": "Hotel",
+   "lat": 28.16214,
+   "lon": -14.22745,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 223,
+     "fuss": {
+      "m": 540,
+      "min": 7,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n608490643",
+   "name": "BLUESEA Golden Beach",
+   "typ": "Hotel",
+   "lat": 28.156733,
+   "lon": -14.23272,
+   "sterne": null,
+   "marke": "Bluesea",
+   "website": "https://www.blueseahotels.com/hoteles/fuerteventura/costa-calma/bluesea-golden-beach/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 420,
+     "fuss": {
+      "m": 683,
+      "min": 9,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1248776349",
+   "name": "Hotel Taimar",
+   "typ": "Hotel",
+   "lat": 28.171936,
+   "lon": -14.222138,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hoteltaimar.com/en",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 751,
+     "fuss": {
+      "m": 830,
+      "min": 11,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9170435217",
+   "name": "Casa de Pablo",
+   "typ": "Hotel",
+   "lat": 28.171427,
+   "lon": -14.220463,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.palmpoint.eu/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 648,
+     "fuss": {
+      "m": 866,
+      "min": 12,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w144331748",
+   "name": "Hotel Royal Suite",
+   "typ": "Hotel",
+   "lat": 28.171324,
+   "lon": -14.223491,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 755,
+     "fuss": {
+      "m": 896,
+      "min": 12,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n583268442",
+   "name": "Solymarcalma",
+   "typ": "Hotel",
+   "lat": 28.16468,
+   "lon": -14.228782,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 506,
+     "fuss": {
+      "m": 900,
+      "min": 12,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n629040651",
+   "name": "Drago Park",
+   "typ": "Hotel",
+   "lat": 28.173551,
+   "lon": -14.223048,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 951,
+     "fuss": {
+      "m": 1057,
+      "min": 14,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3754902990",
+   "name": "KN Matas Blancas",
+   "typ": "Hotel",
+   "lat": 28.173721,
+   "lon": -14.221416,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Punta Pesebre 6, Costa Calma",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:43Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 917,
+     "fuss": {
+      "m": 1241,
+      "min": 17,
+      "ziel": "Playa de Costa Calma"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

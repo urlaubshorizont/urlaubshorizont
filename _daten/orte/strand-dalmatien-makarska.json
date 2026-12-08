@@ -1,0 +1,1212 @@
+{
+ "anker": {
+  "id": "dalmatien-makarska",
+  "nische": "strand",
+  "name": "Makarska",
+  "ort": "Dalmatien",
+  "ziel": "dalmatien",
+  "land": "Kroatien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 43.296,
+   "lon": 17.017,
+   "gefunden": true,
+   "lat_osm": 43.296933,
+   "lon_osm": 17.014224,
+   "ziele": [
+    [
+     43.296933,
+     17.014224
+    ],
+    [
+     43.295074,
+     17.013076
+    ],
+    [
+     43.290095,
+     17.018683
+    ],
+    [
+     43.302862,
+     17.007812
+    ],
+    [
+     43.303261,
+     17.006691
+    ],
+    [
+     43.301591,
+     17.010059
+    ],
+    [
+     43.301819,
+     17.008792
+    ],
+    [
+     43.297825,
+     17.013909
+    ],
+    [
+     43.302926,
+     17.007307
+    ],
+    [
+     43.296067,
+     17.013433
+    ],
+    [
+     43.302211,
+     17.008276
+    ],
+    [
+     43.305705,
+     17.001954
+    ],
+    [
+     43.305212,
+     17.002728
+    ],
+    [
+     43.295994,
+     17.013348
+    ],
+    [
+     43.298205,
+     17.013816
+    ],
+    [
+     43.297169,
+     17.013777
+    ],
+    [
+     43.3008,
+     17.011025
+    ],
+    [
+     43.306715,
+     17.001092
+    ],
+    [
+     43.300281,
+     17.012201
+    ],
+    [
+     43.300208,
+     17.012119
+    ],
+    [
+     43.305321,
+     17.0024
+    ],
+    [
+     43.299334,
+     17.013225
+    ],
+    [
+     43.2993,
+     17.013086
+    ],
+    [
+     43.304583,
+     17.003929
+    ],
+    [
+     43.303872,
+     17.004963
+    ],
+    [
+     43.294328,
+     17.009337
+    ],
+    [
+     43.298106,
+     17.013633
+    ],
+    [
+     43.279459,
+     17.034508
+    ],
+    [
+     43.279347,
+     17.034528
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Biloševac",
+    "",
+    "",
+    "",
+    "",
+    "Sv. Petar Svjetionik",
+    "",
+    "Nugal",
+    "Nugal"
+   ],
+   "strände": 9,
+   "osm_treffer": [
+    "Biloševac",
+    "Cvitačka FKK",
+    "Nugal",
+    "Plaža Ramova",
+    "Sv. Petar Svjetionik"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:38Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n335605123",
+   "name": "Hotel Park",
+   "typ": "Hotel",
+   "lat": 43.299719,
+   "lon": 17.013487,
+   "sterne": null,
+   "marke": null,
+   "website": "https://parkhotel.hr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 48,
+     "fuss": {
+      "m": 28,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9929263981",
+   "name": "Central Beach 9",
+   "typ": "Hotel",
+   "lat": 43.297346,
+   "lon": 17.014377,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Šetalište Dr. Franje Tuđmana 4, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 48,
+     "fuss": {
+      "m": 70,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3651291251",
+   "name": "Sveti Petar",
+   "typ": "Pension",
+   "lat": 43.294877,
+   "lon": 17.008756,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lighthouses-croatia.com/lighthouses/sveti-petar",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 77,
+     "fuss": {
+      "m": 73,
+      "min": 1,
+      "ziel": "Sv. Petar Svjetionik"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1266790800",
+   "name": "Hotel Biokovka",
+   "typ": "Hotel",
+   "lat": 43.303771,
+   "lon": 17.00747,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.biokovka.hr/",
+   "adresse": "Put Cvitačke 9",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 85,
+     "fuss": {
+      "m": 79,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2684169031",
+   "name": "Apartments Peškera - Lalić",
+   "typ": "Hotel",
+   "lat": 43.296523,
+   "lon": 17.015203,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kralja Zvonimira 7, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 91,
+     "fuss": {
+      "m": 99,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n335785759",
+   "name": "SUNNY MAKARSKA by Valamar",
+   "typ": "Hotel",
+   "lat": 43.304863,
+   "lon": 17.005069,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.valamar.com/hr/hoteli-makarska/makarska-sunny-resort",
+   "adresse": "Put Cvitačke 15, 21300",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 97,
+     "fuss": {
+      "m": 103,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n391287507",
+   "name": "Osejava",
+   "typ": "Hotel",
+   "lat": 43.290617,
+   "lon": 17.019488,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.osejava.com/",
+   "adresse": "Setaliste dr. Fra Jure Radica",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 87,
+     "fuss": {
+      "m": 113,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9953927140",
+   "name": "Aminess Khalani",
+   "typ": "Hotel",
+   "lat": 43.306733,
+   "lon": 17.003051,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 145,
+     "fuss": {
+      "m": 134,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10724554922",
+   "name": "Apartments Villa Desire",
+   "typ": "Pension",
+   "lat": 43.300518,
+   "lon": 17.012751,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 52,
+     "fuss": {
+      "m": 158,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w30386336",
+   "name": "[PLACES] HOTEL DALMACIJA by Valamar",
+   "typ": "Hotel",
+   "lat": 43.302067,
+   "lon": 17.010403,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.places-hotels.com/en/hotels/dalmacija/",
+   "adresse": "Ulica kralja Petra Krešimira IV 41, 21300",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 60,
+     "fuss": {
+      "m": 161,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9952990570",
+   "name": "Maritimo",
+   "typ": "Hotel",
+   "lat": 43.302212,
+   "lon": 17.009181,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 54,
+     "fuss": {
+      "m": 174,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3673203115",
+   "name": "Villa Nizić",
+   "typ": "Motel",
+   "lat": 43.302002,
+   "lon": 17.011151,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.villa-nizic.com/nova/hr/",
+   "adresse": "Kralja Petra Krešimira IV. 76, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 99,
+     "fuss": {
+      "m": 175,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9953285141",
+   "name": "Milenij",
+   "typ": "Hotel",
+   "lat": 43.302388,
+   "lon": 17.008908,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 55,
+     "fuss": {
+      "m": 194,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1381224440",
+   "name": "Valamar Meteor Hotel",
+   "typ": "Hotel",
+   "lat": 43.298812,
+   "lon": 17.014376,
+   "sterne": 4.0,
+   "marke": "Valamar",
+   "website": "https://www.valamar.com/en/hotels-makarska/meteor-hotel",
+   "adresse": "Ulica kralja Petra Krešimira IV 19, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 81,
+     "fuss": {
+      "m": 210,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w970237922",
+   "name": "Boutique Mirjam d.o.o.",
+   "typ": "Hotel",
+   "lat": 43.306849,
+   "lon": 17.004379,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelmirjam.com",
+   "adresse": "Ivana Gorana Kovačića 11c, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 226,
+     "fuss": {
+      "m": 236,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10724559314",
+   "name": "Hotel Palma Makarska",
+   "typ": "Hotel",
+   "lat": 43.297657,
+   "lon": 17.01609,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hotel-palma.com.hr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 171,
+     "fuss": {
+      "m": 240,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w34125522",
+   "name": "Aparthotel Miramare",
+   "typ": "Hotel",
+   "lat": 43.294283,
+   "lon": 17.014723,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.sol.hr/en/aparthotel-miramare",
+   "adresse": "Šetalište Sv. Petra 1, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 160,
+     "fuss": {
+      "m": 243,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n335800783",
+   "name": "Hotel Bonaca",
+   "typ": "Hotel",
+   "lat": 43.304589,
+   "lon": 17.007651,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-bonaca.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 167,
+     "fuss": {
+      "m": 251,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4424743689",
+   "name": "Mate Makarska",
+   "typ": "Pension",
+   "lat": 43.303927,
+   "lon": 17.009999,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Matije Gupca 3",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 213,
+     "fuss": {
+      "m": 257,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8862901617",
+   "name": "Boutique Hotel Ani",
+   "typ": "Hotel",
+   "lat": 43.303309,
+   "lon": 17.010889,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelani.hr/",
+   "adresse": "21300",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 202,
+     "fuss": {
+      "m": 281,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9845273388",
+   "name": "Apartments Bešo",
+   "typ": "Pension",
+   "lat": 43.293641,
+   "lon": 17.015767,
+   "sterne": null,
+   "marke": null,
+   "website": "https://apartments-beso.com/",
+   "adresse": "Obala kralja Tomislava 27, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 270,
+     "fuss": {
+      "m": 358,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n335792429",
+   "name": "Hotel Biokovo",
+   "typ": "Hotel",
+   "lat": 43.295219,
+   "lon": 17.017587,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sol.hr/en/hotel-biokovo",
+   "adresse": "Obala kralja Tomislava 14, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 332,
+     "fuss": {
+      "m": 412,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2747256399",
+   "name": "Apartman Nikola",
+   "typ": "Pension",
+   "lat": 43.293033,
+   "lon": 17.020289,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 352,
+     "fuss": {
+      "m": 419,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9956171432",
+   "name": "Antonio",
+   "typ": "Hotel",
+   "lat": 43.307756,
+   "lon": 17.0053,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 351,
+     "fuss": {
+      "m": 423,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w723257595",
+   "name": "Hotel Porin",
+   "typ": "Hotel",
+   "lat": 43.293123,
+   "lon": 17.020241,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://hotel-porin.hr/",
+   "adresse": "Marineta 2, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 360,
+     "fuss": {
+      "m": 425,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4327273467",
+   "name": "Apartments Jozipovic",
+   "typ": "Pension",
+   "lat": 43.299187,
+   "lon": 17.018705,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 410,
+     "fuss": {
+      "m": 451,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4162841893",
+   "name": "Hostel Yeti",
+   "typ": "Hostel",
+   "lat": 43.293444,
+   "lon": 17.020778,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Dalmatinska Ulica 1, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 409,
+     "fuss": {
+      "m": 469,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n335800784",
+   "name": "Hotel Makarska",
+   "typ": "Hotel",
+   "lat": 43.293446,
+   "lon": 17.022616,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 490,
+     "fuss": {
+      "m": 580,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1399739213",
+   "name": "Villa Riva",
+   "typ": "Pension",
+   "lat": 43.295106,
+   "lon": 17.019411,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://villa-riva.net/",
+   "adresse": "Prvosvibanjska Ulica 11, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 466,
+     "fuss": {
+      "m": 602,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1393865961",
+   "name": "Hostel Makarska SubTub",
+   "typ": "Hostel",
+   "lat": 43.295402,
+   "lon": 17.019675,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hostelmakarska.com/",
+   "adresse": "Prvosvibanjska Ulica 15, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 473,
+     "fuss": {
+      "m": 622,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5856817132",
+   "name": "Apt. Sophie",
+   "typ": "Motel",
+   "lat": 43.305864,
+   "lon": 17.014811,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Put Požara 6, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 611,
+     "fuss": {
+      "m": 825,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4140719798",
+   "name": "Apartments Makarska",
+   "typ": "Pension",
+   "lat": 43.307017,
+   "lon": 17.011557,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Splitska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 553,
+     "fuss": {
+      "m": 829,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4351643232",
+   "name": "Apartment Marina",
+   "typ": "Pension",
+   "lat": 43.307773,
+   "lon": 17.010531,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Splitska 50A, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 589,
+     "fuss": {
+      "m": 833,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2066566884",
+   "name": "Popeye Apartment Makarska",
+   "typ": "Pension",
+   "lat": 43.292808,
+   "lon": 17.026096,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 672,
+     "fuss": {
+      "m": 936,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7982412775",
+   "name": "Holiday Home Ferias Makarska",
+   "typ": "Pension",
+   "lat": 43.311533,
+   "lon": 17.013578,
+   "sterne": null,
+   "marke": null,
+   "website": "https://holidayhomemakarska.com",
+   "adresse": "Požare 12a, 21300 Makarska",
+   "zimmer": "3",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1071,
+     "fuss": {
+      "m": 1247,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w435452650",
+   "name": "Villa Tonka",
+   "typ": "Pension",
+   "lat": 43.299438,
+   "lon": 17.025637,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Put Moce 30, 21300 Makarska",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 965,
+     "fuss": {
+      "m": 1525,
+      "min": 20
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13379577094",
+   "name": "Villa Harmony",
+   "typ": "Pension",
+   "lat": 43.313968,
+   "lon": 17.017503,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.harmony-makarska.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1463,
+     "fuss": {
+      "m": 1802,
+      "min": 24
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11802509950",
+   "name": "Villa Kostela",
+   "typ": "Pension",
+   "lat": 43.292182,
+   "lon": 17.036778,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kotisina 94, 21300 Makarska",
+   "zimmer": "Two-Bedroom Villa",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:38Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1427,
+     "fuss": {
+      "m": 2113,
+      "min": 28
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

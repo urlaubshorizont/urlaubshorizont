@@ -1,0 +1,2816 @@
+{
+ "anker": {
+  "id": "teneriffa-playa-de-las-americas",
+  "nische": "strand",
+  "name": "Playa de las Américas",
+  "ort": "Teneriffa",
+  "ziel": "teneriffa",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 28.062,
+   "lon": -16.733,
+   "gefunden": true,
+   "lat_osm": 28.06221,
+   "lon_osm": -16.733651,
+   "ziele": [
+    [
+     28.067506,
+     -16.732367
+    ],
+    [
+     28.062948,
+     -16.733031
+    ],
+    [
+     28.053087,
+     -16.730979
+    ],
+    [
+     28.079918,
+     -16.734994
+    ],
+    [
+     28.079075,
+     -16.735425
+    ],
+    [
+     28.072508,
+     -16.732457
+    ],
+    [
+     28.070863,
+     -16.725419
+    ],
+    [
+     28.073853,
+     -16.727238
+    ],
+    [
+     28.073971,
+     -16.72764
+    ],
+    [
+     28.050801,
+     -16.718642
+    ],
+    [
+     28.072508,
+     -16.732457
+    ],
+    [
+     28.062948,
+     -16.733031
+    ],
+    [
+     28.053257,
+     -16.725962
+    ],
+    [
+     28.06221,
+     -16.733651
+    ],
+    [
+     28.056865,
+     -16.736522
+    ],
+    [
+     28.052808,
+     -16.726913
+    ],
+    [
+     28.05305,
+     -16.724641
+    ],
+    [
+     28.050555,
+     -16.716498
+    ],
+    [
+     28.050686,
+     -16.717626
+    ],
+    [
+     28.052458,
+     -16.730091
+    ],
+    [
+     28.050255,
+     -16.71947
+    ],
+    [
+     28.066842,
+     -16.733065
+    ],
+    [
+     28.057743,
+     -16.736233
+    ],
+    [
+     28.068557,
+     -16.732443
+    ],
+    [
+     28.053434,
+     -16.732557
+    ],
+    [
+     28.05202,
+     -16.728229
+    ],
+    [
+     28.052662,
+     -16.723709
+    ],
+    [
+     28.056884,
+     -16.736577
+    ],
+    [
+     28.052812,
+     -16.731247
+    ],
+    [
+     28.080268,
+     -16.735628
+    ],
+    [
+     28.050348,
+     -16.71621
+    ],
+    [
+     28.051137,
+     -16.721811
+    ],
+    [
+     28.050396,
+     -16.721049
+    ],
+    [
+     28.052959,
+     -16.732353
+    ]
+   ],
+   "ziel_namen": [
+    "Playa de Troya",
+    "Playa de las Américas",
+    "Playa del Camison",
+    "Playa La Pinta",
+    "Playa La Pinta",
+    "Playa de el Bobo",
+    "",
+    "Coco Beach",
+    "Coco Beach",
+    "Playa de Los Cristianos",
+    "Playa de el Bobo",
+    "Playa de las Américas",
+    "Playa de Las Vistas",
+    "Playa de las Américas",
+    "Playa del Búnker",
+    "Playa de Las Vistas",
+    "Playa de Las Vistas",
+    "Playa de Los Cristianos",
+    "Playa de Los Cristianos",
+    "Playa del Camison",
+    "Playa de Los Cristianos",
+    "Playa de Troya",
+    "Playa del Búnker",
+    "Playa de Troya",
+    "Playa del Camison",
+    "Playa de Las Vistas",
+    "Playa de Las Vistas",
+    "Playa del Búnker",
+    "Playa del Camison",
+    "Playa La Pinta",
+    "Playa de Los Cristianos",
+    "Playa de Las Vistas",
+    "Playa de Las Vistas",
+    "Playa del Camison"
+   ],
+   "strände": 14,
+   "osm_treffer": [
+    "Coco Beach",
+    "Los Tarajales",
+    "Playa La Pinta",
+    "Playa de Fañabe",
+    "Playa de Las Vistas",
+    "Playa de Los Cristianos",
+    "Playa de Troya",
+    "Playa de el Bobo"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:26Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n954728702",
+   "name": "Vistasur",
+   "typ": "Hotel",
+   "lat": 28.05327,
+   "lon": -16.726855,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 52,
+     "fuss": {
+      "m": 45,
+      "min": 1,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13307981472",
+   "name": "sir Anthony",
+   "typ": "Hotel",
+   "lat": 28.053118,
+   "lon": -16.729968,
+   "sterne": null,
+   "marke": null,
+   "website": "https://siranthonyhotel.com/es/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 74,
+     "fuss": {
+      "m": 67,
+      "min": 1,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3128485861",
+   "name": "Cleopatra Palace",
+   "typ": "Hotel",
+   "lat": 28.053632,
+   "lon": -16.731513,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 80,
+     "fuss": {
+      "m": 71,
+      "min": 1,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3119381921",
+   "name": "Vintersol",
+   "typ": "Hotel",
+   "lat": 28.053669,
+   "lon": -16.724766,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 70,
+     "fuss": {
+      "m": 78,
+      "min": 1,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w245886531",
+   "name": "Hotel Bahia Colon",
+   "typ": "Hotel",
+   "lat": 28.0514,
+   "lon": -16.718667,
+   "sterne": null,
+   "marke": null,
+   "website": "https://bahiacolon.top/",
+   "adresse": "Calle la Paloma 3, 38650 Los Cristianos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 67,
+     "fuss": {
+      "m": 111,
+      "min": 1,
+      "ziel": "Playa de Los Cristianos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3128485866",
+   "name": "Las Fuentes",
+   "typ": "Hotel",
+   "lat": 28.051226,
+   "lon": -16.72136,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 45,
+     "fuss": {
+      "m": 112,
+      "min": 1,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1163518722",
+   "name": "Pensión Playa",
+   "typ": "Hotel",
+   "lat": 28.051364,
+   "lon": -16.719042,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle la Paloma 9",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 74,
+     "fuss": {
+      "m": 138,
+      "min": 2,
+      "ziel": "Playa de Los Cristianos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1163518469",
+   "name": "Pensión La Paloma",
+   "typ": "Hotel",
+   "lat": 28.051513,
+   "lon": -16.719038,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Paseo Berlín 7",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 88,
+     "fuss": {
+      "m": 148,
+      "min": 2,
+      "ziel": "Playa de Los Cristianos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2620124775",
+   "name": "Pensión Venezuela",
+   "typ": "Hostel",
+   "lat": 28.051991,
+   "lon": -16.719007,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Suecia 26",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 137,
+     "fuss": {
+      "m": 175,
+      "min": 2,
+      "ziel": "Playa de Los Cristianos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2620124756",
+   "name": "Pensión Casa Blanca",
+   "typ": "Hostel",
+   "lat": 28.052232,
+   "lon": -16.71886,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Ramón Pino 28",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 161,
+     "fuss": {
+      "m": 176,
+      "min": 2,
+      "ziel": "Playa de Los Cristianos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n954728698",
+   "name": "Tenerife Royal Gardens",
+   "typ": "Hotel",
+   "lat": 28.053084,
+   "lon": -16.729019,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 126,
+     "fuss": {
+      "m": 178,
+      "min": 2,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1163518562",
+   "name": "Pension Casa Maravillas",
+   "typ": "Hotel",
+   "lat": 28.051414,
+   "lon": -16.719821,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Juan XXIII 34",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 133,
+     "fuss": {
+      "m": 193,
+      "min": 3,
+      "ziel": "Playa de Los Cristianos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r2997476",
+   "name": "Flamingo Suites",
+   "typ": "Hotel",
+   "lat": 28.080055,
+   "lon": -16.733314,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.flamingosuite.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 166,
+     "fuss": {
+      "m": 201,
+      "min": 3,
+      "ziel": "Playa La Pinta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1447190922",
+   "name": "Park Hotel Hesperia",
+   "typ": "Hotel",
+   "lat": 28.067923,
+   "lon": -16.731994,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 59,
+     "fuss": {
+      "m": 211,
+      "min": 3,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n309278567",
+   "name": "H10 Gran Tinerfe",
+   "typ": "Hotel",
+   "lat": 28.072227,
+   "lon": -16.731782,
+   "sterne": null,
+   "marke": "H10 Hotels",
+   "website": "https://www.h10hotels.com/es/hoteles-tenerife/h10-gran-tinerfe",
+   "adresse": "Avenida de Rafael Puig Llivina, 38660 Costa Adeje",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 73,
+     "fuss": {
+      "m": 227,
+      "min": 3,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7054978757",
+   "name": "Flamingo Beach Mate",
+   "typ": "Hotel",
+   "lat": 28.079174,
+   "lon": -16.734089,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 121,
+     "fuss": {
+      "m": 244,
+      "min": 3,
+      "ziel": "Playa La Pinta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3128485867",
+   "name": "Mediterranean Palace",
+   "typ": "Hotel",
+   "lat": 28.054139,
+   "lon": -16.729818,
+   "sterne": null,
+   "marke": null,
+   "website": "https://marenostrumresort.com/hotel-mediterranean-palace/",
+   "adresse": null,
+   "zimmer": "535",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 163,
+     "fuss": {
+      "m": 247,
+      "min": 3,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3134124827",
+   "name": "Alexandre Troya",
+   "typ": "Hotel",
+   "lat": 28.06768,
+   "lon": -16.731705,
+   "sterne": 4.0,
+   "marke": "Alexandre Hotels",
+   "website": "https://www.alexandrehotels.com/hoteles/alexandre-troya",
+   "adresse": "Av. Rafael Puig Lluvina 2, 38660 Costa Adeje",
+   "zimmer": "354",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 68,
+     "fuss": {
+      "m": 250,
+      "min": 3,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2620124759",
+   "name": "Pensión Teresa",
+   "typ": "Hostel",
+   "lat": 28.052031,
+   "lon": -16.71958,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Ramón Pino 44",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 165,
+     "fuss": {
+      "m": 250,
+      "min": 3,
+      "ziel": "Playa de Los Cristianos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n312552988",
+   "name": "Alexandre Gala",
+   "typ": "Hotel",
+   "lat": 28.066755,
+   "lon": -16.730539,
+   "sterne": 4.0,
+   "marke": "Alexandre Hotels",
+   "website": "https://www.alexandrehotels.com/hoteles/alexandre-gala",
+   "adresse": "Av. Arquitecto Gómez Cuesta 3, 38650 Playa de las Américas",
+   "zimmer": "308",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 198,
+     "fuss": {
+      "m": 254,
+      "min": 3,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n954728687",
+   "name": "Compostela Beach",
+   "typ": "Hotel",
+   "lat": 28.05385,
+   "lon": -16.728055,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 161,
+     "fuss": {
+      "m": 259,
+      "min": 3,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n951633035",
+   "name": "Hotel Reverón Plaza",
+   "typ": "Hotel",
+   "lat": 28.051954,
+   "lon": -16.716848,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelreveronplaza.com/",
+   "adresse": "Avenida de los Playeros 26",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 159,
+     "fuss": {
+      "m": 260,
+      "min": 3,
+      "ziel": "Playa de Los Cristianos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3103859330",
+   "name": "Parque Santiago III",
+   "typ": "Hotel",
+   "lat": 28.054519,
+   "lon": -16.733463,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.parquesantiago.com/parque-santiago-iii.html",
+   "adresse": "38660 Arona",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 150,
+     "fuss": {
+      "m": 260,
+      "min": 3,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3119374329",
+   "name": "Acapulco",
+   "typ": "Hotel",
+   "lat": 28.072517,
+   "lon": -16.730663,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 176,
+     "fuss": {
+      "m": 283,
+      "min": 4,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w201319254",
+   "name": "Puerto Colón club",
+   "typ": "Hotel",
+   "lat": 28.077419,
+   "lon": -16.735855,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 189,
+     "fuss": {
+      "m": 284,
+      "min": 4,
+      "ziel": "Playa La Pinta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w126616261",
+   "name": "Parque Santiago IV",
+   "typ": "Hotel",
+   "lat": 28.05545,
+   "lon": -16.735051,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 214,
+     "fuss": {
+      "m": 286,
+      "min": 4,
+      "ziel": "Playa del Búnker"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n313503671",
+   "name": "Hotel Club Atlantis",
+   "typ": "Hotel",
+   "lat": 28.077616,
+   "lon": -16.734255,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 199,
+     "fuss": {
+      "m": 298,
+      "min": 4,
+      "ziel": "Playa La Pinta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n310631793",
+   "name": "H10 Las Palmeras",
+   "typ": "Hotel",
+   "lat": 28.061307,
+   "lon": -16.732479,
+   "sterne": null,
+   "marke": "H10 Hotels",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 153,
+     "fuss": {
+      "m": 310,
+      "min": 4,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n652913723",
+   "name": "H10 Conquistador",
+   "typ": "Hotel",
+   "lat": 28.057389,
+   "lon": -16.734572,
+   "sterne": 4.0,
+   "marke": "H10 Hotels",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 168,
+     "fuss": {
+      "m": 311,
+      "min": 4,
+      "ziel": "Playa del Búnker"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13307988512",
+   "name": "Mare Nostrum Resort",
+   "typ": "Hotel",
+   "lat": 28.05422,
+   "lon": -16.729616,
+   "sterne": null,
+   "marke": null,
+   "website": "https://marenostrumresort.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 184,
+     "fuss": {
+      "m": 315,
+      "min": 4,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3128485863",
+   "name": "Europe Villa Cortés",
+   "typ": "Hotel",
+   "lat": 28.056336,
+   "lon": -16.735125,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida Rafael Puig Lluvina, 38660",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 149,
+     "fuss": {
+      "m": 318,
+      "min": 4,
+      "ziel": "Playa del Búnker"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n313776353",
+   "name": "Oasis",
+   "typ": "Hotel",
+   "lat": 28.071388,
+   "lon": -16.730601,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 325,
+      "min": 4,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1273896474",
+   "name": "El Paso",
+   "typ": "Hotel",
+   "lat": 28.055358,
+   "lon": -16.727045,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 257,
+     "fuss": {
+      "m": 335,
+      "min": 4,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1397788172",
+   "name": "Colon II",
+   "typ": "Hotel",
+   "lat": 28.061649,
+   "lon": -16.731077,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 240,
+     "fuss": {
+      "m": 347,
+      "min": 5,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3109468236",
+   "name": "Palm Beach Teneriffe",
+   "typ": "Hotel",
+   "lat": 28.068533,
+   "lon": -16.731519,
+   "sterne": null,
+   "marke": "Ona Hotels & Apartments",
+   "website": "https://www.onahotels.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 91,
+     "fuss": {
+      "m": 350,
+      "min": 5,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r2994382",
+   "name": "Palo Blanco",
+   "typ": "Hotel",
+   "lat": 28.078891,
+   "lon": -16.732573,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 264,
+     "fuss": {
+      "m": 359,
+      "min": 5,
+      "ziel": "Playa La Pinta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1489619442",
+   "name": "Park Club Europe",
+   "typ": "Hotel",
+   "lat": 28.056743,
+   "lon": -16.733466,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 293,
+     "fuss": {
+      "m": 379,
+      "min": 5,
+      "ziel": "Playa del Búnker"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r2994383",
+   "name": "Parque San Eugenio",
+   "typ": "Hotel",
+   "lat": 28.07933,
+   "lon": -16.732135,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 288,
+     "fuss": {
+      "m": 381,
+      "min": 5,
+      "ziel": "Playa La Pinta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1374440535",
+   "name": "Vanilla Garden Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 28.066635,
+   "lon": -16.729422,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.vanillagardenhotel.com/",
+   "adresse": "Av. Arquitecto Gómez Cuesta, 5, 38650 Playa de las Américas",
+   "zimmer": "106",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 305,
+     "fuss": {
+      "m": 389,
+      "min": 5,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3119374339",
+   "name": "Playa Flor",
+   "typ": "Hotel",
+   "lat": 28.065919,
+   "lon": -16.731334,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.playaflor.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 198,
+     "fuss": {
+      "m": 419,
+      "min": 6,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r2997477",
+   "name": "Las Algas",
+   "typ": "Hotel",
+   "lat": 28.079889,
+   "lon": -16.731576,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 335,
+     "fuss": {
+      "m": 436,
+      "min": 6,
+      "ziel": "Playa La Pinta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n312550173",
+   "name": "Sol Tenerife",
+   "typ": "Hotel",
+   "lat": 28.064099,
+   "lon": -16.73171,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 182,
+     "fuss": {
+      "m": 436,
+      "min": 6,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n313482747",
+   "name": "Villamar",
+   "typ": "Hotel",
+   "lat": 28.07463,
+   "lon": -16.733191,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 247,
+     "fuss": {
+      "m": 441,
+      "min": 6,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4782739419",
+   "name": "Hotel Ponderosa",
+   "typ": "Hotel",
+   "lat": 28.07262,
+   "lon": -16.729248,
+   "sterne": null,
+   "marke": null,
+   "website": "https://ponderosatenerife.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 218,
+     "fuss": {
+      "m": 449,
+      "min": 6,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7141373775",
+   "name": "Allsun Hotel Los Hibiscos",
+   "typ": "Hotel",
+   "lat": 28.075964,
+   "lon": -16.732117,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 386,
+     "fuss": {
+      "m": 461,
+      "min": 6,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3119374334",
+   "name": "Los Cardones",
+   "typ": "Hotel",
+   "lat": 28.059705,
+   "lon": -16.73183,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 331,
+     "fuss": {
+      "m": 464,
+      "min": 6,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3119374337",
+   "name": "Parque Cristóbal",
+   "typ": "Hotel",
+   "lat": 28.060374,
+   "lon": -16.73115,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 319,
+     "fuss": {
+      "m": 472,
+      "min": 6,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w286305713",
+   "name": "Apartamentos Yomely",
+   "typ": "Hotel",
+   "lat": 28.065735,
+   "lon": -16.729934,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 309,
+     "fuss": {
+      "m": 479,
+      "min": 6,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4782739418",
+   "name": "Olympia Apartments",
+   "typ": "Hotel",
+   "lat": 28.071527,
+   "lon": -16.729133,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Venezuela 12",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 309,
+     "fuss": {
+      "m": 490,
+      "min": 7,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w26781806",
+   "name": "Alexandre La Siesta",
+   "typ": "Hotel",
+   "lat": 28.058534,
+   "lon": -16.732762,
+   "sterne": 4.0,
+   "marke": "Alexandre Hotels",
+   "website": "https://www.alexandrehotels.com/hoteles/alexandre-la-siesta",
+   "adresse": "Av. Rafael Puig Lluvina 21, 3, 38650 Arona",
+   "zimmer": "282",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 352,
+     "fuss": {
+      "m": 498,
+      "min": 7,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3858128567",
+   "name": "Apartamentos Borinquen",
+   "typ": "Hotel",
+   "lat": 28.072056,
+   "lon": -16.728924,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Venezuela 14",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 247,
+     "fuss": {
+      "m": 502,
+      "min": 7,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w28530993",
+   "name": "Andorra",
+   "typ": "Hotel",
+   "lat": 28.056369,
+   "lon": -16.728777,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 424,
+     "fuss": {
+      "m": 521,
+      "min": 7,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n312544476",
+   "name": "Bungalows Barranco",
+   "typ": "Hotel",
+   "lat": 28.062029,
+   "lon": -16.728717,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 435,
+     "fuss": {
+      "m": 525,
+      "min": 7,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3128490866",
+   "name": "Vulcano",
+   "typ": "Hotel",
+   "lat": 28.056791,
+   "lon": -16.730389,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 416,
+     "fuss": {
+      "m": 532,
+      "min": 7,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w206897099",
+   "name": "Panorama",
+   "typ": "Hotel",
+   "lat": 28.076625,
+   "lon": -16.734033,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 305,
+     "fuss": {
+      "m": 540,
+      "min": 7,
+      "ziel": "Playa La Pinta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w225884855",
+   "name": "Laguna Park 1",
+   "typ": "Hotel",
+   "lat": 28.079765,
+   "lon": -16.730411,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.lagunapark1.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 450,
+     "fuss": {
+      "m": 541,
+      "min": 7,
+      "ziel": "Playa La Pinta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w224837407",
+   "name": "Iberostar Waves Bouganville Playa",
+   "typ": "Hotel",
+   "lat": 28.074339,
+   "lon": -16.732388,
+   "sterne": 4.0,
+   "marke": "Iberostar Hotels & Resorts",
+   "website": "https://www.iberostar.com/en/hotels/tenerife/iberostar-waves-bouganville-playa/",
+   "adresse": "Avenida Eugenio Domínguez Alfonso 23, 38660 Costa Adeje",
+   "zimmer": "481",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 204,
+     "fuss": {
+      "m": 549,
+      "min": 7,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r4136830",
+   "name": "Hotel Parque la Paz",
+   "typ": "Hotel",
+   "lat": 28.055785,
+   "lon": -16.729325,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.parquelapaz.com/",
+   "adresse": "Calle Luis Díaz de Losada 2, 38660 Arona",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 341,
+     "fuss": {
+      "m": 551,
+      "min": 7,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4552211441",
+   "name": "Sunprime Ocean View",
+   "typ": "Hotel",
+   "lat": 28.071125,
+   "lon": -16.728938,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 341,
+     "fuss": {
+      "m": 560,
+      "min": 7,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12023263153",
+   "name": "Udalla Park",
+   "typ": "Hotel",
+   "lat": 28.056419,
+   "lon": -16.724504,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 375,
+     "fuss": {
+      "m": 582,
+      "min": 8,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3128485852",
+   "name": "Best Tenerife",
+   "typ": "Hotel",
+   "lat": 28.056889,
+   "lon": -16.731448,
+   "sterne": null,
+   "marke": "Best Hotels",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 399,
+     "fuss": {
+      "m": 590,
+      "min": 8,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r2997478",
+   "name": "Marina Primavera",
+   "typ": "Hotel",
+   "lat": 28.080158,
+   "lon": -16.731759,
+   "sterne": null,
+   "marke": null,
+   "website": "https://marinaprimavera.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 318,
+     "fuss": {
+      "m": 606,
+      "min": 8,
+      "ziel": "Playa La Pinta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2120487895",
+   "name": "Aptos. Paraíso del Sol/Paradero",
+   "typ": "Hotel",
+   "lat": 28.067912,
+   "lon": -16.728674,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 365,
+     "fuss": {
+      "m": 609,
+      "min": 8,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w81920348",
+   "name": "El Dorado",
+   "typ": "Hotel",
+   "lat": 28.061197,
+   "lon": -16.729102,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 432,
+     "fuss": {
+      "m": 610,
+      "min": 8,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w224837410",
+   "name": "Iberostar Waves Las Dalias",
+   "typ": "Hotel",
+   "lat": 28.076288,
+   "lon": -16.730976,
+   "sterne": 4.0,
+   "marke": "Iberostar Hotels & Resorts",
+   "website": "https://www.iberostar.com/en/hotels/tenerife/iberostar-waves-las-dalias/",
+   "adresse": "Calle Gran Bretaña 1, 38660 Adeje",
+   "zimmer": "404",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 417,
+     "fuss": {
+      "m": 623,
+      "min": 8,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3128485860",
+   "name": "California",
+   "typ": "Hotel",
+   "lat": 28.060528,
+   "lon": -16.729312,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 453,
+     "fuss": {
+      "m": 642,
+      "min": 9,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1030421951",
+   "name": "Hyatt Ziva Jardín Tropical Tenerife",
+   "typ": "Hotel",
+   "lat": 28.075405,
+   "lon": -16.733824,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hyattinclusivecollection.com/en/resorts-hotels/hyatt-ziva/spain/hyatt-ziva-jardin-tropical/",
+   "adresse": "Calle Gran Bretaña, 38660 Costa Adeje",
+   "zimmer": "390",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 349,
+     "fuss": {
+      "m": 668,
+      "min": 7,
+      "ziel": "Playa La Pinta"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4185243835",
+   "name": "aparthotel Cordial Golf Plaza",
+   "typ": "Hotel",
+   "lat": 28.066519,
+   "lon": -16.727357,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "avenida José Miguel Galván Bello ",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 504,
+     "fuss": {
+      "m": 674,
+      "min": 9,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w85002901",
+   "name": "Hotel Zentral Center",
+   "typ": "Hotel",
+   "lat": 28.057626,
+   "lon": -16.728295,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 537,
+     "fuss": {
+      "m": 678,
+      "min": 9,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w106873048",
+   "name": "Hotel Bitácora",
+   "typ": "Hotel",
+   "lat": 28.058221,
+   "lon": -16.731369,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle California 1",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 480,
+     "fuss": {
+      "m": 682,
+      "min": 9,
+      "ziel": "Playa del Búnker"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3128490865",
+   "name": "Sunprime Coral Suites",
+   "typ": "Hotel",
+   "lat": 28.058312,
+   "lon": -16.730127,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 554,
+     "fuss": {
+      "m": 688,
+      "min": 9,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w81920342",
+   "name": "Columbus",
+   "typ": "Hotel",
+   "lat": 28.060863,
+   "lon": -16.727652,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Santiago Puig 6, 38660",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 576,
+     "fuss": {
+      "m": 700,
+      "min": 9,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1447141585",
+   "name": "Aptos. Caribe",
+   "typ": "Hotel",
+   "lat": 28.067542,
+   "lon": -16.727134,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 406,
+     "fuss": {
+      "m": 727,
+      "min": 10,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7004081285",
+   "name": "el camison",
+   "typ": "Pension",
+   "lat": 28.056857,
+   "lon": -16.72541,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 404,
+     "fuss": {
+      "m": 753,
+      "min": 10,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n313776219",
+   "name": "Las Terrazas",
+   "typ": "Hotel",
+   "lat": 28.067526,
+   "lon": -16.726606,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 389,
+     "fuss": {
+      "m": 770,
+      "min": 10,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w181117993",
+   "name": "Olé Tropical Tenerife",
+   "typ": "Hotel",
+   "lat": 28.066869,
+   "lon": -16.726979,
+   "sterne": 4.0,
+   "marke": "Olé Tropical",
+   "website": "https://www.iberostar.com/eu/hotels/tenerife/ole-tropical-tenerife/",
+   "adresse": "Calle Bolivia, 38660 Adeje",
+   "zimmer": "189",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 470,
+     "fuss": {
+      "m": 772,
+      "min": 10,
+      "ziel": "Playa de Troya"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3128485871",
+   "name": "Playa Honda",
+   "typ": "Hotel",
+   "lat": 28.059357,
+   "lon": -16.729787,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 494,
+     "fuss": {
+      "m": 775,
+      "min": 10,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3128485862",
+   "name": "Tigotan Lovers & Friends, Playa de Las Américas",
+   "typ": "Hotel",
+   "lat": 28.059995,
+   "lon": -16.729532,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Noelia Afonso Cabrera 6, 38660",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 473,
+     "fuss": {
+      "m": 799,
+      "min": 11,
+      "ziel": "Playa del Camison"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n310631755",
+   "name": "Catalonia Oro Negro",
+   "typ": "Hotel",
+   "lat": 28.063252,
+   "lon": -16.726971,
+   "sterne": null,
+   "marke": "Catalonia Hotels & Resorts",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 596,
+     "fuss": {
+      "m": 846,
+      "min": 11,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3128485868",
+   "name": "Optimist",
+   "typ": "Hotel",
+   "lat": 28.057759,
+   "lon": -16.730294,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 524,
+     "fuss": {
+      "m": 890,
+      "min": 12,
+      "ziel": "Playa del Búnker"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3376404341",
+   "name": "Compostela Club",
+   "typ": "Hotel",
+   "lat": 28.059169,
+   "lon": -16.720314,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Arenales 16",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 797,
+     "fuss": {
+      "m": 1088,
+      "min": 15,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4697322700",
+   "name": "CLC Monterey",
+   "typ": "Hotel",
+   "lat": 28.075791,
+   "lon": -16.724501,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 344,
+     "fuss": {
+      "m": 1172,
+      "min": 16,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7056787582",
+   "name": "Malibu Park Hotel",
+   "typ": "Hotel",
+   "lat": 28.078616,
+   "lon": -16.725996,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://malibupark.es/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 541,
+     "fuss": {
+      "m": 1243,
+      "min": 17,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n951552732",
+   "name": "Golf Resort",
+   "typ": "Hotel",
+   "lat": 28.060046,
+   "lon": -16.717579,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1018,
+     "fuss": {
+      "m": 1251,
+      "min": 17,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3119374335",
+   "name": "Marylanza Golf Resort",
+   "typ": "Hotel",
+   "lat": 28.059882,
+   "lon": -16.722554,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 787,
+     "fuss": {
+      "m": 1315,
+      "min": 18,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14308897182",
+   "name": "Adeje Nest Hostel",
+   "typ": "Hostel",
+   "lat": 28.071796,
+   "lon": -16.719489,
+   "sterne": null,
+   "marke": null,
+   "website": "https://nestshostels.com/",
+   "adresse": "Calle Francia 21, 38660 Costa Adeje",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 591,
+     "fuss": {
+      "m": 1331,
+      "min": 18
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13659789151",
+   "name": "Bella",
+   "typ": "Hotel",
+   "lat": 28.07713,
+   "lon": -16.723607,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 510,
+     "fuss": {
+      "m": 1368,
+      "min": 18,
+      "ziel": "Playa de el Bobo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r4084073",
+   "name": "Gara Suites Golf & Spa",
+   "typ": "Hotel",
+   "lat": 28.063484,
+   "lon": -16.722514,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.garasuites.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 869,
+     "fuss": {
+      "m": 1383,
+      "min": 18,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n951552730",
+   "name": "Villa Mandi Golf Resort",
+   "typ": "Hotel",
+   "lat": 28.061267,
+   "lon": -16.71577,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "116",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1191,
+     "fuss": {
+      "m": 1477,
+      "min": 20,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n951552712",
+   "name": "Las Madrigueras",
+   "typ": "Hotel",
+   "lat": 28.062139,
+   "lon": -16.71428,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1306,
+     "fuss": {
+      "m": 1649,
+      "min": 22,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n952756941",
+   "name": "Green Garden Resort",
+   "typ": "Hotel",
+   "lat": 28.063909,
+   "lon": -16.719953,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 941,
+     "fuss": {
+      "m": 1689,
+      "min": 22,
+      "ziel": "Playa de las Américas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n951552725",
+   "name": "Gran Oasis Resort",
+   "typ": "Hotel",
+   "lat": 28.063283,
+   "lon": -16.713534,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1439,
+     "fuss": {
+      "m": 1808,
+      "min": 24,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n951552738",
+   "name": "Granada Park",
+   "typ": "Hotel",
+   "lat": 28.062804,
+   "lon": -16.712994,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:26Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1405,
+     "fuss": {
+      "m": 1840,
+      "min": 25,
+      "ziel": "Playa de Las Vistas"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

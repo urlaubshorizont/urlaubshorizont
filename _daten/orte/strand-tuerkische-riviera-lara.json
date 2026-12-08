@@ -1,0 +1,1042 @@
+{
+ "anker": {
+  "id": "tuerkische-riviera-lara",
+  "nische": "strand",
+  "name": "Lara",
+  "ort": "Türkische Riviera",
+  "ziel": "tuerkische-riviera",
+  "land": "Türkei"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 36.85,
+   "lon": 30.87,
+   "gefunden": true,
+   "lat_osm": 36.852064,
+   "lon_osm": 30.869683,
+   "ziele": [
+    [
+     36.853682,
+     30.883423
+    ],
+    [
+     36.85286,
+     30.8718
+    ],
+    [
+     36.85286,
+     30.8718
+    ],
+    [
+     36.853749,
+     30.890515
+    ],
+    [
+     36.853614,
+     30.884571
+    ],
+    [
+     36.852559,
+     30.864772
+    ],
+    [
+     36.853213,
+     30.875965
+    ],
+    [
+     36.853566,
+     30.881843
+    ],
+    [
+     36.853771,
+     30.891991
+    ],
+    [
+     36.852134,
+     30.860155
+    ],
+    [
+     36.852265,
+     30.861322
+    ],
+    [
+     36.853767,
+     30.887766
+    ],
+    [
+     36.85378,
+     30.889286
+    ],
+    [
+     36.852272,
+     30.856717
+    ],
+    [
+     36.853479,
+     30.878285
+    ],
+    [
+     36.853512,
+     30.880306
+    ],
+    [
+     36.853686,
+     30.886519
+    ],
+    [
+     36.85265,
+     30.866056
+    ],
+    [
+     36.853213,
+     30.875965
+    ],
+    [
+     36.852877,
+     30.8701
+    ],
+    [
+     36.851751,
+     30.857699
+    ],
+    [
+     36.852521,
+     30.863584
+    ],
+    [
+     36.852877,
+     30.8701
+    ],
+    [
+     36.852326,
+     30.86248
+    ],
+    [
+     36.851028,
+     30.853397
+    ],
+    [
+     36.851179,
+     30.852459
+    ],
+    [
+     36.852836,
+     30.868839
+    ]
+   ],
+   "ziel_namen": [
+    "Kundu Plajı",
+    "Kundu Plajı",
+    "Kundu Plajı",
+    "Kundu Plajı",
+    "Kundu Plajı",
+    "Lara Plajı",
+    "Kundu Plajı",
+    "Kundu Plajı",
+    "Kundu Plajı",
+    "Lara Plajı",
+    "Lara Plajı",
+    "Kundu Plajı",
+    "Kundu Plajı",
+    "Lara Plajı",
+    "Kundu Plajı",
+    "Kundu Plajı",
+    "Kundu Plajı",
+    "Lara Plajı",
+    "Kundu Plajı",
+    "Kundu Plajı",
+    "Lara Plajı",
+    "Lara Plajı",
+    "Kundu Plajı",
+    "Lara Plajı",
+    "Lara Plajı",
+    "Lara Plajı",
+    "Kundu Plajı"
+   ],
+   "strände": 10,
+   "osm_treffer": [
+    "Aksu Belediyesi Halk Plajı",
+    "Angel Beach",
+    "Kundu Plajı",
+    "Lara Plajı"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:44Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w163358486",
+   "name": "TRT Lara",
+   "typ": "Hotel",
+   "lat": 36.852082,
+   "lon": 30.853599,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 119,
+     "fuss": {
+      "m": 0,
+      "min": 1,
+      "ziel": "Lara Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w363000242",
+   "name": "Concorde De Luxe Resort Hotel",
+   "typ": "Hotel",
+   "lat": 36.855021,
+   "lon": 30.879075,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.concordehotel.com.tr/",
+   "adresse": "Kemerağzı Site Mahallesi Tesisler Cad. 358/1, 07110 Aksu - Antalya",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 185,
+     "fuss": {
+      "m": 154,
+      "min": 2,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163379102",
+   "name": "Limak Lara",
+   "typ": "Hotel",
+   "lat": 36.855025,
+   "lon": 30.880979,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 179,
+     "fuss": {
+      "m": 161,
+      "min": 2,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163358435",
+   "name": "Crystal Centro Resort",
+   "typ": "Hotel",
+   "lat": 36.855036,
+   "lon": 30.885566,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 172,
+     "fuss": {
+      "m": 168,
+      "min": 2,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163358446",
+   "name": "Melas Hotel",
+   "typ": "Hotel",
+   "lat": 36.855612,
+   "lon": 30.892148,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 205,
+     "fuss": {
+      "m": 189,
+      "min": 3,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163378142",
+   "name": "Royal Wings",
+   "typ": "Hotel",
+   "lat": 36.855521,
+   "lon": 30.883865,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 208,
+     "fuss": {
+      "m": 190,
+      "min": 3,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163359036",
+   "name": "Fame Residence",
+   "typ": "Hotel",
+   "lat": 36.854786,
+   "lon": 30.87732,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 169,
+     "fuss": {
+      "m": 213,
+      "min": 3,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163379103",
+   "name": "Sherwood Breezes Resort",
+   "typ": "Hotel",
+   "lat": 36.855295,
+   "lon": 30.882431,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 199,
+     "fuss": {
+      "m": 224,
+      "min": 3,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163375117",
+   "name": "Delphin BE Grand",
+   "typ": "Hotel",
+   "lat": 36.854258,
+   "lon": 30.865252,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.delphinhotel.com/de/delphin-be-grand-resort",
+   "adresse": "Yaşar Sobutay Bulvarı 38, 07112 Güzeloba Mahallesi",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 193,
+     "fuss": {
+      "m": 238,
+      "min": 3,
+      "ziel": "Lara Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163358485",
+   "name": "Royal Holiday Palace Hotel",
+   "typ": "Hotel",
+   "lat": 36.855595,
+   "lon": 30.890968,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 209,
+     "fuss": {
+      "m": 245,
+      "min": 3,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w28264886",
+   "name": "Delphin Palace & Spa Resort",
+   "typ": "Hotel",
+   "lat": 36.854682,
+   "lon": 30.875994,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 163,
+     "fuss": {
+      "m": 258,
+      "min": 3,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1852010185",
+   "name": "Hotel Delphin Diva Premiere",
+   "typ": "Hotel",
+   "lat": 36.854946,
+   "lon": 30.870798,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "http://delphindiva.com/diva/tr/",
+   "adresse": "07003 Lara-Beach",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 238,
+     "fuss": {
+      "m": 264,
+      "min": 4,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1024271613",
+   "name": "Sherwood Exclusive Lara",
+   "typ": "Hotel",
+   "lat": 36.855835,
+   "lon": 30.88252,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 253,
+     "fuss": {
+      "m": 267,
+      "min": 4,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w32724173",
+   "name": "Titanic",
+   "typ": "Hotel",
+   "lat": 36.854484,
+   "lon": 30.861986,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 244,
+     "fuss": {
+      "m": 268,
+      "min": 4,
+      "ziel": "Lara Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2029595170",
+   "name": "Delphin BE Grand Resort",
+   "typ": "Hotel",
+   "lat": 36.855271,
+   "lon": 30.863905,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 307,
+     "fuss": {
+      "m": 311,
+      "min": 4,
+      "ziel": "Lara Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11279735282",
+   "name": "Lara Suite's",
+   "typ": "Hotel",
+   "lat": 36.857172,
+   "lon": 30.886398,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 388,
+     "fuss": {
+      "m": 375,
+      "min": 5,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163358445",
+   "name": "Nirvana Cosmopolitan",
+   "typ": "Hotel",
+   "lat": 36.855105,
+   "lon": 30.858409,
+   "sterne": 5.0,
+   "marke": "Nirvana Hotels",
+   "website": "https://www.nirvanahotels.com.tr/oteller/nirvana-cosmopolitan",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 349,
+     "fuss": {
+      "m": 406,
+      "min": 5,
+      "ziel": "Lara Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w238588375",
+   "name": "Delphin Imperial Hotel",
+   "typ": "Hotel",
+   "lat": 36.855357,
+   "lon": 30.871975,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 278,
+     "fuss": {
+      "m": 456,
+      "min": 6,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163358437",
+   "name": "Barut-Lara",
+   "typ": "Hotel",
+   "lat": 36.855312,
+   "lon": 30.856045,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://barutlara.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 343,
+     "fuss": {
+      "m": 466,
+      "min": 6,
+      "ziel": "Lara Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w28318141",
+   "name": "Delphin Imperial Lara",
+   "typ": "Hotel",
+   "lat": 36.8548,
+   "lon": 30.872507,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 225,
+     "fuss": {
+      "m": 467,
+      "min": 6,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w948417034",
+   "name": "Royal Seginus Hotel",
+   "typ": "Hotel",
+   "lat": 36.858186,
+   "lon": 30.891915,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "500",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 491,
+     "fuss": {
+      "m": 563,
+      "min": 8,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w527495455",
+   "name": "Grand Park Lara",
+   "typ": "Hotel",
+   "lat": 36.857168,
+   "lon": 30.875864,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.corendonhotels.com.tr/grand-park-lara",
+   "adresse": "Lara Cd 339, Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 440,
+     "fuss": {
+      "m": 616,
+      "min": 8,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12149890577",
+   "name": "Alice hotel",
+   "typ": "Hotel",
+   "lat": 36.858123,
+   "lon": 30.884093,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.alicehotelantalya.com/en",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 497,
+     "fuss": {
+      "m": 618,
+      "min": 8,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2029595164",
+   "name": "Miracle Hotel",
+   "typ": "Hotel",
+   "lat": 36.855295,
+   "lon": 30.859973,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 352,
+     "fuss": {
+      "m": 621,
+      "min": 8,
+      "ziel": "Lara Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163358447",
+   "name": "Miracle Resort Hotel",
+   "typ": "Hotel",
+   "lat": 36.855329,
+   "lon": 30.860033,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://miraclehotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 355,
+     "fuss": {
+      "m": 621,
+      "min": 8,
+      "ziel": "Lara Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w527811195",
+   "name": "Ramada Resort Lara",
+   "typ": "Hotel",
+   "lat": 36.857847,
+   "lon": 30.872124,
+   "sterne": null,
+   "marke": "Ramada",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 555,
+     "fuss": {
+      "m": 646,
+      "min": 9,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w527811197",
+   "name": "Lara Family Club",
+   "typ": "Hotel",
+   "lat": 36.858195,
+   "lon": 30.87112,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 596,
+     "fuss": {
+      "m": 648,
+      "min": 9,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1389753772",
+   "name": "Baia Lara Hotel",
+   "typ": "Hotel",
+   "lat": 36.856184,
+   "lon": 30.888151,
+   "sterne": null,
+   "marke": null,
+   "website": "https://baiahotels.com/baialara",
+   "adresse": "Yaşar Sobutay Bulvarı No : 62, 07112 Antalya",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 271,
+     "fuss": {
+      "m": 823,
+      "min": 11,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13257030693",
+   "name": "Wind Of Lara Resort & Spa",
+   "typ": "Hotel",
+   "lat": 36.859791,
+   "lon": 30.868675,
+   "sterne": null,
+   "marke": null,
+   "website": "windoflara.tr",
+   "adresse": "1003 Sokak 8",
+   "zimmer": "298",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 773,
+     "fuss": {
+      "m": 901,
+      "min": 12,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w163358440",
+   "name": "Liberty Lara",
+   "typ": "Hotel",
+   "lat": 36.855657,
+   "lon": 30.889676,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 212,
+     "fuss": {
+      "m": 903,
+      "min": 12,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13942643601",
+   "name": "River Park Lara",
+   "typ": "Hotel",
+   "lat": 36.860387,
+   "lon": 30.86564,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "32002 Sokak",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 861,
+     "fuss": {
+      "m": 1004,
+      "min": 13,
+      "ziel": "Kundu Plajı"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

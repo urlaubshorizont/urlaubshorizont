@@ -1,0 +1,3171 @@
+{
+ "anker": {
+  "id": "rhodos-faliraki",
+  "nische": "strand",
+  "name": "Faliraki",
+  "ort": "Rhodos",
+  "ziel": "rhodos",
+  "land": "Griechenland"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 36.34,
+   "lon": 28.205,
+   "gefunden": true,
+   "lat_osm": 36.339862,
+   "lon_osm": 28.204806,
+   "ziele": [
+    [
+     36.345695,
+     28.205244
+    ],
+    [
+     36.338682,
+     28.204503
+    ],
+    [
+     36.344555,
+     28.20473
+    ],
+    [
+     36.34083,
+     28.204221
+    ],
+    [
+     36.333238,
+     28.208221
+    ],
+    [
+     36.339623,
+     28.204575
+    ],
+    [
+     36.336217,
+     28.206074
+    ],
+    [
+     36.332515,
+     28.209265
+    ],
+    [
+     36.338679,
+     28.204934
+    ],
+    [
+     36.341753,
+     28.204211
+    ],
+    [
+     36.347922,
+     28.206167
+    ],
+    [
+     36.336126,
+     28.206412
+    ],
+    [
+     36.332068,
+     28.209714
+    ],
+    [
+     36.337462,
+     28.205339
+    ],
+    [
+     36.333267,
+     28.208504
+    ],
+    [
+     36.342232,
+     28.204181
+    ],
+    [
+     36.349091,
+     28.206819
+    ],
+    [
+     36.337462,
+     28.205339
+    ],
+    [
+     36.320275,
+     28.205308
+    ],
+    [
+     36.329506,
+     28.211352
+    ],
+    [
+     36.321259,
+     28.209862
+    ],
+    [
+     36.343319,
+     28.204507
+    ],
+    [
+     36.355834,
+     28.211295
+    ],
+    [
+     36.355834,
+     28.211295
+    ],
+    [
+     36.353811,
+     28.209711
+    ],
+    [
+     36.353811,
+     28.209711
+    ],
+    [
+     36.334305,
+     28.208301
+    ],
+    [
+     36.335484,
+     28.207202
+    ],
+    [
+     36.329449,
+     28.211932
+    ],
+    [
+     36.350443,
+     28.207449
+    ],
+    [
+     36.35237,
+     28.208675
+    ],
+    [
+     36.35237,
+     28.208675
+    ],
+    [
+     36.346589,
+     28.206136
+    ],
+    [
+     36.328757,
+     28.212489
+    ],
+    [
+     36.340882,
+     28.204832
+    ],
+    [
+     36.339862,
+     28.204806
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "Faliraki A",
+    "Faliraki B",
+    "Faliraki A",
+    "",
+    "Faliraki A",
+    "",
+    "",
+    "Faliraki A",
+    "Faliraki A",
+    "",
+    "",
+    "",
+    "Faliraki A",
+    "",
+    "Faliraki B",
+    "",
+    "Faliraki A",
+    "",
+    "",
+    "",
+    "Faliraki B",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Faliraki A",
+    "Faliraki A"
+   ],
+   "strände": 14,
+   "osm_treffer": [
+    "FKK Beach Unofficial",
+    "Faliraki A",
+    "Faliraki B"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:25Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n512556793",
+   "name": "Elpida Beach House",
+   "typ": "Hotel",
+   "lat": 36.331949,
+   "lon": 28.208962,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 69,
+     "fuss": {
+      "m": 33,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2380391871",
+   "name": "Limanaki Apartments",
+   "typ": "Hotel",
+   "lat": 36.333583,
+   "lon": 28.207948,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.faliraki-apartments.com/limanakiapartments.php",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 45,
+     "fuss": {
+      "m": 41,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n420497586",
+   "name": "Victoria",
+   "typ": "Hotel",
+   "lat": 36.331872,
+   "lon": 28.209171,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 53,
+     "fuss": {
+      "m": 60,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2365630637",
+   "name": "Bay View Studios",
+   "typ": "Hotel",
+   "lat": 36.33569,
+   "lon": 28.205805,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.bayviewrodos.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 63,
+     "fuss": {
+      "m": 77,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229434906",
+   "name": "Lido Star",
+   "typ": "Hotel",
+   "lat": 36.335973,
+   "lon": 28.20591,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 31,
+     "fuss": {
+      "m": 78,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13018408403",
+   "name": "Moscha",
+   "typ": "Hotel",
+   "lat": 36.331792,
+   "lon": 28.208383,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Απόλλωνος",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 113,
+     "fuss": {
+      "m": 90,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1079043939",
+   "name": "Evita Mare",
+   "typ": "Hotel",
+   "lat": 36.335284,
+   "lon": 28.206294,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 84,
+     "fuss": {
+      "m": 102,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13018435602",
+   "name": "Alexander suites",
+   "typ": "Hotel",
+   "lat": 36.331885,
+   "lon": 28.207986,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Απόλλωνος",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 134,
+     "fuss": {
+      "m": 116,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w243009597",
+   "name": "Blue Sea Beach Resort",
+   "typ": "Hotel",
+   "lat": 36.356309,
+   "lon": 28.210479,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.blueseahotel.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 90,
+     "fuss": {
+      "m": 151,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2387849363",
+   "name": "Blue Waves",
+   "typ": "Hotel",
+   "lat": 36.340315,
+   "lon": 28.203232,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 105,
+     "fuss": {
+      "m": 159,
+      "min": 2,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2348525019",
+   "name": "Anelia Boutique",
+   "typ": "Hotel",
+   "lat": 36.336919,
+   "lon": 28.203827,
+   "sterne": null,
+   "marke": null,
+   "website": "https://aneliastudios.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 148,
+     "fuss": {
+      "m": 160,
+      "min": 2,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2387849366",
+   "name": "Thalassa Studios",
+   "typ": "Hotel",
+   "lat": 36.340361,
+   "lon": 28.20323,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.thalassa-studios.gr/",
+   "adresse": "Φαληράκι",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 103,
+     "fuss": {
+      "m": 186,
+      "min": 2,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w168762090",
+   "name": "KATHARA BAY APARTMENTS",
+   "typ": "Hotel",
+   "lat": 36.333948,
+   "lon": 28.20654,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 163,
+     "fuss": {
+      "m": 190,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2387849364",
+   "name": "Omiros",
+   "typ": "Hotel",
+   "lat": 36.340499,
+   "lon": 28.203128,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 105,
+     "fuss": {
+      "m": 192,
+      "min": 3,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w225996130",
+   "name": "Sophia",
+   "typ": "Hotel",
+   "lat": 36.339661,
+   "lon": 28.203431,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Ερμού",
+   "zimmer": "25",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 103,
+     "fuss": {
+      "m": 196,
+      "min": 3,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2387849365",
+   "name": "Reni Studios",
+   "typ": "Hotel",
+   "lat": 36.340646,
+   "lon": 28.203017,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 110,
+     "fuss": {
+      "m": 200,
+      "min": 3,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w243006088",
+   "name": "Pegasos",
+   "typ": "Hotel",
+   "lat": 36.354888,
+   "lon": 28.209277,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.pegasoshotel.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 126,
+     "fuss": {
+      "m": 241,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230273660",
+   "name": "Sam's Studios",
+   "typ": "Hotel",
+   "lat": 36.345892,
+   "lon": 28.202111,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.samsstudios-faliraki.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 278,
+     "fuss": {
+      "m": 260,
+      "min": 3,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w225933135",
+   "name": "Apollonio Studios",
+   "typ": "Hotel",
+   "lat": 36.337845,
+   "lon": 28.203024,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 162,
+     "fuss": {
+      "m": 278,
+      "min": 4,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6440895674",
+   "name": "Miva Sea View",
+   "typ": "Hotel",
+   "lat": 36.327012,
+   "lon": 28.209161,
+   "sterne": null,
+   "marke": null,
+   "website": "https://m.facebook.com/Miva-Sea-View-227662324485471/",
+   "adresse": "Ασκληπίου",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 340,
+     "fuss": {
+      "m": 288,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6724958962",
+   "name": "Kouros Exclusive Hotel",
+   "typ": "Hotel",
+   "lat": 36.331448,
+   "lon": 28.207369,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 207,
+     "fuss": {
+      "m": 296,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2363143620",
+   "name": "Malibu Studios",
+   "typ": "Hotel",
+   "lat": 36.338091,
+   "lon": 28.202677,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 176,
+     "fuss": {
+      "m": 297,
+      "min": 4,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6814250209",
+   "name": "Koyros Home & Suites",
+   "typ": "Hotel",
+   "lat": 36.331285,
+   "lon": 28.207521,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 208,
+     "fuss": {
+      "m": 319,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w226004220",
+   "name": "Apollo Beach",
+   "typ": "Hotel",
+   "lat": 36.343239,
+   "lon": 28.202303,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.apollobeach.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 198,
+     "fuss": {
+      "m": 320,
+      "min": 4,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9037998637",
+   "name": "Evita Bay Hotel",
+   "typ": "Hotel",
+   "lat": 36.347174,
+   "lon": 28.203526,
+   "sterne": null,
+   "marke": null,
+   "website": "https://evita-hotels.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 225,
+     "fuss": {
+      "m": 340,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w225933136",
+   "name": "Aquarius Beach",
+   "typ": "Hotel",
+   "lat": 36.337621,
+   "lon": 28.204656,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.aquarius-faliraki.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 351,
+      "min": 5,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w226005228",
+   "name": "Sentido Apollo Blue",
+   "typ": "Hotel",
+   "lat": 36.344381,
+   "lon": 28.203254,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "http://www.sentidohotels.com/hotels/overview/greece/rhodes/apolloblue/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 134,
+     "fuss": {
+      "m": 351,
+      "min": 5,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w226007149",
+   "name": "Mitsis Faliraki Beach",
+   "typ": "Hotel",
+   "lat": 36.342223,
+   "lon": 28.202632,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.mitsishotels.com/Hotels/faliraki-beach-hotel/faliraki-main-page_831.htm",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 139,
+     "fuss": {
+      "m": 352,
+      "min": 5,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4382634042",
+   "name": "Danai",
+   "typ": "Hotel",
+   "lat": 36.330988,
+   "lon": 28.20843,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 166,
+     "fuss": {
+      "m": 380,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w225978592",
+   "name": "Sun & Sea Hotel",
+   "typ": "Hotel",
+   "lat": 36.328955,
+   "lon": 28.209326,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.sunandseahotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 192,
+     "fuss": {
+      "m": 380,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w168757119",
+   "name": "Blue Star",
+   "typ": "Hotel",
+   "lat": 36.356863,
+   "lon": 28.209205,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 219,
+     "fuss": {
+      "m": 386,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w174800147",
+   "name": "Calypso",
+   "typ": "Hotel",
+   "lat": 36.353566,
+   "lon": 28.208381,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.calypsohotel.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 122,
+     "fuss": {
+      "m": 390,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w168760419",
+   "name": "Hercules",
+   "typ": "Hotel",
+   "lat": 36.330764,
+   "lon": 28.206294,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 325,
+     "fuss": {
+      "m": 406,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2387962060",
+   "name": "Bakiris",
+   "typ": "Hotel",
+   "lat": 36.345962,
+   "lon": 28.200985,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 370,
+     "fuss": {
+      "m": 410,
+      "min": 5,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w174800801",
+   "name": "Calypso Palace",
+   "typ": "Hotel",
+   "lat": 36.35379,
+   "lon": 28.206969,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.calypsopalace.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 220,
+     "fuss": {
+      "m": 415,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2363414487",
+   "name": "Dimitra",
+   "typ": "Hotel",
+   "lat": 36.33958,
+   "lon": 28.20037,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 372,
+     "fuss": {
+      "m": 416,
+      "min": 6,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229914063",
+   "name": "Evita Beach",
+   "typ": "Hotel",
+   "lat": 36.333549,
+   "lon": 28.205717,
+   "sterne": null,
+   "marke": null,
+   "website": "http://evita-hotels.com/evita-beach/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 227,
+     "fuss": {
+      "m": 417,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2383755991",
+   "name": "Dafne Apartments",
+   "typ": "Hotel",
+   "lat": 36.339643,
+   "lon": 28.199988,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.dafne-appartments.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 401,
+     "fuss": {
+      "m": 446,
+      "min": 6,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2367722190",
+   "name": "Villa Angela Apartments",
+   "typ": "Hotel",
+   "lat": 36.335819,
+   "lon": 28.201806,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 365,
+     "fuss": {
+      "m": 448,
+      "min": 6,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2384403725",
+   "name": "Haniotis Studios",
+   "typ": "Hotel",
+   "lat": 36.340161,
+   "lon": 28.200204,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://www.haniotisstudios.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 367,
+     "fuss": {
+      "m": 451,
+      "min": 6,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230063581",
+   "name": "Butterfly Studios",
+   "typ": "Hotel",
+   "lat": 36.33216,
+   "lon": 28.205341,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.butterflyfaliraki.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 284,
+     "fuss": {
+      "m": 458,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2363161362",
+   "name": "Sea View",
+   "typ": "Hotel",
+   "lat": 36.338187,
+   "lon": 28.200874,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 330,
+     "fuss": {
+      "m": 461,
+      "min": 6,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230162379",
+   "name": "Muses",
+   "typ": "Hotel",
+   "lat": 36.334073,
+   "lon": 28.204824,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 263,
+     "fuss": {
+      "m": 474,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w225976198",
+   "name": "Sabrina Apartments",
+   "typ": "Hotel",
+   "lat": 36.334623,
+   "lon": 28.204035,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 255,
+     "fuss": {
+      "m": 484,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2368870179",
+   "name": "Faliro",
+   "typ": "Hotel",
+   "lat": 36.340351,
+   "lon": 28.199556,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.falirakibay.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 421,
+     "fuss": {
+      "m": 508,
+      "min": 7,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2366096830",
+   "name": "Roseberry Studios",
+   "typ": "Hotel",
+   "lat": 36.33884,
+   "lon": 28.200021,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 402,
+     "fuss": {
+      "m": 513,
+      "min": 7,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230507497",
+   "name": "Billy's Studios",
+   "typ": "Hotel",
+   "lat": 36.350564,
+   "lon": 28.202463,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 423,
+     "fuss": {
+      "m": 531,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r3087676",
+   "name": "Orion",
+   "typ": "Hotel",
+   "lat": 36.346455,
+   "lon": 28.200197,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.orionfaliraki.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 458,
+     "fuss": {
+      "m": 551,
+      "min": 7,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229724754",
+   "name": "Manos",
+   "typ": "Hotel",
+   "lat": 36.337238,
+   "lon": 28.199958,
+   "sterne": null,
+   "marke": null,
+   "website": "https://manospension.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 438,
+     "fuss": {
+      "m": 568,
+      "min": 8,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230567505",
+   "name": "Lyristis Studios",
+   "typ": "Hotel",
+   "lat": 36.345827,
+   "lon": 28.198753,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lyristis.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 554,
+     "fuss": {
+      "m": 569,
+      "min": 8,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230507514",
+   "name": "Faliraki Dream Studios & Apartments",
+   "typ": "Hotel",
+   "lat": 36.351214,
+   "lon": 28.202447,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 456,
+     "fuss": {
+      "m": 594,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229724755",
+   "name": "SunnySun Studios",
+   "typ": "Hotel",
+   "lat": 36.338562,
+   "lon": 28.199333,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 463,
+     "fuss": {
+      "m": 599,
+      "min": 8,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230567507",
+   "name": "Royal Rose",
+   "typ": "Hotel",
+   "lat": 36.346509,
+   "lon": 28.199004,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.royalrosefaliraki.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 557,
+     "fuss": {
+      "m": 625,
+      "min": 8,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6787641886",
+   "name": "Olympia Sun",
+   "typ": "Hotel",
+   "lat": 36.351791,
+   "lon": 28.202305,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 484,
+     "fuss": {
+      "m": 632,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230567504",
+   "name": "Kostas Studios",
+   "typ": "Hotel",
+   "lat": 36.346645,
+   "lon": 28.198561,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.kostas-studios.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 599,
+     "fuss": {
+      "m": 636,
+      "min": 8,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229832088",
+   "name": "Platon",
+   "typ": "Hotel",
+   "lat": 36.33933,
+   "lon": 28.198737,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 519,
+     "fuss": {
+      "m": 636,
+      "min": 9,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230567503",
+   "name": "Grecian Fantasia Resort",
+   "typ": "Hotel",
+   "lat": 36.345999,
+   "lon": 28.198011,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.fantasiaresort.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 623,
+     "fuss": {
+      "m": 638,
+      "min": 9,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w279356571",
+   "name": "Vergina Sun Apartments",
+   "typ": "Hotel",
+   "lat": 36.331008,
+   "lon": 28.204811,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 393,
+     "fuss": {
+      "m": 639,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2385865680",
+   "name": "Smaragdi Studios",
+   "typ": "Hotel",
+   "lat": 36.332997,
+   "lon": 28.202193,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 499,
+     "fuss": {
+      "m": 647,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10671172760",
+   "name": "Evita Resort",
+   "typ": "Hotel",
+   "lat": 36.327404,
+   "lon": 28.206948,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Φαληράκι",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 459,
+     "fuss": {
+      "m": 668,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2390099586",
+   "name": "Sun Queen",
+   "typ": "Hotel",
+   "lat": 36.347529,
+   "lon": 28.199672,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 539,
+     "fuss": {
+      "m": 677,
+      "min": 9,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2384494963",
+   "name": "Iatridis Studios",
+   "typ": "Hotel",
+   "lat": 36.340669,
+   "lon": 28.198502,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 513,
+     "fuss": {
+      "m": 685,
+      "min": 9,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229724753",
+   "name": "Antonios",
+   "typ": "Hotel",
+   "lat": 36.338961,
+   "lon": 28.198634,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.antonioshotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 527,
+     "fuss": {
+      "m": 688,
+      "min": 9,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2385865683",
+   "name": "Vicky's Studios",
+   "typ": "Hotel",
+   "lat": 36.332508,
+   "lon": 28.202004,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 550,
+     "fuss": {
+      "m": 692,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229832087",
+   "name": "Lisabeth Apartments",
+   "typ": "Hotel",
+   "lat": 36.340118,
+   "lon": 28.198488,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 520,
+     "fuss": {
+      "m": 706,
+      "min": 9,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2390099588",
+   "name": "White Palace Studios",
+   "typ": "Hotel",
+   "lat": 36.347215,
+   "lon": 28.199105,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.whitepalace.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 575,
+     "fuss": {
+      "m": 711,
+      "min": 9,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2390099587",
+   "name": "Villa George",
+   "typ": "Hotel",
+   "lat": 36.347155,
+   "lon": 28.199252,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.villa-george.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 561,
+     "fuss": {
+      "m": 712,
+      "min": 9,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2390594100",
+   "name": "Gorgona Studios",
+   "typ": "Hotel",
+   "lat": 36.346303,
+   "lon": 28.197245,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 698,
+     "fuss": {
+      "m": 713,
+      "min": 10,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2378161916",
+   "name": "Mike's House Apartments",
+   "typ": "Hotel",
+   "lat": 36.339053,
+   "lon": 28.198222,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 564,
+     "fuss": {
+      "m": 720,
+      "min": 10,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2390099581",
+   "name": "Elafos Studios",
+   "typ": "Hotel",
+   "lat": 36.347835,
+   "lon": 28.199786,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 544,
+     "fuss": {
+      "m": 747,
+      "min": 10,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11300504434",
+   "name": "Faliraki Star",
+   "typ": "Hotel",
+   "lat": 36.333813,
+   "lon": 28.20027,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Φαληράκι",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 585,
+     "fuss": {
+      "m": 749,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9931374772",
+   "name": "DeLight Luxury Rooms",
+   "typ": "Hotel",
+   "lat": 36.348057,
+   "lon": 28.199721,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Αγησάνδρου, 85105",
+   "zimmer": "8",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 560,
+     "fuss": {
+      "m": 767,
+      "min": 10,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2385865675",
+   "name": "Bright Star",
+   "typ": "Hotel",
+   "lat": 36.33319,
+   "lon": 28.201511,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.brightstarhotel.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 529,
+     "fuss": {
+      "m": 770,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w860332974",
+   "name": "White Dreams Resort",
+   "typ": "Hotel",
+   "lat": 36.329834,
+   "lon": 28.205021,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.whitedreamsresort.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 475,
+     "fuss": {
+      "m": 782,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2390099583",
+   "name": "John & Mary's Studios",
+   "typ": "Hotel",
+   "lat": 36.347324,
+   "lon": 28.19876,
+   "sterne": null,
+   "marke": null,
+   "website": "https://johnmarystudios.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 608,
+     "fuss": {
+      "m": 788,
+      "min": 11,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2390099582",
+   "name": "Elarin Studios",
+   "typ": "Hotel",
+   "lat": 36.347257,
+   "lon": 28.198917,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.elarin.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 593,
+     "fuss": {
+      "m": 790,
+      "min": 11,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2385865678",
+   "name": "Ibiscus Studios",
+   "typ": "Hotel",
+   "lat": 36.333598,
+   "lon": 28.1997,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 641,
+     "fuss": {
+      "m": 795,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r3089327",
+   "name": "Sun Palace",
+   "typ": "Hotel",
+   "lat": 36.348404,
+   "lon": 28.200876,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.aquasolhotels.com/site-hotel-14-en.php",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 477,
+     "fuss": {
+      "m": 815,
+      "min": 11,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230567502",
+   "name": "Erik Studios",
+   "typ": "Hotel",
+   "lat": 36.347113,
+   "lon": 28.196777,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 767,
+     "fuss": {
+      "m": 823,
+      "min": 11,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229942393",
+   "name": "Mon Repos",
+   "typ": "Hotel",
+   "lat": 36.34274,
+   "lon": 28.197843,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.monreposhotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 570,
+     "fuss": {
+      "m": 844,
+      "min": 11,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r3091148",
+   "name": "Stamos",
+   "typ": "Hotel",
+   "lat": 36.348324,
+   "lon": 28.198665,
+   "sterne": null,
+   "marke": null,
+   "website": "https://stamoshotel.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 658,
+     "fuss": {
+      "m": 869,
+      "min": 12,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229914062",
+   "name": "Argo",
+   "typ": "Hotel",
+   "lat": 36.342844,
+   "lon": 28.199356,
+   "sterne": null,
+   "marke": null,
+   "website": "https://argohotelfaliraki.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 437,
+     "fuss": {
+      "m": 870,
+      "min": 12,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r3091149",
+   "name": "Tsampika",
+   "typ": "Hotel",
+   "lat": 36.348184,
+   "lon": 28.19792,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.tsampika-hotel-faliraki.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 712,
+     "fuss": {
+      "m": 873,
+      "min": 12,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230006104",
+   "name": "Kriamos Blue",
+   "typ": "Hotel",
+   "lat": 36.3291,
+   "lon": 28.204698,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 558,
+     "fuss": {
+      "m": 954,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230016010",
+   "name": "Evi",
+   "typ": "Hotel",
+   "lat": 36.334014,
+   "lon": 28.198394,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 730,
+     "fuss": {
+      "m": 976,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230061591",
+   "name": "Family House Apartments",
+   "typ": "Hotel",
+   "lat": 36.336844,
+   "lon": 28.196762,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 723,
+     "fuss": {
+      "m": 982,
+      "min": 13,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1354581621",
+   "name": "Lymberia",
+   "typ": "Hotel",
+   "lat": 36.331131,
+   "lon": 28.20162,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 636,
+     "fuss": {
+      "m": 994,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2378179065",
+   "name": "Castello di Cavalieri",
+   "typ": "Hotel",
+   "lat": 36.339858,
+   "lon": 28.195167,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 818,
+     "fuss": {
+      "m": 1019,
+      "min": 14,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2378408158",
+   "name": "Colonial Apartments",
+   "typ": "Hotel",
+   "lat": 36.336631,
+   "lon": 28.195954,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 799,
+     "fuss": {
+      "m": 1028,
+      "min": 14,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2378404328",
+   "name": "Stella's Studios",
+   "typ": "Hotel",
+   "lat": 36.337071,
+   "lon": 28.195805,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 799,
+     "fuss": {
+      "m": 1078,
+      "min": 14,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230553617",
+   "name": "SofiasBlue",
+   "typ": "Hotel",
+   "lat": 36.349484,
+   "lon": 28.195925,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 934,
+     "fuss": {
+      "m": 1120,
+      "min": 15,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230061593",
+   "name": "Telhinis",
+   "typ": "Hotel",
+   "lat": 36.339072,
+   "lon": 28.194318,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.telhinishotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 908,
+     "fuss": {
+      "m": 1148,
+      "min": 15,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230513363",
+   "name": "Stavris Studios",
+   "typ": "Hotel",
+   "lat": 36.349846,
+   "lon": 28.195791,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 954,
+     "fuss": {
+      "m": 1174,
+      "min": 16,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4252204990",
+   "name": "Hermes studios",
+   "typ": "Hotel",
+   "lat": 36.34864,
+   "lon": 28.194538,
+   "sterne": null,
+   "marke": null,
+   "website": "hermesstudios.gr",
+   "adresse": "rhodes lindou ave 13 klm",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1013,
+     "fuss": {
+      "m": 1217,
+      "min": 16,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w189638384",
+   "name": "Hotel Ano Kampos",
+   "typ": "Hotel",
+   "lat": 36.325586,
+   "lon": 28.198652,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 839,
+     "fuss": {
+      "m": 1256,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230155851",
+   "name": "Ano Kampos",
+   "typ": "Hotel",
+   "lat": 36.325565,
+   "lon": 28.198683,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.anokampos.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 836,
+     "fuss": {
+      "m": 1258,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4226633730",
+   "name": "Dimitris Studios",
+   "typ": "Hotel",
+   "lat": 36.337053,
+   "lon": 28.192682,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Eparchiaki Odos Kalithion-Falirakiou  420",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1074,
+     "fuss": {
+      "m": 1263,
+      "min": 17,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2378398529",
+   "name": "Aloe",
+   "typ": "Hotel",
+   "lat": 36.335833,
+   "lon": 28.194181,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 977,
+     "fuss": {
+      "m": 1275,
+      "min": 17,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4391228290",
+   "name": "\"Planet View\" apts",
+   "typ": "Hotel",
+   "lat": 36.33599,
+   "lon": 28.194709,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "85105",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 927,
+     "fuss": {
+      "m": 1283,
+      "min": 17,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2390490117",
+   "name": "Dias Studios",
+   "typ": "Hotel",
+   "lat": 36.350918,
+   "lon": 28.19621,
+   "sterne": null,
+   "marke": null,
+   "website": "https://diasstudios.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 952,
+     "fuss": {
+      "m": 1295,
+      "min": 17,
+      "ziel": "Faliraki B"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2378390431",
+   "name": "Vera Studios",
+   "typ": "Hotel",
+   "lat": 36.339193,
+   "lon": 28.192151,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1096,
+     "fuss": {
+      "m": 1354,
+      "min": 18,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w225976196",
+   "name": "Cyprotel Luca Faliraki",
+   "typ": "Hotel",
+   "lat": 36.330217,
+   "lon": 28.1993,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.cyprotelfaliraki.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 867,
+     "fuss": {
+      "m": 1363,
+      "min": 18
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2386828613",
+   "name": "Flame Lily Apartments",
+   "typ": "Hotel",
+   "lat": 36.337767,
+   "lon": 28.189819,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1319,
+     "fuss": {
+      "m": 1532,
+      "min": 20,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2386800188",
+   "name": "Millenium Studios",
+   "typ": "Hotel",
+   "lat": 36.336496,
+   "lon": 28.191384,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1200,
+     "fuss": {
+      "m": 1542,
+      "min": 21,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2386850632",
+   "name": "Panorama Studios",
+   "typ": "Hotel",
+   "lat": 36.326912,
+   "lon": 28.192938,
+   "sterne": null,
+   "marke": null,
+   "website": "https://panoramastudios-rhodes.gr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1331,
+     "fuss": {
+      "m": 1671,
+      "min": 22
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4281580790",
+   "name": "Achousa hotel",
+   "typ": "Hotel",
+   "lat": 36.328897,
+   "lon": 28.194885,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Φαληράκι-Καλυθιές, 85100",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1288,
+     "fuss": {
+      "m": 1744,
+      "min": 23,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1809119716",
+   "name": "Venezia",
+   "typ": "Hotel",
+   "lat": 36.33703,
+   "lon": 28.185701,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1694,
+     "fuss": {
+      "m": 1928,
+      "min": 26,
+      "ziel": "Faliraki A"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}
