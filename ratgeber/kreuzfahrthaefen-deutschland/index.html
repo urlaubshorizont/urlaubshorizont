@@ -246,6 +246,24 @@ footer.site .note { color: #a9bcc7; }
   .band.kopf.mit-bild { padding-top: 3.5rem; }
 }
 
+/* Reiseziele-Übersicht: je Region ein Abschnitt, Ziele als Kacheln */
+.regionen { width: min(100% - 2rem, var(--wrap)); margin: 2.25rem auto 0; display: grid; gap: 2.5rem; }
+.region-kopf { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-bottom: .6rem; margin-bottom: 1rem; border-bottom: 2px solid var(--line); }
+.region-kopf h2 { margin: 0; }
+.region-kopf .anzahl { color: var(--muted); font-size: .9rem; }
+.ziele { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1rem; }
+.ziele li { display: flex; }
+main a.ziel { flex: 1; display: flex; flex-direction: column; gap: .35rem; padding: 1rem 1.1rem .9rem; background: #fff; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); font-weight: 400; box-shadow: 0 1px 2px rgba(15,45,63,.05); transition: border-color .15s, box-shadow .15s; }
+main a.ziel:hover { background: #fff; color: var(--ink); border-color: #9fb6c4; box-shadow: 0 2px 4px rgba(15,45,63,.08), 0 6px 18px rgba(15,45,63,.08); }
+.ziel-kopf { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; }
+.ziel-kopf strong { color: var(--link); font-size: 1.08rem; }
+.ziel:hover .ziel-kopf strong { color: var(--head); }
+.ziel-land { color: var(--muted); font-size: .85rem; white-space: nowrap; }
+.ziel-inhalt { color: var(--muted); font-size: .9rem; line-height: 1.45; }
+.ziel-zeichen { display: flex; gap: .35rem; margin-top: auto; padding-top: .4rem; }
+.mini { width: 1.6rem; height: 1.6rem; padding: .3rem; border-radius: 50%; background: var(--akzent); color: #fff; display: block; }
+
+
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Kreuzfahrthäfen in Deutschland im Überblick", "description": "Die wichtigsten deutschen Häfen für Kreuzfahrten mit ihren Terminals im Überblick.", "inLanguage": "de", "author": {"@type": "Person", "name": "Steffen", "url": "https://urlaubsweiser.de/ueber-mich/"}, "publisher": {"@type": "Organization", "name": "Urlaubsweiser", "url": "https://urlaubsweiser.de"}}</script>
 </head>

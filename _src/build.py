@@ -1190,9 +1190,15 @@ def baue_reiseziele():
     for ort in sorted(REISEZIELE):
         seiten = sorted(REISEZIELE[ort], key=lambda o: (list(NISCHEN).index(o["a"]["nische"]), o["a"]["name"]))
         z = ZIEL_NACH_NAME.get(ort)
+        zeichen = "".join(f'<span class="n-{k}">{symbol(k, "mini")}</span>'
+                          for k in dict.fromkeys(o["a"]["nische"] for o in seiten))
+        if klima_von(ort):
+            zeichen += f'<span class="n-reisezeit">{symbol("reisezeit", "mini")}</span>'
         gruppen[gruppe_von(ort)].append(
-            f'<li><div><a href="{reiseziel_link(ort, "../")}">{E(ort)}</a><small>{E(inhalt_text(ort))}</small></div>'
-            f'<span class="mono">{E(z["land"]) if z else ""}</span></li>')
+            f'<li><a class="ziel" href="{reiseziel_link(ort, "../")}">'
+            f'<span class="ziel-kopf"><strong>{E(ort)}</strong>{f'<span class="ziel-land">{E(z["land"])}</span>' if z else ""}</span>'
+            f'<span class="ziel-inhalt">{E(inhalt_text(ort))}</span>'
+            f'<span class="ziel-zeichen">{zeichen}</span></a></li>')
         if not hat_hub(ort):
             continue
         slug = ziel_slug(ort)
@@ -1228,7 +1234,12 @@ def baue_reiseziele():
         if os.path.isdir(os.path.join(base, name)) and name not in gueltig:
             shutil.rmtree(os.path.join(base, name))
             print(f"Entfernt: reiseziele/{name}/")
-    teile = "".join(f'<h2>{E(g)}</h2><ul class="orte">{"".join(gruppen[g])}</ul>'
+    def anzahl_text(g):
+        n = len(gruppen[g])
+        return f"{n} {'Stadt' if n == 1 else 'Städte'}" if g == "Städte in Deutschland" else f"{n} {'Ziel' if n == 1 else 'Ziele'}"
+    teile = "".join(f'<section class="region"><div class="region-kopf"><h2>{E(g)}</h2>'
+                    f'<span class="anzahl">{anzahl_text(g)}</span></div>'
+                    f'<ul class="ziele">{"".join(gruppen[g])}</ul></section>'
                     for g in REGIONEN + ["Städte in Deutschland"] if gruppen.get(g))
     body = f"""
 {kopf_band("kopf", '''
@@ -1236,7 +1247,7 @@ def baue_reiseziele():
   <h1>Reiseziele</h1>
   <p class="lead">Urlaubsziele mit Strandhotels und Klima, dazu Städte mit Hotels nahe Flughafen, Hafen, Arena und Messe.</p>
 ''', None, "../")}
-<section class="plain">{teile}</section>"""
+<div class="regionen">{teile}</div>"""
     write("reiseziele/index.html", page("reiseziele/index.html", f"Reiseziele | {SITE['name']}",
           "Urlaubsziele in Europa, im Nahen Osten und in Afrika mit Strandhotels und Klima, dazu Städte in Deutschland.",
           body, "reiseziele"))
