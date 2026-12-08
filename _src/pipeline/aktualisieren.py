@@ -24,7 +24,7 @@ ROOT = os.path.dirname(SRC)
 sys.path.insert(0, os.path.join(SRC, "config"))
 from nischen import ANKER, NISCHEN, WEGE  # noqa: E402
 
-OUT = os.path.join(ROOT, "_daten", "orte")
+OUT = os.environ.get("UW_ORTE") or os.path.join(ROOT, "_daten", "orte")   # UW_ORTE: Zwischenablage zum Prüfen
 UA = "urlaubsweiser.de-datenlauf/1.0 (+https://urlaubsweiser.de)"
 OVERPASS = ["https://overpass-api.de/api/interpreter",
             "https://overpass.private.coffee/api/interpreter",

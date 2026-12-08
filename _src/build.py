@@ -62,8 +62,9 @@ def kopf_band(klasse, innen, b, root):
             else E(b["fotograf"]))
     lizenz = (f'<a href="{E(b["lizenz_url"])}" rel="noopener">{E(b["lizenz"])}</a>' if b.get("lizenz_url")
               else E(b["lizenz"]))
+    v = "?v=" + "".join(c for c in b.get("abruf", "") if c.isdigit())   # neue Version = neue Adresse, kein alter Cache
     return (f'<section class="band {klasse} mit-bild">'
-            f'<img class="kopfbild" src="{root}{b["gross"]}" srcset="{root}{b["klein"]} 900w, {root}{b["gross"]} 1800w" '
+            f'<img class="kopfbild" src="{root}{b["gross"]}{v}" srcset="{root}{b["klein"]}{v} 900w, {root}{b["gross"]}{v} 1800w" '
             f'sizes="100vw" alt="{E(b["alt"])}" title="Foto: {E(b["fotograf"])}, {E(b["quelle"])}, {E(b["lizenz"])}" '
             f'fetchpriority="high" decoding="async" style="object-position:{E(b.get("pos", "center"))}">'
             f'<div class="innen">{innen}</div></section>')
