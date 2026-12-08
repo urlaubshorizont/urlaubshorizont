@@ -253,13 +253,9 @@ def nav_link(href, label, active):
 
 
 AKTIVE = set()   # Nischen mit mindestens einer veröffentlichten Finder-Seite (wird in main gesetzt)
+# Buchungsportale (Partner). check_site.py prüft damit, dass diese Links als „sponsored“ gekennzeichnet sind.
 PARTNER_DOMAINS = ("booking.com", "expedia.de", "expedia.com", "hotels.com", "check24.de", "holidayextras.com",
                    "agoda.com", "trivago.de", "hrs.de", "hotel.de")
-
-
-def ist_partner(url):
-    host = urllib.parse.urlparse(url).netloc.lower().split(":")[0]
-    return any(host == d or host.endswith("." + d) for d in PARTNER_DOMAINS)
 
 
 def kern_nischen():
@@ -774,12 +770,7 @@ def baue_finder(o, alle):
     zeilen = ""
     for nr, h in enumerate(hotels, 1):
         link, label = buchen_link(h, a["ort"])
-        links = f'<a class="buchen" href="{E(link)}" {SPONSORED}>{E(label)}</a>'
-        web = h.get("website") or ""
-        if web and not web.lower().startswith(("http://", "https://")):
-            web = "https://" + web.lstrip("/")
-        if web and not ist_partner(web):
-            links += f'<a href="{E(web)}" rel="nofollow noopener" target="_blank">Website</a>'
+        links = f'<a class="buchen" href="{E(link)}" {SPONSORED}>{E(label)}</a>'   # keine Hotel-Websites (Direktbuchung)
         info = ", ".join(x for x in (h["typ"], sterne(h), h.get("marke") or "") if x)
         zellen = "".join(f'<td class="weg">{weg_html(h["wege"][i], verkehr)}</td>' for i in gef)
         zeilen += (f'<tr><td class="nr">{nr}</td><td class="hotel">{E(h["name"])}<small>{E(info)}</small>'
