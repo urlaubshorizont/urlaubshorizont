@@ -7,8 +7,9 @@ Stimme (Entscheidung 07.12.2026): alle Texte allgemein, ohne Ich und ohne Wir. N
 
 STARTSEITE = {
     "titel": "Hotels mit kurzen Wegen",
-    "lead": ("Hotels im Vergleich danach, wie weit sie vom Strand, vom Terminal, vom Hafen oder von der Halle entfernt "
-             "sind. Fußweg und Fahrzeit sind aus Kartendaten berechnet, nicht aus Angaben der Hotels übernommen."),
+    "lead": ("Urlaubsweiser.de vergleicht Hotels danach, wie weit sie vom Strand, Kreuzfahrtterminal, Flughafen oder "
+             "einer Arena entfernt sind. Fußweg und Fahrzeit sind aus Kartendaten berechnet. "
+             "Hier findest du dein passendes Hotel mit kurzen Wegen."),
     "methode": ("Alle Hotels stammen aus OpenStreetMap, jede Seite nennt ihren Datenstand. "
                 "Gezeigt werden alle Unterkünfte im Umkreis, nicht nur eine Auswahl."),
 }
