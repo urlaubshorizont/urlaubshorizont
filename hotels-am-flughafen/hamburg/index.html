@@ -55,8 +55,13 @@ document.querySelectorAll("[data-einwilligung]").forEach(function(x){x.addEventL
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.55 var(--font); }
-a { color: var(--link); text-underline-offset: .15em; }
-a:hover { color: var(--ink); }
+/* Links ohne Unterstreichung: im Fließtext blau und halbfett, beim Zeigen hell hinterlegt */
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--head); }
+main :is(p, li, dd, td, figcaption) a { font-weight: 600; }
+.crumbs a { font-weight: 400; }
+main a:not(.btn, .btn-2, .buchen):hover { background: #e3eef5; box-shadow: 0 0 0 .15em #e3eef5; border-radius: 2px; }
+.band.mit-bild a:hover, .band.hero a:hover { background: none; box-shadow: none; color: #fff; }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff; padding: .5rem 1rem; z-index: 10; }
 .skip:focus { left: 1rem; }
@@ -114,7 +119,7 @@ main > section.start.nah { margin-top: 1.75rem; }
 .anlass-kopf { display: flex; align-items: center; gap: .75rem; margin-bottom: .6rem; }
 .anlass h2 { font-size: 1.2rem; margin: 0; }
 .anlass h2 a { color: var(--ink); text-decoration: none; }
-.anlass h2 a:hover { color: var(--akzent); text-decoration: underline; }
+.anlass h2 a:hover { color: var(--akzent); background: none; box-shadow: none; }
 .anlass > p { color: var(--muted); font-size: .95rem; margin-bottom: .9rem; }
 .anlass .orte { margin-top: auto; }
 .anlass .orte li:last-child { border-bottom: 0; }
@@ -142,6 +147,7 @@ table.klima th small { display: block; color: var(--muted); font-weight: 400; fo
 /* Finder-Seite */
 .crumbs { font-size: .875rem; color: var(--muted); margin: 0 0 .6rem; }
 .crumbs a { color: var(--muted); }
+.crumbs a:hover { color: var(--link); }
 .stand { color: var(--muted); font-size: .9rem; }
 .finder-kopf .prose { margin-top: 1rem; }
 .finder-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2rem; align-items: start; margin-top: 1.5rem; }
@@ -194,7 +200,8 @@ footer.site .note { color: #a9bcc7; }
 .foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
 .foot-grid nav { display: flex; flex-direction: column; gap: .3rem; align-items: flex-start; }
 .foot-grid a, .linkbtn, footer.site a { color: #dfe8ed; }
-.linkbtn { background: none; border: 0; padding: 0; font: inherit; text-decoration: underline; text-underline-offset: .15em; cursor: pointer; }
+.linkbtn { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+.foot-grid a:hover, .linkbtn:hover, footer.site a:hover { color: #fff; }
 .foot-brand { margin: 0 0 .75rem; line-height: 0; }
 .foot-brand img { height: 2.5rem; width: auto; }
 .disclosure { margin-top: 1.5rem; }
