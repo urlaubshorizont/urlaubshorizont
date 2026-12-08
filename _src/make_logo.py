@@ -111,7 +111,7 @@ def write(path, content, mode="w"):
 
 
 # ---------------------------------------------------------------- PNG (Pillow)
-def mark_png(size, pad=0.0, bg=None):
+def mark_png(size, pad=0.0, bg=None, fg=INK, akzent=MAG):
     """Zeichnet das Zeichen in hoher Auflösung und verkleinert es (glatte Kanten)."""
     k = 8
     S = size * k
@@ -130,27 +130,36 @@ def mark_png(size, pad=0.0, bg=None):
         t = i / 400
         kurve.append(tuple((1 - t) ** 3 * a[j] + 3 * (1 - t) ** 2 * t * b[j] + 3 * (1 - t) * t ** 2 * c[j] + t ** 3 * e[j]
                            for j in range(2)))
-    weg_farbe = (0x0F, 0x2D, 0x3F, 153)
-    lage, strich = 0.0, []
+    # Striche deckend auf eigener Ebene zeichnen, dann mit 60 % Deckkraft einblenden (sonst Streifen)
+    ebene = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    de = ImageDraw.Draw(ebene)
+    farbe = tuple(int(fg[k:k + 2], 16) for k in (1, 3, 5)) + (255,)
+    lage, strich, striche = 0.0, [], []
     for p0, p1 in zip(kurve, kurve[1:]):
         lage += math.dist(p0, p1)
         if (lage % 6) < 3:
             strich.append(p1)
         elif strich:
-            d.line([P(*q) for q in strich], fill=weg_farbe, width=round(2.4 * u), joint="curve")
+            striche.append(strich)
             strich = []
     if strich:
-        d.line([P(*q) for q in strich], fill=weg_farbe, width=round(2.4 * u), joint="curve")
+        striche.append(strich)
+    for st in striche:
+        for q in st:  # Kreise entlang der Kurve stempeln: lückenlos, runde Enden wie im SVG
+            de.ellipse([P(q[0] - 1.2, q[1] - 1.2), P(q[0] + 1.2, q[1] + 1.2)], fill=farbe)
+    alpha = ebene.split()[3].point(lambda v: v * 6 // 10)
+    ebene.putalpha(alpha)
+    img.alpha_composite(ebene)
     sx, sy, r = SONNE
-    d.ellipse([P(sx - r, sy - r), P(sx + r, sy + r)], fill=MAG)
+    d.ellipse([P(sx - r, sy - r), P(sx + r, sy + r)], fill=akzent)
     x0, y0, x1, y1 = PFOSTEN
-    d.rounded_rectangle([P(x0, y0), P(x1, y1)], radius=1.2 * u, fill=INK)
-    d.polygon([P(*q) for q in SCHILD_OBEN], fill=INK)
-    d.polygon([P(*q) for q in SCHILD_UNTEN], fill=MAG)
+    d.rounded_rectangle([P(x0, y0), P(x1, y1)], radius=1.2 * u, fill=fg)
+    d.polygon([P(*q) for q in SCHILD_OBEN], fill=fg)
+    d.polygon([P(*q) for q in SCHILD_UNTEN], fill=akzent)
     w = 3 * u
-    d.line([P(SOCKEL[0], SOCKEL[1]), P(SOCKEL[2], SOCKEL[3])], fill=INK, width=round(w))
+    d.line([P(SOCKEL[0], SOCKEL[1]), P(SOCKEL[2], SOCKEL[3])], fill=fg, width=round(w))
     for x in (SOCKEL[0], SOCKEL[2]):
-        d.ellipse([P(x - 1.5, SOCKEL[1] - 1.5), P(x + 1.5, SOCKEL[1] + 1.5)], fill=INK)
+        d.ellipse([P(x - 1.5, SOCKEL[1] - 1.5), P(x + 1.5, SOCKEL[1] + 1.5)], fill=fg)
     return img.resize((size, size), Image.LANCZOS)
 
 
@@ -177,6 +186,10 @@ def main():
     buf = io.BytesIO()
     mark_png(180, pad=0.12, bg=PAPER).convert("RGB").save(buf, "PNG", optimize=True)
     write("apple-touch-icon.png", buf.getvalue(), "wb")
+    # Pinterest-Profilbild: Pinterest schneidet rund zu, deshalb viel Rand; dunkelblau wie die Kopfleiste
+    buf = io.BytesIO()
+    mark_png(1000, pad=0.2, bg=INK, fg=PAPER, akzent=MAG_HELL).convert("RGB").save(buf, "PNG", optimize=True)
+    write("logo/profilbild-pinterest.png", buf.getvalue(), "wb")
 
     # Statische TTF-Schriften für die Pin-Grafiken (Pillow liest kein woff2)
     out = os.path.join(ROOT, "_agent", "fonts")

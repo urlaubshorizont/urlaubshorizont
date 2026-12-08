@@ -6,7 +6,7 @@ SITE = {
     "claim": "Hotels für den Anlass: Flughafen, Kreuzfahrt, Konzert und Messe",
     "autor": "Steffen",           # Vorname in Texten; voller Name nur im Impressum
     "email": "info@urlaubsweiser.de",
-    "pinterest": "",              # Profil-Link, leer = kein Link
+    "pinterest": "https://de.pinterest.com/Urlaubsweiser/",              # Profil-Link, leer = kein Link
     "pinterest_verify": "",       # Meta-Tag-Code von Pinterest zur Domain-Bestätigung
     # Google-Tag (Tag Manager). Lädt NUR nach Einwilligung im Banner (TDDDG § 25). Leer = kein Tag, kein Banner.
     "google_tag": "GTM-WSHGZLHQ",
