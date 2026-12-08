@@ -1,0 +1,3585 @@
+{
+ "anker": {
+  "id": "ibiza-sant-antoni",
+  "nische": "strand",
+  "name": "Sant Antoni de Portmany",
+  "ort": "Ibiza",
+  "ziel": "ibiza",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 38.98,
+   "lon": 1.302,
+   "gefunden": true,
+   "lat_osm": 38.979022,
+   "lon_osm": 1.298423,
+   "ziele": [
+    [
+     38.985101,
+     1.296917
+    ],
+    [
+     38.979022,
+     1.298423
+    ],
+    [
+     38.978472,
+     1.30661
+    ],
+    [
+     38.977631,
+     1.307577
+    ],
+    [
+     38.972512,
+     1.306713
+    ],
+    [
+     38.967944,
+     1.299028
+    ],
+    [
+     38.973508,
+     1.307294
+    ],
+    [
+     38.972447,
+     1.285691
+    ],
+    [
+     38.971574,
+     1.286199
+    ],
+    [
+     38.991645,
+     1.290667
+    ],
+    [
+     38.968269,
+     1.295592
+    ],
+    [
+     38.970492,
+     1.303941
+    ],
+    [
+     38.969556,
+     1.303322
+    ],
+    [
+     38.968267,
+     1.300122
+    ],
+    [
+     38.972456,
+     1.285729
+    ],
+    [
+     38.992477,
+     1.290073
+    ],
+    [
+     38.974841,
+     1.307865
+    ],
+    [
+     38.968201,
+     1.300979
+    ],
+    [
+     38.968215,
+     1.300337
+    ],
+    [
+     38.970416,
+     1.292917
+    ],
+    [
+     38.973943,
+     1.307799
+    ],
+    [
+     38.969651,
+     1.303255
+    ],
+    [
+     38.971077,
+     1.291968
+    ],
+    [
+     38.975649,
+     1.307487
+    ],
+    [
+     38.970416,
+     1.292917
+    ],
+    [
+     38.974643,
+     1.307522
+    ],
+    [
+     38.977301,
+     1.307187
+    ],
+    [
+     38.96933,
+     1.302148
+    ]
+   ],
+   "ziel_namen": [
+    "Caló des Moro",
+    "",
+    "s'Arenal de San Antonio",
+    "s'Arenal de San Antonio",
+    "s'Arenal de San Antonio",
+    "Platja de s'Estanyol",
+    "s'Arenal de San Antonio",
+    "Platja d'en Xinxó",
+    "Platja d'en Xinxó",
+    "Cala Grassio",
+    "Platja d’en Serral",
+    "Platja des Pouet",
+    "Platja des Pouet",
+    "Platja de s'Estanyol",
+    "Platja d'en Xinxó",
+    "Cala Grassio",
+    "s'Arenal de San Antonio",
+    "",
+    "Platja de s'Estanyol",
+    "Platja Es Pinet",
+    "s'Arenal de San Antonio",
+    "Platja des Pouet",
+    "Platja Es Pinet",
+    "s'Arenal de San Antonio",
+    "Platja Es Pinet",
+    "s'Arenal de San Antonio",
+    "s'Arenal de San Antonio",
+    "Platja des Pouet"
+   ],
+   "strände": 11,
+   "osm_treffer": [
+    "Cala Grassio",
+    "Cala Grassionetta",
+    "Caló des Moro",
+    "Platja Es Pinet",
+    "Platja d'en Xinxó",
+    "Platja de s'Estanyol",
+    "Platja des Pouet",
+    "Platja d’en Serral"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:23Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w1274599414",
+   "name": "Hotel Tagomago",
+   "typ": "Hotel",
+   "lat": 38.967898,
+   "lon": 1.300966,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hoteltagomago.com/",
+   "adresse": "07829 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 34,
+     "fuss": {
+      "m": 15,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w172354159",
+   "name": "Blau Parc",
+   "typ": "Hotel",
+   "lat": 38.984704,
+   "lon": 1.297153,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.blauparchotels.com/en/hotels/san-antonio/blau-parc-aparthotel/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 49,
+     "fuss": {
+      "m": 39,
+      "min": 1,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11039338162",
+   "name": "The Beach Star",
+   "typ": "Hotel",
+   "lat": 38.971128,
+   "lon": 1.286172,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 50,
+     "fuss": {
+      "m": 40,
+      "min": 1,
+      "ziel": "Platja d'en Xinxó"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w170707147",
+   "name": "Arenal",
+   "typ": "Hotel",
+   "lat": 38.975459,
+   "lon": 1.308299,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://hotelarenal-ibiza.com",
+   "adresse": "Avinguda del Doctor Fleming 16, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 73,
+     "fuss": {
+      "m": 42,
+      "min": 1,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w591094283",
+   "name": "Vibra Sanan Aparthotel",
+   "typ": "Hotel",
+   "lat": 38.979495,
+   "lon": 1.29885,
+   "sterne": null,
+   "marke": "Vibra Hotels",
+   "website": null,
+   "adresse": "Carrer del General Balanzat 13, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 58,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3412306594",
+   "name": "Marina Playa Apartments",
+   "typ": "Hotel",
+   "lat": 38.969206,
+   "lon": 1.303624,
+   "sterne": null,
+   "marke": "Typic",
+   "website": "https://typichotels.com/en/hotel-marina-playa/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 47,
+     "fuss": {
+      "m": 66,
+      "min": 1,
+      "ziel": "Platja des Pouet"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w269666066",
+   "name": "Vibra San Remo",
+   "typ": "Hotel",
+   "lat": 38.967581,
+   "lon": 1.298972,
+   "sterne": null,
+   "marke": "Vibra Hotels",
+   "website": null,
+   "adresse": "Carrer de Cala de Bou 32,34,36, 07829 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 41,
+     "fuss": {
+      "m": 119,
+      "min": 2,
+      "ziel": "Platja de s'Estanyol"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213661974",
+   "name": "The White Apartments",
+   "typ": "Hotel",
+   "lat": 38.979686,
+   "lon": 1.306531,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ibizafeeling.com/es/hoteles/the-white-apartments/",
+   "adresse": "Avinguda del Doctor Fleming 3, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 135,
+     "fuss": {
+      "m": 137,
+      "min": 2,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w318380050",
+   "name": "NYX Hotel",
+   "typ": "Hotel",
+   "lat": 38.971147,
+   "lon": 1.304353,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "209",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 81,
+     "fuss": {
+      "m": 142,
+      "min": 2,
+      "ziel": "Platja des Pouet"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213661972",
+   "name": "Wi Ki Woo",
+   "typ": "Hotel",
+   "lat": 38.986227,
+   "lon": 1.296035,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 147,
+     "fuss": {
+      "m": 155,
+      "min": 2,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1274414880",
+   "name": "THB Naeco",
+   "typ": "Hotel",
+   "lat": 38.968413,
+   "lon": 1.30266,
+   "sterne": null,
+   "marke": "THB",
+   "website": "https://www.thbhotels.com/en/hotel-naeco-ibiza-san-antonio/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 111,
+     "fuss": {
+      "m": 159,
+      "min": 2,
+      "ziel": "Platja des Pouet"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213667216",
+   "name": "Central Park",
+   "typ": "Hotel",
+   "lat": 38.979794,
+   "lon": 1.306805,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 148,
+     "fuss": {
+      "m": 169,
+      "min": 2,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w889286980",
+   "name": "Osiris",
+   "typ": "Hotel",
+   "lat": 38.970348,
+   "lon": 1.305601,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelosiris.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 144,
+     "fuss": {
+      "m": 170,
+      "min": 2,
+      "ziel": "Platja des Pouet"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w269666063",
+   "name": "Hotel Mar Amantis II",
+   "typ": "Hotel",
+   "lat": 38.966883,
+   "lon": 1.298239,
+   "sterne": null,
+   "marke": "Azuline",
+   "website": null,
+   "adresse": "Carrer Cala De Bou, Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 136,
+     "fuss": {
+      "m": 173,
+      "min": 2,
+      "ziel": "Platja de s'Estanyol"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w172354176",
+   "name": "Ap. El Moro",
+   "typ": "Hotel",
+   "lat": 38.985297,
+   "lon": 1.298563,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avinguda d'Isidor Macabich 15, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 144,
+     "fuss": {
+      "m": 174,
+      "min": 2,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w318486714",
+   "name": "Bellamar",
+   "typ": "Hotel",
+   "lat": 38.970095,
+   "lon": 1.305289,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 125,
+     "fuss": {
+      "m": 174,
+      "min": 2,
+      "ziel": "Platja des Pouet"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w313232129",
+   "name": "Ap. Poniente Playa",
+   "typ": "Hotel",
+   "lat": 38.984669,
+   "lon": 1.297917,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Velázquez 8, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 99,
+     "fuss": {
+      "m": 175,
+      "min": 2,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w554103045",
+   "name": "Bonito Ibiza",
+   "typ": "Hotel",
+   "lat": 38.971055,
+   "lon": 1.307167,
+   "sterne": null,
+   "marke": null,
+   "website": "https://bonitoibiza.com/",
+   "adresse": "Carrer Des Molí 9, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 167,
+     "fuss": {
+      "m": 179,
+      "min": 2,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213635251",
+   "name": "Apartamentos Los Ángeles",
+   "typ": "Hotel",
+   "lat": 38.97951,
+   "lon": 1.300112,
+   "sterne": null,
+   "marke": "Blau Parc Hotels",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 156,
+     "fuss": {
+      "m": 190,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w530563167",
+   "name": "Abrat",
+   "typ": "Hotel",
+   "lat": 38.986171,
+   "lon": 1.296889,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelabrat.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 119,
+     "fuss": {
+      "m": 193,
+      "min": 3,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w269666061",
+   "name": "vibra s'estanyol",
+   "typ": "Hotel",
+   "lat": 38.967567,
+   "lon": 1.2998,
+   "sterne": null,
+   "marke": "Vibra Hotels",
+   "website": "https://www.vibrahotels.com/ibiza/san-antonio-bay/hotel-vibra-s-estanyol",
+   "adresse": "Carrer de Cala de Bou 30, 07829 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 195,
+      "min": 3,
+      "ziel": "Platja de s'Estanyol"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6870926828",
+   "name": "Gran Sol",
+   "typ": "Hotel",
+   "lat": 38.983998,
+   "lon": 1.2972,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.hotelgransol.net/",
+   "adresse": "Carrer de la Soletat 49, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 125,
+     "fuss": {
+      "m": 201,
+      "min": 3,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w143574972",
+   "name": "Vibra Marco Polo I",
+   "typ": "Hotel",
+   "lat": 38.979581,
+   "lon": 1.307686,
+   "sterne": null,
+   "marke": "Vibra Hotels",
+   "website": "https://www.vibrahotels.com/ibiza/san-antonio/hotel-vibra-marco-polo-i",
+   "adresse": "Avinguda de Portmany 8, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 154,
+     "fuss": {
+      "m": 205,
+      "min": 3,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1254164958",
+   "name": "Riviera",
+   "typ": "Hotel",
+   "lat": 38.969719,
+   "lon": 1.286988,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 217,
+     "fuss": {
+      "m": 207,
+      "min": 3,
+      "ziel": "Platja d'en Xinxó"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w318379707",
+   "name": "Hotel Ses Savines",
+   "typ": "Hotel",
+   "lat": 38.972907,
+   "lon": 1.307906,
+   "sterne": null,
+   "marke": null,
+   "website": "www.hotelsessavines-ibiza.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 85,
+     "fuss": {
+      "m": 208,
+      "min": 2,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w143574974",
+   "name": "Vibra District Hotel",
+   "typ": "Hotel",
+   "lat": 38.980225,
+   "lon": 1.306786,
+   "sterne": null,
+   "marke": "Vibra Hotels",
+   "website": "https://www.vibrahotels.com/ibiza/san-antonio/hotel-vibra-district",
+   "adresse": "Avinguda de Portmany 1, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 196,
+     "fuss": {
+      "m": 212,
+      "min": 3,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1254695963",
+   "name": "Amàre Ibiza",
+   "typ": "Hotel",
+   "lat": 38.972728,
+   "lon": 1.285315,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.amarehotels.com/amare-ibiza/",
+   "adresse": "Carrer de La Rioja 1;3;5;9, 07829 Cala de Bou",
+   "zimmer": "366",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 45,
+     "fuss": {
+      "m": 218,
+      "min": 3,
+      "ziel": "Platja d'en Xinxó"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w269666071",
+   "name": "Hotel Mar Amantis I",
+   "typ": "Hotel",
+   "lat": 38.967812,
+   "lon": 1.298151,
+   "sterne": null,
+   "marke": "Azuline",
+   "website": "https://www.azulinehotels.com/en/ibiza/san-antonio/bay/azuline-hotel-mar-amantis",
+   "adresse": "Carrer de Cala de Bou 38,40, 07829 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 77,
+     "fuss": {
+      "m": 225,
+      "min": 3,
+      "ziel": "Platja de s'Estanyol"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w313416598",
+   "name": "Es Mitjorn",
+   "typ": "Hotel",
+   "lat": 38.979231,
+   "lon": 1.30078,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer del Metge Mateu Gasull 2, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 205,
+     "fuss": {
+      "m": 227,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w318380048",
+   "name": "THB Ocean Beach",
+   "typ": "Hotel",
+   "lat": 38.971392,
+   "lon": 1.305453,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.obeachibiza.com/hotel/ocean-beach/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 165,
+     "fuss": {
+      "m": 230,
+      "min": 3,
+      "ziel": "Platja des Pouet"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w406358283",
+   "name": "Tampico",
+   "typ": "Hotel",
+   "lat": 38.96821,
+   "lon": 1.296982,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Burgos 2",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 120,
+     "fuss": {
+      "m": 231,
+      "min": 3,
+      "ziel": "Platja d’en Serral"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213653402",
+   "name": "Amistat",
+   "typ": "Hostel",
+   "lat": 38.984644,
+   "lon": 1.299526,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 231,
+     "fuss": {
+      "m": 244,
+      "min": 3,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1274674188",
+   "name": "TRS Ibiza Hotel",
+   "typ": "Hotel",
+   "lat": 38.990523,
+   "lon": 1.291995,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.palladiumhotelgroup.com/en/hotels/espana/ibiza/ibiza-sanantonio/trs-ibiza-hotel",
+   "adresse": "07820 Sant Anoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 170,
+     "fuss": {
+      "m": 244,
+      "min": 3,
+      "ziel": "Cala Grassio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w447108865",
+   "name": "Ryans",
+   "typ": "Hotel",
+   "lat": 38.967112,
+   "lon": 1.29466,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 152,
+     "fuss": {
+      "m": 249,
+      "min": 3,
+      "ziel": "Platja d’en Serral"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w170707145",
+   "name": "Palmyra",
+   "typ": "Hotel",
+   "lat": 38.974665,
+   "lon": 1.308473,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.palladiumhotelgroup.com/en/san-antonio/palladium-hotel-palmyra",
+   "adresse": "Avinguda del Doctor Fleming 18, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 56,
+     "fuss": {
+      "m": 256,
+      "min": 3,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1350958313",
+   "name": "Vibra Yamm Urban Hotel",
+   "typ": "Hotel",
+   "lat": 38.980368,
+   "lon": 1.297027,
+   "sterne": null,
+   "marke": "Vibra Hotels",
+   "website": "https://www.vibrahotels.com/ibiza/san-antonio/hotel-vibra-yamm-urban",
+   "adresse": "Carrer de Lepant 4, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 192,
+     "fuss": {
+      "m": 267,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w313283052",
+   "name": "Vibra Yamm Sunset Hotel",
+   "typ": "Hotel",
+   "lat": 38.980173,
+   "lon": 1.296521,
+   "sterne": null,
+   "marke": "Vibra Hotels",
+   "website": "https://www.vibrahotels.com/ibiza/san-antonio/hotel-vibra-yamm-sunset/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 208,
+     "fuss": {
+      "m": 274,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w178633924",
+   "name": "Vibra Marco Polo II",
+   "typ": "Hotel",
+   "lat": 38.97952,
+   "lon": 1.308573,
+   "sterne": 3.0,
+   "marke": "Vibra Hotels",
+   "website": "https://www.vibrahotels.com/ibiza/san-antonio/hotel-vibra-marco-polo-ii",
+   "adresse": "Avinguda de Portmany 10, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 206,
+     "fuss": {
+      "m": 283,
+      "min": 4,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3193524252",
+   "name": "The Red",
+   "typ": "Hotel",
+   "lat": 38.980221,
+   "lon": 1.305264,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ibizafeeling.com/hotels/the-red-hotel/",
+   "adresse": null,
+   "zimmer": "118",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 227,
+     "fuss": {
+      "m": 288,
+      "min": 4,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w313393057",
+   "name": "The Blue Apartments",
+   "typ": "Hotel",
+   "lat": 38.980172,
+   "lon": 1.304911,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ibizafeeling.com/hotels/the-blue-apartments/",
+   "adresse": "Carrer de Ramón y Cajal 1, 07820 Sant Antoni de Portmany",
+   "zimmer": "40",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 239,
+     "fuss": {
+      "m": 290,
+      "min": 4,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w406358281",
+   "name": "Els Pins Resort & Spa",
+   "typ": "Hotel",
+   "lat": 38.968326,
+   "lon": 1.294684,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.elspinsresort.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 292,
+      "min": 4,
+      "ziel": "Platja d’en Serral"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213635256",
+   "name": "Stic",
+   "typ": "Hotel",
+   "lat": 38.980244,
+   "lon": 1.300754,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sticurban.com/es/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 243,
+     "fuss": {
+      "m": 298,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3206878594",
+   "name": "Azul",
+   "typ": "Hotel",
+   "lat": 38.983728,
+   "lon": 1.298668,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 215,
+     "fuss": {
+      "m": 299,
+      "min": 4,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r17729829",
+   "name": "Es Pla",
+   "typ": "Hotel",
+   "lat": 38.980179,
+   "lon": 1.309031,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avinguda de Portmany 7, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 283,
+     "fuss": {
+      "m": 302,
+      "min": 4,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645516",
+   "name": "Ferrer",
+   "typ": "Hotel",
+   "lat": 38.980166,
+   "lon": 1.304635,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 254,
+     "fuss": {
+      "m": 304,
+      "min": 4,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1563083724",
+   "name": "Pacífic",
+   "typ": "Hotel",
+   "lat": 38.980462,
+   "lon": 1.308407,
+   "sterne": null,
+   "marke": "Azuline",
+   "website": "https://www.azulinehotels.com/ibiza/san-antonio/azuline-hotel-pacific",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 270,
+     "fuss": {
+      "m": 305,
+      "min": 4,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1247719328",
+   "name": "Grand Paradiso",
+   "typ": "Hotel",
+   "lat": 38.971395,
+   "lon": 1.282863,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 271,
+     "fuss": {
+      "m": 327,
+      "min": 4,
+      "ziel": "Platja d'en Xinxó"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1254164962",
+   "name": "Paradiso",
+   "typ": "Hotel",
+   "lat": 38.970933,
+   "lon": 1.284017,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 202,
+     "fuss": {
+      "m": 329,
+      "min": 4,
+      "ziel": "Platja d'en Xinxó"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213661975",
+   "name": "Sol Bahía",
+   "typ": "Hotel",
+   "lat": 38.987374,
+   "lon": 1.295249,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.solbahiaibizasuites.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 291,
+     "fuss": {
+      "m": 332,
+      "min": 4,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645513",
+   "name": "Azuline Hotel Llevant",
+   "typ": "Hotel",
+   "lat": 38.980683,
+   "lon": 1.305068,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.azulinehotels.com/en/ibiza/san-antonio/azuline-hotel-llevant",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 280,
+     "fuss": {
+      "m": 343,
+      "min": 5,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645508",
+   "name": "Casa María",
+   "typ": "Hotel",
+   "lat": 38.980607,
+   "lon": 1.304691,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 290,
+     "fuss": {
+      "m": 352,
+      "min": 5,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213653401",
+   "name": "Baleàric",
+   "typ": "Hotel",
+   "lat": 38.983926,
+   "lon": 1.299756,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hostalbalearic.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 278,
+     "fuss": {
+      "m": 354,
+      "min": 5,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w406358284",
+   "name": "Axel Beach",
+   "typ": "Hotel",
+   "lat": 38.967942,
+   "lon": 1.296563,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.axelhotels.com/en/axelbeach-ibiza/hotel.html",
+   "adresse": "Carrer de Cala de Bou 46, 07829 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 91,
+     "fuss": {
+      "m": 357,
+      "min": 5,
+      "ziel": "Platja de s'Estanyol"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1888426336",
+   "name": "Aparthotel Rosamar",
+   "typ": "Hotel",
+   "lat": 38.969467,
+   "lon": 1.289086,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 307,
+     "fuss": {
+      "m": 358,
+      "min": 5,
+      "ziel": "Platja d'en Xinxó"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213653398",
+   "name": "Norte",
+   "typ": "Hotel",
+   "lat": 38.984214,
+   "lon": 1.300797,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 350,
+     "fuss": {
+      "m": 363,
+      "min": 5,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645515",
+   "name": "Tramuntana",
+   "typ": "Hotel",
+   "lat": 38.98067,
+   "lon": 1.304477,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 306,
+     "fuss": {
+      "m": 374,
+      "min": 5,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3206878595",
+   "name": "Jovial",
+   "typ": "Hotel",
+   "lat": 38.983536,
+   "lon": 1.299537,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 286,
+     "fuss": {
+      "m": 381,
+      "min": 5,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w313417188",
+   "name": "Sa Clau",
+   "typ": "Hotel",
+   "lat": 38.979805,
+   "lon": 1.303438,
+   "sterne": null,
+   "marke": null,
+   "website": "https://saclauibiza.com",
+   "adresse": "Carrer del Progrés 1, 07820 Sant Antoni de Portmany",
+   "zimmer": "34",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 312,
+     "fuss": {
+      "m": 390,
+      "min": 5,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w269666083",
+   "name": "azuLine Hotel Bergantín",
+   "typ": "Hotel",
+   "lat": 38.966881,
+   "lon": 1.302359,
+   "sterne": 4.0,
+   "marke": "Azuline",
+   "website": "https://www.azulinehotels.com/",
+   "adresse": "Carrer d'Albacete 5,7, 07829 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 189,
+     "fuss": {
+      "m": 400,
+      "min": 5,
+      "ziel": "Platja de s'Estanyol"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213635255",
+   "name": "Es Vedrá",
+   "typ": "Hotel",
+   "lat": 38.980299,
+   "lon": 1.301628,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 311,
+     "fuss": {
+      "m": 410,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213653395",
+   "name": "Laura",
+   "typ": "Hotel",
+   "lat": 38.985227,
+   "lon": 1.300765,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 333,
+     "fuss": {
+      "m": 413,
+      "min": 6,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3206878597",
+   "name": "Orvay",
+   "typ": "Hotel",
+   "lat": 38.983736,
+   "lon": 1.300111,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 315,
+     "fuss": {
+      "m": 414,
+      "min": 6,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1272212796",
+   "name": "INNSiDE by Meliá",
+   "typ": "Hotel",
+   "lat": 38.969738,
+   "lon": 1.29218,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "07829 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 99,
+     "fuss": {
+      "m": 420,
+      "min": 6,
+      "ziel": "Platja Es Pinet"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3206878596",
+   "name": "San Francisco",
+   "typ": "Hotel",
+   "lat": 38.983574,
+   "lon": 1.30032,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 340,
+     "fuss": {
+      "m": 422,
+      "min": 6,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13016269801",
+   "name": "Hotel Portmany",
+   "typ": "Hotel",
+   "lat": 38.97977,
+   "lon": 1.303063,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ibizahotelp.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 339,
+     "fuss": {
+      "m": 424,
+      "min": 6,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645507",
+   "name": "Tarba",
+   "typ": "Hotel",
+   "lat": 38.981445,
+   "lon": 1.305217,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hostaltarba.com",
+   "adresse": "Carrer de Ramón y Cajal 20, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 352,
+     "fuss": {
+      "m": 426,
+      "min": 6,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213653397",
+   "name": "Atalaya",
+   "typ": "Hotel",
+   "lat": 38.985398,
+   "lon": 1.300958,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 351,
+     "fuss": {
+      "m": 438,
+      "min": 6,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3206878593",
+   "name": "Puet",
+   "typ": "Hotel",
+   "lat": 38.983507,
+   "lon": 1.299966,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 318,
+     "fuss": {
+      "m": 442,
+      "min": 6,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11276832669",
+   "name": "Apartamentos San Antonio Beach",
+   "typ": "Hotel",
+   "lat": 38.970458,
+   "lon": 1.282662,
+   "sterne": null,
+   "marke": null,
+   "website": "https://apartamentossanantoniobeach.com/en/",
+   "adresse": "Carrer d'Es Caló 77, 07829 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 330,
+     "fuss": {
+      "m": 450,
+      "min": 6,
+      "ziel": "Platja d'en Xinxó"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3135739228",
+   "name": "The Purple",
+   "typ": "Hotel",
+   "lat": 38.98139,
+   "lon": 1.300827,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.ibiza-feeling.com/accommodation/purple/",
+   "adresse": "Carrer d'Antoni Riquer 23, 07820 sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 335,
+     "fuss": {
+      "m": 459,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1867153516",
+   "name": "Hotel Galfi",
+   "typ": "Hotel",
+   "lat": 38.971975,
+   "lon": 1.310413,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://www.hotelgalfi.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": "yes",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 315,
+     "fuss": {
+      "m": 463,
+      "min": 5,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213653399",
+   "name": "Marian",
+   "typ": "Hotel",
+   "lat": 38.984852,
+   "lon": 1.301639,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 409,
+     "fuss": {
+      "m": 464,
+      "min": 6,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w457356294",
+   "name": "The Purple Hotel",
+   "typ": "Hotel",
+   "lat": 38.981356,
+   "lon": 1.300888,
+   "sterne": null,
+   "marke": "Ibiza Feeling Hotels",
+   "website": "https://www.ibizafeeling.com/hotels/the-purple-hotel/",
+   "adresse": "Carrer d'Antoni Riquer 23, 07820 Sant Antoni de Portmany",
+   "zimmer": "28",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 336,
+     "fuss": {
+      "m": 465,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213654474",
+   "name": "Nicolau",
+   "typ": "Hotel",
+   "lat": 38.984061,
+   "lon": 1.301747,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 433,
+     "fuss": {
+      "m": 466,
+      "min": 6,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1627089359",
+   "name": "Hostal Roca",
+   "typ": "Pension",
+   "lat": 38.980481,
+   "lon": 1.303312,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hostalroca.com/",
+   "adresse": "Carrer de Sant Mateu 9, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 362,
+     "fuss": {
+      "m": 481,
+      "min": 6,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213639478",
+   "name": "Base Hotel",
+   "typ": "Hotel",
+   "lat": 38.980211,
+   "lon": 1.302709,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelbase.es/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 389,
+     "fuss": {
+      "m": 487,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1281768871",
+   "name": "Cisne",
+   "typ": "Pension",
+   "lat": 38.980641,
+   "lon": 1.302148,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Vara de Rey 7, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 369,
+     "fuss": {
+      "m": 489,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213649575",
+   "name": "Rosalía",
+   "typ": "Hotel",
+   "lat": 38.983664,
+   "lon": 1.30209,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 475,
+     "fuss": {
+      "m": 491,
+      "min": 7,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213654475",
+   "name": "Ricar",
+   "typ": "Hotel",
+   "lat": 38.981566,
+   "lon": 1.301323,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 378,
+     "fuss": {
+      "m": 499,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645511",
+   "name": "Marquesa",
+   "typ": "Pension",
+   "lat": 38.981124,
+   "lon": 1.303392,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 405,
+     "fuss": {
+      "m": 503,
+      "min": 7,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645514",
+   "name": "Royal",
+   "typ": "Hotel",
+   "lat": 38.981441,
+   "lon": 1.303691,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 416,
+     "fuss": {
+      "m": 520,
+      "min": 7,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213653396",
+   "name": "Florencio",
+   "typ": "Hotel",
+   "lat": 38.983351,
+   "lon": 1.301714,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 458,
+     "fuss": {
+      "m": 534,
+      "min": 7,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213664725",
+   "name": "Cubanito",
+   "typ": "Hotel",
+   "lat": 38.989549,
+   "lon": 1.293934,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 366,
+     "fuss": {
+      "m": 562,
+      "min": 8,
+      "ziel": "Cala Grassio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213654476",
+   "name": "Flores",
+   "typ": "Hotel",
+   "lat": 38.981874,
+   "lon": 1.303681,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 455,
+     "fuss": {
+      "m": 565,
+      "min": 8,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213649576",
+   "name": "Es Retiro",
+   "typ": "Hotel",
+   "lat": 38.98353,
+   "lon": 1.302975,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 552,
+     "fuss": {
+      "m": 566,
+      "min": 8,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213653400",
+   "name": "Brisa",
+   "typ": "Hotel",
+   "lat": 38.98494,
+   "lon": 1.302261,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 462,
+     "fuss": {
+      "m": 573,
+      "min": 8,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645510",
+   "name": "Orosol",
+   "typ": "Hotel",
+   "lat": 38.9826,
+   "lon": 1.304858,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.orosolhotel.com/en/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 483,
+     "fuss": {
+      "m": 580,
+      "min": 8,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645506",
+   "name": "Marfil",
+   "typ": "Hotel",
+   "lat": 38.982749,
+   "lon": 1.304765,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelmarfil.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 502,
+     "fuss": {
+      "m": 595,
+      "min": 8,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213649577",
+   "name": "Torres",
+   "typ": "Hotel",
+   "lat": 38.983092,
+   "lon": 1.302353,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 520,
+     "fuss": {
+      "m": 596,
+      "min": 8,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3208563146",
+   "name": "Cervantes",
+   "typ": "Hotel",
+   "lat": 38.982906,
+   "lon": 1.301812,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hostalcervantes.top/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 488,
+     "fuss": {
+      "m": 601,
+      "min": 8,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213649574",
+   "name": "Mallorca",
+   "typ": "Hotel",
+   "lat": 38.98328,
+   "lon": 1.303034,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 566,
+     "fuss": {
+      "m": 602,
+      "min": 8,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1282855407",
+   "name": "El Progreso",
+   "typ": "Hotel",
+   "lat": 38.982304,
+   "lon": 1.303826,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.elprogreso-ibiza.com",
+   "adresse": "Carrer del Progrés 40, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 489,
+     "fuss": {
+      "m": 612,
+      "min": 8,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w314036096",
+   "name": "OKU Ibiza",
+   "typ": "Hotel",
+   "lat": 38.990784,
+   "lon": 1.294218,
+   "sterne": 5.0,
+   "marke": "OKU Hotels",
+   "website": "https://www.okuhotels.com/",
+   "adresse": "Camí des Portixol 2, 07820 Sant Antoni de Portmany",
+   "zimmer": "185",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 321,
+     "fuss": {
+      "m": 614,
+      "min": 8,
+      "ziel": "Cala Grassio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213641134",
+   "name": "Adelino",
+   "typ": "Hotel",
+   "lat": 38.984077,
+   "lon": 1.303093,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 546,
+     "fuss": {
+      "m": 615,
+      "min": 8,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r17588974",
+   "name": "Ibiza Rocks Hotel",
+   "typ": "Hotel",
+   "lat": 38.982868,
+   "lon": 1.299881,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ibizarocks.com/hotel/",
+   "adresse": "Carrer de Cervantes 27, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 357,
+     "fuss": {
+      "m": 616,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213641131",
+   "name": "Marí",
+   "typ": "Hotel",
+   "lat": 38.982521,
+   "lon": 1.303796,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 512,
+     "fuss": {
+      "m": 623,
+      "min": 8,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213649573",
+   "name": "Salada Maimo",
+   "typ": "Pension",
+   "lat": 38.982968,
+   "lon": 1.302636,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 548,
+     "fuss": {
+      "m": 624,
+      "min": 8,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213649578",
+   "name": "Rita",
+   "typ": "Hotel",
+   "lat": 38.983067,
+   "lon": 1.302857,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 561,
+     "fuss": {
+      "m": 630,
+      "min": 8,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645509",
+   "name": "Galera",
+   "typ": "Hotel",
+   "lat": 38.982946,
+   "lon": 1.305147,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 513,
+     "fuss": {
+      "m": 632,
+      "min": 8,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1283228474",
+   "name": "M",
+   "typ": "Hotel",
+   "lat": 38.984359,
+   "lon": 1.303339,
+   "sterne": null,
+   "marke": "Azuline",
+   "website": "https://www.azulinehotels.com/ibiza/san-antonio/azuline-hotel-m",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 561,
+     "fuss": {
+      "m": 635,
+      "min": 8,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213641136",
+   "name": "Marino",
+   "typ": "Hotel",
+   "lat": 38.984615,
+   "lon": 1.303146,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 541,
+     "fuss": {
+      "m": 641,
+      "min": 9,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3206865476",
+   "name": "Tropical",
+   "typ": "Hotel",
+   "lat": 38.982756,
+   "lon": 1.302198,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hoteltropicalibiza.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 526,
+     "fuss": {
+      "m": 642,
+      "min": 9,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213654473",
+   "name": "Valencia",
+   "typ": "Hotel",
+   "lat": 38.985619,
+   "lon": 1.302739,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 506,
+     "fuss": {
+      "m": 652,
+      "min": 9,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213641129",
+   "name": "Roig",
+   "typ": "Hotel",
+   "lat": 38.982734,
+   "lon": 1.303823,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 532,
+     "fuss": {
+      "m": 662,
+      "min": 9,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213641137",
+   "name": "Alicante",
+   "typ": "Hotel",
+   "lat": 38.983785,
+   "lon": 1.303613,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 597,
+     "fuss": {
+      "m": 663,
+      "min": 9,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213641135",
+   "name": "Sala Torres",
+   "typ": "Pension",
+   "lat": 38.983927,
+   "lon": 1.303626,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 594,
+     "fuss": {
+      "m": 666,
+      "min": 9,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213641130",
+   "name": "Dinamarca",
+   "typ": "Hotel",
+   "lat": 38.983388,
+   "lon": 1.303871,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 596,
+     "fuss": {
+      "m": 668,
+      "min": 9,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213641133",
+   "name": "Micaló",
+   "typ": "Hotel",
+   "lat": 38.984344,
+   "lon": 1.303722,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 594,
+     "fuss": {
+      "m": 668,
+      "min": 9,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645518",
+   "name": "Palmera",
+   "typ": "Hotel",
+   "lat": 38.983347,
+   "lon": 1.304702,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 567,
+     "fuss": {
+      "m": 675,
+      "min": 9,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213645512",
+   "name": "Orosol 2",
+   "typ": "Hotel",
+   "lat": 38.983413,
+   "lon": 1.304944,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 568,
+     "fuss": {
+      "m": 682,
+      "min": 9,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213641132",
+   "name": "Manolita",
+   "typ": "Hotel",
+   "lat": 38.984485,
+   "lon": 1.303935,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 610,
+     "fuss": {
+      "m": 706,
+      "min": 9,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1273634453",
+   "name": "Puchet",
+   "typ": "Hotel",
+   "lat": 38.969853,
+   "lon": 1.310536,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avinguda del Doctor Fleming 51, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 443,
+     "fuss": {
+      "m": 708,
+      "min": 9,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w853679545",
+   "name": "Hostal Ca'n Juray",
+   "typ": "Hostel",
+   "lat": 38.970717,
+   "lon": 1.311842,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 486,
+     "fuss": {
+      "m": 723,
+      "min": 9,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w853679546",
+   "name": "Hostal Anibal",
+   "typ": "Hostel",
+   "lat": 38.970627,
+   "lon": 1.311503,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Miquel Angel 4, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 464,
+     "fuss": {
+      "m": 724,
+      "min": 9,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213647447",
+   "name": "Hostal Horizonte",
+   "typ": "Hotel",
+   "lat": 38.984685,
+   "lon": 1.304198,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 631,
+     "fuss": {
+      "m": 734,
+      "min": 10,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213647448",
+   "name": "Montaña",
+   "typ": "Hotel",
+   "lat": 38.984994,
+   "lon": 1.30459,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 663,
+     "fuss": {
+      "m": 791,
+      "min": 11,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w314213850",
+   "name": "Casita Blanca",
+   "typ": "Hotel",
+   "lat": 38.984747,
+   "lon": 1.304724,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Menéndez Pidal 14, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 676,
+     "fuss": {
+      "m": 799,
+      "min": 11,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213647450",
+   "name": "Pino Verde",
+   "typ": "Hotel",
+   "lat": 38.984464,
+   "lon": 1.305046,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 680,
+     "fuss": {
+      "m": 800,
+      "min": 11,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213647449",
+   "name": "Coixet Plaza",
+   "typ": "Hotel",
+   "lat": 38.98421,
+   "lon": 1.304718,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 659,
+     "fuss": {
+      "m": 802,
+      "min": 11,
+      "ziel": "Caló des Moro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3213647451",
+   "name": "Partit",
+   "typ": "Hotel",
+   "lat": 38.984623,
+   "lon": 1.305142,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 696,
+     "fuss": {
+      "m": 824,
+      "min": 11,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w583373409",
+   "name": "Apolo",
+   "typ": "Hotel",
+   "lat": 38.968877,
+   "lon": 1.310969,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Francisco de Goya 5, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 547,
+     "fuss": {
+      "m": 904,
+      "min": 11,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w511047952",
+   "name": "Pikes Hotel",
+   "typ": "Hotel",
+   "lat": 38.990997,
+   "lon": 1.320134,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pikesibiza.com/",
+   "adresse": "Camí de sa Vorera 30, 07820 Sant Antoni de Portmany",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1818,
+     "fuss": {
+      "m": 2445,
+      "min": 33,
+      "ziel": "s'Arenal de San Antonio"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

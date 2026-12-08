@@ -1,0 +1,1199 @@
+{
+ "anker": {
+  "id": "sizilien-giardini-naxos",
+  "nische": "strand",
+  "name": "Giardini Naxos",
+  "ort": "Sizilien",
+  "ziel": "sizilien",
+  "land": "Italien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 37.826,
+   "lon": 15.27,
+   "gefunden": true,
+   "lat_osm": 37.82569,
+   "lon_osm": 15.269399,
+   "ziele": [
+    [
+     37.824179,
+     15.27082
+    ],
+    [
+     37.82543,
+     15.269627
+    ],
+    [
+     37.823957,
+     15.272432
+    ],
+    [
+     37.817194,
+     15.268025
+    ],
+    [
+     37.815833,
+     15.266334
+    ],
+    [
+     37.816458,
+     15.267182
+    ],
+    [
+     37.812933,
+     15.261953
+    ],
+    [
+     37.812103,
+     15.261432
+    ],
+    [
+     37.814224,
+     15.263664
+    ],
+    [
+     37.824142,
+     15.273644
+    ],
+    [
+     37.811024,
+     15.260066
+    ],
+    [
+     37.841916,
+     15.279881
+    ],
+    [
+     37.841048,
+     15.279171
+    ],
+    [
+     37.817922,
+     15.269412
+    ],
+    [
+     37.814827,
+     15.264568
+    ],
+    [
+     37.831134,
+     15.269417
+    ],
+    [
+     37.829803,
+     15.269075
+    ],
+    [
+     37.815036,
+     15.265805
+    ],
+    [
+     37.818874,
+     15.271296
+    ],
+    [
+     37.818874,
+     15.271296
+    ],
+    [
+     37.842742,
+     15.280464
+    ],
+    [
+     37.81504,
+     15.265929
+    ],
+    [
+     37.840549,
+     15.278178
+    ],
+    [
+     37.816624,
+     15.267922
+    ],
+    [
+     37.836147,
+     15.273182
+    ],
+    [
+     37.836079,
+     15.273282
+    ],
+    [
+     37.833967,
+     15.271443
+    ],
+    [
+     37.835019,
+     15.272188
+    ],
+    [
+     37.82768,
+     15.268766
+    ],
+    [
+     37.82678,
+     15.26904
+    ],
+    [
+     37.82569,
+     15.269399
+    ],
+    [
+     37.810159,
+     15.259588
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Spiaggia dei Greci",
+    "Spiaggia dei Greci",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "strände": 11,
+   "osm_treffer": [
+    "Spiaggia dei Greci",
+    "Spiaggia di San Marco"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T13:27Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w261430182",
+   "name": "Delta Hotels Giardini Naxos",
+   "typ": "Hotel",
+   "lat": 37.815989,
+   "lon": 15.265821,
+   "sterne": 4.0,
+   "marke": "Delta Hotels",
+   "website": "https://www.marriott.com/en-us/hotels/ctade-delta-hotels-giardini-naxos/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0ahttps://www.marriott.com/en-us/hotels/ctade-delta-hotels-giardini-naxos/overview",
+   "adresse": "Viale Jannuzzo 47, 98035 Giardini-Naxos",
+   "zimmer": "296",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 48,
+     "fuss": {
+      "m": 7,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w298061920",
+   "name": "Hellenia Yachting Hotel",
+   "typ": "Hotel",
+   "lat": 37.81664,
+   "lon": 15.266532,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Viale Jannuzzo 41, 98035 Giardini-Naxos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 61,
+     "fuss": {
+      "m": 24,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w475772458",
+   "name": "Hotel Baia degli Dei",
+   "typ": "Hotel",
+   "lat": 37.815051,
+   "lon": 15.264377,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 30,
+     "fuss": {
+      "m": 35,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w414245156",
+   "name": "Hotel Panoramic",
+   "typ": "Hotel",
+   "lat": 37.823646,
+   "lon": 15.271034,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 62,
+     "fuss": {
+      "m": 55,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w405011526",
+   "name": "Hotel Palladio",
+   "typ": "Hotel",
+   "lat": 37.836059,
+   "lon": 15.272743,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelpalladiogiardini.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 40,
+     "fuss": {
+      "m": 58,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1472084506",
+   "name": "Aparthotel Kalaskisò",
+   "typ": "Hotel",
+   "lat": 37.823978,
+   "lon": 15.270403,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Via Stromboli 4, 98035 Giardini-Naxos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 43,
+     "fuss": {
+      "m": 61,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n759146431",
+   "name": "Sabbie d'Oro",
+   "typ": "Hotel",
+   "lat": 37.824281,
+   "lon": 15.270323,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelsabbiedoro.it/",
+   "adresse": "12",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 45,
+     "fuss": {
+      "m": 72,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1472084504",
+   "name": "Hotel Del Sole",
+   "typ": "Hotel",
+   "lat": 37.823876,
+   "lon": 15.27024,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Via Naxos 98, 98035 Giardini-Naxos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 61,
+     "fuss": {
+      "m": 79,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w408914581",
+   "name": "Hotel Villa Nefele",
+   "typ": "Hotel",
+   "lat": 37.823741,
+   "lon": 15.270299,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Via Vulcano 2, 98035 Giardini-Naxos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 67,
+     "fuss": {
+      "m": 104,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9332965123",
+   "name": "Hostel Taormina Beach - Homstel",
+   "typ": "Hostel",
+   "lat": 37.841268,
+   "lon": 15.278905,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Lungomare Regina Margherita 73, Taormina",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 34,
+     "fuss": {
+      "m": 112,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w404730989",
+   "name": "B&B Miramare",
+   "typ": "Pension",
+   "lat": 37.84223,
+   "lon": 15.279769,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Corso Umberto I 24",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 36,
+     "fuss": {
+      "m": 116,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w475795557",
+   "name": "Hotel La Riva",
+   "typ": "Hotel",
+   "lat": 37.817053,
+   "lon": 15.266527,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 88,
+     "fuss": {
+      "m": 130,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w298061924",
+   "name": "Hotel Villa Linda",
+   "typ": "Hotel",
+   "lat": 37.816018,
+   "lon": 15.264613,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Via Recanati 2, 98035 Giardini-Naxos",
+   "zimmer": "42",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 132,
+     "fuss": {
+      "m": 141,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10136129505",
+   "name": "B&B Villa Maria",
+   "typ": "Pension",
+   "lat": 37.84188,
+   "lon": 15.27859,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Vico Manganelli 7, 98035 Giardini-Naxos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 106,
+     "fuss": {
+      "m": 153,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13626358564",
+   "name": "UNA Hotels Naxos Beach Sicilia",
+   "typ": "Hotel",
+   "lat": 37.813642,
+   "lon": 15.261109,
+   "sterne": null,
+   "marke": "UNA",
+   "website": "https://www.unaitalianhospitality.com/en/hotels/una-hotels-naxos-beach-sicilia",
+   "adresse": "Via Recanati 26, 98035 Giardini-Naxos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 108,
+     "fuss": {
+      "m": 164,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4694859765",
+   "name": "Hotel Holida Club Naxos",
+   "typ": "Hotel",
+   "lat": 37.816184,
+   "lon": 15.264925,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 130,
+     "fuss": {
+      "m": 167,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10978260976",
+   "name": "Sporting Baia Hotel",
+   "typ": "Hotel",
+   "lat": 37.824613,
+   "lon": 15.27001,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelsportingbaia.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 86,
+     "fuss": {
+      "m": 180,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w289852343",
+   "name": "Villa Giardini",
+   "typ": "Hotel",
+   "lat": 37.823935,
+   "lon": 15.267906,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.villagiardini.it/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 225,
+     "fuss": {
+      "m": 297,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w475777048",
+   "name": "Sant Alphio Garden Hotel & Spa",
+   "typ": "Hotel",
+   "lat": 37.815589,
+   "lon": 15.26107,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.santalphiohotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 274,
+     "fuss": {
+      "m": 302,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w517294997",
+   "name": "Hotel Tysandros",
+   "typ": "Hotel",
+   "lat": 37.834077,
+   "lon": 15.271262,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hoteltysandros.it/",
+   "adresse": "Lungomare Tysandros 22, 98035 Giardini-Naxos",
+   "zimmer": "33",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 20,
+     "fuss": {
+      "m": 304,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w275658325",
+   "name": "UNAHotels Naxos Beach Resort Hotel",
+   "typ": "Hotel",
+   "lat": 37.813583,
+   "lon": 15.260492,
+   "sterne": 4.0,
+   "marke": "UNA Hotels & Resorts",
+   "website": "https://www.gruppouna.it/unahotels/unahotels-naxos-beach-sicilia",
+   "adresse": null,
+   "zimmer": "642",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 147,
+     "fuss": {
+      "m": 318,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w275658338",
+   "name": "Hotel Alexander",
+   "typ": "Hotel",
+   "lat": 37.817471,
+   "lon": 15.264431,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 247,
+     "fuss": {
+      "m": 397,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w408909992",
+   "name": "Hotel Costa Azzurra",
+   "typ": "Hotel",
+   "lat": 37.831271,
+   "lon": 15.269238,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 22,
+     "fuss": {
+      "m": 431,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w475797149",
+   "name": "Hotel Villa Daphne",
+   "typ": "Hotel",
+   "lat": 37.818444,
+   "lon": 15.264755,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 307,
+     "fuss": {
+      "m": 450,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10034280894",
+   "name": "BeDa House 2",
+   "typ": "Pension",
+   "lat": 37.819141,
+   "lon": 15.266325,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 263,
+     "fuss": {
+      "m": 712,
+      "min": 3,
+      "ziel": "Spiaggia dei Greci"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w402619523",
+   "name": "Hotel Orpheus",
+   "typ": "Hotel",
+   "lat": 37.821821,
+   "lon": 15.275312,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 297,
+     "fuss": {
+      "m": 734,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w476413700",
+   "name": "Baia di Naxos Aparthotel",
+   "typ": "Hotel",
+   "lat": 37.818797,
+   "lon": 15.266803,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.baiadinaxos.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 208,
+     "fuss": {
+      "m": 739,
+      "min": 4,
+      "ziel": "Spiaggia dei Greci"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4614171408",
+   "name": "Villa Maria Giovanna",
+   "typ": "Pension",
+   "lat": 37.813867,
+   "lon": 15.254525,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.villamariagiovanna.it/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 580,
+     "fuss": {
+      "m": 771,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w402619522",
+   "name": "Nike Hotel",
+   "typ": "Hotel",
+   "lat": 37.821704,
+   "lon": 15.273959,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 273,
+     "fuss": {
+      "m": 847,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1473423132",
+   "name": "Villaggio Artemide",
+   "typ": "Hotel",
+   "lat": 37.814678,
+   "lon": 15.254631,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 627,
+     "fuss": {
+      "m": 867,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w402618563",
+   "name": "Hotel Kalos",
+   "typ": "Hotel",
+   "lat": 37.821661,
+   "lon": 15.27363,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 276,
+     "fuss": {
+      "m": 874,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1775973453",
+   "name": "Gianni House",
+   "typ": "Hostel",
+   "lat": 37.821888,
+   "lon": 15.263931,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 634,
+     "fuss": {
+      "m": 889,
+      "min": 6,
+      "ziel": "Spiaggia dei Greci"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w402618559",
+   "name": "Arathena Rocks Hotel",
+   "typ": "Hotel",
+   "lat": 37.820816,
+   "lon": 15.273177,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 272,
+     "fuss": {
+      "m": 1011,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1473423157",
+   "name": "Villaggio Alkantara",
+   "typ": "Hotel",
+   "lat": 37.815331,
+   "lon": 15.253642,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 740,
+     "fuss": {
+      "m": 1020,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1472928916",
+   "name": "Hotel Caesar Palace",
+   "typ": "Hotel",
+   "lat": 37.819859,
+   "lon": 15.254902,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 988,
+     "fuss": {
+      "m": 1373,
+      "min": 19
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w616358727",
+   "name": "Villa Antonella",
+   "typ": "Pension",
+   "lat": 37.835912,
+   "lon": 15.25347,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1498,
+     "fuss": {
+      "m": 2104,
+      "min": 32
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11810611504",
+   "name": "La Pomelia B&B Sofia",
+   "typ": "Pension",
+   "lat": 37.825321,
+   "lon": 15.24904,
+   "sterne": null,
+   "marke": null,
+   "website": "https://lapomeliasofia.com/",
+   "adresse": "Via Arancio 33, 98039 Taormina",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:27Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1752,
+     "fuss": {
+      "m": 2158,
+      "min": 29
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

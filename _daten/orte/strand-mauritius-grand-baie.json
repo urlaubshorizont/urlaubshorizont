@@ -1,0 +1,1871 @@
+{
+ "anker": {
+  "id": "mauritius-grand-baie",
+  "nische": "strand",
+  "name": "Grand Baie",
+  "ort": "Mauritius",
+  "ziel": "mauritius",
+  "land": "Mauritius"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": -20.007,
+   "lon": 57.58,
+   "gefunden": true,
+   "lat_osm": -20.007355,
+   "lon_osm": 57.577829,
+   "ziele": [
+    [
+     -20.011746,
+     57.584253
+    ],
+    [
+     -20.011746,
+     57.584253
+    ],
+    [
+     -19.994575,
+     57.590064
+    ],
+    [
+     -20.015667,
+     57.57985
+    ],
+    [
+     -20.015241,
+     57.580844
+    ],
+    [
+     -19.994488,
+     57.589956
+    ],
+    [
+     -20.010594,
+     57.583858
+    ],
+    [
+     -19.99394,
+     57.59104
+    ],
+    [
+     -20.007355,
+     57.577829
+    ],
+    [
+     -20.003452,
+     57.567795
+    ],
+    [
+     -20.003636,
+     57.566702
+    ],
+    [
+     -19.995907,
+     57.587835
+    ],
+    [
+     -19.995789,
+     57.587863
+    ],
+    [
+     -20.011366,
+     57.567399
+    ],
+    [
+     -20.012485,
+     57.567371
+    ],
+    [
+     -20.014575,
+     57.56868
+    ],
+    [
+     -20.014234,
+     57.568063
+    ],
+    [
+     -20.0162,
+     57.577724
+    ],
+    [
+     -20.016207,
+     57.577514
+    ],
+    [
+     -19.992695,
+     57.591405
+    ],
+    [
+     -19.99941,
+     57.583496
+    ],
+    [
+     -19.999667,
+     57.582651
+    ],
+    [
+     -20.015607,
+     57.579841
+    ],
+    [
+     -19.996085,
+     57.58674
+    ],
+    [
+     -19.996011,
+     57.586608
+    ],
+    [
+     -19.999179,
+     57.583536
+    ],
+    [
+     -19.998634,
+     57.584269
+    ],
+    [
+     -19.998233,
+     57.584237
+    ],
+    [
+     -20.016019,
+     57.578691
+    ]
+   ],
+   "ziel_namen": [
+    "Grand Baie Public Beach",
+    "Grand Baie Public Beach",
+    "Pereybere Public Beach",
+    "La Plage Des Canisses",
+    "La Plage Des Canisses",
+    "Pereybere Public Beach",
+    "Grand Baie Public Beach",
+    "Pereybere Public Beach",
+    "La Cuvette Public Beach",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "La Plage Des Canisses",
+    "La Plage Des Canisses",
+    "",
+    "",
+    "",
+    "La Plage Des Canisses",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "La Plage Des Canisses"
+   ],
+   "strände": 14,
+   "osm_treffer": [
+    "Grand Baie Public Beach",
+    "La Cuvette Public Beach",
+    "La Plage Des Canisses",
+    "Mont Choisy Beach",
+    "Pereybere Public Beach",
+    "Plage de Mont Choisy"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:01Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n4605166492",
+   "name": "Coconuts",
+   "typ": "Pension",
+   "lat": -19.999601,
+   "lon": 57.583814,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 39,
+     "fuss": {
+      "m": 4,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5586025664",
+   "name": "La Résidence Hotel",
+   "typ": "Hotel",
+   "lat": -20.010293,
+   "lon": 57.584077,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 41,
+     "fuss": {
+      "m": 9,
+      "min": 1,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2131948002",
+   "name": "Waterside",
+   "typ": "Pension",
+   "lat": -20.016023,
+   "lon": 57.580331,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 22,
+      "min": 1,
+      "ziel": "La Plage Des Canisses"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4605118208",
+   "name": "Island's Edge Villa",
+   "typ": "Pension",
+   "lat": -19.99423,
+   "lon": 57.589458,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 59,
+     "fuss": {
+      "m": 30,
+      "min": 1,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4605161867",
+   "name": "Casa Alegria",
+   "typ": "Pension",
+   "lat": -19.994969,
+   "lon": 57.589687,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 59,
+     "fuss": {
+      "m": 33,
+      "min": 1,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1098360457",
+   "name": "Ocean V Hotel",
+   "typ": "Hotel",
+   "lat": -19.996305,
+   "lon": 57.588081,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 51,
+     "fuss": {
+      "m": 50,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1968408796",
+   "name": "Hibiscus",
+   "typ": "Hotel",
+   "lat": -19.995129,
+   "lon": 57.589409,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hibiscushotel.com/",
+   "adresse": "Royal Road",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 91,
+     "fuss": {
+      "m": 53,
+      "min": 1,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5184660121",
+   "name": "Hôtel Bella Vista",
+   "typ": "Hotel",
+   "lat": -20.015186,
+   "lon": 57.581192,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.bellavista.mu/",
+   "adresse": "Royal Road",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 37,
+     "fuss": {
+      "m": 62,
+      "min": 1,
+      "ziel": "La Plage Des Canisses"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4237178549",
+   "name": "Pereybere beach Apartments",
+   "typ": "Hotel",
+   "lat": -19.994661,
+   "lon": 57.591354,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 87,
+     "fuss": {
+      "m": 70,
+      "min": 1,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603977196",
+   "name": "Ebrahim Flats",
+   "typ": "Pension",
+   "lat": -20.012431,
+   "lon": 57.584821,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 97,
+     "fuss": {
+      "m": 81,
+      "min": 1,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2153015988",
+   "name": "Beach Club",
+   "typ": "Hotel",
+   "lat": -19.993185,
+   "lon": 57.591737,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 65,
+     "fuss": {
+      "m": 82,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4226772595",
+   "name": "Bleu de Toi",
+   "typ": "Pension",
+   "lat": -19.997122,
+   "lon": 57.587103,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 121,
+     "fuss": {
+      "m": 152,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2129492866",
+   "name": "Dodo la lodge",
+   "typ": "Hotel",
+   "lat": -19.995466,
+   "lon": 57.590773,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 124,
+     "fuss": {
+      "m": 157,
+      "min": 2,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4605165025",
+   "name": "Flowers of Paradise",
+   "typ": "Hotel",
+   "lat": -19.994836,
+   "lon": 57.59212,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 151,
+     "fuss": {
+      "m": 167,
+      "min": 2,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2169094279",
+   "name": "Hotel Veranda - Grand Baie",
+   "typ": "Hotel",
+   "lat": -20.008667,
+   "lon": 57.578927,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 186,
+     "fuss": {
+      "m": 168,
+      "min": 2,
+      "ziel": "La Cuvette Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8925562008",
+   "name": "Navani Villas",
+   "typ": "Hotel",
+   "lat": -20.001952,
+   "lon": 57.583183,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 260,
+     "fuss": {
+      "m": 202,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2153370370",
+   "name": "Ocean Villas",
+   "typ": "Hotel",
+   "lat": -20.011725,
+   "lon": 57.565636,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ocean-villas.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 205,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3956288440",
+   "name": "Residence Les Cygnes",
+   "typ": "Pension",
+   "lat": -19.999614,
+   "lon": 57.586608,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 268,
+     "fuss": {
+      "m": 206,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4604009048",
+   "name": "Sunset Beach Apartment",
+   "typ": "Pension",
+   "lat": -20.013169,
+   "lon": 57.583787,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 166,
+     "fuss": {
+      "m": 220,
+      "min": 3,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4237225790",
+   "name": "paradizo apartments",
+   "typ": "Hotel",
+   "lat": -19.996271,
+   "lon": 57.590943,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 210,
+     "fuss": {
+      "m": 241,
+      "min": 3,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4605161868",
+   "name": "La Perla Holiday Apartments",
+   "typ": "Pension",
+   "lat": -19.995951,
+   "lon": 57.590427,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 158,
+     "fuss": {
+      "m": 253,
+      "min": 3,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4605165401",
+   "name": "Dishay Villa",
+   "typ": "Pension",
+   "lat": -19.994612,
+   "lon": 57.5925,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 170,
+     "fuss": {
+      "m": 280,
+      "min": 4,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2132529124",
+   "name": "Hotel Royal Palm",
+   "typ": "Hotel",
+   "lat": -20.006385,
+   "lon": 57.579096,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 171,
+     "fuss": {
+      "m": 293,
+      "min": 4,
+      "ziel": "La Cuvette Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2998169618",
+   "name": "Pereybere View",
+   "typ": "Pension",
+   "lat": -19.995997,
+   "lon": 57.589924,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 159,
+     "fuss": {
+      "m": 300,
+      "min": 4,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4604011090",
+   "name": "Flora Bay Appart-Hotel",
+   "typ": "Hotel",
+   "lat": -20.009723,
+   "lon": 57.586158,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 259,
+     "fuss": {
+      "m": 301,
+      "min": 4,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603703846",
+   "name": "Sous Le Vent",
+   "typ": "Pension",
+   "lat": -20.003206,
+   "lon": 57.568929,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 122,
+     "fuss": {
+      "m": 303,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4604016827",
+   "name": "Centraville",
+   "typ": "Pension",
+   "lat": -20.012731,
+   "lon": 57.585793,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 195,
+     "fuss": {
+      "m": 326,
+      "min": 4,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5588717449",
+   "name": "Safari",
+   "typ": "Hotel",
+   "lat": -20.016555,
+   "lon": 57.582345,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 214,
+     "fuss": {
+      "m": 349,
+      "min": 5,
+      "ziel": "La Plage Des Canisses"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603941295",
+   "name": "Monalysa Holiday Bungalows",
+   "typ": "Pension",
+   "lat": -20.012964,
+   "lon": 57.58595,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 223,
+     "fuss": {
+      "m": 356,
+      "min": 5,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4876370106",
+   "name": "Dzama hotel",
+   "typ": "Hotel",
+   "lat": -20.016314,
+   "lon": 57.583503,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "rue de la colline 22, 30529 Grand baie",
+   "zimmer": "25",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 302,
+     "fuss": {
+      "m": 364,
+      "min": 5,
+      "ziel": "La Plage Des Canisses"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14267760601",
+   "name": "mallside coastal heven at grand baie",
+   "typ": "Hotel",
+   "lat": -20.013229,
+   "lon": 57.586364,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 275,
+     "fuss": {
+      "m": 369,
+      "min": 5,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603703825",
+   "name": "Sous Le Badamier",
+   "typ": "Hotel",
+   "lat": -20.009669,
+   "lon": 57.566727,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 201,
+     "fuss": {
+      "m": 369,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w117441753",
+   "name": "Hotel Le Mauricia",
+   "typ": "Hotel",
+   "lat": -20.009198,
+   "lon": 57.580297,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 329,
+     "fuss": {
+      "m": 398,
+      "min": 5,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13133096102",
+   "name": "Stella Rina Adults Only",
+   "typ": "Hotel",
+   "lat": -20.017198,
+   "lon": 57.569853,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.stellarinahotel.com/",
+   "adresse": "Reservoir Road",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 316,
+     "fuss": {
+      "m": 401,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4576762203",
+   "name": "Baby Chambres d'hôtes",
+   "typ": "Pension",
+   "lat": -20.019126,
+   "lon": 57.578406,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Sottise Road, 30550",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 333,
+     "fuss": {
+      "m": 406,
+      "min": 5,
+      "ziel": "La Plage Des Canisses"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4604009050",
+   "name": "Le Pôle",
+   "typ": "Pension",
+   "lat": -20.016524,
+   "lon": 57.583812,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 341,
+     "fuss": {
+      "m": 408,
+      "min": 5,
+      "ziel": "La Plage Des Canisses"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10734185357",
+   "name": "Recidence Ticoco",
+   "typ": "Hotel",
+   "lat": -20.014926,
+   "lon": 57.571783,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 327,
+     "fuss": {
+      "m": 476,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2153001743",
+   "name": "Hotel 20 degres sud",
+   "typ": "Hotel",
+   "lat": -20.005315,
+   "lon": 57.570902,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 385,
+     "fuss": {
+      "m": 513,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4605131513",
+   "name": "Dik Villa",
+   "typ": "Pension",
+   "lat": -19.999801,
+   "lon": 57.590248,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 501,
+     "fuss": {
+      "m": 531,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603960396",
+   "name": "Villa OSoleil",
+   "typ": "Pension",
+   "lat": -20.019922,
+   "lon": 57.580857,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 485,
+     "fuss": {
+      "m": 532,
+      "min": 7,
+      "ziel": "La Plage Des Canisses"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2187287639",
+   "name": "Residence Peramal",
+   "typ": "Pension",
+   "lat": -20.014331,
+   "lon": 57.571916,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 339,
+     "fuss": {
+      "m": 538,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4604022144",
+   "name": "Auberge Miko",
+   "typ": "Hostel",
+   "lat": -20.016351,
+   "lon": 57.584596,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 411,
+     "fuss": {
+      "m": 558,
+      "min": 7,
+      "ziel": "La Plage Des Canisses"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2153001664",
+   "name": "Baystone Hotel",
+   "typ": "Hotel",
+   "lat": -20.006504,
+   "lon": 57.570109,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 417,
+     "fuss": {
+      "m": 648,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2153352103",
+   "name": "Grand Bay Suites",
+   "typ": "Hotel",
+   "lat": -20.005076,
+   "lon": 57.581836,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 489,
+     "fuss": {
+      "m": 670,
+      "min": 9,
+      "ziel": "La Cuvette Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603959771",
+   "name": "Monalysa St Honore Apartment & Studios",
+   "typ": "Pension",
+   "lat": -20.015789,
+   "lon": 57.587443,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 560,
+     "fuss": {
+      "m": 723,
+      "min": 10,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1446638907",
+   "name": "Maison Du Nord",
+   "typ": "Hotel",
+   "lat": -20.008827,
+   "lon": 57.566293,
+   "sterne": null,
+   "marke": null,
+   "website": "https://maisondunord.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 305,
+     "fuss": {
+      "m": 847,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4605162521",
+   "name": "Cosi Dolce",
+   "typ": "Pension",
+   "lat": -19.998597,
+   "lon": 57.595712,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 712,
+     "fuss": {
+      "m": 884,
+      "min": 12,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603942110",
+   "name": "Clos du Littoral",
+   "typ": "Pension",
+   "lat": -20.021909,
+   "lon": 57.583647,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 797,
+     "fuss": {
+      "m": 916,
+      "min": 12,
+      "ziel": "La Plage Des Canisses"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603943353",
+   "name": "Lotus Villa",
+   "typ": "Pension",
+   "lat": -20.02226,
+   "lon": 57.583573,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 830,
+     "fuss": {
+      "m": 925,
+      "min": 12,
+      "ziel": "La Plage Des Canisses"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1999938807",
+   "name": "Villa Narmada",
+   "typ": "Hotel",
+   "lat": -20.013229,
+   "lon": 57.589658,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 588,
+     "fuss": {
+      "m": 933,
+      "min": 13,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4604030141",
+   "name": "Palm Green Villa",
+   "typ": "Pension",
+   "lat": -20.012267,
+   "lon": 57.590669,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 673,
+     "fuss": {
+      "m": 970,
+      "min": 13,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603968160",
+   "name": "Villa Oasis",
+   "typ": "Pension",
+   "lat": -20.002418,
+   "lon": 57.592137,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 852,
+     "fuss": {
+      "m": 986,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603977195",
+   "name": "Atrium Apartment",
+   "typ": "Pension",
+   "lat": -20.013197,
+   "lon": 57.590874,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 710,
+     "fuss": {
+      "m": 991,
+      "min": 13,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603974323",
+   "name": "Royal Flo Residence",
+   "typ": "Pension",
+   "lat": -20.013372,
+   "lon": 57.591359,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 764,
+     "fuss": {
+      "m": 1015,
+      "min": 14,
+      "ziel": "Grand Baie Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603995296",
+   "name": "Tout Le Monde En Parle",
+   "typ": "Pension",
+   "lat": -20.001466,
+   "lon": 57.596965,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1041,
+     "fuss": {
+      "m": 1377,
+      "min": 18,
+      "ziel": "Pereybere Public Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4605148452",
+   "name": "Mo Residence",
+   "typ": "Pension",
+   "lat": -20.006366,
+   "lon": 57.595226,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1277,
+     "fuss": {
+      "m": 1567,
+      "min": 21
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1092193974",
+   "name": "Domaine de Grand Baie",
+   "typ": "Hotel",
+   "lat": -20.023704,
+   "lon": 57.574363,
+   "sterne": null,
+   "marke": null,
+   "website": "https://domainegrandbaie.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 896,
+     "fuss": {
+      "m": 1619,
+      "min": 22
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2153348722",
+   "name": "Villa Oasis II",
+   "typ": "Hotel",
+   "lat": -20.006221,
+   "lon": 57.596696,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1427,
+     "fuss": {
+      "m": 1624,
+      "min": 22
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4547571391",
+   "name": "Alizees",
+   "typ": "Pension",
+   "lat": -20.008476,
+   "lon": 57.598041,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1486,
+     "fuss": {
+      "m": 1898,
+      "min": 25
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4603998450",
+   "name": "Villa Idriss",
+   "typ": "Pension",
+   "lat": -20.007122,
+   "lon": 57.598812,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1606,
+     "fuss": {
+      "m": 1975,
+      "min": 26
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10741645094",
+   "name": "Villa Sunny Side Up",
+   "typ": "Pension",
+   "lat": -20.007088,
+   "lon": 57.598383,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1565,
+     "fuss": {
+      "m": 2009,
+      "min": 27
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

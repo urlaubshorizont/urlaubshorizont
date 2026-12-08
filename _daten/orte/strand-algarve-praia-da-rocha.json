@@ -1,0 +1,820 @@
+{
+ "anker": {
+  "id": "algarve-praia-da-rocha",
+  "nische": "strand",
+  "name": "Praia da Rocha",
+  "ort": "Algarve",
+  "ziel": "algarve",
+  "land": "Portugal"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 37.118,
+   "lon": -8.536,
+   "gefunden": true,
+   "lat_osm": 37.117735,
+   "lon_osm": -8.536338,
+   "ziele": [
+    [
+     37.118333,
+     -8.549048
+    ],
+    [
+     37.117026,
+     -8.533706
+    ],
+    [
+     37.117712,
+     -8.537724
+    ],
+    [
+     37.117735,
+     -8.536338
+    ],
+    [
+     37.117786,
+     -8.546614
+    ],
+    [
+     37.117435,
+     -8.535076
+    ],
+    [
+     37.117784,
+     -8.541412
+    ],
+    [
+     37.118695,
+     -8.551384
+    ],
+    [
+     37.117514,
+     -8.543722
+    ],
+    [
+     37.120164,
+     -8.557576
+    ],
+    [
+     37.120135,
+     -8.558882
+    ],
+    [
+     37.117908,
+     -8.547962
+    ],
+    [
+     37.115122,
+     -8.517955
+    ],
+    [
+     37.116645,
+     -8.532115
+    ],
+    [
+     37.118096,
+     -8.540267
+    ],
+    [
+     37.119232,
+     -8.554613
+    ],
+    [
+     37.117588,
+     -8.521323
+    ],
+    [
+     37.116978,
+     -8.519827
+    ],
+    [
+     37.117471,
+     -8.545276
+    ],
+    [
+     37.113489,
+     -8.51787
+    ],
+    [
+     37.127754,
+     -8.525524
+    ],
+    [
+     37.126822,
+     -8.525605
+    ],
+    [
+     37.116045,
+     -8.530171
+    ],
+    [
+     37.115295,
+     -8.528231
+    ],
+    [
+     37.116027,
+     -8.518648
+    ],
+    [
+     37.125648,
+     -8.522263
+    ],
+    [
+     37.125333,
+     -8.523407
+    ]
+   ],
+   "ziel_namen": [
+    "Praia dos Três Castelos",
+    "Praia da Rocha",
+    "Praia da Rocha",
+    "Praia da Rocha",
+    "Praia dos Três Castelos",
+    "Praia da Rocha",
+    "Praia da Rocha",
+    "Praia dos Três Castelos",
+    "Praia dos Três Castelos",
+    "Praia do Vau",
+    "Praia do Vau",
+    "Praia dos Três Castelos",
+    "Praia Grande (Ferragudo)",
+    "Praia da Rocha",
+    "Praia da Rocha",
+    "Praia dos Careanos",
+    "Praia Grande (Ferragudo)",
+    "Praia Grande (Ferragudo)",
+    "Praia dos Três Castelos",
+    "Praia Grande (Ferragudo)",
+    "",
+    "",
+    "Praia da Rocha",
+    "",
+    "Praia Grande (Ferragudo)",
+    "",
+    ""
+   ],
+   "strände": 14,
+   "osm_treffer": [
+    "Praia Grande (Ferragudo)",
+    "Praia da Angrinha",
+    "Praia da Rocha",
+    "Praia do Alemão",
+    "Praia do Barranco das Canas",
+    "Praia do Molhe",
+    "Praia do Pintadinho",
+    "Praia do Torrado"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:53Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n924394411",
+   "name": "Casa Sol",
+   "typ": "Pension",
+   "lat": 37.11805,
+   "lon": -8.52042,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 95,
+     "fuss": {
+      "m": 79,
+      "min": 1,
+      "ziel": "Praia Grande (Ferragudo)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w837480470",
+   "name": "Hotel Luar",
+   "typ": "Hotel",
+   "lat": 37.118603,
+   "lon": -8.547002,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hluar.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 97,
+     "fuss": {
+      "m": 139,
+      "min": 2,
+      "ziel": "Praia dos Três Castelos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3686813519",
+   "name": "Coral do Vau",
+   "typ": "Hotel",
+   "lat": 37.120753,
+   "lon": -8.557826,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://coraldovau.com/",
+   "adresse": "Praia do Vau, 8500-820 Portimão",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 69,
+     "fuss": {
+      "m": 176,
+      "min": 2,
+      "ziel": "Praia do Vau"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1868421713",
+   "name": "Hotel da Rocha",
+   "typ": "Hotel",
+   "lat": 37.119098,
+   "lon": -8.53621,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hoteldarocha.com/",
+   "adresse": "Avenida Tomas Cabreira, 8500-802 Portimão",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 152,
+     "fuss": {
+      "m": 176,
+      "min": 2,
+      "ziel": "Praia da Rocha"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1868421696",
+   "name": "Jupiter",
+   "typ": "Hotel",
+   "lat": 37.119397,
+   "lon": -8.536763,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.jupiteralgarvehotel.com/",
+   "adresse": "Avenida Tomás Cabreira 92, 8500-802",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 189,
+     "fuss": {
+      "m": 206,
+      "min": 3,
+      "ziel": "Praia da Rocha"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10161929348",
+   "name": "Bela Vista",
+   "typ": "Hotel",
+   "lat": 37.118634,
+   "lon": -8.537396,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 107,
+     "fuss": {
+      "m": 294,
+      "min": 4,
+      "ziel": "Praia da Rocha"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1868421722",
+   "name": "AP Oriental Beach",
+   "typ": "Hotel",
+   "lat": 37.117592,
+   "lon": -8.532605,
+   "sterne": null,
+   "marke": null,
+   "website": "https://ap-hotelsresorts.com/oriental",
+   "adresse": "Avenida Tomás Cabreira, 8500-802",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 114,
+     "fuss": {
+      "m": 333,
+      "min": 4,
+      "ziel": "Praia da Rocha"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1868421699",
+   "name": "Algarve Casino",
+   "typ": "Hotel",
+   "lat": 37.118148,
+   "lon": -8.534504,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gruposolverde.pt/hotel-algarve-casino/",
+   "adresse": "Avenida Tomás Cabreira, 8500-802 Portimão",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 94,
+     "fuss": {
+      "m": 336,
+      "min": 4,
+      "ziel": "Praia da Rocha"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9586675717",
+   "name": "Apartamentos Belo Horizonte",
+   "typ": "Hotel",
+   "lat": 37.119841,
+   "lon": -8.540668,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 197,
+     "fuss": {
+      "m": 354,
+      "min": 5,
+      "ziel": "Praia da Rocha"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4131030041",
+   "name": "Hotel Santa Catarina",
+   "typ": "Hotel",
+   "lat": 37.118404,
+   "lon": -8.533909,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.ftphotels.com",
+   "adresse": "Avenida Tomas Cabreira, 8500-802 Portimão",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 149,
+     "fuss": {
+      "m": 376,
+      "min": 5,
+      "ziel": "Praia da Rocha"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w275028471",
+   "name": "Club Amarilis",
+   "typ": "Hotel",
+   "lat": 37.120141,
+   "lon": -8.544611,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 303,
+     "fuss": {
+      "m": 382,
+      "min": 5,
+      "ziel": "Praia dos Três Castelos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4771846121",
+   "name": "Rocha Towers",
+   "typ": "Pension",
+   "lat": 37.119892,
+   "lon": -8.542865,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 267,
+     "fuss": {
+      "m": 382,
+      "min": 5,
+      "ziel": "Praia da Rocha"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r21237415",
+   "name": "NH Marina Portimão Resort",
+   "typ": "Hotel",
+   "lat": 37.119072,
+   "lon": -8.528234,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.nh-hotels.com/en/hotel/nh-marina-portimao-resort",
+   "adresse": "Marina Portimão, 8500-843 Portimão",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 378,
+     "fuss": {
+      "m": 558,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3701413932",
+   "name": "Hotel Alcaide",
+   "typ": "Hotel",
+   "lat": 37.122858,
+   "lon": -8.557575,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://www.hotelalcaide.com/",
+   "adresse": "Avenida João Paulo II, 8500-820 Portimão",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 300,
+     "fuss": {
+      "m": 595,
+      "min": 8,
+      "ziel": "Praia do Vau"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1134467768",
+   "name": "Vitor's Village",
+   "typ": "Hotel",
+   "lat": 37.126625,
+   "lon": -8.520231,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.vitors.pt/en/aparthotel-vitorsvillage-in-ferragudo/",
+   "adresse": "Rua Infante Dom henrique, 8400-230 Ferragudo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 210,
+     "fuss": {
+      "m": 599,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w115019854",
+   "name": "Vila Encosta da Praia",
+   "typ": "Pension",
+   "lat": 37.116011,
+   "lon": -8.516236,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Vale de Areia, 8400-275 Ferragudo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 182,
+     "fuss": {
+      "m": 965,
+      "min": 13,
+      "ziel": "Praia Grande (Ferragudo)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w370010122",
+   "name": "Plaza Real Apart Hotel",
+   "typ": "Hotel",
+   "lat": 37.124969,
+   "lon": -8.546352,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Portimao",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 776,
+     "fuss": {
+      "m": 1104,
+      "min": 15,
+      "ziel": "Praia dos Três Castelos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w115019806",
+   "name": "Hotel-Casabela",
+   "typ": "Hotel",
+   "lat": 37.11313,
+   "lon": -8.51512,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-casabela.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 247,
+     "fuss": {
+      "m": 1315,
+      "min": 18,
+      "ziel": "Praia Grande (Ferragudo)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w747628528",
+   "name": "Jupiter Marina Hotel - Couples & SPA",
+   "typ": "Hotel",
+   "lat": 37.128688,
+   "lon": -8.533803,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 741,
+     "fuss": {
+      "m": 1327,
+      "min": 18,
+      "ziel": "Praia da Rocha"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w513838960",
+   "name": "Mirachoro II",
+   "typ": "Hotel",
+   "lat": 37.127508,
+   "lon": -8.545911,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rua dos Poetas Populares 64/65, Portimao",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1057,
+     "fuss": {
+      "m": 1402,
+      "min": 19,
+      "ziel": "Praia dos Três Castelos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3606917675",
+   "name": "Mirachoro III Apartamentos Rocha",
+   "typ": "Hotel",
+   "lat": 37.127897,
+   "lon": -8.545236,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rua dos Poetas Populares, Portimao",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1116,
+     "fuss": {
+      "m": 1444,
+      "min": 19,
+      "ziel": "Praia da Rocha"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1135987038",
+   "name": "BHostel Quinta da Francesinha",
+   "typ": "Hostel",
+   "lat": 37.12967,
+   "lon": -8.550247,
+   "sterne": null,
+   "marke": null,
+   "website": "https://quintadafrancesinha.pt/",
+   "adresse": null,
+   "zimmer": "10",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1223,
+     "fuss": {
+      "m": 1574,
+      "min": 21,
+      "ziel": "Praia do Vau"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5278305521",
+   "name": "Kostia",
+   "typ": "Pension",
+   "lat": 37.132984,
+   "lon": -8.547543,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1625,
+     "fuss": {
+      "m": 2216,
+      "min": 30,
+      "ziel": "Praia dos Três Castelos"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

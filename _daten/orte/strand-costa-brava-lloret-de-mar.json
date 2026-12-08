@@ -1,0 +1,2271 @@
+{
+ "anker": {
+  "id": "costa-brava-lloret-de-mar",
+  "nische": "strand",
+  "name": "Lloret de Mar",
+  "ort": "Costa Brava",
+  "ziel": "costa-brava",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 41.699,
+   "lon": 2.845,
+   "gefunden": true,
+   "lat_osm": 41.697798,
+   "lon_osm": 2.846087,
+   "ziele": [
+    [
+     41.697199,
+     2.845158
+    ],
+    [
+     41.697798,
+     2.846087
+    ],
+    [
+     41.700439,
+     2.854695
+    ],
+    [
+     41.695081,
+     2.834923
+    ],
+    [
+     41.694733,
+     2.833592
+    ],
+    [
+     41.700166,
+     2.854927
+    ],
+    [
+     41.698716,
+     2.850186
+    ],
+    [
+     41.699863,
+     2.852162
+    ],
+    [
+     41.699194,
+     2.851448
+    ],
+    [
+     41.697756,
+     2.847801
+    ],
+    [
+     41.699756,
+     2.853153
+    ],
+    [
+     41.694393,
+     2.835789
+    ],
+    [
+     41.6963,
+     2.844949
+    ],
+    [
+     41.700099,
+     2.856769
+    ],
+    [
+     41.694145,
+     2.832321
+    ],
+    [
+     41.700036,
+     2.856521
+    ],
+    [
+     41.699445,
+     2.864238
+    ],
+    [
+     41.701391,
+     2.87319
+    ],
+    [
+     41.699853,
+     2.858207
+    ],
+    [
+     41.699795,
+     2.858716
+    ]
+   ],
+   "ziel_namen": [
+    "Platja de Lloret",
+    "Platja de Lloret",
+    "Platja de Lloret",
+    "Platja de Fenals",
+    "Platja de Fenals",
+    "Platja de Lloret",
+    "Platja de Lloret",
+    "Platja de Lloret",
+    "Platja de Lloret",
+    "Platja de Lloret",
+    "Platja de Lloret",
+    "Platja de Fenals",
+    "Platja de Lloret",
+    "Platja de Lloret",
+    "Platja de Fenals",
+    "Platja de Lloret",
+    "Caleta d'en Trons",
+    "sa Cala Gran",
+    "Platja de Lloret",
+    "Platja de sa Caleta"
+   ],
+   "strände": 12,
+   "osm_treffer": [
+    "Caleta d'en Trons",
+    "Platja de Fenals",
+    "Platja de Lloret",
+    "Platja de Santa Cristina",
+    "Platja de sa Boadella",
+    "Platja de sa Caleta",
+    "Platja de sa Cova",
+    "sa Cala Gran"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:50Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w578536224",
+   "name": "Rosamar Maxim",
+   "typ": "Hotel",
+   "lat": 41.70035,
+   "lon": 2.856954,
+   "sterne": 4.0,
+   "marke": "Rosamar Hotels",
+   "website": "https://www.rosamarhotels.com/es/hotel-costa-brava/hotel-lloret-de-mar/hotel-rosamar-maxim",
+   "adresse": "Passeig de sa Caleta, 17310 Lloret de Mar",
+   "zimmer": "64",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 32,
+     "fuss": {
+      "m": 21,
+      "min": 1,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w702277422",
+   "name": "Rosamar & Spa",
+   "typ": "Hotel",
+   "lat": 41.701169,
+   "lon": 2.85595,
+   "sterne": 4.0,
+   "marke": "Rosamar Hotels",
+   "website": null,
+   "adresse": "Avinguda Pau Casals 8-10, 17310 Lloret de Mar",
+   "zimmer": "261",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 132,
+     "fuss": {
+      "m": 116,
+      "min": 2,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5846891705",
+   "name": "Surf Mar",
+   "typ": "Hotel",
+   "lat": 41.69606,
+   "lon": 2.835053,
+   "sterne": 4.0,
+   "marke": "Sambahotels",
+   "website": "https://www.sambahotels.com/es/hotel-surf-mar",
+   "adresse": "Carrer de Ramon Casas 9, 17310 Lloret de Mar",
+   "zimmer": "214",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 109,
+     "fuss": {
+      "m": 124,
+      "min": 2,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5846880888",
+   "name": "Mar i Vela",
+   "typ": "Hotel",
+   "lat": 41.698174,
+   "lon": 2.844395,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 126,
+     "fuss": {
+      "m": 142,
+      "min": 2,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9353963080",
+   "name": "Metropol",
+   "typ": "Hotel",
+   "lat": 41.698864,
+   "lon": 2.847408,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.metropolmiramar.com/hotel-metropol/",
+   "adresse": "plaça de la Torre 2, 17310 Lloret de Mar",
+   "zimmer": "80",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 127,
+     "fuss": {
+      "m": 179,
+      "min": 2,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3735145759",
+   "name": "Miratge",
+   "typ": "Hotel",
+   "lat": 41.70098,
+   "lon": 2.854765,
+   "sterne": 4.0,
+   "marke": "GTH",
+   "website": "https://www.ghthotels.com/es/hotel-ght-mirage-adults-only-lloret-de-mar-costa-brava",
+   "adresse": "passeig de Camprodon i Arrieta 38, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 60,
+     "fuss": {
+      "m": 195,
+      "min": 3,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3735145760",
+   "name": "ALEGRIA Mariner",
+   "typ": "Hotel",
+   "lat": 41.701553,
+   "lon": 2.855289,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 133,
+     "fuss": {
+      "m": 197,
+      "min": 3,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9384754862",
+   "name": "Excelsior Lloret",
+   "typ": "Hotel",
+   "lat": 41.699343,
+   "lon": 2.849215,
+   "sterne": 3.0,
+   "marke": "URH Hotel",
+   "website": "https://www.excelsiorlloret.com/",
+   "adresse": "Passeig de Jacint Verdaguer 16, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 107,
+     "fuss": {
+      "m": 202,
+      "min": 3,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w765913958",
+   "name": "Rosamar Maritim",
+   "typ": "Hotel",
+   "lat": 41.701191,
+   "lon": 2.855246,
+   "sterne": 4.0,
+   "marke": "Rosamar Hotels",
+   "website": "https://www.rosamarhotels.com/es/hotel-costa-brava/hotel-lloret-de-mar/hotel-rosamar-maritim",
+   "adresse": "Avinguda Pau Casals 1, 17310 Lloret de Mar",
+   "zimmer": "90",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 95,
+     "fuss": {
+      "m": 205,
+      "min": 3,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w234948092",
+   "name": "htop Amatista",
+   "typ": "Hotel",
+   "lat": 41.696179,
+   "lon": 2.832247,
+   "sterne": 4.0,
+   "marke": "htopgroup",
+   "website": "https://www.htophotels.com/en/hotels-destinations/hotels/amatista/hotel/",
+   "adresse": "Avinguda d'Amèrica 15, 17310 Lloret de Mar",
+   "zimmer": "373",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 196,
+     "fuss": {
+      "m": 207,
+      "min": 3,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5846880887",
+   "name": "Delamar",
+   "typ": "Hotel",
+   "lat": 41.698776,
+   "lon": 2.843963,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hoteldelamarlloret.com/",
+   "adresse": "Avinguda de Just Marles 21, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 201,
+     "fuss": {
+      "m": 213,
+      "min": 3,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5846891706",
+   "name": "Alva-Park Resort & Spa",
+   "typ": "Hotel",
+   "lat": 41.695844,
+   "lon": 2.834141,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 107,
+     "fuss": {
+      "m": 221,
+      "min": 3,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3733166472",
+   "name": "Athene Neos",
+   "typ": "Hotel",
+   "lat": 41.701363,
+   "lon": 2.854917,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 104,
+     "fuss": {
+      "m": 222,
+      "min": 3,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w177809528",
+   "name": "Miramar",
+   "typ": "Hotel",
+   "lat": 41.69906,
+   "lon": 2.847969,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.metropolmiramar.com/hotel-miramar/",
+   "adresse": "Passeig Jacint Verdaguer 6, 17310 Lloret de Mar",
+   "zimmer": "54",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 146,
+     "fuss": {
+      "m": 223,
+      "min": 3,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w177809529",
+   "name": "Hotel Marsol",
+   "typ": "Hotel",
+   "lat": 41.699124,
+   "lon": 2.848146,
+   "sterne": 4.0,
+   "marke": "Marsol Hotels",
+   "website": "https://www.marsolhotels.com/es/hoteles-y-apartamentos/hotel-marsol.html",
+   "adresse": "Passeig Jacint Verdaguer 7, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 155,
+     "fuss": {
+      "m": 224,
+      "min": 3,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10614036185",
+   "name": "Hotel Maremagnum",
+   "typ": "Hotel",
+   "lat": 41.701128,
+   "lon": 2.849687,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 249,
+     "fuss": {
+      "m": 247,
+      "min": 3,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w234947084",
+   "name": "Gran Garbi Mar",
+   "typ": "Hotel",
+   "lat": 41.697595,
+   "lon": 2.842501,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelesgarbi.com/es/hotel-gran-garbi-mar",
+   "adresse": "17310 Lloret de Mar",
+   "zimmer": "77",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 225,
+     "fuss": {
+      "m": 254,
+      "min": 3,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w638680391",
+   "name": "Rosamar es Blau",
+   "typ": "Hotel",
+   "lat": 41.701789,
+   "lon": 2.855748,
+   "sterne": 4.0,
+   "marke": "Rosamar Hotels",
+   "website": "https://www.rosamarhotels.com/es/hotel-costa-brava/hotel-lloret-de-mar/hotel-rosamar-es-blau",
+   "adresse": "Passeig de les Acàcies 5, 17310 Lloret de Mar",
+   "zimmer": "120",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 174,
+     "fuss": {
+      "m": 266,
+      "min": 4,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w234947251",
+   "name": "Gran Garbi",
+   "typ": "Hotel",
+   "lat": 41.698245,
+   "lon": 2.842083,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelesgarbi.com/es/hotel-gran-garbi",
+   "adresse": "Carrer de Potosí 7, 17310 Lloret de Mar",
+   "zimmer": "326",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 281,
+     "fuss": {
+      "m": 298,
+      "min": 4,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w621233762",
+   "name": "Helios Lloret",
+   "typ": "Hotel",
+   "lat": 41.699213,
+   "lon": 2.843278,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.helioshotels.com/en/hotel-helios-lloret-de-mar/",
+   "adresse": "Avinguda de Just Marles 29, 17310 Lloret de Mar",
+   "zimmer": "228",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 273,
+     "fuss": {
+      "m": 301,
+      "min": 4,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5846880889",
+   "name": "Garbi",
+   "typ": "Hotel",
+   "lat": 41.698847,
+   "lon": 2.842431,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 291,
+     "fuss": {
+      "m": 313,
+      "min": 4,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w625804889",
+   "name": "Flamingo",
+   "typ": "Hotel",
+   "lat": 41.698895,
+   "lon": 2.84338,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.granhotelflamingo.com/",
+   "adresse": "Avinguda de Just Marles 25, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 239,
+     "fuss": {
+      "m": 316,
+      "min": 4,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w621233761",
+   "name": "Villa Garbi",
+   "typ": "Hotel",
+   "lat": 41.698879,
+   "lon": 2.842374,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 297,
+     "fuss": {
+      "m": 318,
+      "min": 4,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6372166040",
+   "name": "Hotel Alba Seleqtta",
+   "typ": "Hotel",
+   "lat": 41.701654,
+   "lon": 2.85126,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.albaseleqtta.com/",
+   "adresse": "Carrer de la Sénia del Barral 46, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 213,
+     "fuss": {
+      "m": 324,
+      "min": 4,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3281939661",
+   "name": "Xcash apart",
+   "typ": "Pension",
+   "lat": 41.699235,
+   "lon": 2.845352,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer del Grau 9, 17310 Lloret De Mar",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 171,
+     "fuss": {
+      "m": 337,
+      "min": 4,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4312501091",
+   "name": "Castella",
+   "typ": "Hotel",
+   "lat": 41.702564,
+   "lon": 2.850486,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 331,
+     "fuss": {
+      "m": 361,
+      "min": 5,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w621233759",
+   "name": "Garbi Park",
+   "typ": "Hotel",
+   "lat": 41.699374,
+   "lon": 2.842705,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelesgarbi.com/es/hotel-garbi-park",
+   "adresse": "Carrer de Santa Marta 3, 17310 Lloret de Mar",
+   "zimmer": "248",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 316,
+     "fuss": {
+      "m": 372,
+      "min": 5,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4212092100",
+   "name": "Apartaments Rosa Clara",
+   "typ": "Pension",
+   "lat": 41.701311,
+   "lon": 2.848237,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Passatge del Puig 2",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 331,
+     "fuss": {
+      "m": 394,
+      "min": 5,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5846880181",
+   "name": "Xaine Park",
+   "typ": "Hotel",
+   "lat": 41.699857,
+   "lon": 2.842876,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.xaine.com/",
+   "adresse": "Avinguda de Just Marles 41, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 351,
+     "fuss": {
+      "m": 398,
+      "min": 5,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w234936932",
+   "name": "Hotel Rigat Park & Spa",
+   "typ": "Hotel",
+   "lat": 41.694882,
+   "lon": 2.832511,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.rigat.com/",
+   "adresse": "Avinguda d'Amèrica 1, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 83,
+     "fuss": {
+      "m": 402,
+      "min": 5,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4362086391",
+   "name": "Bellavista",
+   "typ": "Pension",
+   "lat": 41.700797,
+   "lon": 2.848008,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 294,
+     "fuss": {
+      "m": 403,
+      "min": 5,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w235101352",
+   "name": "Rosamar Garden Resort",
+   "typ": "Hotel",
+   "lat": 41.70254,
+   "lon": 2.857234,
+   "sterne": 4.0,
+   "marke": "Rosamar Hotels",
+   "website": "https://www.rosamarhotels.com/es/hotel-costa-brava/hotel-lloret-de-mar/hotel-rosamar-garden-resort",
+   "adresse": "Avinguda de la Magnolia, 17310 Lloret de Mar",
+   "zimmer": "350",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 274,
+     "fuss": {
+      "m": 406,
+      "min": 5,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w702493622",
+   "name": "Hotel Roger de Flor Palace",
+   "typ": "Hotel",
+   "lat": 41.701672,
+   "lon": 2.85346,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer del Turo de l'Estelat 9, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 171,
+     "fuss": {
+      "m": 407,
+      "min": 5,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12961063801",
+   "name": "Hotel Astoria Park",
+   "typ": "Hotel",
+   "lat": 41.700472,
+   "lon": 2.843879,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelastoriapark.com/",
+   "adresse": "Carrer d'Hipòlit Làzaro 18, 17310",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 349,
+     "fuss": {
+      "m": 434,
+      "min": 6,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5846891704",
+   "name": "Guitart Fenals",
+   "typ": "Hotel",
+   "lat": 41.697894,
+   "lon": 2.834853,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 313,
+     "fuss": {
+      "m": 435,
+      "min": 6,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w900452299",
+   "name": "Hotel Mireia",
+   "typ": "Hotel",
+   "lat": 41.703099,
+   "lon": 2.850407,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelmireia.com",
+   "adresse": "Avinguda de Frederic Mistral 24, 17310 Lloret de Mar",
+   "zimmer": "24",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 388,
+     "fuss": {
+      "m": 439,
+      "min": 6,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1324661083",
+   "name": "tent Lloret de Mar",
+   "typ": "Hotel",
+   "lat": 41.700879,
+   "lon": 2.845467,
+   "sterne": 2.0,
+   "marke": "tent Hotels",
+   "website": "https://www.tenthotels.com/en/tent-lloret-de-mar",
+   "adresse": "Carrer del Torrentó 5, 17310 Lloret de Mar",
+   "zimmer": "249",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 346,
+     "fuss": {
+      "m": 442,
+      "min": 6,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w234947691",
+   "name": "Guitart IV",
+   "typ": "Hotel",
+   "lat": 41.698278,
+   "lon": 2.838008,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Josep Maria Sert 16-18, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 438,
+     "fuss": {
+      "m": 457,
+      "min": 6,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w583272010",
+   "name": "ALEGRIA Sun Village",
+   "typ": "Hotel",
+   "lat": 41.702459,
+   "lon": 2.854539,
+   "sterne": 4.0,
+   "marke": "Alegria Hotels",
+   "website": "https://www.alegria-hotels.com/es/hotel-alegria-sun-village-en-gerona/",
+   "adresse": "Carrer del Turó de l'Estelat 5, Lloret de Mar",
+   "zimmer": "168",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 225,
+     "fuss": {
+      "m": 471,
+      "min": 6,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5846880183",
+   "name": "Maria del Mar I",
+   "typ": "Hotel",
+   "lat": 41.699792,
+   "lon": 2.842161,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mariadelmarhotel.com/",
+   "adresse": "Carrer de Ponent, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 381,
+     "fuss": {
+      "m": 477,
+      "min": 6,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w234947247",
+   "name": "Acapulco",
+   "typ": "Hotel",
+   "lat": 41.699232,
+   "lon": 2.840462,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelacapulcolloret.com/",
+   "adresse": "Carrer de Josep de Togores 21, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 451,
+     "fuss": {
+      "m": 482,
+      "min": 6,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5846880184",
+   "name": "Maria del Mar II",
+   "typ": "Hotel",
+   "lat": 41.699926,
+   "lon": 2.841831,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mariadelmarhotel.com/",
+   "adresse": "Carrer de Ponent, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 410,
+     "fuss": {
+      "m": 488,
+      "min": 7,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2463868101",
+   "name": "Hotel La Palmera & Spa",
+   "typ": "Hotel",
+   "lat": 41.701569,
+   "lon": 2.847725,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotellapalmera.com/",
+   "adresse": "Carrer del Carme 31, 17310 Lloret de Mar",
+   "zimmer": "124",
+   "rollstuhl": null,
+   "hunde": "yes",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 377,
+     "fuss": {
+      "m": 496,
+      "min": 7,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6002133372",
+   "name": "Guitart Hotels",
+   "typ": "Hotel",
+   "lat": 41.698519,
+   "lon": 2.839946,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 457,
+     "fuss": {
+      "m": 522,
+      "min": 7,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w234947693",
+   "name": "Samba",
+   "typ": "Hotel",
+   "lat": 41.698887,
+   "lon": 2.837092,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 460,
+     "fuss": {
+      "m": 522,
+      "min": 7,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4053908499",
+   "name": "Hotel Anabel",
+   "typ": "Hotel",
+   "lat": 41.702246,
+   "lon": 2.847837,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelanabel.com/",
+   "adresse": "Carrer Poeta Felicià Serra i Mont 10",
+   "zimmer": "240",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 438,
+     "fuss": {
+      "m": 528,
+      "min": 7,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3735155131",
+   "name": "Bluesea Hawai",
+   "typ": "Hotel",
+   "lat": 41.704466,
+   "lon": 2.855105,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.blueseahotels.com/hoteles/destinos/costa-brava/lloret-de-mar/blue-sea-hotel-montevista-hawai",
+   "adresse": "Avinguda Roca Grossa 5, 17310 Lloret de Mar",
+   "zimmer": "420",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 449,
+     "fuss": {
+      "m": 537,
+      "min": 7,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5846891703",
+   "name": "Bolero Park",
+   "typ": "Hotel",
+   "lat": 41.698902,
+   "lon": 2.836475,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 444,
+     "fuss": {
+      "m": 538,
+      "min": 7,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w633025184",
+   "name": "SelvaPark",
+   "typ": "Hotel",
+   "lat": 41.702879,
+   "lon": 2.852872,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer Marina 28, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 311,
+     "fuss": {
+      "m": 538,
+      "min": 7,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w234947234",
+   "name": "Don Juan Affiliated by FERGUS",
+   "typ": "Hotel",
+   "lat": 41.699376,
+   "lon": 2.839755,
+   "sterne": 4.0,
+   "marke": "FERGUS Hotels",
+   "website": "https://www.fergushotels.com/en/don-juan-affiliated-by-fergus",
+   "adresse": "Carrer de la Riera 77, 17310 Lloret de Mar",
+   "zimmer": "794",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 510,
+     "fuss": {
+      "m": 540,
+      "min": 7,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2463868100",
+   "name": "Cleopatra Spa Hotel",
+   "typ": "Hotel",
+   "lat": 41.701586,
+   "lon": 2.847261,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.cleopatraspahotel.com/",
+   "adresse": "Carrer de Narcís Fors 22, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 401,
+     "fuss": {
+      "m": 541,
+      "min": 7,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w512918190",
+   "name": "BLUESEA Montevista Hawai",
+   "typ": "Hotel",
+   "lat": 41.704617,
+   "lon": 2.855027,
+   "sterne": 3.0,
+   "marke": "BLUESEA Hotels",
+   "website": "https://www.blueseahotels.com/hoteles/destinos/costa-brava/lloret-de-mar/bluesea-montevista-hawai",
+   "adresse": "Avinguda Roca Grossa 5, 17310 Lloret de Mar",
+   "zimmer": "420",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 465,
+     "fuss": {
+      "m": 555,
+      "min": 7,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w583272030",
+   "name": "BLUESEA Copacabana",
+   "typ": "Hotel",
+   "lat": 41.703689,
+   "lon": 2.851042,
+   "sterne": 3.0,
+   "marke": "BLUESEA Hotels",
+   "website": "https://www.blueseahotels.com/hoteles/destinos/costa-brava/lloret-de-mar/bluesea-copacabana",
+   "adresse": "Avinguda de Frederic Mistral 40-48, 17310 Lloret de Mar",
+   "zimmer": "162",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 435,
+     "fuss": {
+      "m": 565,
+      "min": 8,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w359510494",
+   "name": "The 15th Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 41.701431,
+   "lon": 2.843934,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Vincenç Bou 15",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 442,
+     "fuss": {
+      "m": 572,
+      "min": 8,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13964715512",
+   "name": "Hotel & SPA Aquarium ****",
+   "typ": "Hotel",
+   "lat": 41.699211,
+   "lon": 2.83335,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 477,
+     "fuss": {
+      "m": 577,
+      "min": 8,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5059741148",
+   "name": "Hotel Oasis Park",
+   "typ": "Hotel",
+   "lat": 41.699108,
+   "lon": 2.832538,
+   "sterne": 4.0,
+   "marke": "GHT Hotels",
+   "website": "https://www.ghthotels.com/es/hotel-ght-oasis-park-spa-lloret-de-mar-costa-brava",
+   "adresse": "Pere Codina i Mont 23, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 490,
+     "fuss": {
+      "m": 585,
+      "min": 8,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5055598262",
+   "name": "Hotel Fenals Garden",
+   "typ": "Hotel",
+   "lat": 41.699313,
+   "lon": 2.831523,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.fenalsgarden.com/om/de/Hotel-Lloret-de-Mar.html",
+   "adresse": "Avinguda America 41",
+   "zimmer": "132",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 537,
+     "fuss": {
+      "m": 602,
+      "min": 8,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1383960863",
+   "name": "Lloret Vibe Affiliated by FERGUS",
+   "typ": "Hotel",
+   "lat": 41.705119,
+   "lon": 2.855457,
+   "sterne": 4.0,
+   "marke": "FERGUS Hotels",
+   "website": "https://www.fergushotels.com/es/lloret-vibe-affiliated-by-fergus/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 524,
+     "fuss": {
+      "m": 608,
+      "min": 8,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w234467547",
+   "name": "Aqua Hotel Bertran Park (family room building)",
+   "typ": "Hotel",
+   "lat": 41.702269,
+   "lon": 2.846291,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.aquahotel.com/hoteles/hotel-bertran/",
+   "adresse": "Carrer de Sant Josep 39, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 497,
+     "fuss": {
+      "m": 613,
+      "min": 8,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w234462936",
+   "name": "Aqua Hotel Bertran Park",
+   "typ": "Hotel",
+   "lat": 41.702334,
+   "lon": 2.846016,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.aquahotel.com/hoteles/hotel-bertran/",
+   "adresse": "Carrer de Sant Josep 39, 17310 Lloret de Mar",
+   "zimmer": "147",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 504,
+     "fuss": {
+      "m": 631,
+      "min": 8,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w234947703",
+   "name": "Guitart Central Park Resort&Spa",
+   "typ": "Hotel",
+   "lat": 41.69866,
+   "lon": 2.838655,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.guitarthotels.com/es/hotel-guitart-central-park-aqua-resort/hotel-guitart-central-park-aqua-resort-lloret/",
+   "adresse": "Carrer de Constantí Ribalaiga 7, 17310 Lloret de Mar",
+   "zimmer": "475",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 504,
+     "fuss": {
+      "m": 638,
+      "min": 9,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w633025157",
+   "name": "Bonsol",
+   "typ": "Hotel",
+   "lat": 41.704751,
+   "lon": 2.856855,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 512,
+     "fuss": {
+      "m": 646,
+      "min": 9,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w359510493",
+   "name": "Festa Brava",
+   "typ": "Hotel",
+   "lat": 41.701645,
+   "lon": 2.843317,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.hotelfestabrava.net/",
+   "adresse": "Avinguda de la Vila de Blanes, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 486,
+     "fuss": {
+      "m": 654,
+      "min": 9,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13730454701",
+   "name": "Apartaments Condado",
+   "typ": "Hotel",
+   "lat": 41.700218,
+   "lon": 2.831662,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.marsolhotels.com",
+   "adresse": "Carrer Nicolau Font i Maig 2, 17310",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 631,
+     "fuss": {
+      "m": 677,
+      "min": 9,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1079031611",
+   "name": "L'Azure Hotel | Lloret de Mar",
+   "typ": "Hotel",
+   "lat": 41.701724,
+   "lon": 2.842059,
+   "sterne": null,
+   "marke": "L'Azure Hotels",
+   "website": "https://www.lazure-hotel.com/",
+   "adresse": "Carrer dels Esports 1-7, 17310 Lloret de Mar",
+   "zimmer": "411",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 550,
+     "fuss": {
+      "m": 682,
+      "min": 9,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w456761104",
+   "name": "htop Palm Beach",
+   "typ": "Hotel",
+   "lat": 41.700344,
+   "lon": 2.83242,
+   "sterne": 3.0,
+   "marke": "htopgroup",
+   "website": "https://www.htophotels.com/de/hoteles-destinos/hoteles/palmbeach/",
+   "adresse": "Carrer d'Aribau 3, 17310 Lloret de Mar",
+   "zimmer": "153",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 621,
+     "fuss": {
+      "m": 709,
+      "min": 9,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10308547600",
+   "name": "Hotel Casa Coco",
+   "typ": "Hotel",
+   "lat": 41.706162,
+   "lon": 2.855323,
+   "sterne": null,
+   "marke": null,
+   "website": "https://casacocolloret.com/",
+   "adresse": "Avinguda Roca Grossa 22",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 639,
+     "fuss": {
+      "m": 728,
+      "min": 10,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w235119777",
+   "name": "Best Lloret Splash",
+   "typ": "Hotel",
+   "lat": 41.704196,
+   "lon": 2.852776,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Avinguda de la Vila de Tossa 51, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 447,
+     "fuss": {
+      "m": 765,
+      "min": 10,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2415314472",
+   "name": "Montanamar",
+   "typ": "Hotel",
+   "lat": 41.704664,
+   "lon": 2.859446,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 545,
+     "fuss": {
+      "m": 833,
+      "min": 11,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w583336506",
+   "name": "Meliá Lloret de Mar",
+   "typ": "Hotel",
+   "lat": 41.704907,
+   "lon": 2.848953,
+   "sterne": 5.0,
+   "marke": "Meliá",
+   "website": "https://www.melia.com/en/hotels/spain/lloret-de-mar/melia-lloret-de-mar",
+   "adresse": "Avinguda de la Vila de Tossa 27, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 621,
+     "fuss": {
+      "m": 950,
+      "min": 13,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w710494200",
+   "name": "htop Royal Star",
+   "typ": "Hotel",
+   "lat": 41.701147,
+   "lon": 2.83509,
+   "sterne": 4.0,
+   "marke": "htopgroup",
+   "website": "https://www.htophotels.com/royalstar/",
+   "adresse": "Avinguda de la Vila de Blanes 70, 17310 Lloret de Mar",
+   "zimmer": "397",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 675,
+     "fuss": {
+      "m": 991,
+      "min": 13,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1013383478",
+   "name": "Costa Encantada",
+   "typ": "Hotel",
+   "lat": 41.700579,
+   "lon": 2.829729,
+   "sterne": 4.0,
+   "marke": "Marsol",
+   "website": "https://www.marsolhotels.com/es/hoteles-y-apartamentos/aparthotel-costa-encantada/",
+   "adresse": "Camí de Santa Cristina - les Alegries, 17310 Lloret de Mar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 725,
+     "fuss": {
+      "m": 1099,
+      "min": 15,
+      "ziel": "Platja de Fenals"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w253157899",
+   "name": "Hotel Olympic Resort",
+   "typ": "Hotel",
+   "lat": 41.704138,
+   "lon": 2.837707,
+   "sterne": null,
+   "marke": null,
+   "website": "https://es.eveniahotels.com/playa/lloret-de-mar/evenia-olympic-resort",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 989,
+     "fuss": {
+      "m": 1230,
+      "min": 16,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12851060701",
+   "name": "Evenia Olympic Garden",
+   "typ": "Hotel",
+   "lat": 41.704413,
+   "lon": 2.837432,
+   "sterne": null,
+   "marke": null,
+   "website": "https://fr.eveniahotels.com/plage/lloret-de-mar/evenia-olympic-garden",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1027,
+     "fuss": {
+      "m": 1295,
+      "min": 17,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4273152791",
+   "name": "Lloret de Mar",
+   "typ": "Hotel",
+   "lat": 41.707994,
+   "lon": 2.864622,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 951,
+     "fuss": {
+      "m": 1514,
+      "min": 20,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4234180990",
+   "name": "Hotel ESSER",
+   "typ": "Hotel",
+   "lat": 41.712932,
+   "lon": 2.831164,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Av. Alegries 87, 17310",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2009,
+     "fuss": {
+      "m": 2319,
+      "min": 31,
+      "ziel": "Platja de Lloret"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

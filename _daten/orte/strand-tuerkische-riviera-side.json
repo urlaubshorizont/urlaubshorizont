@@ -2073,33 +2073,6 @@
    ]
   },
   {
-   "id": "osm-n5736227422",
-   "name": "Сан",
-   "typ": "Pension",
-   "lat": 36.778032,
-   "lon": 31.406423,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-08T12:14Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 663,
-     "fuss": {
-      "m": 1164,
-      "min": 16
-     },
-     "auto": null
-    }
-   ]
-  },
-  {
    "id": "osm-n5003638921",
    "name": "Side World Star Hotel",
    "typ": "Hotel",

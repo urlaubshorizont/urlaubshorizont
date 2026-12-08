@@ -1,0 +1,1468 @@
+{
+ "anker": {
+  "id": "costa-del-sol-torremolinos",
+  "nische": "strand",
+  "name": "Torremolinos",
+  "ort": "Costa del Sol",
+  "ziel": "costa-del-sol",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 36.62,
+   "lon": -4.5,
+   "gefunden": true,
+   "lat_osm": 36.61912,
+   "lon_osm": -4.496646,
+   "ziele": [
+    [
+     36.621826,
+     -4.495064
+    ],
+    [
+     36.621094,
+     -4.495539
+    ],
+    [
+     36.622899,
+     -4.494388
+    ],
+    [
+     36.606248,
+     -4.506222
+    ],
+    [
+     36.607617,
+     -4.505209
+    ],
+    [
+     36.626312,
+     -4.492201
+    ],
+    [
+     36.610569,
+     -4.50283
+    ],
+    [
+     36.614812,
+     -4.49997
+    ],
+    [
+     36.620146,
+     -4.496007
+    ],
+    [
+     36.61151,
+     -4.502221
+    ],
+    [
+     36.624088,
+     -4.493625
+    ],
+    [
+     36.627607,
+     -4.49128
+    ],
+    [
+     36.605198,
+     -4.506818
+    ],
+    [
+     36.608686,
+     -4.504373
+    ],
+    [
+     36.628504,
+     -4.490617
+    ],
+    [
+     36.61067,
+     -4.502034
+    ],
+    [
+     36.61571,
+     -4.499504
+    ],
+    [
+     36.618348,
+     -4.496913
+    ],
+    [
+     36.61779,
+     -4.497316
+    ],
+    [
+     36.625459,
+     -4.491735
+    ],
+    [
+     36.613528,
+     -4.500393
+    ],
+    [
+     36.61912,
+     -4.496646
+    ],
+    [
+     36.612394,
+     -4.50099
+    ],
+    [
+     36.61448,
+     -4.499701
+    ],
+    [
+     36.631459,
+     -4.488706
+    ],
+    [
+     36.630403,
+     -4.489363
+    ],
+    [
+     36.609527,
+     -4.503761
+    ],
+    [
+     36.604005,
+     -4.507505
+    ]
+   ],
+   "ziel_namen": [
+    "Playa del Lido",
+    "Playa del Bajondillo",
+    "Playa del Lido",
+    "Playa de la Carihuela",
+    "Playa de la Carihuela",
+    "Playa del Lido",
+    "Playa de la Carihuela",
+    "Playa de la Carihuela",
+    "Playa del Bajondillo",
+    "Playa de la Carihuela",
+    "Playa del Lido",
+    "Playamar",
+    "Playa de la Carihuela",
+    "Playa de la Carihuela",
+    "Playamar",
+    "Playa de la Carihuela",
+    "Playa de la Carihuela",
+    "El Gato Beach",
+    "Playa del Bajondillo",
+    "Playa del Lido",
+    "Playa de la Carihuela",
+    "Playa del Bajondillo",
+    "Playa de la Carihuela",
+    "Playa de la Carihuela",
+    "Playamar",
+    "Playamar",
+    "Playa de la Carihuela",
+    "Playa de la Carihuela"
+   ],
+   "strände": 6,
+   "osm_treffer": [
+    "El Gato Beach",
+    "Playa de la Carihuela",
+    "Playa del Bajondillo",
+    "Playa del Lido",
+    "Playamar"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:47Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n3999320143",
+   "name": "Hotel Mediterráneo",
+   "typ": "Hotel",
+   "lat": 36.610873,
+   "lon": -4.502888,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelmediterraneocarihuela.es/",
+   "adresse": "Calle de Carmen 43, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 34,
+     "fuss": {
+      "m": 15,
+      "min": 1,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3998771550",
+   "name": "Hotel Pedro",
+   "typ": "Hotel",
+   "lat": 36.610595,
+   "lon": -4.503098,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelpedro.nl/",
+   "adresse": "Calle Bulto 1, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 24,
+     "fuss": {
+      "m": 20,
+      "min": 1,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10589473205",
+   "name": "Luna blanca",
+   "typ": "Hotel",
+   "lat": 36.614144,
+   "lon": -4.499951,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Navarrete 7",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 44,
+     "fuss": {
+      "m": 44,
+      "min": 1,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3997599835",
+   "name": "Hotel Tarik",
+   "typ": "Hotel",
+   "lat": 36.628243,
+   "lon": -4.491226,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hoteltarik.com/",
+   "adresse": "Paseo Marítimo 49, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 62,
+     "fuss": {
+      "m": 63,
+      "min": 1,
+      "ziel": "Playamar"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w44166348",
+   "name": "Hadi Center",
+   "typ": "Hotel",
+   "lat": 36.621871,
+   "lon": -4.495902,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 75,
+     "fuss": {
+      "m": 78,
+      "min": 1,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3997599834",
+   "name": "Hotel Isabel",
+   "typ": "Hotel",
+   "lat": 36.627971,
+   "lon": -4.491858,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelisabel.net/",
+   "adresse": "Paseo Marítimo 47, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 66,
+     "fuss": {
+      "m": 84,
+      "min": 1,
+      "ziel": "Playamar"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w798315519",
+   "name": "AluaSun Lago Rojo",
+   "typ": "Hotel",
+   "lat": 36.611139,
+   "lon": -4.503619,
+   "sterne": 4.0,
+   "marke": "Alua Hotels & Resorts",
+   "website": "https://www.hyattinclusivecollection.com/en/resorts-hotels/alua-hotels/costa-del-sol/lago-rojo-adults-recommended/",
+   "adresse": "Calle Miami 5, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 95,
+     "fuss": {
+      "m": 86,
+      "min": 1,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w822863505",
+   "name": "Melià Costa del Sol",
+   "typ": "Hotel",
+   "lat": 36.62087,
+   "lon": -4.496269,
+   "sterne": 4.0,
+   "marke": "Meliá",
+   "website": "https://www.melia.com/es/hoteles/espana/torremolinos/melia-costa-del-sol/index.htm",
+   "adresse": "Paseo Marítimo 11, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 70,
+     "fuss": {
+      "m": 97,
+      "min": 1,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w382698346",
+   "name": "Tropicana",
+   "typ": "Hotel",
+   "lat": 36.607241,
+   "lon": -4.506344,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 110,
+     "fuss": {
+      "m": 124,
+      "min": 2,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4674422016",
+   "name": "Hostal Beatríz",
+   "typ": "Pension",
+   "lat": 36.622393,
+   "lon": -4.495567,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hostalbeatriz.net/",
+   "adresse": "Calle Rio Balazote 4, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 77,
+     "fuss": {
+      "m": 127,
+      "min": 2,
+      "ziel": "Playa del Lido"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w126256322",
+   "name": "Hostal Guadalupe",
+   "typ": "Hotel",
+   "lat": 36.622232,
+   "lon": -4.495466,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle del Peligro 15, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 58,
+     "fuss": {
+      "m": 141,
+      "min": 2,
+      "ziel": "Playa del Lido"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12735266096",
+   "name": "Perla del Sur",
+   "typ": "Hotel",
+   "lat": 36.622289,
+   "lon": -4.495772,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 82,
+     "fuss": {
+      "m": 152,
+      "min": 2,
+      "ziel": "Playa del Lido"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3997599832",
+   "name": "Sol Don Marco",
+   "typ": "Hotel",
+   "lat": 36.625995,
+   "lon": -4.493329,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.melia.com/es/hoteles/espana/malaga/sol-don-marco/index.html",
+   "adresse": "Paseo Marítimo, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 107,
+     "fuss": {
+      "m": 156,
+      "min": 2,
+      "ziel": "Playa del Lido"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10541897704",
+   "name": "Hotel Los Jazmines",
+   "typ": "Hotel",
+   "lat": 36.627332,
+   "lon": -4.493174,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotellosjazmines.com/es/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 143,
+     "fuss": {
+      "m": 160,
+      "min": 2,
+      "ziel": "Playa del Lido"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3998829259",
+   "name": "Moon Dream Hotel",
+   "typ": "Hotel",
+   "lat": 36.609131,
+   "lon": -4.505491,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle de los Nidos 7, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 111,
+     "fuss": {
+      "m": 221,
+      "min": 3,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w822878085",
+   "name": "Carihuela Park",
+   "typ": "Hotel",
+   "lat": 36.611489,
+   "lon": -4.504295,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 166,
+     "fuss": {
+      "m": 222,
+      "min": 3,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1773167999",
+   "name": "Pez Espada",
+   "typ": "Hotel",
+   "lat": 36.60597,
+   "lon": -4.507405,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.medplaya.es/hotels/hotel-pez-espada-torremolinos.html",
+   "adresse": "29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 101,
+     "fuss": {
+      "m": 222,
+      "min": 3,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4674422020",
+   "name": "Hostal Micaela",
+   "typ": "Pension",
+   "lat": 36.622502,
+   "lon": -4.496321,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hostalmicaela.es/",
+   "adresse": "Calle del Bajondillo 4, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 135,
+     "fuss": {
+      "m": 240,
+      "min": 3,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w50652288",
+   "name": "Meliá Sol Principe",
+   "typ": "Hotel",
+   "lat": 36.631838,
+   "lon": -4.490661,
+   "sterne": 4.0,
+   "marke": "Meliá",
+   "website": "https://www.melia.com/es/hoteles/espana/torremolinos/sol-principe/index.htm",
+   "adresse": "Paseo del Colorado 26, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 179,
+     "fuss": {
+      "m": 241,
+      "min": 3,
+      "ziel": "Playamar"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3998829258",
+   "name": "Palace Hotel",
+   "typ": "Hotel",
+   "lat": 36.604793,
+   "lon": -4.508815,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hammancostadelsol.sociosg.com/palace-costa-del-sol/",
+   "adresse": "Calle de Salvador Allende 34, Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 146,
+     "fuss": {
+      "m": 249,
+      "min": 3,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w382698394",
+   "name": "MS Amaragua",
+   "typ": "Hotel",
+   "lat": 36.607704,
+   "lon": -4.506341,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.amaragua.com/",
+   "adresse": "Calle de los Nidos 23, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 102,
+     "fuss": {
+      "m": 292,
+      "min": 4,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4674422022",
+   "name": "Hostal Sola",
+   "typ": "Pension",
+   "lat": 36.622134,
+   "lon": -4.497005,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle de la Cuesta del Tajo, Torremolinos",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 175,
+     "fuss": {
+      "m": 342,
+      "min": 5,
+      "ziel": "Playa del Lido"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12735287075",
+   "name": "Sol Don Pedro",
+   "typ": "Hotel",
+   "lat": 36.626475,
+   "lon": -4.49394,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 156,
+     "fuss": {
+      "m": 348,
+      "min": 5,
+      "ziel": "Playa del Lido"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3859393026",
+   "name": "Hotel Carmen Teresa",
+   "typ": "Hotel",
+   "lat": 36.609181,
+   "lon": -4.508049,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "59 Av. Carlota Alessandri",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 307,
+     "fuss": {
+      "m": 406,
+      "min": 5,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3997732253",
+   "name": "Hotel Sol Don Pablo",
+   "typ": "Hotel",
+   "lat": 36.625699,
+   "lon": -4.494411,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.melia.com/es/hoteles/espana/malaga/sol-don-pablo/index.html",
+   "adresse": "Calle del Bajondillo 36, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 192,
+     "fuss": {
+      "m": 415,
+      "min": 6,
+      "ziel": "Playa del Lido"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3073967630",
+   "name": "Hotel Princesa Solar",
+   "typ": "Hotel",
+   "lat": 36.613287,
+   "lon": -4.504572,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 288,
+     "fuss": {
+      "m": 427,
+      "min": 6,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1773167997",
+   "name": "Palia Las Palomas",
+   "typ": "Hotel",
+   "lat": 36.616496,
+   "lon": -4.50231,
+   "sterne": null,
+   "marke": "Palia",
+   "website": null,
+   "adresse": "Calle Carmen Montes 1, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 265,
+     "fuss": {
+      "m": 428,
+      "min": 6,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4672299802",
+   "name": "El Pozo",
+   "typ": "Hotel",
+   "lat": 36.622301,
+   "lon": -4.498136,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelelpozo.com/",
+   "adresse": "Calle Casablanca 4, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 268,
+     "fuss": {
+      "m": 436,
+      "min": 6,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3859393027",
+   "name": "Los Arcos Montemar",
+   "typ": "Hotel",
+   "lat": 36.608282,
+   "lon": -4.508962,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 333,
+     "fuss": {
+      "m": 480,
+      "min": 6,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1944048940",
+   "name": "Hotel Natursun",
+   "typ": "Hotel",
+   "lat": 36.61675,
+   "lon": -4.503083,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotelnatursun.com/",
+   "adresse": "Pasaje Santa Mónica 4, Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 340,
+     "fuss": {
+      "m": 590,
+      "min": 8,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w798347791",
+   "name": "BLUESEA Al Andalus",
+   "typ": "Hotel",
+   "lat": 36.615466,
+   "lon": -4.504226,
+   "sterne": 4.0,
+   "marke": "BLUESEA Hotels",
+   "website": "https://www.blueseahotels.com/hoteles/destinos/costa-del-sol/torremolinos/bluesea-al-andalus",
+   "adresse": "Al Andalus 3, 29620 Torremolinos",
+   "zimmer": "206",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 387,
+     "fuss": {
+      "m": 601,
+      "min": 8,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w798351432",
+   "name": "Ritual Hotel - Adults only",
+   "typ": "Hotel",
+   "lat": 36.618734,
+   "lon": -4.498465,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Brasil, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 145,
+     "fuss": {
+      "m": 610,
+      "min": 8,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w700689332",
+   "name": "Sun Sport Hotel",
+   "typ": "Hotel",
+   "lat": 36.608692,
+   "lon": -4.510412,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.sunsporthotel.com/",
+   "adresse": null,
+   "zimmer": "100",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 462,
+     "fuss": {
+      "m": 634,
+      "min": 8,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5403491429",
+   "name": "Residencia Escandinavia",
+   "typ": "Pension",
+   "lat": 36.61923,
+   "lon": -4.499452,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 247,
+     "fuss": {
+      "m": 635,
+      "min": 8,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w694450666",
+   "name": "Hotel Fénix Torremolinos",
+   "typ": "Hotel",
+   "lat": 36.623711,
+   "lon": -4.496304,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.thepalmexperiencehotels.com/hotel-fenix-torremolinos/",
+   "adresse": "Calle de las Mercedes 22, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 193,
+     "fuss": {
+      "m": 645,
+      "min": 9,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w44166343",
+   "name": "BLUESEA Gran Cervantes",
+   "typ": "Hotel",
+   "lat": 36.623871,
+   "lon": -4.497428,
+   "sterne": 4.0,
+   "marke": "BLUESEA Hotels",
+   "website": "https://www.blueseahotels.com/hoteles/destinos/costa-del-sol/torremolinos/blue-sea-gran-hotel-cervantes",
+   "adresse": "Calle de las Mercedes, 29620 Torremolinos",
+   "zimmer": "398",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 292,
+     "fuss": {
+      "m": 689,
+      "min": 9,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1859015992",
+   "name": "Pierre & Vacances Hotel Costa Málaga",
+   "typ": "Hotel",
+   "lat": 36.623073,
+   "lon": -4.501349,
+   "sterne": null,
+   "marke": "Alua Hotels & Resorts",
+   "website": null,
+   "adresse": "Avenida Isabel Manoja 9",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 563,
+     "fuss": {
+      "m": 725,
+      "min": 10,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w44166344",
+   "name": "Hotel Kristal",
+   "typ": "Hotel",
+   "lat": 36.623413,
+   "lon": -4.499632,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 444,
+     "fuss": {
+      "m": 752,
+      "min": 10,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5343278912",
+   "name": "La luna blanca",
+   "typ": "Hotel",
+   "lat": 36.607886,
+   "lon": -4.511132,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hotellalunablanca.com",
+   "adresse": "Pasaje del Cerrillo 2",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 475,
+     "fuss": {
+      "m": 752,
+      "min": 10,
+      "ziel": "Playa de la Carihuela"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w798381838",
+   "name": "Hotel Costa Málaga",
+   "typ": "Hotel",
+   "lat": 36.622997,
+   "lon": -4.501552,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida Isabel Manoja 9, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 577,
+     "fuss": {
+      "m": 832,
+      "min": 11,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5299390521",
+   "name": "Hostal Guillot",
+   "typ": "Hostel",
+   "lat": 36.625296,
+   "lon": -4.498877,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 481,
+     "fuss": {
+      "m": 868,
+      "min": 12,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w796660358",
+   "name": "tent Torremolinos",
+   "typ": "Hotel",
+   "lat": 36.628085,
+   "lon": -4.498898,
+   "sterne": 3.0,
+   "marke": "tent Hotels",
+   "website": "https://www.tenthotels.com/es/tent-torremolinos",
+   "adresse": "Calle Hoyo 28, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 629,
+     "fuss": {
+      "m": 904,
+      "min": 12,
+      "ziel": "Playa del Lido"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4896003983",
+   "name": "Hostel Málaga Inn",
+   "typ": "Hotel",
+   "lat": 36.622356,
+   "lon": -4.503756,
+   "sterne": 1.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 729,
+     "fuss": {
+      "m": 924,
+      "min": 12,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4896016384",
+   "name": "Virgen del Rocio II",
+   "typ": "Hotel",
+   "lat": 36.624042,
+   "lon": -4.502305,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 687,
+     "fuss": {
+      "m": 958,
+      "min": 13,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3099199046",
+   "name": "Manantiales",
+   "typ": "Hotel",
+   "lat": 36.625399,
+   "lon": -4.501298,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Río Salazar 2, Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 676,
+     "fuss": {
+      "m": 1027,
+      "min": 14,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n923288441",
+   "name": "Hotel Sireno",
+   "typ": "Hotel",
+   "lat": 36.624711,
+   "lon": -4.500186,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelsirenotorremolinos.com",
+   "adresse": "Avenida de los Manantiales 1, 29620 Torremolinos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:47Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 555,
+     "fuss": {
+      "m": 1038,
+      "min": 14,
+      "ziel": "Playa del Bajondillo"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

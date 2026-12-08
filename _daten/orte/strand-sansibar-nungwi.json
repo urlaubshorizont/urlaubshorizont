@@ -1,0 +1,2575 @@
+{
+ "anker": {
+  "id": "sansibar-nungwi",
+  "nische": "strand",
+  "name": "Nungwi",
+  "ort": "Sansibar",
+  "ziel": "sansibar",
+  "land": "Tansania"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": -5.727,
+   "lon": 39.295,
+   "gefunden": true,
+   "lat_osm": -5.72587,
+   "lon_osm": 39.292647,
+   "ziele": [
+    [
+     -5.731108,
+     39.29123
+    ],
+    [
+     -5.730476,
+     39.291039
+    ],
+    [
+     -5.730097,
+     39.291125
+    ],
+    [
+     -5.732157,
+     39.290764
+    ],
+    [
+     -5.722675,
+     39.305183
+    ],
+    [
+     -5.729062,
+     39.291277
+    ],
+    [
+     -5.72296,
+     39.305608
+    ],
+    [
+     -5.734911,
+     39.290378
+    ],
+    [
+     -5.72587,
+     39.292647
+    ],
+    [
+     -5.729457,
+     39.291157
+    ],
+    [
+     -5.726763,
+     39.291997
+    ],
+    [
+     -5.723415,
+     39.297002
+    ],
+    [
+     -5.727931,
+     39.291638
+    ],
+    [
+     -5.723332,
+     39.296554
+    ],
+    [
+     -5.73587,
+     39.290168
+    ],
+    [
+     -5.724951,
+     39.293134
+    ],
+    [
+     -5.722973,
+     39.298109
+    ],
+    [
+     -5.725944,
+     39.292294
+    ],
+    [
+     -5.733111,
+     39.290458
+    ],
+    [
+     -5.740961,
+     39.288841
+    ],
+    [
+     -5.722611,
+     39.304543
+    ],
+    [
+     -5.733993,
+     39.290276
+    ],
+    [
+     -5.723699,
+     39.295931
+    ],
+    [
+     -5.722264,
+     39.302584
+    ],
+    [
+     -5.722802,
+     39.301694
+    ],
+    [
+     -5.741978,
+     39.289034
+    ],
+    [
+     -5.732228,
+     39.290704
+    ],
+    [
+     -5.727188,
+     39.291629
+    ],
+    [
+     -5.72228,
+     39.304051
+    ],
+    [
+     -5.735155,
+     39.290053
+    ],
+    [
+     -5.74031,
+     39.28885
+    ],
+    [
+     -5.724175,
+     39.294242
+    ],
+    [
+     -5.724135,
+     39.293888
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "strände": 3,
+   "osm_treffer": []
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T15:03Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w870813028",
+   "name": "Baobob beach sandies away hotel",
+   "typ": "Hotel",
+   "lat": -5.732712,
+   "lon": 39.292203,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 171,
+     "fuss": {
+      "m": 0,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976261533",
+   "name": "Nungwi inn hotel",
+   "typ": "Hotel",
+   "lat": -5.731769,
+   "lon": 39.291784,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 96,
+     "fuss": {
+      "m": 0,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12090125371",
+   "name": "Safaya Luxury Villas",
+   "typ": "Hotel",
+   "lat": -5.723498,
+   "lon": 39.297069,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 12,
+     "fuss": {
+      "m": 2,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976849896",
+   "name": "Zava nungwi",
+   "typ": "Hotel",
+   "lat": -5.726714,
+   "lon": 39.292536,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 60,
+     "fuss": {
+      "m": 2,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976630576",
+   "name": "Roof tops",
+   "typ": "Hotel",
+   "lat": -5.730459,
+   "lon": 39.291342,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 34,
+     "fuss": {
+      "m": 3,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2557196896",
+   "name": "Jambo Brothers",
+   "typ": "Hotel",
+   "lat": -5.726873,
+   "lon": 39.292418,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 48,
+     "fuss": {
+      "m": 17,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4249558291",
+   "name": "Ebony & Ivory",
+   "typ": "Hotel",
+   "lat": -5.726469,
+   "lon": 39.292314,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 48,
+     "fuss": {
+      "m": 27,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976050182",
+   "name": "Kajibange hotel",
+   "typ": "Hotel",
+   "lat": -5.723807,
+   "lon": 39.296592,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 53,
+     "fuss": {
+      "m": 28,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n31567768",
+   "name": "Langi-Langi Beach Bunglelows",
+   "typ": "Pension",
+   "lat": -5.728838,
+   "lon": 39.291665,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 50,
+     "fuss": {
+      "m": 29,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5915875752",
+   "name": "Amaan Beach Bungalows",
+   "typ": "Hotel",
+   "lat": -5.729863,
+   "lon": 39.291496,
+   "sterne": 3.0,
+   "marke": "Ocean Group Of Hotels",
+   "website": "https://www.oceangrouphotel.com/amaan-bungalows.php",
+   "adresse": "Nungwi Beach, Zanzibar",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 49,
+     "fuss": {
+      "m": 36,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5765184055",
+   "name": "Green House",
+   "typ": "Hotel",
+   "lat": -5.726291,
+   "lon": 39.292879,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "9",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 53,
+     "fuss": {
+      "m": 42,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w209219363",
+   "name": "Smiles Hotel",
+   "typ": "Hotel",
+   "lat": -5.724862,
+   "lon": 39.29415,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 77,
+     "fuss": {
+      "m": 47,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w249027137",
+   "name": "Beach Baby",
+   "typ": "Hotel",
+   "lat": -5.725513,
+   "lon": 39.293239,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 51,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13293867202",
+   "name": "Zenobia Beach Resort",
+   "typ": "Hotel",
+   "lat": -5.728534,
+   "lon": 39.291466,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 62,
+     "fuss": {
+      "m": 54,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976653987",
+   "name": "Paradise",
+   "typ": "Hotel",
+   "lat": -5.728501,
+   "lon": 39.291677,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 68,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2555576902",
+   "name": "Paradise Beach Bungalows",
+   "typ": "Hotel",
+   "lat": -5.728351,
+   "lon": 39.291617,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 47,
+     "fuss": {
+      "m": 69,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r13619871",
+   "name": "Ô TALIA HOTEL & SPA",
+   "typ": "Hotel",
+   "lat": -5.724049,
+   "lon": 39.298068,
+   "sterne": null,
+   "marke": "Ô TALIA HOTEL & SPA",
+   "website": "https://otaliazanzibar.com/",
+   "adresse": "2205 NUNGWI",
+   "zimmer": "10",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 120,
+     "fuss": {
+      "m": 74,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w870813027",
+   "name": "My Blue Hotel",
+   "typ": "Hotel",
+   "lat": -5.735292,
+   "lon": 39.291155,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 96,
+     "fuss": {
+      "m": 92,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976630578",
+   "name": "Pasha",
+   "typ": "Hotel",
+   "lat": -5.730935,
+   "lon": 39.292428,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 134,
+     "fuss": {
+      "m": 110,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4326599996",
+   "name": "Baraka Beach Bungalows",
+   "typ": "Hotel",
+   "lat": -5.728276,
+   "lon": 39.29205,
+   "sterne": null,
+   "marke": null,
+   "website": "http://barakabungalows.atspace.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 60,
+     "fuss": {
+      "m": 113,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4269611991",
+   "name": "H&H Bungalows",
+   "typ": "Pension",
+   "lat": -5.730715,
+   "lon": 39.292265,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 123,
+     "fuss": {
+      "m": 122,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976630583",
+   "name": "Langilangi",
+   "typ": "Hotel",
+   "lat": -5.728555,
+   "lon": 39.292264,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 98,
+     "fuss": {
+      "m": 123,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976236846",
+   "name": "Kilimanjaro",
+   "typ": "Hotel",
+   "lat": -5.724141,
+   "lon": 39.30401,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 180,
+     "fuss": {
+      "m": 132,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976653986",
+   "name": "Makofi Guest House",
+   "typ": "Hotel",
+   "lat": -5.731185,
+   "lon": 39.292706,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.makofiguesthouse.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 164,
+     "fuss": {
+      "m": 134,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976653989",
+   "name": "Zanz house club",
+   "typ": "Hotel",
+   "lat": -5.730792,
+   "lon": 39.292643,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 160,
+     "fuss": {
+      "m": 135,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w870794563",
+   "name": "Casa umoja",
+   "typ": "Hotel",
+   "lat": -5.726117,
+   "lon": 39.293592,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 108,
+     "fuss": {
+      "m": 146,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10180481017",
+   "name": "Jagwa Beach Guest House",
+   "typ": "Pension",
+   "lat": -5.724126,
+   "lon": 39.297309,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 86,
+     "fuss": {
+      "m": 152,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w870245056",
+   "name": "Mnarani Beach Cottages",
+   "typ": "Hotel",
+   "lat": -5.723426,
+   "lon": 39.30474,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 93,
+     "fuss": {
+      "m": 152,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976630573",
+   "name": "Zeny happy",
+   "typ": "Hotel",
+   "lat": -5.730486,
+   "lon": 39.292445,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 151,
+     "fuss": {
+      "m": 159,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w870245054",
+   "name": "Aluna",
+   "typ": "Hotel",
+   "lat": -5.723555,
+   "lon": 39.302775,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 145,
+     "fuss": {
+      "m": 163,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976050181",
+   "name": "Dfn beachHotel",
+   "typ": "Hotel",
+   "lat": -5.724169,
+   "lon": 39.297613,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 108,
+     "fuss": {
+      "m": 172,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w870813029",
+   "name": "Vera club sunset",
+   "typ": "Hotel",
+   "lat": -5.734356,
+   "lon": 39.292117,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 202,
+     "fuss": {
+      "m": 174,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11491088116",
+   "name": "Babalao Bungalows",
+   "typ": "Hotel",
+   "lat": -5.730528,
+   "lon": 39.292801,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 185,
+     "fuss": {
+      "m": 175,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976050180",
+   "name": "Wasarifu zanzibar",
+   "typ": "Hotel",
+   "lat": -5.724278,
+   "lon": 39.297285,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 101,
+     "fuss": {
+      "m": 182,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4242443290",
+   "name": "Bagamoyo Spice Villa",
+   "typ": "Pension",
+   "lat": -5.726831,
+   "lon": 39.293388,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 135,
+     "fuss": {
+      "m": 185,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976653988",
+   "name": "Staff quarters",
+   "typ": "Hotel",
+   "lat": -5.730258,
+   "lon": 39.292645,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 169,
+     "fuss": {
+      "m": 187,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13055116487",
+   "name": "Compass Hostel",
+   "typ": "Hostel",
+   "lat": -5.726416,
+   "lon": 39.29389,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 150,
+     "fuss": {
+      "m": 193,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4439297691",
+   "name": "Nungwi Guest House",
+   "typ": "Pension",
+   "lat": -5.7272,
+   "lon": 39.293338,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 156,
+     "fuss": {
+      "m": 202,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976849888",
+   "name": "Casa Carlotta and Villa",
+   "typ": "Pension",
+   "lat": -5.727231,
+   "lon": 39.293801,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 198,
+     "fuss": {
+      "m": 214,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12085122370",
+   "name": "Canary Hotel & Spa",
+   "typ": "Hotel",
+   "lat": -5.729886,
+   "lon": 39.292745,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.canarynungwihotels.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 181,
+     "fuss": {
+      "m": 228,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976630582",
+   "name": "Atti garden",
+   "typ": "Hotel",
+   "lat": -5.729503,
+   "lon": 39.292525,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 147,
+     "fuss": {
+      "m": 233,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4437906790",
+   "name": "Imran Place",
+   "typ": "Pension",
+   "lat": -5.72679,
+   "lon": 39.292774,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 86,
+     "fuss": {
+      "m": 238,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976653991",
+   "name": "Kihori",
+   "typ": "Hotel",
+   "lat": -5.730359,
+   "lon": 39.291894,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 90,
+     "fuss": {
+      "m": 251,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5991373385",
+   "name": "Zanzibar Star Resort",
+   "typ": "Hotel",
+   "lat": -5.731402,
+   "lon": 39.293764,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 282,
+     "fuss": {
+      "m": 252,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976653990",
+   "name": "Z hotel",
+   "typ": "Hotel",
+   "lat": -5.73029,
+   "lon": 39.291821,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 80,
+     "fuss": {
+      "m": 259,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6002619885",
+   "name": "Papaya Guest House",
+   "typ": "Hotel",
+   "lat": -5.730916,
+   "lon": 39.29352,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "nungwi",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 254,
+     "fuss": {
+      "m": 268,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5353055021",
+   "name": "Kipepeo Backpackers",
+   "typ": "Hotel",
+   "lat": -5.724961,
+   "lon": 39.306214,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 232,
+     "fuss": {
+      "m": 299,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12089263969",
+   "name": "Samz House",
+   "typ": "Pension",
+   "lat": -5.725398,
+   "lon": 39.296044,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 189,
+     "fuss": {
+      "m": 300,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12089263970",
+   "name": "Zazanu House",
+   "typ": "Pension",
+   "lat": -5.725048,
+   "lon": 39.295991,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 150,
+     "fuss": {
+      "m": 316,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5451326423",
+   "name": "Mama Fatuma",
+   "typ": "Hotel",
+   "lat": -5.726031,
+   "lon": 39.298369,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 328,
+     "fuss": {
+      "m": 318,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976630580",
+   "name": "Amaan Nungwi Hotel",
+   "typ": "Hotel",
+   "lat": -5.729901,
+   "lon": 39.293342,
+   "sterne": null,
+   "marke": "Ocean Group of Hotels",
+   "website": "https://oceangrouphotel.com/",
+   "adresse": null,
+   "zimmer": "48",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 246,
+     "fuss": {
+      "m": 329,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10210144135",
+   "name": "Max Hotel",
+   "typ": "Hotel",
+   "lat": -5.729768,
+   "lon": 39.293617,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 271,
+     "fuss": {
+      "m": 353,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6883030388",
+   "name": "Maama nungwi lodge",
+   "typ": "Hotel",
+   "lat": -5.731834,
+   "lon": 39.294664,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 388,
+     "fuss": {
+      "m": 382,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976630581",
+   "name": "THe I Hotel",
+   "typ": "Hotel",
+   "lat": -5.732156,
+   "lon": 39.295221,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 457,
+     "fuss": {
+      "m": 427,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n31768015",
+   "name": "Traveler's Lodge",
+   "typ": "Pension",
+   "lat": -5.732085,
+   "lon": 39.295307,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 464,
+     "fuss": {
+      "m": 427,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6205897389",
+   "name": "GOasis",
+   "typ": "Hotel",
+   "lat": -5.730251,
+   "lon": 39.294362,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.goasisznz.com/",
+   "adresse": "nungwi",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 359,
+     "fuss": {
+      "m": 440,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10210144133",
+   "name": "Kobe Bungalows",
+   "typ": "Hotel",
+   "lat": -5.731958,
+   "lon": 39.295331,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 463,
+     "fuss": {
+      "m": 470,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10189293690",
+   "name": "Mawimbi Bungalows",
+   "typ": "Hotel",
+   "lat": -5.731666,
+   "lon": 39.295379,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 463,
+     "fuss": {
+      "m": 470,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10210144140",
+   "name": "Canary Hotel",
+   "typ": "Hotel",
+   "lat": -5.729932,
+   "lon": 39.294657,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 386,
+     "fuss": {
+      "m": 479,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976236844",
+   "name": "YASA INN (North Cost-Nungwi Zanzibar)",
+   "typ": "Hotel",
+   "lat": -5.726473,
+   "lon": 39.306444,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 401,
+     "fuss": {
+      "m": 504,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7977128507",
+   "name": "Opera Hotel",
+   "typ": "Hotel",
+   "lat": -5.740436,
+   "lon": 39.292535,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 408,
+     "fuss": {
+      "m": 514,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10210144142",
+   "name": "Vanila Bed & Breakfast",
+   "typ": "Pension",
+   "lat": -5.733027,
+   "lon": 39.294889,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 458,
+     "fuss": {
+      "m": 521,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w209219362",
+   "name": "Essque Zalu Zanzibar",
+   "typ": "Hotel",
+   "lat": -5.724349,
+   "lon": 39.307091,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 225,
+     "fuss": {
+      "m": 524,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6205897388",
+   "name": "Green's Guest House",
+   "typ": "Hotel",
+   "lat": -5.729467,
+   "lon": 39.294705,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "nungwi",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 380,
+     "fuss": {
+      "m": 528,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10210144143",
+   "name": "Malika Hotel",
+   "typ": "Hotel",
+   "lat": -5.733962,
+   "lon": 39.294313,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 437,
+     "fuss": {
+      "m": 534,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10790374796",
+   "name": "Kigwedeni villas and spa",
+   "typ": "Hotel",
+   "lat": -5.73571,
+   "lon": 39.292431,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 244,
+     "fuss": {
+      "m": 578,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w870786303",
+   "name": "The zanzibari",
+   "typ": "Hotel",
+   "lat": -5.725277,
+   "lon": 39.308066,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 375,
+     "fuss": {
+      "m": 609,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n273239783",
+   "name": "Baobab Beach Resort",
+   "typ": "Hotel",
+   "lat": -5.732993,
+   "lon": 39.293922,
+   "sterne": null,
+   "marke": null,
+   "website": "http://kiwiresorts.it/resorts/baobab-beach-resort",
+   "adresse": "1941 Zanzibar",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 362,
+     "fuss": {
+      "m": 662,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10210103496",
+   "name": "Majani Breeze guest house",
+   "typ": "Pension",
+   "lat": -5.72703,
+   "lon": 39.308812,
+   "sterne": null,
+   "marke": null,
+   "website": "https://majanibreeze.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 575,
+     "fuss": {
+      "m": 672,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w870786302",
+   "name": "Tanzanite beach resort",
+   "typ": "Hotel",
+   "lat": -5.726042,
+   "lon": 39.308816,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 493,
+     "fuss": {
+      "m": 672,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976653993",
+   "name": "Zanziyama",
+   "typ": "Hotel",
+   "lat": -5.733538,
+   "lon": 39.295311,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 526,
+     "fuss": {
+      "m": 728,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4560505094",
+   "name": "Mwambani Villa & Bungalows",
+   "typ": "Hotel",
+   "lat": -5.735097,
+   "lon": 39.296106,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "4",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 634,
+     "fuss": {
+      "m": 765,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10188183203",
+   "name": "Frangipani House",
+   "typ": "Pension",
+   "lat": -5.736801,
+   "lon": 39.296118,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "2",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 666,
+     "fuss": {
+      "m": 767,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8558182729",
+   "name": "Zanzi Rest Bungalows",
+   "typ": "Hotel",
+   "lat": -5.727703,
+   "lon": 39.309597,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 688,
+     "fuss": {
+      "m": 793,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7977128505",
+   "name": "High land bungalows",
+   "typ": "Hotel",
+   "lat": -5.733828,
+   "lon": 39.2961,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 618,
+     "fuss": {
+      "m": 797,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7089441185",
+   "name": "Minah's Bungalows",
+   "typ": "Hotel",
+   "lat": -5.73461,
+   "lon": 39.295652,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 584,
+     "fuss": {
+      "m": 810,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7977128506",
+   "name": "Magharibi House",
+   "typ": "Hotel",
+   "lat": -5.734531,
+   "lon": 39.295399,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 557,
+     "fuss": {
+      "m": 824,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9135708403",
+   "name": "Asili Town House",
+   "typ": "Hotel",
+   "lat": -5.740944,
+   "lon": 39.29538,
+   "sterne": 3.0,
+   "marke": "Asili Town House",
+   "website": null,
+   "adresse": null,
+   "zimmer": "12",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 711,
+     "fuss": {
+      "m": 833,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w870786301",
+   "name": "Nungwi dreams",
+   "typ": "Hotel",
+   "lat": -5.727141,
+   "lon": 39.309707,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 649,
+     "fuss": {
+      "m": 851,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13304373601",
+   "name": "Kajificheni House",
+   "typ": "Hotel",
+   "lat": -5.731082,
+   "lon": 39.296559,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 590,
+     "fuss": {
+      "m": 856,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6718693592",
+   "name": "malogo guest house",
+   "typ": "Hostel",
+   "lat": -5.733286,
+   "lon": 39.296666,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 648,
+     "fuss": {
+      "m": 906,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976050184",
+   "name": "Waree beach hotel",
+   "typ": "Hotel",
+   "lat": -5.728571,
+   "lon": 39.309845,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 780,
+     "fuss": {
+      "m": 910,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5372196022",
+   "name": "Lulu Home",
+   "typ": "Pension",
+   "lat": -5.731556,
+   "lon": 39.296255,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lulu-home.net/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 558,
+     "fuss": {
+      "m": 961,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10608461505",
+   "name": "Nungwi Heritage Resort",
+   "typ": "Hotel",
+   "lat": -5.736508,
+   "lon": 39.297045,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 759,
+     "fuss": {
+      "m": 1057,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8317794717",
+   "name": "Nakupenda Villa Nungwi",
+   "typ": "Hotel",
+   "lat": -5.73257,
+   "lon": 39.296191,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 572,
+     "fuss": {
+      "m": 1111,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7976050183",
+   "name": "Sazani beach hotel",
+   "typ": "Hotel",
+   "lat": -5.729699,
+   "lon": 39.311463,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 991,
+     "fuss": {
+      "m": 1132,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8302311417",
+   "name": "Homeland swahili lodge",
+   "typ": "Hostel",
+   "lat": -5.736742,
+   "lon": 39.299619,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1042,
+     "fuss": {
+      "m": 1347,
+      "min": 18
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11982786169",
+   "name": "Happy House Nungwi",
+   "typ": "Pension",
+   "lat": -5.739061,
+   "lon": 39.300686,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T15:03Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1217,
+     "fuss": {
+      "m": 1688,
+      "min": 22
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

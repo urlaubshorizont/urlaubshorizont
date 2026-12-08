@@ -1,0 +1,1742 @@
+{
+ "anker": {
+  "id": "mallorca-alcudia",
+  "nische": "strand",
+  "name": "Alcúdia",
+  "ort": "Mallorca",
+  "ziel": "mallorca",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 39.838,
+   "lon": 3.13,
+   "gefunden": true,
+   "lat_osm": 39.839087,
+   "lon_osm": 3.130661,
+   "ziele": [
+    [
+     39.841098,
+     3.129738
+    ],
+    [
+     39.831297,
+     3.118801
+    ],
+    [
+     39.840321,
+     3.127628
+    ],
+    [
+     39.833688,
+     3.120426
+    ],
+    [
+     39.830137,
+     3.118712
+    ],
+    [
+     39.835655,
+     3.121837
+    ],
+    [
+     39.841372,
+     3.131305
+    ],
+    [
+     39.84155,
+     3.132568
+    ],
+    [
+     39.83479,
+     3.1214
+    ],
+    [
+     39.840657,
+     3.132772
+    ],
+    [
+     39.836371,
+     3.122637
+    ],
+    [
+     39.840145,
+     3.128949
+    ],
+    [
+     39.837679,
+     3.124202
+    ],
+    [
+     39.827805,
+     3.118062
+    ],
+    [
+     39.826066,
+     3.117612
+    ],
+    [
+     39.833259,
+     3.121449
+    ],
+    [
+     39.839087,
+     3.130661
+    ],
+    [
+     39.839087,
+     3.130661
+    ],
+    [
+     39.837612,
+     3.157118
+    ],
+    [
+     39.837805,
+     3.157376
+    ],
+    [
+     39.828959,
+     3.118509
+    ],
+    [
+     39.83961,
+     3.1265
+    ]
+   ],
+   "ziel_namen": [
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "",
+    "platja dels Francesos",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "Platja d'Alcúdia",
+    "",
+    "Cala Poncet",
+    "",
+    "Platja d'Alcúdia"
+   ],
+   "strände": 5,
+   "osm_treffer": [
+    "Cala Poncet",
+    "Platja d'Alcúdia",
+    "platja dels Francesos"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:18Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n283190084",
+   "name": "Botel Alcudiamar Club",
+   "typ": "Hotel",
+   "lat": 39.838608,
+   "lon": 3.131068,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.botelalcudiamar.es/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 9,
+      "min": 1,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w966452140",
+   "name": "Viva Golf",
+   "typ": "Hotel",
+   "lat": 39.840732,
+   "lon": 3.12756,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelsviva.com/es/adults-only-hotel-viva-golf/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 46,
+     "fuss": {
+      "m": 20,
+      "min": 1,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w265490101",
+   "name": "Sofía",
+   "typ": "Hotel",
+   "lat": 39.835074,
+   "lon": 3.121118,
+   "sterne": null,
+   "marke": "Ferrer",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 40,
+     "fuss": {
+      "m": 49,
+      "min": 1,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w717095148",
+   "name": "Caprice Playa de Alcudia",
+   "typ": "Hotel",
+   "lat": 39.834857,
+   "lon": 3.120957,
+   "sterne": 2.0,
+   "marke": "Caprice",
+   "website": "https://www.ferrerhotels.com/en/ferrer-lime-playa-de-alcudia/",
+   "adresse": "Carrer de Minerva 21, 07400 Alcúdia",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 39,
+     "fuss": {
+      "m": 50,
+      "min": 1,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w542840025",
+   "name": "Bona Vida",
+   "typ": "Hotel",
+   "lat": 39.833745,
+   "lon": 3.120157,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 24,
+     "fuss": {
+      "m": 55,
+      "min": 1,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w463126645",
+   "name": "Sunwing",
+   "typ": "Hotel",
+   "lat": 39.837641,
+   "lon": 3.12319,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 87,
+     "fuss": {
+      "m": 110,
+      "min": 1,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7600695835",
+   "name": "Beach Garden Apartments",
+   "typ": "Hotel",
+   "lat": 39.841238,
+   "lon": 3.128678,
+   "sterne": 2.0,
+   "marke": "Garden Hotels",
+   "website": "https://www.gardenhotels.com/beach-garden-apartments/",
+   "adresse": "Avenida Reina Sofia 1, 07400 Port d'Alcúdia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 92,
+     "fuss": {
+      "m": 119,
+      "min": 2,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w446743785",
+   "name": "Paraíso de Alcudia",
+   "typ": "Hotel",
+   "lat": 39.830765,
+   "lon": 3.11819,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 162,
+      "min": 2,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w430429950",
+   "name": "Maristany",
+   "typ": "Hotel",
+   "lat": 39.842222,
+   "lon": 3.130588,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 113,
+     "fuss": {
+      "m": 213,
+      "min": 3,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w125391397",
+   "name": "Iberostar Waves Ciudad Blanca",
+   "typ": "Hotel",
+   "lat": 39.832745,
+   "lon": 3.118396,
+   "sterne": 4.0,
+   "marke": "Iberostar Hotels & Resorts",
+   "website": "https://www.iberostar.com/en/hotels/majorca/iberostar-ciudad-blanca/",
+   "adresse": "Carretera d'Artà 43, 07400 Alcúdia",
+   "zimmer": "303",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 165,
+     "fuss": {
+      "m": 215,
+      "min": 3,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w434748636",
+   "name": "Globales Condes de Alcudia",
+   "typ": "Hotel",
+   "lat": 39.842472,
+   "lon": 3.128991,
+   "sterne": 3.0,
+   "marke": "Globales",
+   "website": "https://www.globales.com/en/hotels/spain/majorca/puerto-de-alcudia/globales-condes-de-alcudia/",
+   "adresse": "Carrer de l'Estrella de Mar 4, 07400 Port d'Alcúdia",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 166,
+     "fuss": {
+      "m": 224,
+      "min": 3,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w754705650",
+   "name": "Alua Boccaccio",
+   "typ": "Hotel",
+   "lat": 39.831103,
+   "lon": 3.115975,
+   "sterne": 4.0,
+   "marke": "Alua Hotels & Resorts",
+   "website": "https://www.hyattinclusivecollection.com/en/resorts-hotels/alua-hotels/mallorca/boccaccio/",
+   "adresse": "Avinguda de Pere Mas i Reus 3, 07400 Alcúdia",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 242,
+     "fuss": {
+      "m": 263,
+      "min": 3,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w350318660",
+   "name": "Palm Garden Apartments",
+   "typ": "Hotel",
+   "lat": 39.841282,
+   "lon": 3.125998,
+   "sterne": 2.0,
+   "marke": "Garden Hotels",
+   "website": "https://www.gardenhotels.com/en/palm-garden-apartments/",
+   "adresse": "Carrer de la Punta, 07400 Alcúdia",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 175,
+     "fuss": {
+      "m": 263,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w442132898",
+   "name": "BLUESEA Piscis Adults Only",
+   "typ": "Hotel",
+   "lat": 39.842928,
+   "lon": 3.13381,
+   "sterne": 3.0,
+   "marke": "BLUESEA Hotels",
+   "website": "https://www.blueseahotels.com/hoteles/destinos/mallorca/puerto-de-alcudia/bluesea-piscis-adults-only",
+   "adresse": "Carrer de Teodor Canet 41, 07400 Port d'Alcúdia",
+   "zimmer": "206",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 186,
+     "fuss": {
+      "m": 279,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w434754399",
+   "name": "Coral de Mar",
+   "typ": "Hotel",
+   "lat": 39.842914,
+   "lon": 3.130103,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 200,
+     "fuss": {
+      "m": 291,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n283208685",
+   "name": "La Cabaña",
+   "typ": "Hotel",
+   "lat": 39.84101,
+   "lon": 3.135685,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.bocaestudi.com/bocacarta/LA_CABANA_DIGITAL_2020.pdf",
+   "adresse": "Passeig Marítim 14, 07400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 252,
+     "fuss": {
+      "m": 294,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n283208688",
+   "name": "Vista Alegre",
+   "typ": "Hotel",
+   "lat": 39.84098,
+   "lon": 3.13588,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hostalvistaalegre.com/",
+   "adresse": "Passeig Marítim 10, 07400 Puerto de Alcudia",
+   "zimmer": "31",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 268,
+     "fuss": {
+      "m": 312,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w265486571",
+   "name": "Caprice Tamarindos",
+   "typ": "Hotel",
+   "lat": 39.837308,
+   "lon": 3.120141,
+   "sterne": 2.0,
+   "marke": "Caprice",
+   "website": "https://www.ferrerhotels.com/en/ferrer-lime-tamarindos",
+   "adresse": "Carrer de Cíbel·le 33, 07400 Puerto de Alcudia",
+   "zimmer": "44",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 234,
+     "fuss": {
+      "m": 314,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w271408762",
+   "name": "Zafiro Tropic",
+   "typ": "Hotel",
+   "lat": 39.842941,
+   "lon": 3.126278,
+   "sterne": 4.0,
+   "marke": "Zafiro Hotels",
+   "website": "https://www.zafirohotels.com/en/zafiro-tropic/",
+   "adresse": "Carrer d'Anselm Turmeda 1, 07400 Alcudia",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 313,
+     "fuss": {
+      "m": 314,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w434755352",
+   "name": "Bahía de Alcudia Hotel & Spa",
+   "typ": "Hotel",
+   "lat": 39.843307,
+   "lon": 3.128538,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelbahiadealcudia.com/",
+   "adresse": "Avinguda de la Platja 6, 07400 Alcudia",
+   "zimmer": "234",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 266,
+     "fuss": {
+      "m": 318,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w427979674",
+   "name": "Astoria Playa",
+   "typ": "Hotel",
+   "lat": 39.833106,
+   "lon": 3.116844,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelastoriaplaya.com",
+   "adresse": "Carrer de l'Astoria 1, 07400 Port d'Alcúdia",
+   "zimmer": "175",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 262,
+     "fuss": {
+      "m": 319,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w773114638",
+   "name": "Brisa Marina",
+   "typ": "Pension",
+   "lat": 39.841077,
+   "lon": 3.136016,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Passeig Marítim 8",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 281,
+     "fuss": {
+      "m": 320,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w446928175",
+   "name": "Orquídea Playa",
+   "typ": "Hotel",
+   "lat": 39.829487,
+   "lon": 3.117765,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 87,
+     "fuss": {
+      "m": 321,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w406070482",
+   "name": "Alcudia Center",
+   "typ": "Hotel",
+   "lat": 39.832316,
+   "lon": 3.115644,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 292,
+     "fuss": {
+      "m": 323,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w416456642",
+   "name": "EIX Alcudia Hotel",
+   "typ": "Hotel",
+   "lat": 39.843431,
+   "lon": 3.133015,
+   "sterne": 4.0,
+   "marke": "EIX Hotels",
+   "website": "https://www.eixhotels.com/hoteles/eix-alcudia-hotel",
+   "adresse": "Carrer de Teodor Canet 43, 07400 Port d'Alcúdia",
+   "zimmer": "210",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 213,
+     "fuss": {
+      "m": 335,
+      "min": 4,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w773114639",
+   "name": "Hostal Diana",
+   "typ": "Hotel",
+   "lat": 39.841665,
+   "lon": 3.135424,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Teodor Canet 25, 07410 Port d'Alcúdia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 244,
+     "fuss": {
+      "m": 347,
+      "min": 5,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1136162926",
+   "name": "Alcudia Garden Aparthotel",
+   "typ": "Hotel",
+   "lat": 39.842446,
+   "lon": 3.128342,
+   "sterne": 3.0,
+   "marke": "Garden Hotels",
+   "website": "https://www.gardenhotels.com/en/alcudia-garden-aparthotel/",
+   "adresse": "Avinguda de la Platja 1, 07400 Port d'Alcúdia",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 192,
+     "fuss": {
+      "m": 348,
+      "min": 5,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w434754400",
+   "name": "Estrella de Mar",
+   "typ": "Hotel",
+   "lat": 39.843598,
+   "lon": 3.129951,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 273,
+     "fuss": {
+      "m": 358,
+      "min": 5,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w265488070",
+   "name": "Olive Beach",
+   "typ": "Hotel",
+   "lat": 39.838166,
+   "lon": 3.120859,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 251,
+     "fuss": {
+      "m": 384,
+      "min": 5,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r17945966",
+   "name": "THB Bamboo Alcudia",
+   "typ": "Hotel",
+   "lat": 39.831075,
+   "lon": 3.115263,
+   "sterne": null,
+   "marke": "THB Hotels",
+   "website": "https://www.thbhotels.com/en/hotel-bamboo-alcudia-puerto-de-alcudia",
+   "adresse": "Avinguda de Pere Mas i Reus 3A, 07400 Port d'Alcúdia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 303,
+     "fuss": {
+      "m": 416,
+      "min": 6,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w427979676",
+   "name": "Trendhotel Alcudia",
+   "typ": "Hotel",
+   "lat": 39.833311,
+   "lon": 3.115666,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 349,
+     "fuss": {
+      "m": 446,
+      "min": 6,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w671153741",
+   "name": "Delfín Azul",
+   "typ": "Hotel",
+   "lat": 39.836943,
+   "lon": 3.118695,
+   "sterne": null,
+   "marke": "BQ",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 304,
+     "fuss": {
+      "m": 515,
+      "min": 7,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w308037965",
+   "name": "JS Sol de Alcudia",
+   "typ": "Hotel",
+   "lat": 39.832653,
+   "lon": 3.114311,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.jshotels.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 412,
+     "fuss": {
+      "m": 548,
+      "min": 7,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w746755039",
+   "name": "Ona Aucanada",
+   "typ": "Hotel",
+   "lat": 39.837838,
+   "lon": 3.151323,
+   "sterne": null,
+   "marke": "Ona & Apartments",
+   "website": "https://www.onahotels.com/apart-hotel-aucanada-mallorca.html",
+   "adresse": "Carrer des Mirador 11, 07400 Alcúdia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 495,
+     "fuss": {
+      "m": 611,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w505766563",
+   "name": "Alcudia Beach",
+   "typ": "Hotel",
+   "lat": 39.836013,
+   "lon": 3.117069,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 386,
+     "fuss": {
+      "m": 613,
+      "min": 8,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w978518141",
+   "name": "Grupotel Port d'Alcúdia",
+   "typ": "Hotel",
+   "lat": 39.837284,
+   "lon": 3.117235,
+   "sterne": null,
+   "marke": "Grupotel Hotels & Resorts",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 433,
+     "fuss": {
+      "m": 616,
+      "min": 8,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w308037956",
+   "name": "Sol de Alcudia Apartamentos",
+   "typ": "Hotel",
+   "lat": 39.832636,
+   "lon": 3.113383,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://www.a10hotels.es/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 486,
+     "fuss": {
+      "m": 628,
+      "min": 8,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w427979677",
+   "name": "Viva Sunrise",
+   "typ": "Hotel",
+   "lat": 39.833378,
+   "lon": 3.113648,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelsviva.com/es/viva-sunrise/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 497,
+     "fuss": {
+      "m": 648,
+      "min": 9,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w345564133",
+   "name": "Zafiro Palace Alcudia",
+   "typ": "Hotel",
+   "lat": 39.844366,
+   "lon": 3.134934,
+   "sterne": 5.0,
+   "marke": "Zafiro Hotels",
+   "website": "https://www.zafirohotels.com/en/zafiro-palace-alcudia/",
+   "adresse": "Camí reial al Moll 2, 07400 Alcudia",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 373,
+     "fuss": {
+      "m": 659,
+      "min": 9,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w265482595",
+   "name": "Bordoy Alcudia Bay",
+   "typ": "Hotel",
+   "lat": 39.83873,
+   "lon": 3.118251,
+   "sterne": 4.0,
+   "marke": "Bordoy Hotels",
+   "website": null,
+   "adresse": "Carrer de la Gavina 4, 07400 Alcúdia",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 457,
+     "fuss": {
+      "m": 678,
+      "min": 9,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w514578449",
+   "name": "Seaclub Alcudia",
+   "typ": "Hotel",
+   "lat": 39.835512,
+   "lon": 3.113723,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.seaclub.com",
+   "adresse": "Avinguda de Mèxic, 07400 Port d'Alcúdia",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 607,
+     "fuss": {
+      "m": 725,
+      "min": 10,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1548782254",
+   "name": "Hostal Alma",
+   "typ": "Hotel",
+   "lat": 39.84703,
+   "lon": 3.132272,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 610,
+     "fuss": {
+      "m": 778,
+      "min": 10,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w756481519",
+   "name": "Serenity Apartments",
+   "typ": "Hotel",
+   "lat": 39.836893,
+   "lon": 3.113435,
+   "sterne": null,
+   "marke": null,
+   "website": "https://serenityapartments.es/",
+   "adresse": "Avinguda de Noruega 2, 07400 Alcúdia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 695,
+     "fuss": {
+      "m": 850,
+      "min": 11,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w756507067",
+   "name": "Apartamentos Solecito",
+   "typ": "Hotel",
+   "lat": 39.838317,
+   "lon": 3.112354,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 860,
+     "fuss": {
+      "m": 1137,
+      "min": 15,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w100015355",
+   "name": "BelleVue Club",
+   "typ": "Hotel",
+   "lat": 39.82835,
+   "lon": 3.108751,
+   "sterne": 3.0,
+   "marke": "BlueBay Hotels & Resorts",
+   "website": "https://bellevueclub.bluebayhotels.net",
+   "adresse": "Avenida Pere Mas i Reus, 07400 Alcudia",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 797,
+     "fuss": {
+      "m": 1321,
+      "min": 18,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w376246734",
+   "name": "Ona Garden Lago",
+   "typ": "Hotel",
+   "lat": 39.83651,
+   "lon": 3.108202,
+   "sterne": null,
+   "marke": "Ona Hotels & Apartments",
+   "website": "https://www.onahotels.com/apart-hotel-garden-lago-mallorca.html",
+   "adresse": "Carrer d'Amsterdam 3, 07400 Port d'Alcúdia",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1075,
+     "fuss": {
+      "m": 1329,
+      "min": 18,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w265459376",
+   "name": "Hotel BelleVue Lagomonte",
+   "typ": "Hotel",
+   "lat": 39.834632,
+   "lon": 3.106851,
+   "sterne": 3.0,
+   "marke": "BlueBay Hotels & Resorts",
+   "website": "https://bellevuelagomonte.bluebayhotels.net",
+   "adresse": "Carrer de l'Estany Petit 8, 07400 Port d'Alcúdia",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1086,
+     "fuss": {
+      "m": 1384,
+      "min": 18,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r8250717",
+   "name": "Club MAC",
+   "typ": "Hotel",
+   "lat": 39.839972,
+   "lon": 3.111374,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.clubmac.es",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1014,
+     "fuss": {
+      "m": 1385,
+      "min": 18,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13168183595",
+   "name": "Carles V",
+   "typ": "Hotel",
+   "lat": 39.852712,
+   "lon": 3.124156,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.cancalcohotels.com/en/alcudia-boutique-apartments/",
+   "adresse": "Plaça de Carles V 2, 07400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1377,
+     "fuss": {
+      "m": 1514,
+      "min": 20,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4753236934",
+   "name": "Alcúdia Petit Hotel",
+   "typ": "Hotel",
+   "lat": 39.852127,
+   "lon": 3.122336,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1380,
+     "fuss": {
+      "m": 1684,
+      "min": 22,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8828173583",
+   "name": "Can Tem",
+   "typ": "Hotel",
+   "lat": 39.852292,
+   "lon": 3.120201,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelcantem.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1474,
+     "fuss": {
+      "m": 1724,
+      "min": 23,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1191468145",
+   "name": "Ca'n Pere",
+   "typ": "Hotel",
+   "lat": 39.852684,
+   "lon": 3.121624,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hotelcanpere.com",
+   "adresse": "Carrer d'en Serra 12, 07400 Alcúdia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1463,
+     "fuss": {
+      "m": 1767,
+      "min": 24,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13200839991",
+   "name": "ARA Alcudia",
+   "typ": "Hotel",
+   "lat": 39.852832,
+   "lon": 3.122283,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Sant Vicenç 8, 07400 Alcúdia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1452,
+     "fuss": {
+      "m": 1790,
+      "min": 24,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w935370941",
+   "name": "Fòrum",
+   "typ": "Hotel",
+   "lat": 39.853448,
+   "lon": 3.122367,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer Cristòfol Colom",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1511,
+     "fuss": {
+      "m": 1834,
+      "min": 24,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2012643826",
+   "name": "Fonda Llabrés",
+   "typ": "Hostel",
+   "lat": 39.853274,
+   "lon": 3.122117,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.fondallabres.com",
+   "adresse": "Plaça de la Constitució 6, 07400 Alcúdia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1502,
+     "fuss": {
+      "m": 1853,
+      "min": 25,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6044518873",
+   "name": "Can Mostatxins",
+   "typ": "Hotel",
+   "lat": 39.853621,
+   "lon": 3.121483,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1561,
+     "fuss": {
+      "m": 1884,
+      "min": 25,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w786384761",
+   "name": "Cas Ferrer",
+   "typ": "Hotel",
+   "lat": 39.85411,
+   "lon": 3.122303,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1580,
+     "fuss": {
+      "m": 1950,
+      "min": 26,
+      "ziel": "Platja d'Alcúdia"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

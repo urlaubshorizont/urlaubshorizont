@@ -183,13 +183,30 @@ def hotels_holen(punkte, radius):
     return list(seen.values())
 
 
+LATEIN = re.compile(r"[A-Za-zÀ-ɏ]")
+
+
+def lesbarer_name(t):
+    """Name in lateinischer Schrift: arabische, kyrillische oder griechische Namen sind für Leser
+    der Seite nicht nutzbar. Dann deutsche, englische oder internationale Variante nehmen."""
+    for k in ("name", "name:de", "name:en", "int_name", "name:latin", "name:fr", "name:it", "name:es"):
+        v = (t.get(k) or "").strip()
+        if v and LATEIN.search(v):
+            return v
+    return ""
+
+
+def namens_schluessel(name):
+    return re.sub(r"[^0-9a-zÀ-ɏ]", "", name.lower())
+
+
 def normalisieren(els, abruf):
     out = []
     for e in els:
         t = e.get("tags", {})
-        name = (t.get("name") or "").strip()
+        name = lesbarer_name(t)
         if not name:
-            continue  # ohne Namen nicht brauchbar
+            continue  # ohne Namen in lateinischer Schrift nicht brauchbar
         lat, lon = lage(e)
         sterne = t.get("stars", "").replace(",", ".").rstrip("S").strip()
         try:
@@ -216,12 +233,12 @@ def normalisieren(els, abruf):
             # Felder für spätere Feeds (Phase 3): preis_ab, preis_stand, programme [{programm, link, preis}]
             "programme": [],
         })
-    # Dubletten (gleicher Name, < 150 m, z. B. Punkt + Gebäude) zusammenführen
-    out.sort(key=lambda h: (h["name"].lower(), h["id"]))
+    # Dubletten (gleicher Name ohne Satzzeichen, < 300 m, z. B. Punkt + Gebäude) zusammenführen
+    out.sort(key=lambda h: (namens_schluessel(h["name"]), h["id"]))
     merged = []
     for h in out:
-        dup = next((m for m in merged if m["name"].lower() == h["name"].lower()
-                    and luftlinie((m["lat"], m["lon"]), (h["lat"], h["lon"])) < 150), None)
+        dup = next((m for m in merged if namens_schluessel(m["name"]) == namens_schluessel(h["name"])
+                    and luftlinie((m["lat"], m["lon"]), (h["lat"], h["lon"])) < 300), None)
         if dup:
             for k, v in h.items():
                 if dup.get(k) in (None, "", []) and v not in (None, "", []):

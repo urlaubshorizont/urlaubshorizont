@@ -1,0 +1,3842 @@
+{
+ "anker": {
+  "id": "tuerkische-riviera-alanya",
+  "nische": "strand",
+  "name": "Alanya",
+  "ort": "Türkische Riviera",
+  "ziel": "tuerkische-riviera",
+  "land": "Türkei"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 36.543,
+   "lon": 31.995,
+   "gefunden": true,
+   "lat_osm": 36.541367,
+   "lon_osm": 31.988362,
+   "ziele": [
+    [
+     36.549347,
+     31.979659
+    ],
+    [
+     36.547711,
+     31.981354
+    ],
+    [
+     36.542243,
+     31.988026
+    ],
+    [
+     36.547265,
+     31.982078
+    ],
+    [
+     36.544473,
+     31.985252
+    ],
+    [
+     36.542265,
+     31.987833
+    ],
+    [
+     36.551073,
+     31.97701
+    ],
+    [
+     36.541688,
+     32.002456
+    ],
+    [
+     36.549528,
+     31.979242
+    ],
+    [
+     36.543215,
+     32.007433
+    ],
+    [
+     36.543057,
+     32.00714
+    ],
+    [
+     36.551546,
+     31.976442
+    ],
+    [
+     36.544979,
+     31.984756
+    ],
+    [
+     36.546163,
+     31.98344
+    ],
+    [
+     36.546243,
+     31.983341
+    ],
+    [
+     36.549139,
+     31.9796
+    ],
+    [
+     36.543494,
+     32.011726
+    ],
+    [
+     36.542916,
+     32.004843
+    ],
+    [
+     36.5502,
+     31.978388
+    ],
+    [
+     36.550247,
+     31.978286
+    ],
+    [
+     36.540836,
+     32.002831
+    ],
+    [
+     36.543046,
+     32.015013
+    ],
+    [
+     36.543084,
+     32.014809
+    ],
+    [
+     36.548431,
+     31.980247
+    ],
+    [
+     36.546873,
+     31.982564
+    ],
+    [
+     36.550574,
+     31.97774
+    ],
+    [
+     36.54368,
+     31.986084
+    ],
+    [
+     36.547691,
+     31.98118
+    ],
+    [
+     36.5432,
+     32.010402
+    ],
+    [
+     36.546529,
+     31.982989
+    ],
+    [
+     36.542817,
+     32.005465
+    ],
+    [
+     36.543254,
+     32.01283
+    ],
+    [
+     36.546934,
+     31.98247
+    ],
+    [
+     36.548172,
+     31.980415
+    ],
+    [
+     36.543065,
+     32.011515
+    ],
+    [
+     36.551873,
+     31.975584
+    ],
+    [
+     36.549843,
+     31.9787
+    ],
+    [
+     36.541367,
+     31.988362
+    ],
+    [
+     36.54322,
+     31.986616
+    ],
+    [
+     36.542841,
+     31.98702
+    ],
+    [
+     36.542957,
+     32.013092
+    ],
+    [
+     36.543171,
+     32.00972
+    ],
+    [
+     36.542778,
+     32.016251
+    ]
+   ],
+   "ziel_namen": [
+    "Kleopatra Plajı",
+    "Kleopatra Plajı",
+    "Damlataş plajı",
+    "Kleopatra plajı 10",
+    "Kleopatra plajı 4",
+    "Damlataş plajı",
+    "Kleopatra plajı 16",
+    "Keykubat Plajı",
+    "Kleopatra plajı 12",
+    "Keykubat Plajı",
+    "Keykubat Plajı",
+    "Kleopatra Plajı",
+    "Kleopatra plajı 5",
+    "Kleopatra Plajı",
+    "Kleopatra plajı 7",
+    "Kleopatra plajı 11",
+    "Keykubat Plajı",
+    "Keykubat Plajı",
+    "Kleopatra Plajı",
+    "Kleopatra plajı 14",
+    "Keykubat Plajı",
+    "Keykubat Plajı",
+    "Keykubat Plajı",
+    "Kleopatra Plajı",
+    "Kleopatra Plajı",
+    "Kleopatra plajı 15",
+    "Kleopatra plajı 3",
+    "Palmiye Hotel plajı",
+    "Anjeliq Beach",
+    "Kleopatra plajı 8",
+    "Keykubat Plajı",
+    "Keykubat Plajı",
+    "Kleopatra plajı 9",
+    "Palmiye Hotel plajı",
+    "Keykubat Plajı",
+    "Kleopatra plajı 18",
+    "Kleopatra plajı 13",
+    "Damlataş plajı",
+    "Kleopatra plajı 2",
+    "Kleopatra plajı 1",
+    "Keykubat Plajı",
+    "Keykubat Plajı",
+    "Keykubat Plajı"
+   ],
+   "strände": 26,
+   "osm_treffer": [
+    "Anjeliq Beach",
+    "Damlataş plajı",
+    "Keykubat Plajı",
+    "Kleopatra Plajı",
+    "Kleopatra plajı 1",
+    "Kleopatra plajı 10",
+    "Kleopatra plajı 11",
+    "Kleopatra plajı 12"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T14:14Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w74980459",
+   "name": "Sun Hotel by En Vie Beach",
+   "typ": "Hotel",
+   "lat": 36.543465,
+   "lon": 32.00769,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 36,
+     "fuss": {
+      "m": 12,
+      "min": 1,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6477396485",
+   "name": "Azak BEACH HOTEL & SPA",
+   "typ": "Hotel",
+   "lat": 36.547689,
+   "lon": 31.982138,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 47,
+     "fuss": {
+      "m": 23,
+      "min": 1,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73175764",
+   "name": "Kleopatra Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.551808,
+   "lon": 31.977337,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 85,
+     "fuss": {
+      "m": 72,
+      "min": 1,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73173593",
+   "name": "Alanya Öğretmenevi",
+   "typ": "Hotel",
+   "lat": 36.55227,
+   "lon": 31.976218,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 79,
+      "min": 1,
+      "ziel": "Kleopatra plajı 18"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n663239214",
+   "name": "Alladin Beach",
+   "typ": "Hotel",
+   "lat": 36.549086,
+   "lon": 31.980506,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 76,
+     "fuss": {
+      "m": 83,
+      "min": 1,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74980488",
+   "name": "Sun Hotel",
+   "typ": "Hotel",
+   "lat": 36.543444,
+   "lon": 32.008038,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 60,
+     "fuss": {
+      "m": 84,
+      "min": 1,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74981853",
+   "name": "Çimen",
+   "typ": "Hotel",
+   "lat": 36.54412,
+   "lon": 32.011373,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Keykubat 2, 07400 Alanya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 76,
+     "fuss": {
+      "m": 87,
+      "min": 1,
+      "ziel": "Anjeliq Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n663239210",
+   "name": "Elysse",
+   "typ": "Hotel",
+   "lat": 36.548034,
+   "lon": 31.982411,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 91,
+     "fuss": {
+      "m": 88,
+      "min": 1,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8960913745",
+   "name": "Eftalia Aytur",
+   "typ": "Hotel",
+   "lat": 36.543636,
+   "lon": 32.015316,
+   "sterne": 3.0,
+   "marke": "Eftalia Hotels",
+   "website": "https://eftaliahotels.com/en/hotels/eftalia-downtown-hotel/",
+   "adresse": null,
+   "zimmer": "222",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 71,
+     "fuss": {
+      "m": 92,
+      "min": 1,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5692544821",
+   "name": "Anjeliq Hotel",
+   "typ": "Hotel",
+   "lat": 36.549621,
+   "lon": 31.980545,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 85,
+     "fuss": {
+      "m": 93,
+      "min": 1,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8960913757",
+   "name": "Barhan Hotel",
+   "typ": "Hotel",
+   "lat": 36.543902,
+   "lon": 32.01336,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ahmet Tokuş Bulvarı 101, Alanya",
+   "zimmer": "53",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 86,
+     "fuss": {
+      "m": 100,
+      "min": 1,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74981851",
+   "name": "Deniz Apart Otel",
+   "typ": "Hotel",
+   "lat": 36.544275,
+   "lon": 32.011353,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 93,
+     "fuss": {
+      "m": 104,
+      "min": 1,
+      "ziel": "Anjeliq Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74980480",
+   "name": "Panorama Hotel",
+   "typ": "Hotel",
+   "lat": 36.543408,
+   "lon": 32.008319,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 82,
+     "fuss": {
+      "m": 108,
+      "min": 1,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74963965",
+   "name": "Büyük Otel",
+   "typ": "Hotel",
+   "lat": 36.544162,
+   "lon": 32.007989,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 116,
+     "fuss": {
+      "m": 118,
+      "min": 2,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3889640034",
+   "name": "Demir Otel",
+   "typ": "Hotel",
+   "lat": 36.54452,
+   "lon": 32.011271,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 121,
+     "fuss": {
+      "m": 131,
+      "min": 2,
+      "ziel": "Anjeliq Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12434260691",
+   "name": "Şavk",
+   "typ": "Hotel",
+   "lat": 36.548162,
+   "lon": 31.981909,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 71,
+     "fuss": {
+      "m": 135,
+      "min": 2,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8960913744",
+   "name": "Alanya Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.543974,
+   "lon": 32.015736,
+   "sterne": null,
+   "marke": null,
+   "website": "https://alanyabeachotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 122,
+     "fuss": {
+      "m": 136,
+      "min": 2,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13995909397",
+   "name": "Dublin Hotel Alanya",
+   "typ": "Hotel",
+   "lat": 36.544572,
+   "lon": 32.01107,
+   "sterne": null,
+   "marke": "Dublin Hotel Alanya",
+   "website": "https://dublinhotelalanya.com/",
+   "adresse": "Yenilmez Caddesi 7, 07400 Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 133,
+     "fuss": {
+      "m": 136,
+      "min": 2,
+      "ziel": "Anjeliq Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74963959",
+   "name": "Otel Boulevard",
+   "typ": "Hotel",
+   "lat": 36.544217,
+   "lon": 32.008275,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.boulevard-hotel.com/tr/",
+   "adresse": "Ahmet Tokuş Bulvarı 46",
+   "zimmer": "116",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 134,
+     "fuss": {
+      "m": 140,
+      "min": 2,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73685635",
+   "name": "Riviera",
+   "typ": "Hotel",
+   "lat": 36.546119,
+   "lon": 31.985315,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 136,
+     "fuss": {
+      "m": 141,
+      "min": 2,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8960913746",
+   "name": "Doris Aytur City",
+   "typ": "Hotel",
+   "lat": 36.544068,
+   "lon": 32.015457,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.dorisayturcity.com/",
+   "adresse": "Saraçoğlu Caddesi 3, Alanya",
+   "zimmer": "154",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 120,
+     "fuss": {
+      "m": 142,
+      "min": 2,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74983566",
+   "name": "Hotel Wien",
+   "typ": "Hotel",
+   "lat": 36.54344,
+   "lon": 32.01599,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Guller Pinari Mh. Ahmet Asim Tokus Bulvari 125, 07400 Alanya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 77,
+     "fuss": {
+      "m": 150,
+      "min": 2,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73175758",
+   "name": "Hedef Kleopatra Goldensun",
+   "typ": "Hotel",
+   "lat": 36.552478,
+   "lon": 31.977736,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 155,
+     "fuss": {
+      "m": 154,
+      "min": 2,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73554915",
+   "name": "Azak Otel",
+   "typ": "Hotel",
+   "lat": 36.548276,
+   "lon": 31.981706,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Atatürk Bulvarı 149, Alanya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 70,
+     "fuss": {
+      "m": 157,
+      "min": 2,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10691141280",
+   "name": "Delfino boutique apart otel",
+   "typ": "Hotel",
+   "lat": 36.549335,
+   "lon": 31.981135,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 128,
+     "fuss": {
+      "m": 163,
+      "min": 2,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73685716",
+   "name": "Gardenia",
+   "typ": "Hotel",
+   "lat": 36.546388,
+   "lon": 31.984899,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Güzelyalı Caddesi 34",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 133,
+     "fuss": {
+      "m": 163,
+      "min": 2,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10651999252",
+   "name": "Aria Riva",
+   "typ": "Hotel",
+   "lat": 36.55014,
+   "lon": 31.980936,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 144,
+     "fuss": {
+      "m": 166,
+      "min": 2,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73685693",
+   "name": "Sultan Sipahi Otel",
+   "typ": "Hotel",
+   "lat": 36.545996,
+   "lon": 31.985955,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 156,
+     "fuss": {
+      "m": 166,
+      "min": 2,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73685641",
+   "name": "Riviera Hotel",
+   "typ": "Hotel",
+   "lat": 36.546405,
+   "lon": 31.985536,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 173,
+     "fuss": {
+      "m": 178,
+      "min": 2,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10671214860",
+   "name": "Alaiye Kleopatra",
+   "typ": "Hotel",
+   "lat": 36.548489,
+   "lon": 31.982621,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 142,
+     "fuss": {
+      "m": 182,
+      "min": 2,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10282005209",
+   "name": "Xperia Saray beach hotel",
+   "typ": "Hotel",
+   "lat": 36.54848,
+   "lon": 31.981544,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 87,
+     "fuss": {
+      "m": 182,
+      "min": 2,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10671214870",
+   "name": "Riviera Zen",
+   "typ": "Hotel",
+   "lat": 36.546547,
+   "lon": 31.984652,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 116,
+     "fuss": {
+      "m": 185,
+      "min": 2,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73211225",
+   "name": "Angora Apart Hotel",
+   "typ": "Hotel",
+   "lat": 36.550076,
+   "lon": 31.981459,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 180,
+     "fuss": {
+      "m": 187,
+      "min": 2,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73208731",
+   "name": "Cook's Club Alanya Beach",
+   "typ": "Hotel",
+   "lat": 36.549378,
+   "lon": 31.981545,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ataturk Bulvari 155, 07400 Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 157,
+     "fuss": {
+      "m": 188,
+      "min": 3,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12881602448",
+   "name": "La Gaia Boutique__Hotel",
+   "typ": "Hotel",
+   "lat": 36.543081,
+   "lon": 31.988797,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 116,
+     "fuss": {
+      "m": 191,
+      "min": 3,
+      "ziel": "Damlataş plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10655635483",
+   "name": "Üstün otel",
+   "typ": "Hotel",
+   "lat": 36.550169,
+   "lon": 31.980541,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 121,
+     "fuss": {
+      "m": 191,
+      "min": 3,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w72231041",
+   "name": "Caligo Aparments",
+   "typ": "Hotel",
+   "lat": 36.54302,
+   "lon": 31.988842,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 113,
+     "fuss": {
+      "m": 194,
+      "min": 3,
+      "ziel": "Damlataş plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w403099048",
+   "name": "Otel Kahya",
+   "typ": "Hotel",
+   "lat": 36.54578,
+   "lon": 31.986449,
+   "sterne": null,
+   "marke": null,
+   "website": "http://kahyahotels.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 176,
+     "fuss": {
+      "m": 195,
+      "min": 3,
+      "ziel": "Kleopatra plajı 4"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4011250147",
+   "name": "Kleopatra Beach Yıldız Otel",
+   "typ": "Hotel",
+   "lat": 36.55022,
+   "lon": 31.979529,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 81,
+     "fuss": {
+      "m": 196,
+      "min": 3,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73685744",
+   "name": "Gardenia Hotel",
+   "typ": "Hotel",
+   "lat": 36.546677,
+   "lon": 31.985087,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 158,
+     "fuss": {
+      "m": 198,
+      "min": 3,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10281999809",
+   "name": "Miray hotel",
+   "typ": "Hotel",
+   "lat": 36.548359,
+   "lon": 31.983107,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 152,
+     "fuss": {
+      "m": 204,
+      "min": 3,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73176076",
+   "name": "Ikiz Otel",
+   "typ": "Hotel",
+   "lat": 36.551148,
+   "lon": 31.978654,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 104,
+     "fuss": {
+      "m": 212,
+      "min": 3,
+      "ziel": "Kleopatra plajı 16"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74980485",
+   "name": "Bayar Suntime Hotel",
+   "typ": "Hotel",
+   "lat": 36.545032,
+   "lon": 32.010096,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 206,
+     "fuss": {
+      "m": 219,
+      "min": 3,
+      "ziel": "Anjeliq Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8960913749",
+   "name": "NAS Suite",
+   "typ": "Hotel",
+   "lat": 36.544386,
+   "lon": 32.015259,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.nassuite.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 150,
+     "fuss": {
+      "m": 220,
+      "min": 3,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10702207950",
+   "name": "Cleopatra Ada apart hotel",
+   "typ": "Hotel",
+   "lat": 36.551096,
+   "lon": 31.979092,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 118,
+     "fuss": {
+      "m": 230,
+      "min": 3,
+      "ziel": "Kleopatra plajı 16"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73554913",
+   "name": "palmiye beach hotel",
+   "typ": "Hotel",
+   "lat": 36.548284,
+   "lon": 31.980708,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "900.sokak 6, 07400 Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 29,
+     "fuss": {
+      "m": 234,
+      "min": 3,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n663239208",
+   "name": "Sunpark Ocean",
+   "typ": "Hotel",
+   "lat": 36.548146,
+   "lon": 31.980946,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 48,
+     "fuss": {
+      "m": 235,
+      "min": 3,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73175958",
+   "name": "Kleopatra Arsi Hotel",
+   "typ": "Hotel",
+   "lat": 36.552094,
+   "lon": 31.97867,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 187,
+     "fuss": {
+      "m": 245,
+      "min": 3,
+      "ziel": "Kleopatra plajı 16"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n858442832",
+   "name": "Hotel Grand Okan",
+   "typ": "Hotel",
+   "lat": 36.54761,
+   "lon": 31.983415,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 112,
+     "fuss": {
+      "m": 251,
+      "min": 3,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10565873577",
+   "name": "Kleopatra Atlas hotel",
+   "typ": "Hotel",
+   "lat": 36.542514,
+   "lon": 31.989624,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 146,
+     "fuss": {
+      "m": 260,
+      "min": 3,
+      "ziel": "Damlataş plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10691141275",
+   "name": "Cleopatra golden beach",
+   "typ": "Hotel",
+   "lat": 36.550561,
+   "lon": 31.979616,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 114,
+     "fuss": {
+      "m": 263,
+      "min": 4,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10604343032",
+   "name": "Yıldız Safir Ap",
+   "typ": "Hotel",
+   "lat": 36.552048,
+   "lon": 31.97802,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 141,
+     "fuss": {
+      "m": 277,
+      "min": 4,
+      "ziel": "Kleopatra plajı 16"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74949187",
+   "name": "Midi Suites",
+   "typ": "Hotel",
+   "lat": 36.545426,
+   "lon": 32.006523,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.midisuites.com/",
+   "adresse": "Navanioğlu Sokak 18, 07400 Alanya",
+   "zimmer": "30",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 259,
+     "fuss": {
+      "m": 280,
+      "min": 4,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10603686517",
+   "name": "Özcan",
+   "typ": "Hotel",
+   "lat": 36.551325,
+   "lon": 31.979212,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 145,
+     "fuss": {
+      "m": 280,
+      "min": 4,
+      "ziel": "Kleopatra plajı 16"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73230249",
+   "name": "Nehir Apart Otel",
+   "typ": "Hotel",
+   "lat": 36.552498,
+   "lon": 31.979092,
+   "sterne": null,
+   "marke": null,
+   "website": "https://nehirapart.com",
+   "adresse": "Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 244,
+     "fuss": {
+      "m": 305,
+      "min": 4,
+      "ziel": "Kleopatra plajı 16"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74981671",
+   "name": "QUEEN APART OTEL ALANYA",
+   "typ": "Hotel",
+   "lat": 36.545923,
+   "lon": 32.010416,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 294,
+     "fuss": {
+      "m": 307,
+      "min": 4,
+      "ziel": "Anjeliq Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73685700",
+   "name": "Alin Otel",
+   "typ": "Hotel",
+   "lat": 36.545051,
+   "lon": 31.987423,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Hacihamdioğlu Caddesi, Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 194,
+     "fuss": {
+      "m": 308,
+      "min": 4,
+      "ziel": "Kleopatra plajı 4"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73211216",
+   "name": "Bayram Apartotel",
+   "typ": "Hotel",
+   "lat": 36.550446,
+   "lon": 31.982082,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 249,
+     "fuss": {
+      "m": 315,
+      "min": 4,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12471695530",
+   "name": "Privé Cleopatra",
+   "typ": "Hotel",
+   "lat": 36.551386,
+   "lon": 31.981236,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 267,
+     "fuss": {
+      "m": 316,
+      "min": 4,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74948692",
+   "name": "Guler",
+   "typ": "Hotel",
+   "lat": 36.544723,
+   "lon": 32.005209,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 204,
+     "fuss": {
+      "m": 319,
+      "min": 4,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6509056785",
+   "name": "Saray otel",
+   "typ": "Hotel",
+   "lat": 36.54516,
+   "lon": 31.987619,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 214,
+     "fuss": {
+      "m": 329,
+      "min": 4,
+      "ziel": "Kleopatra plajı 4"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w72230880",
+   "name": "Xperia Grand Bali Hotel",
+   "typ": "Hotel",
+   "lat": 36.543996,
+   "lon": 31.99037,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "66",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 286,
+     "fuss": {
+      "m": 346,
+      "min": 5,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73211258",
+   "name": "Lonicera city",
+   "typ": "Hotel",
+   "lat": 36.550814,
+   "lon": 31.982426,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Mehmet Akif Ersoy Caddesi 3, Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 296,
+     "fuss": {
+      "m": 360,
+      "min": 5,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10101951020",
+   "name": "Kadeer",
+   "typ": "Motel",
+   "lat": 36.546457,
+   "lon": 32.007434,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 360,
+     "fuss": {
+      "m": 366,
+      "min": 5,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w72231548",
+   "name": "Aslan City Hotel",
+   "typ": "Hotel",
+   "lat": 36.545495,
+   "lon": 31.987786,
+   "sterne": null,
+   "marke": null,
+   "website": "https://city.aslanhotels.com/",
+   "adresse": "Alanya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 253,
+     "fuss": {
+      "m": 368,
+      "min": 5,
+      "ziel": "Kleopatra plajı 4"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10701796284",
+   "name": "Ahi apart otel",
+   "typ": "Hotel",
+   "lat": 36.552802,
+   "lon": 31.979718,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 304,
+     "fuss": {
+      "m": 369,
+      "min": 5,
+      "ziel": "Kleopatra plajı 16"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n663239212",
+   "name": "Grand Zaman Garden",
+   "typ": "Hotel",
+   "lat": 36.547737,
+   "lon": 31.984805,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 211,
+     "fuss": {
+      "m": 375,
+      "min": 5,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10701796283",
+   "name": "Zafer apart otel",
+   "typ": "Hotel",
+   "lat": 36.552181,
+   "lon": 31.980051,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 266,
+     "fuss": {
+      "m": 377,
+      "min": 5,
+      "ziel": "Kleopatra plajı 16"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73182560",
+   "name": "Coral Apart Hotel",
+   "typ": "Hotel",
+   "lat": 36.551364,
+   "lon": 31.980091,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 200,
+     "fuss": {
+      "m": 378,
+      "min": 5,
+      "ziel": "Kleopatra plajı 16"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12471327352",
+   "name": "Elite luxury suites",
+   "typ": "Hotel",
+   "lat": 36.551573,
+   "lon": 31.981059,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 277,
+     "fuss": {
+      "m": 380,
+      "min": 5,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9685864917",
+   "name": "Saray Apart Otel",
+   "typ": "Hotel",
+   "lat": 36.545573,
+   "lon": 31.987313,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "912. Sokak 6, 07400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 394,
+      "min": 5,
+      "ziel": "Kleopatra plajı 4"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w72231178",
+   "name": "Wasa Hotel",
+   "typ": "Hotel",
+   "lat": 36.544914,
+   "lon": 31.990204,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Alaatinoğlu Sokak 11, 07400 Alanya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 355,
+     "fuss": {
+      "m": 407,
+      "min": 5,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12471695527",
+   "name": "Hildegard hotel",
+   "typ": "Hotel",
+   "lat": 36.550019,
+   "lon": 31.982987,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 295,
+     "fuss": {
+      "m": 412,
+      "min": 5,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9158241217",
+   "name": "Hisar Otel",
+   "typ": "Hotel",
+   "lat": 36.546895,
+   "lon": 32.00777,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 410,
+     "fuss": {
+      "m": 414,
+      "min": 6,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73685732",
+   "name": "Gallion Otel",
+   "typ": "Hotel",
+   "lat": 36.546319,
+   "lon": 31.987661,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ataturk Bulvari 109, Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 297,
+     "fuss": {
+      "m": 415,
+      "min": 6,
+      "ziel": "Kleopatra plajı 4"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10723899672",
+   "name": "Le Moral apart otel",
+   "typ": "Hotel",
+   "lat": 36.54788,
+   "lon": 31.986453,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 330,
+     "fuss": {
+      "m": 420,
+      "min": 6,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10586987505",
+   "name": "Gurses Life Otel",
+   "typ": "Hotel",
+   "lat": 36.544552,
+   "lon": 32.003572,
+   "sterne": null,
+   "marke": null,
+   "website": "https://gurseslifehotel.com",
+   "adresse": "Açikalin Sokak 7",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 214,
+     "fuss": {
+      "m": 426,
+      "min": 6,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6237525490",
+   "name": "Aslan Corner Hotels",
+   "typ": "Hotel",
+   "lat": 36.545684,
+   "lon": 31.989986,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 407,
+     "fuss": {
+      "m": 429,
+      "min": 6,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73211260",
+   "name": "Lonicera City Otel",
+   "typ": "Hotel",
+   "lat": 36.550853,
+   "lon": 31.982748,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Mehmet Akif Ersoy Caddesi 29, Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 323,
+     "fuss": {
+      "m": 429,
+      "min": 6,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4805757884",
+   "name": "Cleopatra king Apart hotel",
+   "typ": "Hotel",
+   "lat": 36.551826,
+   "lon": 31.982459,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "950. Sokak 5, 07400 Alanya",
+   "zimmer": "1+1 daire suit 1+0 studio ve standart oda",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 372,
+     "fuss": {
+      "m": 454,
+      "min": 6,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4126890404",
+   "name": "palmiye park",
+   "typ": "Hotel",
+   "lat": 36.550487,
+   "lon": 31.983677,
+   "sterne": null,
+   "marke": null,
+   "website": "https://royalisacityaparthotel.com/",
+   "adresse": "Mehmet Akif Ersoy Caddesi 23A, 07400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 372,
+     "fuss": {
+      "m": 457,
+      "min": 6,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10636196584",
+   "name": "Anemon Residence",
+   "typ": "Hotel",
+   "lat": 36.554113,
+   "lon": 31.979347,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "1509. Sokak 10",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 386,
+     "fuss": {
+      "m": 459,
+      "min": 6,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73232504",
+   "name": "Micador Hotel",
+   "typ": "Hotel",
+   "lat": 36.551251,
+   "lon": 31.983052,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Mehmet Akif Ersoy Caddesi 3, Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 370,
+     "fuss": {
+      "m": 466,
+      "min": 6,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73333651",
+   "name": "Atak Otel",
+   "typ": "Hotel",
+   "lat": 36.555194,
+   "lon": 31.978897,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kızlarpınarı Caddesi 62, Antalya",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 461,
+     "fuss": {
+      "m": 492,
+      "min": 7,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10589583305",
+   "name": "Safran Apart hotel",
+   "typ": "Hotel",
+   "lat": 36.548598,
+   "lon": 31.986523,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Oral Sokak",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 386,
+     "fuss": {
+      "m": 495,
+      "min": 7,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4795048521",
+   "name": "Glaros Hotel",
+   "typ": "Hotel",
+   "lat": 36.548328,
+   "lon": 31.986287,
+   "sterne": null,
+   "marke": null,
+   "website": "http://glarosotel.org",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 350,
+     "fuss": {
+      "m": 498,
+      "min": 7,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74016732",
+   "name": "Temizotel",
+   "typ": "Hotel",
+   "lat": 36.540933,
+   "lon": 31.997902,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://temizotel.com.tr/",
+   "adresse": "Iskele Caddesi 12",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 415,
+     "fuss": {
+      "m": 514,
+      "min": 7,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12784065196",
+   "name": "Avlion",
+   "typ": "Hotel",
+   "lat": 36.543459,
+   "lon": 31.992396,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 413,
+     "fuss": {
+      "m": 520,
+      "min": 7,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12471327360",
+   "name": "Grand zaman annex",
+   "typ": "Hotel",
+   "lat": 36.548297,
+   "lon": 31.985466,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 296,
+     "fuss": {
+      "m": 529,
+      "min": 7,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73211181",
+   "name": "Sailor Apart Otel",
+   "typ": "Hotel",
+   "lat": 36.549484,
+   "lon": 31.985183,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 371,
+     "fuss": {
+      "m": 540,
+      "min": 7,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9925393918",
+   "name": "Iris Apart Hotel",
+   "typ": "Hotel",
+   "lat": 36.547581,
+   "lon": 32.005813,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 507,
+     "fuss": {
+      "m": 572,
+      "min": 8,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73333722",
+   "name": "Cleopatra City Hotel",
+   "typ": "Hotel",
+   "lat": 36.554296,
+   "lon": 31.980501,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://cleopatracityhotel.com/",
+   "adresse": "Kızlarpınarı Cd. 48, 07460 Antalya",
+   "zimmer": "36",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 474,
+     "fuss": {
+      "m": 574,
+      "min": 8,
+      "ziel": "Kleopatra plajı 16"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74016697",
+   "name": "Kaptan Hotel",
+   "typ": "Hotel",
+   "lat": 36.538688,
+   "lon": 31.997972,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Iskele Caddesi 70, 07400 Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 495,
+     "fuss": {
+      "m": 584,
+      "min": 8,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6503035085",
+   "name": "Otel Azelia",
+   "typ": "Hotel",
+   "lat": 36.549187,
+   "lon": 31.985779,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Sevindik Sokak",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 386,
+     "fuss": {
+      "m": 590,
+      "min": 8,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13430148301",
+   "name": "Club Sidar",
+   "typ": "Hotel",
+   "lat": 36.551443,
+   "lon": 31.984685,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 506,
+     "fuss": {
+      "m": 644,
+      "min": 9,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14049068285",
+   "name": "Casa Cleo Apart",
+   "typ": "Motel",
+   "lat": 36.547644,
+   "lon": 31.99043,
+   "sterne": null,
+   "marke": "TR-E",
+   "website": "https://www.cleohome.one/",
+   "adresse": "Dizdaroğlu Sokak, Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 582,
+     "fuss": {
+      "m": 693,
+      "min": 9,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74031880",
+   "name": "Seaport Hotel",
+   "typ": "Hotel",
+   "lat": 36.537678,
+   "lon": 31.997877,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Iskele Caddesi 80, 07400 Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 565,
+     "fuss": {
+      "m": 702,
+      "min": 9,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74818643",
+   "name": "HMA Hotel and Suites",
+   "typ": "Hotel",
+   "lat": 36.546798,
+   "lon": 32.001719,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 514,
+     "fuss": {
+      "m": 706,
+      "min": 9,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74874566",
+   "name": "Pera Inn",
+   "typ": "Hotel",
+   "lat": 36.548919,
+   "lon": 32.012223,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Molla Osman Caddesi 3, 07400 Alanya",
+   "zimmer": "60",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 605,
+     "fuss": {
+      "m": 727,
+      "min": 10,
+      "ziel": "Anjeliq Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74839106",
+   "name": "Otel Yıldırımoğlu",
+   "typ": "Hotel",
+   "lat": 36.547395,
+   "lon": 32.003409,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 514,
+     "fuss": {
+      "m": 735,
+      "min": 10,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74008409",
+   "name": "Casa Vagabundo",
+   "typ": "Hotel",
+   "lat": 36.541282,
+   "lon": 31.995747,
+   "sterne": null,
+   "marke": null,
+   "website": "www.casavagabundo.com",
+   "adresse": "Kale Yolu Caddesi no: 22/A, 07400 Antalya",
+   "zimmer": "6",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 601,
+     "fuss": {
+      "m": 743,
+      "min": 10,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12784065192",
+   "name": "Alanya Hotel",
+   "typ": "Hotel",
+   "lat": 36.543028,
+   "lon": 31.994898,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 612,
+     "fuss": {
+      "m": 754,
+      "min": 10,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10649078398",
+   "name": "Günaydın",
+   "typ": "Hotel",
+   "lat": 36.542684,
+   "lon": 31.995827,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 602,
+     "fuss": {
+      "m": 766,
+      "min": 10,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74873874",
+   "name": "Erkaptan Apart Otel",
+   "typ": "Hotel",
+   "lat": 36.549417,
+   "lon": 32.010236,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 672,
+     "fuss": {
+      "m": 768,
+      "min": 10,
+      "ziel": "Anjeliq Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5676226435",
+   "name": "Margarita",
+   "typ": "Hotel",
+   "lat": 36.551795,
+   "lon": 31.986694,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 651,
+     "fuss": {
+      "m": 802,
+      "min": 11,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4350697489",
+   "name": "Happy App.Homes",
+   "typ": "Hotel",
+   "lat": 36.548863,
+   "lon": 31.990066,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 642,
+     "fuss": {
+      "m": 804,
+      "min": 11,
+      "ziel": "Kleopatra plajı 4"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w824508279",
+   "name": "Blue Star Hotel",
+   "typ": "Hotel",
+   "lat": 36.555384,
+   "lon": 31.981347,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 612,
+     "fuss": {
+      "m": 815,
+      "min": 11,
+      "ziel": "Kleopatra plajı 16"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73354916",
+   "name": "Carmen Suite Otel",
+   "typ": "Hotel",
+   "lat": 36.551686,
+   "lon": 31.98732,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.carmenotel.com/tr",
+   "adresse": "Güzeloğlu Sokak 1, 07400",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 679,
+     "fuss": {
+      "m": 819,
+      "min": 11,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10683130304",
+   "name": "Cleopatra aqua",
+   "typ": "Hotel",
+   "lat": 36.552113,
+   "lon": 31.986979,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 694,
+     "fuss": {
+      "m": 846,
+      "min": 11,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4200377996",
+   "name": "Ramira city",
+   "typ": "Hotel",
+   "lat": 36.545042,
+   "lon": 31.994146,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 629,
+     "fuss": {
+      "m": 873,
+      "min": 12,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4281792506",
+   "name": "Hotel Diamore",
+   "typ": "Hotel",
+   "lat": 36.544928,
+   "lon": 31.994408,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 644,
+     "fuss": {
+      "m": 899,
+      "min": 12,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6710251698",
+   "name": "Isabella Apart Otel",
+   "typ": "Hotel",
+   "lat": 36.549447,
+   "lon": 32.014605,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "07400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 707,
+     "fuss": {
+      "m": 901,
+      "min": 12,
+      "ziel": "Anjeliq Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4208832090",
+   "name": "Fougere Apart Hotel",
+   "typ": "Hotel",
+   "lat": 36.552387,
+   "lon": 31.986526,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.fougerehotel.com/",
+   "adresse": "Duranlar Sokak, 07400 Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 694,
+     "fuss": {
+      "m": 912,
+      "min": 12,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w72075851",
+   "name": "Kings Suit Apart",
+   "typ": "Hotel",
+   "lat": 36.546343,
+   "lon": 31.994943,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Kültür Caddesi 17, Alanya",
+   "zimmer": "30",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 768,
+     "fuss": {
+      "m": 1008,
+      "min": 13,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w72210282",
+   "name": "May Flower Hotel",
+   "typ": "Hotel",
+   "lat": 36.547619,
+   "lon": 31.995105,
+   "sterne": null,
+   "marke": null,
+   "website": "www.hotelmayflower.com",
+   "adresse": "Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 870,
+     "fuss": {
+      "m": 1019,
+      "min": 14,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73370940",
+   "name": "Elysée Hotel",
+   "typ": "Hotel",
+   "lat": 36.552402,
+   "lon": 31.989996,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Pelitlik Caddesi 16-18, 07400 Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 905,
+     "fuss": {
+      "m": 1046,
+      "min": 14,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12437158732",
+   "name": "Villa Turka",
+   "typ": "Hotel",
+   "lat": 36.534706,
+   "lon": 31.997344,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 840,
+     "fuss": {
+      "m": 1047,
+      "min": 14,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1682978684",
+   "name": "Vega Green",
+   "typ": "Hotel",
+   "lat": 36.555042,
+   "lon": 31.987027,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 913,
+     "fuss": {
+      "m": 1097,
+      "min": 15,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4350640303",
+   "name": "Ramira Joy Hotel",
+   "typ": "Hotel",
+   "lat": 36.549086,
+   "lon": 31.990591,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Yunus Emre Caddesi",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 693,
+     "fuss": {
+      "m": 1124,
+      "min": 15,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4200377998",
+   "name": "Kleopatra Ramira",
+   "typ": "Hotel",
+   "lat": 36.555539,
+   "lon": 31.98738,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 975,
+     "fuss": {
+      "m": 1161,
+      "min": 15,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10719326861",
+   "name": "Best house apart otel 2",
+   "typ": "Hotel",
+   "lat": 36.556469,
+   "lon": 31.984957,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 911,
+     "fuss": {
+      "m": 1190,
+      "min": 16,
+      "ziel": "Kleopatra Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74722220",
+   "name": "Villa Sun Flover",
+   "typ": "Hotel",
+   "lat": 36.548947,
+   "lon": 31.995609,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "804. Sokak, Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1007,
+     "fuss": {
+      "m": 1240,
+      "min": 17,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13061418702",
+   "name": "Alanya Sunset Apart-Hotels",
+   "typ": "Hotel",
+   "lat": 36.548992,
+   "lon": 31.996974,
+   "sterne": null,
+   "marke": null,
+   "website": "https://alanyasunset.com/",
+   "adresse": "Şehit Ahmed Gündoğmuş Sokak 3, 07400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 948,
+     "fuss": {
+      "m": 1309,
+      "min": 17,
+      "ziel": "Keykubat Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w74725579",
+   "name": "Sunpark Garden Hotel",
+   "typ": "Hotel",
+   "lat": 36.5507,
+   "lon": 31.996162,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Odabaşi Sokak, Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1149,
+     "fuss": {
+      "m": 1397,
+      "min": 19,
+      "ziel": "Kleopatra plajı 1"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73360957",
+   "name": "Green Park Apart Hotel",
+   "typ": "Hotel",
+   "lat": 36.556316,
+   "lon": 31.987906,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Stad Caddesi 37, Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1069,
+     "fuss": {
+      "m": 1473,
+      "min": 20,
+      "ziel": "Kleopatra plajı 10"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73366029",
+   "name": "Rose Garden",
+   "typ": "Hotel",
+   "lat": 36.55602,
+   "lon": 31.991959,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Sipahiler Sokak 10, Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1314,
+     "fuss": {
+      "m": 1550,
+      "min": 21,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73366014",
+   "name": "Select Suit & Apart Hotel",
+   "typ": "Hotel",
+   "lat": 36.55611,
+   "lon": 31.991407,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Sipahiler Sokak 7, 07400 Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1289,
+     "fuss": {
+      "m": 1562,
+      "min": 21,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w73366035",
+   "name": "Ark Apart Otel",
+   "typ": "Hotel",
+   "lat": 36.556719,
+   "lon": 31.99057,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Keykubat Blv. 8, Alanya/Antalya",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1274,
+     "fuss": {
+      "m": 1646,
+      "min": 22,
+      "ziel": "Kleopatra plajı 5"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1388 @@
+{
+ "anker": {
+  "id": "kapverden-santa-maria",
+  "nische": "strand",
+  "name": "Santa Maria (Sal)",
+  "ort": "Kapverden",
+  "ziel": "kapverden",
+  "land": "Kap Verde"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 16.598,
+   "lon": -22.905,
+   "gefunden": true,
+   "lat_osm": 16.59714,
+   "lon_osm": -22.905446,
+   "ziele": [
+    [
+     16.596369,
+     -22.900067
+    ],
+    [
+     16.59663,
+     -22.901181
+    ],
+    [
+     16.597029,
+     -22.904498
+    ],
+    [
+     16.596779,
+     -22.904223
+    ],
+    [
+     16.59714,
+     -22.905446
+    ],
+    [
+     16.597728,
+     -22.908461
+    ],
+    [
+     16.596037,
+     -22.898694
+    ],
+    [
+     16.591737,
+     -22.917813
+    ],
+    [
+     16.596842,
+     -22.902362
+    ],
+    [
+     16.593294,
+     -22.916379
+    ],
+    [
+     16.597415,
+     -22.906356
+    ],
+    [
+     16.597542,
+     -22.909522
+    ],
+    [
+     16.595256,
+     -22.895018
+    ],
+    [
+     16.595283,
+     -22.895997
+    ],
+    [
+     16.596928,
+     -22.911542
+    ],
+    [
+     16.596238,
+     -22.912297
+    ],
+    [
+     16.58944,
+     -22.919191
+    ],
+    [
+     16.597836,
+     -22.907488
+    ],
+    [
+     16.596232,
+     -22.902861
+    ],
+    [
+     16.59317,
+     -22.91424
+    ],
+    [
+     16.586927,
+     -22.924281
+    ],
+    [
+     16.586362,
+     -22.922703
+    ],
+    [
+     16.596973,
+     -22.905247
+    ],
+    [
+     16.596373,
+     -22.904033
+    ],
+    [
+     16.596041,
+     -22.913238
+    ],
+    [
+     16.597013,
+     -22.910385
+    ],
+    [
+     16.588163,
+     -22.919483
+    ],
+    [
+     16.587197,
+     -22.92009
+    ],
+    [
+     16.595547,
+     -22.897514
+    ],
+    [
+     16.597158,
+     -22.906815
+    ]
+   ],
+   "ziel_namen": [
+    "Praia António Sousa",
+    "Praia António Sousa",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia António Sousa",
+    "Praia de Santa Maria",
+    "Praia António Sousa",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia António Sousa",
+    "Praia António Sousa",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia António Sousa",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia de Santa Maria",
+    "Praia António Sousa",
+    "Praia de Santa Maria"
+   ],
+   "strände": 7,
+   "osm_treffer": [
+    "Costa da Fragata",
+    "Praia António Sousa",
+    "Praia de Igrejinha",
+    "Praia de Santa Maria",
+    "Santa Maria Pier"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T14:59Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w1230680383",
+   "name": "ROYAL Horizon Ponta Sino - Santa Maria",
+   "typ": "Hotel",
+   "lat": 16.588663,
+   "lon": -22.92099,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.royalhorizonpontasino.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 170,
+     "fuss": {
+      "m": 2,
+      "min": 1,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n909140285",
+   "name": "Odjó d'Água",
+   "typ": "Hotel",
+   "lat": 16.596706,
+   "lon": -22.904156,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 11,
+     "fuss": {
+      "m": 8,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3412332949",
+   "name": "Porto Antigo II",
+   "typ": "Hotel",
+   "lat": 16.59695,
+   "lon": -22.90249,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 18,
+     "fuss": {
+      "m": 9,
+      "min": 1,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11891765873",
+   "name": "Villa ao mar",
+   "typ": "Hotel",
+   "lat": 16.597783,
+   "lon": -22.90633,
+   "sterne": null,
+   "marke": null,
+   "website": "https://villaaomar.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 41,
+     "fuss": {
+      "m": 86,
+      "min": 1,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w297748964",
+   "name": "Angulo house",
+   "typ": "Hotel",
+   "lat": 16.597245,
+   "lon": -22.901541,
+   "sterne": null,
+   "marke": null,
+   "website": "https://angulohouse.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 78,
+     "fuss": {
+      "m": 104,
+      "min": 2,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3412332957",
+   "name": "Porto Antigo I",
+   "typ": "Hotel",
+   "lat": 16.597459,
+   "lon": -22.904115,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 63,
+     "fuss": {
+      "m": 110,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5937648485",
+   "name": "Ocean Café Hotel",
+   "typ": "Hotel",
+   "lat": 16.597969,
+   "lon": -22.905713,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.oceancaboverde.com/",
+   "adresse": "praca central, 4111 Santa Maria",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 92,
+     "fuss": {
+      "m": 111,
+      "min": 1,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r2919253",
+   "name": "Porto Antigo",
+   "typ": "Hotel",
+   "lat": 16.597098,
+   "lon": -22.902921,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 66,
+     "fuss": {
+      "m": 131,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w176498605",
+   "name": "Morabeza",
+   "typ": "Hotel",
+   "lat": 16.598399,
+   "lon": -22.909403,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 96,
+     "fuss": {
+      "m": 151,
+      "min": 2,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w197842934",
+   "name": "Oásis Salinas Sea Resort",
+   "typ": "Hotel",
+   "lat": 16.59791,
+   "lon": -22.911358,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 111,
+     "fuss": {
+      "m": 156,
+      "min": 2,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11365995269",
+   "name": "MiraBela",
+   "typ": "Hotel",
+   "lat": 16.598445,
+   "lon": -22.905036,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelmirabela.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 152,
+     "fuss": {
+      "m": 166,
+      "min": 2,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w197842936",
+   "name": "Oásis Belorizonte",
+   "typ": "Hotel",
+   "lat": 16.597023,
+   "lon": -22.913457,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 112,
+     "fuss": {
+      "m": 171,
+      "min": 2,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6227822218",
+   "name": "MIRA BELA Les Alizés",
+   "typ": "Hotel",
+   "lat": 16.598505,
+   "lon": -22.904991,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 159,
+     "fuss": {
+      "m": 173,
+      "min": 2,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6237018731",
+   "name": "OURIL HOTEL JULIA",
+   "typ": "Hotel",
+   "lat": 16.598224,
+   "lon": -22.904103,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 139,
+     "fuss": {
+      "m": 177,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1960686339",
+   "name": "Aparthotel Santa Maria Beach",
+   "typ": "Hotel",
+   "lat": 16.59698,
+   "lon": -22.900517,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 81,
+     "fuss": {
+      "m": 181,
+      "min": 3,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6504673338",
+   "name": "ApartHotel Nautilus",
+   "typ": "Hotel",
+   "lat": 16.597206,
+   "lon": -22.900865,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.nautilusaparthotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 189,
+      "min": 3,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7132067189",
+   "name": "Casa Blu",
+   "typ": "Pension",
+   "lat": 16.598269,
+   "lon": -22.903456,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rua de Tarafe, 4110",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 177,
+     "fuss": {
+      "m": 206,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w533930761",
+   "name": "Budha Beach Hotel",
+   "typ": "Hotel",
+   "lat": 16.595968,
+   "lon": -22.895224,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.budhabeach.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 82,
+     "fuss": {
+      "m": 213,
+      "min": 3,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w241556664",
+   "name": "Surf House Hostel",
+   "typ": "Pension",
+   "lat": 16.59766,
+   "lon": -22.899039,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.booking.com/hotel/cv/surf-house-hostel.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 181,
+     "fuss": {
+      "m": 215,
+      "min": 3,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2080937485",
+   "name": "NHA Terra",
+   "typ": "Hotel",
+   "lat": 16.599126,
+   "lon": -22.907542,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 144,
+     "fuss": {
+      "m": 216,
+      "min": 3,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11482313360",
+   "name": "Casa Santa Maria",
+   "typ": "Hotel",
+   "lat": 16.597415,
+   "lon": -22.900453,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 117,
+     "fuss": {
+      "m": 224,
+      "min": 3,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6227893298",
+   "name": "Holiday B&B",
+   "typ": "Hotel",
+   "lat": 16.598851,
+   "lon": -22.904379,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.holidaycaboverde.net",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 203,
+     "fuss": {
+      "m": 248,
+      "min": 3,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w533930601",
+   "name": "Hilton Cabo Verde Sal Resort",
+   "typ": "Hotel",
+   "lat": 16.594663,
+   "lon": -22.916355,
+   "sterne": 5.0,
+   "marke": "Hilton",
+   "website": "https://www.hilton.com/en/hotels/sidcvhi-hilton-cabo-verde-sal-resort/",
+   "adresse": "Avenida dos Hoteis, 4111 Santa Maria",
+   "zimmer": "241",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 152,
+     "fuss": {
+      "m": 250,
+      "min": 3,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10773348214",
+   "name": "The Ocean Roof",
+   "typ": "Hotel",
+   "lat": 16.597747,
+   "lon": -22.900713,
+   "sterne": null,
+   "marke": null,
+   "website": "https://theoceanroof.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 134,
+     "fuss": {
+      "m": 252,
+      "min": 4,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w176793956",
+   "name": "Dunas de Sal",
+   "typ": "Hotel",
+   "lat": 16.595452,
+   "lon": -22.918005,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 296,
+     "fuss": {
+      "m": 321,
+      "min": 5,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12590061701",
+   "name": "Santa Maria Flats",
+   "typ": "Pension",
+   "lat": 16.597999,
+   "lon": -22.896981,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.booking.com/hotel/cv/santa-maria-flats.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 279,
+     "fuss": {
+      "m": 328,
+      "min": 4,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6985287085",
+   "name": "Blue Eagle Hotel",
+   "typ": "Hotel",
+   "lat": 16.598776,
+   "lon": -22.898793,
+   "sterne": null,
+   "marke": null,
+   "website": "https://blueeaglehotel.wixsite.com/homepage",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 300,
+     "fuss": {
+      "m": 337,
+      "min": 4,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6939062087",
+   "name": "Halos Casa Resort",
+   "typ": "Hotel",
+   "lat": 16.598792,
+   "lon": -22.913198,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 272,
+     "fuss": {
+      "m": 344,
+      "min": 5,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14352051601",
+   "name": "Ouril Hotel Pontão",
+   "typ": "Hotel",
+   "lat": 16.599803,
+   "lon": -22.908897,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 235,
+     "fuss": {
+      "m": 350,
+      "min": 5,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1047444435",
+   "name": "Hotel Riu Palace Santa Maria",
+   "typ": "Hotel",
+   "lat": 16.589185,
+   "lon": -22.923914,
+   "sterne": 5.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/en/hotel/cape-verde/island-of-sal/hotel-riu-palace-santa-maria/",
+   "adresse": "Cabocan Lote 2, Santa Maria",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 254,
+     "fuss": {
+      "m": 352,
+      "min": 5,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7348470036",
+   "name": "Aparthotel Misturod",
+   "typ": "Hotel",
+   "lat": 16.598808,
+   "lon": -22.900335,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 258,
+     "fuss": {
+      "m": 356,
+      "min": 5,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12508848621",
+   "name": "Casa Pau",
+   "typ": "Pension",
+   "lat": 16.598613,
+   "lon": -22.899346,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 261,
+     "fuss": {
+      "m": 356,
+      "min": 5,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w241960764",
+   "name": "Da Luz",
+   "typ": "Hotel",
+   "lat": 16.598472,
+   "lon": -22.900301,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 225,
+     "fuss": {
+      "m": 367,
+      "min": 5,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3813207457",
+   "name": "Hotel Central",
+   "typ": "Hotel",
+   "lat": 16.600026,
+   "lon": -22.905261,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rua das Salinas 139",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 313,
+     "fuss": {
+      "m": 376,
+      "min": 5,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w197842943",
+   "name": "ROBINSON Club Cabo Verde",
+   "typ": "Hotel",
+   "lat": 16.59318,
+   "lon": -22.917816,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.robinson.com/de/de/cluburlaub/kapverden/cabo-verde/club-details/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 154,
+     "fuss": {
+      "m": 378,
+      "min": 5,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11452098172",
+   "name": "Cabo Verde Palace",
+   "typ": "Hotel",
+   "lat": 16.596294,
+   "lon": -22.893954,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 162,
+     "fuss": {
+      "m": 388,
+      "min": 5,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6299577413",
+   "name": "Cà Teresa Santa Maria",
+   "typ": "Pension",
+   "lat": 16.599802,
+   "lon": -22.898316,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 421,
+     "fuss": {
+      "m": 455,
+      "min": 6,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w197842928",
+   "name": "VOI Vila do Farol Resort",
+   "typ": "Hotel",
+   "lat": 16.591669,
+   "lon": -22.91956,
+   "sterne": null,
+   "marke": null,
+   "website": "https://voihotels.com/en/hotels/voi-vila-do-farol-resort/hotel",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 186,
+     "fuss": {
+      "m": 455,
+      "min": 6,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2011439671",
+   "name": "Pentão",
+   "typ": "Hotel",
+   "lat": 16.600115,
+   "lon": -22.909035,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 272,
+     "fuss": {
+      "m": 467,
+      "min": 6,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12327699148",
+   "name": "Casa Bahia",
+   "typ": "Pension",
+   "lat": 16.600066,
+   "lon": -22.899182,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 422,
+     "fuss": {
+      "m": 544,
+      "min": 7,
+      "ziel": "Praia António Sousa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7055206085",
+   "name": "Xamedu Hotelaria",
+   "typ": "Hostel",
+   "lat": 16.601017,
+   "lon": -22.903512,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 456,
+     "fuss": {
+      "m": 566,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4127899217",
+   "name": "Porta do Vento",
+   "typ": "Hotel",
+   "lat": 16.601848,
+   "lon": -22.907276,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 447,
+     "fuss": {
+      "m": 576,
+      "min": 8,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w197842937",
+   "name": "Hotel Riu Funana",
+   "typ": "Hotel",
+   "lat": 16.594664,
+   "lon": -22.924091,
+   "sterne": 5.0,
+   "marke": "Riu Hotels & Resorts",
+   "website": "https://www.riu.com/en/hotel/cape-verde/island-of-sal/clubhotel-riu-funana/",
+   "adresse": "Cabocan Lote A2, A3, Santa Maria",
+   "zimmer": "572",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 744,
+     "fuss": {
+      "m": 883,
+      "min": 10,
+      "ziel": "Praia de Santa Maria"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,804 @@
+{
+ "anker": {
+  "id": "ibiza-platja-den-bossa",
+  "nische": "strand",
+  "name": "Platja d'en Bossa",
+  "ort": "Ibiza",
+  "ziel": "ibiza",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 38.885,
+   "lon": 1.405,
+   "gefunden": true,
+   "lat_osm": 38.884291,
+   "lon_osm": 1.405855,
+   "ziele": [
+    [
+     38.890154,
+     1.409418
+    ],
+    [
+     38.891249,
+     1.409905
+    ],
+    [
+     38.889187,
+     1.408822
+    ],
+    [
+     38.890774,
+     1.410019
+    ],
+    [
+     38.892636,
+     1.410962
+    ],
+    [
+     38.8851,
+     1.406657
+    ],
+    [
+     38.896929,
+     1.415783
+    ],
+    [
+     38.883298,
+     1.40532
+    ],
+    [
+     38.884291,
+     1.405855
+    ],
+    [
+     38.885313,
+     1.40708
+    ],
+    [
+     38.879778,
+     1.403846
+    ],
+    [
+     38.88062,
+     1.404259
+    ],
+    [
+     38.877228,
+     1.402796
+    ],
+    [
+     38.876462,
+     1.403506
+    ],
+    [
+     38.878869,
+     1.403601
+    ],
+    [
+     38.877972,
+     1.403471
+    ],
+    [
+     38.887865,
+     1.407924
+    ],
+    [
+     38.887014,
+     1.407333
+    ],
+    [
+     38.896929,
+     1.415783
+    ],
+    [
+     38.882314,
+     1.40512
+    ],
+    [
+     38.897276,
+     1.41702
+    ],
+    [
+     38.891967,
+     1.41085
+    ],
+    [
+     38.89548,
+     1.413931
+    ],
+    [
+     38.894544,
+     1.413211
+    ],
+    [
+     38.892889,
+     1.411671
+    ]
+   ],
+   "ziel_namen": [
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "",
+    "Platja d'en Bossa",
+    "",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa",
+    "Platja d'en Bossa"
+   ],
+   "strände": 3,
+   "osm_treffer": [
+    "Platja d'en Bossa",
+    "Platja de ses Figueretes"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:21Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w155723346",
+   "name": "The Ibiza Twins",
+   "typ": "Hotel",
+   "lat": 38.897321,
+   "lon": 1.415531,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.theibizatwiins.com",
+   "adresse": "Avinguda de Pere Matutes Noguera, 07800 Eivissa",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 49,
+     "fuss": {
+      "m": 11,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w290510985",
+   "name": "Grand Palladium White Island Resort & Spa",
+   "typ": "Hotel",
+   "lat": 38.878547,
+   "lon": 1.402396,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.palladiumhotelgroup.com/en/playa-den-bossa/grand-palladium-white-island/",
+   "adresse": "Carrer de la Ciutat de Palma, 07817 Sant Jordi de Ses Salines",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 110,
+     "fuss": {
+      "m": 39,
+      "min": 1,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w367104699",
+   "name": "The Unexpected Ibiza Hotel",
+   "typ": "Hotel",
+   "lat": 38.884091,
+   "lon": 1.404963,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.theushuaiaexperience.com/",
+   "adresse": "Carretera de Platja d'en Bossa, 07817 Sant Jordi de ses Salines",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 80,
+     "fuss": {
+      "m": 52,
+      "min": 1,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1271727787",
+   "name": "Dorado Ibiza",
+   "typ": "Hotel",
+   "lat": 38.890166,
+   "lon": 1.409053,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 32,
+     "fuss": {
+      "m": 65,
+      "min": 1,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w218268127",
+   "name": "Sal Rossa",
+   "typ": "Hotel",
+   "lat": 38.88975,
+   "lon": 1.408501,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.salrossa.com/",
+   "adresse": "Carrer de les Begonies 4, 07817 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 68,
+     "fuss": {
+      "m": 76,
+      "min": 1,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10126646470",
+   "name": "Los Escondidos Hotel",
+   "typ": "Hotel",
+   "lat": 38.888088,
+   "lon": 1.406394,
+   "sterne": null,
+   "marke": null,
+   "website": "https://losescondidosibiza.com/",
+   "adresse": "Carretera de Playa d’en Bossa, 07817 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 135,
+     "fuss": {
+      "m": 105,
+      "min": 1,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w367107109",
+   "name": "Bossamar",
+   "typ": "Hotel",
+   "lat": 38.885668,
+   "lon": 1.406278,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de sa Pobla 1, 07817",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 71,
+     "fuss": {
+      "m": 124,
+      "min": 2,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w457321900",
+   "name": "Ushuaïa Club",
+   "typ": "Hotel",
+   "lat": 38.884994,
+   "lon": 1.405366,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.theushuaiaexperience.com/",
+   "adresse": "Carretera de Platja d'en Bossa 10, 07817 Sant Jordi de ses Salines",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 89,
+     "fuss": {
+      "m": 139,
+      "min": 2,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1867671113",
+   "name": "Apartamentos Tur Palas",
+   "typ": "Pension",
+   "lat": 38.89005,
+   "lon": 1.40814,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 111,
+     "fuss": {
+      "m": 160,
+      "min": 2,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1274169509",
+   "name": "Migjorn",
+   "typ": "Hotel",
+   "lat": 38.890332,
+   "lon": 1.407695,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.migjornibiza.com/",
+   "adresse": "Carrer de les Begonies 12,14,18, Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 150,
+     "fuss": {
+      "m": 177,
+      "min": 2,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w322696899",
+   "name": "Torre del Mar",
+   "typ": "Hotel",
+   "lat": 38.897911,
+   "lon": 1.41728,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hoteltorredelmar.com/",
+   "adresse": "Carrer de Carles Roman Ferrer, 07800 Eivissa",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 74,
+     "fuss": {
+      "m": 187,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1247665985",
+   "name": "Vibra Algarb",
+   "typ": "Hotel",
+   "lat": 38.892658,
+   "lon": 1.409974,
+   "sterne": null,
+   "marke": "Vibra Hotels",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 86,
+     "fuss": {
+      "m": 213,
+      "min": 3,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1212728148",
+   "name": "FERGUS Style Bahamas",
+   "typ": "Hotel",
+   "lat": 38.880666,
+   "lon": 1.402472,
+   "sterne": 4.0,
+   "marke": "FERGUS Hotels",
+   "website": "https://www.fergushotels.com/en/fergus-style-bahamas",
+   "adresse": "Carretera de Platja d'en Bossa 2, 07817 Platja d'en Bossa",
+   "zimmer": "530",
+   "rollstuhl": "yes",
+   "hunde": "no",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 155,
+     "fuss": {
+      "m": 215,
+      "min": 3,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w367074178",
+   "name": "Vibra Mogambo",
+   "typ": "Hotel",
+   "lat": 38.891198,
+   "lon": 1.407246,
+   "sterne": null,
+   "marke": "Vibra Hotels",
+   "website": null,
+   "adresse": "Carrer de la Murtra 8, 07817 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 236,
+      "min": 3,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w330693841",
+   "name": "Vistamar II",
+   "typ": "Hotel",
+   "lat": 38.89393,
+   "lon": 1.408512,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Manuel de Falla 4, 07800 Eivissa",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 256,
+     "fuss": {
+      "m": 287,
+      "min": 4,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1247665984",
+   "name": "Hotel Garbi Ibiza",
+   "typ": "Hotel",
+   "lat": 38.891148,
+   "lon": 1.408717,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelgarbi-ibiza.com",
+   "adresse": "Carrer de la Murtra 5, 07817 Sant Josep de sa Talaia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 103,
+     "fuss": {
+      "m": 303,
+      "min": 4,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w513581299",
+   "name": "vibra mare nostrum",
+   "typ": "Hotel",
+   "lat": 38.896643,
+   "lon": 1.411913,
+   "sterne": 3.0,
+   "marke": "Vibra Hotels",
+   "website": null,
+   "adresse": "Avinguda de Pere Matutes Noguera 92, 07800 Eivissa",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 217,
+     "fuss": {
+      "m": 376,
+      "min": 5,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w457326741",
+   "name": "Grand Palladium Palace Ibiza Resort & Spa",
+   "typ": "Hotel",
+   "lat": 38.877152,
+   "lon": 1.400413,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de la Ciutat de Palma, 07817",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 206,
+     "fuss": {
+      "m": 398,
+      "min": 6,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4770886623",
+   "name": "ebano",
+   "typ": "Hotel",
+   "lat": 38.891605,
+   "lon": 1.405308,
+   "sterne": null,
+   "marke": null,
+   "website": "http://ebano.co.uk/en/apartments-ibiza-adress-and-location",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 391,
+     "fuss": {
+      "m": 436,
+      "min": 6,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1389270134",
+   "name": "Vibra Isola",
+   "typ": "Hotel",
+   "lat": 38.892214,
+   "lon": 1.405961,
+   "sterne": null,
+   "marke": "Vibra Hotels",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 358,
+     "fuss": {
+      "m": 442,
+      "min": 6,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1212363233",
+   "name": "Bon Sol Prestige",
+   "typ": "Hotel",
+   "lat": 38.892647,
+   "lon": 1.406258,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 352,
+     "fuss": {
+      "m": 452,
+      "min": 6,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1065726408",
+   "name": "The Site Hotel Ibiza",
+   "typ": "Hotel",
+   "lat": 38.882802,
+   "lon": 1.403957,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.thesitehotelibiza.com",
+   "adresse": "Carretera de Platja d'en Bossa, 07817 Sant Jordi de ses Salines",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 114,
+     "fuss": {
+      "m": 529,
+      "min": 7,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1388740794",
+   "name": "Hotel Can Bossa",
+   "typ": "Hotel",
+   "lat": 38.8948,
+   "lon": 1.40546,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.canbossa.com/",
+   "adresse": "Carrer de les Alzines 22, 07800 Eivissa",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:21Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 534,
+     "fuss": {
+      "m": 704,
+      "min": 9,
+      "ziel": "Platja d'en Bossa"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

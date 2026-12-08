@@ -1,0 +1,2348 @@
+{
+ "anker": {
+  "id": "mallorca-cala-millor",
+  "nische": "strand",
+  "name": "Cala Millor",
+  "ort": "Mallorca",
+  "ziel": "mallorca",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 39.597,
+   "lon": 3.384,
+   "gefunden": true,
+   "lat_osm": 39.596991,
+   "lon_osm": 3.384356,
+   "ziele": [
+    [
+     39.599378,
+     3.384959
+    ],
+    [
+     39.595739,
+     3.384278
+    ],
+    [
+     39.596991,
+     3.384356
+    ],
+    [
+     39.609972,
+     3.39036
+    ],
+    [
+     39.598068,
+     3.384625
+    ],
+    [
+     39.602406,
+     3.386233
+    ],
+    [
+     39.610174,
+     3.389973
+    ],
+    [
+     39.594706,
+     3.384365
+    ],
+    [
+     39.600384,
+     3.385211
+    ],
+    [
+     39.609285,
+     3.390479
+    ],
+    [
+     39.613344,
+     3.392366
+    ],
+    [
+     39.588325,
+     3.385507
+    ],
+    [
+     39.612518,
+     3.391694
+    ],
+    [
+     39.576173,
+     3.378745
+    ],
+    [
+     39.602406,
+     3.386233
+    ],
+    [
+     39.592898,
+     3.384654
+    ],
+    [
+     39.601281,
+     3.385427
+    ],
+    [
+     39.599217,
+     3.38522
+    ],
+    [
+     39.610844,
+     3.390773
+    ],
+    [
+     39.593785,
+     3.38446
+    ],
+    [
+     39.58745,
+     3.386394
+    ],
+    [
+     39.591348,
+     3.384898
+    ],
+    [
+     39.589596,
+     3.385198
+    ],
+    [
+     39.575609,
+     3.377767
+    ],
+    [
+     39.57641,
+     3.379946
+    ],
+    [
+     39.598129,
+     3.385142
+    ],
+    [
+     39.613344,
+     3.392366
+    ],
+    [
+     39.592726,
+     3.384986
+    ],
+    [
+     39.600115,
+     3.38558
+    ],
+    [
+     39.588552,
+     3.386052
+    ],
+    [
+     39.597151,
+     3.384901
+    ],
+    [
+     39.589518,
+     3.385765
+    ],
+    [
+     39.601081,
+     3.385743
+    ]
+   ],
+   "ziel_namen": [
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "",
+    "Platja de na Marins",
+    "Platja de Cala Millor",
+    "Platja de na Marins",
+    "Platja de sa Coma",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "Platja de sa Coma",
+    "Platja de sa Coma",
+    "Platja de Cala Millor",
+    "Platja de na Marins",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor",
+    "Platja de Cala Millor"
+   ],
+   "strände": 4,
+   "osm_treffer": [
+    "Platja de Cala Millor",
+    "Platja de na Marins",
+    "Platja de sa Coma"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:19Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n14214124622",
+   "name": "Hotel La Luna",
+   "typ": "Hotel",
+   "lat": 39.612693,
+   "lon": 3.391333,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 37,
+     "fuss": {
+      "m": 38,
+      "min": 1,
+      "ziel": "Platja de na Marins"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1033417556",
+   "name": "Ilusión Moreyo",
+   "typ": "Hotel",
+   "lat": 39.612898,
+   "lon": 3.391288,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 55,
+     "fuss": {
+      "m": 50,
+      "min": 1,
+      "ziel": "Platja de na Marins"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450269382",
+   "name": "Hipotels Hipocampo",
+   "typ": "Hotel",
+   "lat": 39.596927,
+   "lon": 3.383536,
+   "sterne": 4.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/hipocampo/",
+   "adresse": "Carrer Bonança 4, 07560 Cala Millor",
+   "zimmer": "204",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 71,
+     "fuss": {
+      "m": 58,
+      "min": 1,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450140111",
+   "name": "Meliá Cala Millor",
+   "typ": "Hotel",
+   "lat": 39.586777,
+   "lon": 3.385845,
+   "sterne": 4.0,
+   "marke": "Meliá Hotels & Resorts",
+   "website": "https://www.melia.com/es/hoteles/espana/mallorca/hotel-cala-millor-0709",
+   "adresse": "Carrer Castell 7, 07560 Cala Millor",
+   "zimmer": "171",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 88,
+     "fuss": {
+      "m": 58,
+      "min": 1,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229045552",
+   "name": "Verònica II",
+   "typ": "Hotel",
+   "lat": 39.599189,
+   "lon": 3.384152,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de la Primavera 3",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 71,
+      "min": 1,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w783886557",
+   "name": "Sur",
+   "typ": "Hotel",
+   "lat": 39.612701,
+   "lon": 3.390557,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 100,
+     "fuss": {
+      "m": 85,
+      "min": 1,
+      "ziel": "Platja de na Marins"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229045553",
+   "name": "Apmts Bikini",
+   "typ": "Pension",
+   "lat": 39.598632,
+   "lon": 3.384269,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 70,
+     "fuss": {
+      "m": 86,
+      "min": 1,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w206992274",
+   "name": "Protur Playa Cala Millor Hotel",
+   "typ": "Hotel",
+   "lat": 39.593252,
+   "lon": 3.38352,
+   "sterne": 4.0,
+   "marke": "Protur Hotels",
+   "website": "https://protur-hotels.com/hoteles-en-mallorca/protur-playa-cala-millor-hotel",
+   "adresse": "Carrer Platja de Cala Millor 1, 07560 Cala Millor",
+   "zimmer": "241",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 100,
+     "fuss": {
+      "m": 93,
+      "min": 1,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w229045570",
+   "name": "Hipotels Don Juan",
+   "typ": "Hotel",
+   "lat": 39.60009,
+   "lon": 3.384466,
+   "sterne": 3.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/donjuan/",
+   "adresse": "Polígon de la Mar, 07560",
+   "zimmer": "126",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 96,
+      "min": 1,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14226247648",
+   "name": "Marins Hotels - Naiya",
+   "typ": "Hotel",
+   "lat": 39.612962,
+   "lon": 3.390716,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 97,
+     "fuss": {
+      "m": 99,
+      "min": 1,
+      "ziel": "Platja de na Marins"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w480649440",
+   "name": "Voramar",
+   "typ": "Hotel",
+   "lat": 39.602045,
+   "lon": 3.385314,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 86,
+     "fuss": {
+      "m": 99,
+      "min": 1,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w480649441",
+   "name": "Senator Cala Millor",
+   "typ": "Hotel",
+   "lat": 39.601866,
+   "lon": 3.385092,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 71,
+     "fuss": {
+      "m": 109,
+      "min": 1,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450274761",
+   "name": "Don Juan",
+   "typ": "Hotel",
+   "lat": 39.600161,
+   "lon": 3.384276,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 84,
+     "fuss": {
+      "m": 114,
+      "min": 2,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450270028",
+   "name": "Biniamar",
+   "typ": "Hotel",
+   "lat": 39.597601,
+   "lon": 3.383263,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 116,
+     "fuss": {
+      "m": 116,
+      "min": 1,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450271709",
+   "name": "Anba-Romaní",
+   "typ": "Hotel",
+   "lat": 39.599112,
+   "lon": 3.383939,
+   "sterne": null,
+   "marke": "Bluesea",
+   "website": "https://www.blueseahotels.com/hoteles/mallorca/cala-millor/bluesea-anba-romani/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 92,
+     "fuss": {
+      "m": 133,
+      "min": 2,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450272559",
+   "name": "Verònica",
+   "typ": "Hotel",
+   "lat": 39.599625,
+   "lon": 3.38409,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 142,
+      "min": 2,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395904348",
+   "name": "Hipotels Bahía Cala Millor",
+   "typ": "Hotel",
+   "lat": 39.587139,
+   "lon": 3.385098,
+   "sterne": null,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/bahiacalamillor/",
+   "adresse": "Carrer Castell, 07560 Cala Millor",
+   "zimmer": "140",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 116,
+     "fuss": {
+      "m": 143,
+      "min": 2,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w783886333",
+   "name": "Levante",
+   "typ": "Hotel",
+   "lat": 39.61209,
+   "lon": 3.391204,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 63,
+     "fuss": {
+      "m": 145,
+      "min": 2,
+      "ziel": "Platja de na Marins"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450271706",
+   "name": "Universal Hotel Bikini",
+   "typ": "Hotel",
+   "lat": 39.598733,
+   "lon": 3.383563,
+   "sterne": 4.0,
+   "marke": "Universal Beach Hotels",
+   "website": "https://www.universalbeachhotels.com/hoteles/universal-hotel-bikini",
+   "adresse": "Carrer de les Caravel·les 9, 07560 Cala Millor",
+   "zimmer": "108",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 117,
+     "fuss": {
+      "m": 146,
+      "min": 2,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w478173520",
+   "name": "Sabina",
+   "typ": "Hotel",
+   "lat": 39.600966,
+   "lon": 3.384526,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sabinahotels.com/sabina.php",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 85,
+     "fuss": {
+      "m": 154,
+      "min": 2,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w159044616",
+   "name": "Hipotels Flamenco",
+   "typ": "Hotel",
+   "lat": 39.592384,
+   "lon": 3.383729,
+   "sterne": 4.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/flamenco/",
+   "adresse": "Avinguda de Sa Coma 13, 07560 Sant Llorenç des Cardassar",
+   "zimmer": "220",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 98,
+     "fuss": {
+      "m": 159,
+      "min": 2,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450270343",
+   "name": "Playa del Moro",
+   "typ": "Hotel",
+   "lat": 39.598035,
+   "lon": 3.383626,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 86,
+     "fuss": {
+      "m": 162,
+      "min": 2,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w207004633",
+   "name": "Hipotels Hipocampo Playa",
+   "typ": "Hotel",
+   "lat": 39.589329,
+   "lon": 3.38439,
+   "sterne": 4.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/hipocampoplaya/",
+   "adresse": "Avinguda de Sa Coma 45, 07560 Cala Millor",
+   "zimmer": "204",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 75,
+     "fuss": {
+      "m": 164,
+      "min": 2,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w239791322",
+   "name": "Atolón",
+   "typ": "Hotel",
+   "lat": 39.607809,
+   "lon": 3.389866,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 172,
+     "fuss": {
+      "m": 171,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9866393247",
+   "name": "Hotel Cala Bona",
+   "typ": "Hotel",
+   "lat": 39.61413,
+   "lon": 3.391097,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 139,
+     "fuss": {
+      "m": 179,
+      "min": 2,
+      "ziel": "Platja de na Marins"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w144073774",
+   "name": "Hipotels Mercedes",
+   "typ": "Hotel",
+   "lat": 39.594043,
+   "lon": 3.383276,
+   "sterne": 4.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/mercedes/",
+   "adresse": "Avinguda de Sa Coma 1, 07560 Cala Millor",
+   "zimmer": "96",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 105,
+     "fuss": {
+      "m": 184,
+      "min": 2,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w207004998",
+   "name": "Hipotels Dunas Cala Millor",
+   "typ": "Hotel",
+   "lat": 39.588585,
+   "lon": 3.384551,
+   "sterne": 4.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/dunascalamillor/",
+   "adresse": "Avinguda de Sa Coma 47, 07560 Sant Llorenç des Cardassar",
+   "zimmer": "100",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 87,
+     "fuss": {
+      "m": 190,
+      "min": 2,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w279441904",
+   "name": "Amàrac",
+   "typ": "Hotel",
+   "lat": 39.600491,
+   "lon": 3.38476,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 40,
+     "fuss": {
+      "m": 199,
+      "min": 3,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w573470018",
+   "name": "Girasol",
+   "typ": "Hotel",
+   "lat": 39.598685,
+   "lon": 3.382296,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 211,
+     "fuss": {
+      "m": 209,
+      "min": 3,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450260246",
+   "name": "Bahía del Este",
+   "typ": "Hotel",
+   "lat": 39.595314,
+   "lon": 3.3821,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 193,
+     "fuss": {
+      "m": 226,
+      "min": 3,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450274763",
+   "name": "Protur Atalaya Apartamentos",
+   "typ": "Hotel",
+   "lat": 39.600442,
+   "lon": 3.383015,
+   "sterne": 3.0,
+   "marke": "Protur Hotels",
+   "website": null,
+   "adresse": "Carrer del Sol Naixent, 07560 Cala Millor",
+   "zimmer": "78",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 226,
+      "min": 3,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w173146539",
+   "name": "Cala Bona",
+   "typ": "Hotel",
+   "lat": 39.61422,
+   "lon": 3.39064,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 177,
+     "fuss": {
+      "m": 227,
+      "min": 3,
+      "ziel": "Platja de na Marins"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w558735383",
+   "name": "La Pinta",
+   "typ": "Hotel",
+   "lat": 39.599469,
+   "lon": 3.382827,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 183,
+     "fuss": {
+      "m": 237,
+      "min": 3,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w783898632",
+   "name": "Cabot Cap de Mar Spa",
+   "typ": "Hotel",
+   "lat": 39.610892,
+   "lon": 3.39003,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.cabot-hotels.com/es/hoteles/cala-bona/cabot-cap-de-mar-spa/",
+   "adresse": "Passeig Maritim de Cala Bona 5, 07559 Son Servera",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 239,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w207006358",
+   "name": "Hipotels Bahía Grande",
+   "typ": "Hotel",
+   "lat": 39.587633,
+   "lon": 3.384126,
+   "sterne": 4.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/bahiagrande/",
+   "adresse": "Carrer Castell 1, 07560 Cala Millor",
+   "zimmer": "159",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 141,
+     "fuss": {
+      "m": 245,
+      "min": 3,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w558735384",
+   "name": "Bluesea Cala Millor",
+   "typ": "Hotel",
+   "lat": 39.599167,
+   "lon": 3.382531,
+   "sterne": 3.0,
+   "marke": "Bluesea Hotels",
+   "website": "https://www.blueseahotels.com/hoteles/destinos/mallorca/cala-millor/bluesea-cala-millor",
+   "adresse": "Carrer de les Caravel·les 4, 07560 Cala Millor",
+   "zimmer": "208",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 209,
+     "fuss": {
+      "m": 247,
+      "min": 3,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450187436",
+   "name": "Cala Nau",
+   "typ": "Hotel",
+   "lat": 39.592266,
+   "lon": 3.382194,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 222,
+     "fuss": {
+      "m": 269,
+      "min": 3,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w38083873",
+   "name": "Hipotels Cala Millor Park",
+   "typ": "Hotel",
+   "lat": 39.594256,
+   "lon": 3.381946,
+   "sterne": 4.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/calamillorpark/",
+   "adresse": "Carrer de s'Estanyol 1, 07560 Cala Millor",
+   "zimmer": "205",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 213,
+     "fuss": {
+      "m": 274,
+      "min": 3,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w783886332",
+   "name": "Levante Park",
+   "typ": "Hotel",
+   "lat": 39.612245,
+   "lon": 3.390511,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 106,
+     "fuss": {
+      "m": 292,
+      "min": 4,
+      "ziel": "Platja de na Marins"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9471659618",
+   "name": "allsun Hotel",
+   "typ": "Hotel",
+   "lat": 39.595099,
+   "lon": 3.381578,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 242,
+     "fuss": {
+      "m": 293,
+      "min": 4,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2476559582",
+   "name": "Villa Miel",
+   "typ": "Hotel",
+   "lat": 39.596005,
+   "lon": 3.381557,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de la Llum 14, 07560 Cala Millor",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 235,
+     "fuss": {
+      "m": 300,
+      "min": 4,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450260252",
+   "name": "Castell de Mar",
+   "typ": "Hotel",
+   "lat": 39.596296,
+   "lon": 3.383039,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 123,
+     "fuss": {
+      "m": 311,
+      "min": 4,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450228061",
+   "name": "Morito",
+   "typ": "Hotel",
+   "lat": 39.597577,
+   "lon": 3.381783,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 230,
+     "fuss": {
+      "m": 320,
+      "min": 4,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450139080",
+   "name": "Hipotels Hipocampo Palace",
+   "typ": "Hotel",
+   "lat": 39.590486,
+   "lon": 3.381848,
+   "sterne": 5.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/hipocampopalace/",
+   "adresse": "Carrer de s'Estanyol 13, 07560 Cala Millor",
+   "zimmer": "203",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 278,
+     "fuss": {
+      "m": 336,
+      "min": 4,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450260244",
+   "name": "La Santa María",
+   "typ": "Hotel",
+   "lat": 39.595571,
+   "lon": 3.380893,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 291,
+     "fuss": {
+      "m": 339,
+      "min": 5,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9908083319",
+   "name": "Marins Beach Club",
+   "typ": "Hotel",
+   "lat": 39.592079,
+   "lon": 3.381866,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 256,
+     "fuss": {
+      "m": 345,
+      "min": 4,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450201992",
+   "name": "La Santa María Playa",
+   "typ": "Hotel",
+   "lat": 39.596276,
+   "lon": 3.381,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 287,
+     "fuss": {
+      "m": 356,
+      "min": 5,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w580375916",
+   "name": "Talaiot",
+   "typ": "Hotel",
+   "lat": 39.605179,
+   "lon": 3.387881,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 339,
+     "fuss": {
+      "m": 368,
+      "min": 5,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w479482149",
+   "name": "Vista Blava",
+   "typ": "Hotel",
+   "lat": 39.603719,
+   "lon": 3.38219,
+   "sterne": null,
+   "marke": "Elegance Hotels",
+   "website": null,
+   "adresse": "Carrer de ses planes, Cala Millor",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 376,
+     "fuss": {
+      "m": 429,
+      "min": 6,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450202665",
+   "name": "Apmts La Santa María",
+   "typ": "Hotel",
+   "lat": 39.596663,
+   "lon": 3.379837,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 389,
+     "fuss": {
+      "m": 430,
+      "min": 6,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w416910572",
+   "name": "Globales Cala Bona",
+   "typ": "Hotel",
+   "lat": 39.610778,
+   "lon": 3.389004,
+   "sterne": 4.0,
+   "marke": "Globales",
+   "website": "https://www.globales.com/en/hotels/spain/majorca/cala-bona/globales-cala-bona/",
+   "adresse": "Carrer del Lliri, 07559 Cala Bona",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 107,
+     "fuss": {
+      "m": 457,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1061994113",
+   "name": "Hipotels Said",
+   "typ": "Hotel",
+   "lat": 39.596932,
+   "lon": 3.381297,
+   "sterne": 4.0,
+   "marke": "Hipotels",
+   "website": "https://www.hipotels.com/en/hotels/said/",
+   "adresse": "Avinguda del Bon Temps 23, 07560 Cala Millor",
+   "zimmer": "187",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 262,
+     "fuss": {
+      "m": 458,
+      "min": 6,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w665434269",
+   "name": "Bonamar",
+   "typ": "Hotel",
+   "lat": 39.606655,
+   "lon": 3.388356,
+   "sterne": null,
+   "marke": "Protur",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 344,
+     "fuss": {
+      "m": 469,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1084137149",
+   "name": "Sol i Mar",
+   "typ": "Hotel",
+   "lat": 39.609881,
+   "lon": 3.389139,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer de Na Llambies 57",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 469,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5193792321",
+   "name": "Protur Alicia Hotel",
+   "typ": "Hotel",
+   "lat": 39.609097,
+   "lon": 3.389817,
+   "sterne": 4.0,
+   "marke": "Protur Hotels",
+   "website": "https://protur-hotels.com/en/hotels-in-majorca/protur-alicia-hotel",
+   "adresse": "Carrer de na Llambies 26, 07559 Cala Bona",
+   "zimmer": "170",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 60,
+     "fuss": {
+      "m": 470,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w482721614",
+   "name": "BLUESEA Don Jaime",
+   "typ": "Hotel",
+   "lat": 39.605847,
+   "lon": 3.386049,
+   "sterne": 3.0,
+   "marke": "BLUESEA Hotels",
+   "website": "https://www.blueseahotels.com/hoteles/destinos/mallorca/cala-millor/bluesea-don-jaime",
+   "adresse": "Carrer de Sa Jordana 20, 07560 Cala Millor",
+   "zimmer": "120",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 383,
+     "fuss": {
+      "m": 481,
+      "min": 6,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w665434268",
+   "name": "Sabina Playa",
+   "typ": "Hotel",
+   "lat": 39.606313,
+   "lon": 3.388002,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 393,
+     "fuss": {
+      "m": 515,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w444534529",
+   "name": "Cala Millor Garden Hotel",
+   "typ": "Hotel",
+   "lat": 39.593631,
+   "lon": 3.380707,
+   "sterne": 4.0,
+   "marke": "Garden Hotels",
+   "website": "https://www.gardenhotels.com/en/cala-millor-garden-hotel/",
+   "adresse": "Carrer d'en Cristòfol Colom 71, 07560 Cala Millor",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 322,
+     "fuss": {
+      "m": 524,
+      "min": 7,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w763075839",
+   "name": "Marins Playa",
+   "typ": "Hotel",
+   "lat": 39.607339,
+   "lon": 3.387936,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 307,
+     "fuss": {
+      "m": 565,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w499433840",
+   "name": "Orient Beach",
+   "typ": "Hotel",
+   "lat": 39.579813,
+   "lon": 3.375463,
+   "sterne": null,
+   "marke": "Allsun",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 493,
+     "fuss": {
+      "m": 594,
+      "min": 8,
+      "ziel": "Platja de sa Coma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w478952735",
+   "name": "Mar Blau",
+   "typ": "Hotel",
+   "lat": 39.58574,
+   "lon": 3.379812,
+   "sterne": null,
+   "marke": "Allsun",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 566,
+     "fuss": {
+      "m": 622,
+      "min": 8,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w478952737",
+   "name": "Rosella",
+   "typ": "Hotel",
+   "lat": 39.58493,
+   "lon": 3.379891,
+   "sterne": null,
+   "marke": "Allsun",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 612,
+     "fuss": {
+      "m": 658,
+      "min": 9,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w362789263",
+   "name": "Welikehotel Millor Sol",
+   "typ": "Hotel",
+   "lat": 39.605711,
+   "lon": 3.380794,
+   "sterne": 3.0,
+   "marke": "Welikehotel",
+   "website": "https://www.welikehotel.com/hoteles/welikehotel-millor-sol/",
+   "adresse": "Avinguda Joan Servera Camps, 07560 Son Servera",
+   "zimmer": "112",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 593,
+     "fuss": {
+      "m": 669,
+      "min": 9,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w375768580",
+   "name": "Welikehotel Tropicana",
+   "typ": "Hotel",
+   "lat": 39.60437,
+   "lon": 3.380223,
+   "sterne": 4.0,
+   "marke": "Welike",
+   "website": "https://www.welikehotel.com/hoteles/welikehotel-tropicana",
+   "adresse": "Carrer de les Flors, 07560 Son Servera",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 559,
+     "fuss": {
+      "m": 679,
+      "min": 9,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w678090058",
+   "name": "Protur Badia Park",
+   "typ": "Hotel",
+   "lat": 39.580101,
+   "lon": 3.374458,
+   "sterne": 4.0,
+   "marke": "Protur Hotels",
+   "website": "https://protur-hotels.com/hoteles-en-mallorca/protur-badia-park-aparthotel/",
+   "adresse": "Avinguda de ses Palmeres 6, 07560 Sant Llorenç des Cardassar",
+   "zimmer": "230",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 571,
+     "fuss": {
+      "m": 698,
+      "min": 9,
+      "ziel": "Platja de sa Coma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w444544103",
+   "name": "Garbí Cala Millor",
+   "typ": "Hotel",
+   "lat": 39.591503,
+   "lon": 3.377199,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 657,
+     "fuss": {
+      "m": 783,
+      "min": 10,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w496373876",
+   "name": "Protur Floriana Resort",
+   "typ": "Hotel",
+   "lat": 39.613045,
+   "lon": 3.386632,
+   "sterne": 3.0,
+   "marke": "Protur Hotels",
+   "website": "https://protur-hotels.com/hoteles-en-mallorca/protur-floriana-resort-aparthotel/",
+   "adresse": "C/. Ses Joanetes, 07560 Cala Bona",
+   "zimmer": "630",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 429,
+     "fuss": {
+      "m": 793,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w753062750",
+   "name": "Club Simó",
+   "typ": "Hotel",
+   "lat": 39.603069,
+   "lon": 3.37904,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Carrer dels Ametlers 24",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 582,
+     "fuss": {
+      "m": 798,
+      "min": 11,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10216507891",
+   "name": "Protur Bahía Azul Apartamentos",
+   "typ": "Hotel",
+   "lat": 39.611505,
+   "lon": 3.384719,
+   "sterne": 3.0,
+   "marke": "Protur Hotels",
+   "website": "https://protur-hotels.com/hoteles-en-mallorca/protur-bahia-azul-apartamentos/",
+   "adresse": "Carrer Iris, 07560 Cala Bona",
+   "zimmer": "44",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 474,
+     "fuss": {
+      "m": 816,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3549360293",
+   "name": "Protur Sa Coma Playa Hotel & Spa",
+   "typ": "Hotel",
+   "lat": 39.580906,
+   "lon": 3.377883,
+   "sterne": 4.0,
+   "marke": "Protur Hotels",
+   "website": "https://protur-hotels.com/hoteles-en-mallorca/protur-sa-coma-playa-hotel-spa",
+   "adresse": "carrer dels Xiprers, 07560 Sa Coma",
+   "zimmer": "320",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 530,
+     "fuss": {
+      "m": 883,
+      "min": 12,
+      "ziel": "Platja de sa Coma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w374333536",
+   "name": "Protur Sarafi Park",
+   "typ": "Hotel",
+   "lat": 39.581564,
+   "lon": 3.375668,
+   "sterne": 4.0,
+   "marke": "Protur Hotels",
+   "website": "https://protur-hotels.com/hoteles-en-mallorca/protur-safari-park-aparthotel",
+   "adresse": "Carrer de les Liles, 07560 Sa Coma",
+   "zimmer": "630",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 655,
+     "fuss": {
+      "m": 921,
+      "min": 12,
+      "ziel": "Platja de sa Coma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w430445918",
+   "name": "Ciudad Laurel",
+   "typ": "Hotel",
+   "lat": 39.608263,
+   "lon": 3.383727,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 576,
+     "fuss": {
+      "m": 942,
+      "min": 13,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w723746434",
+   "name": "Protur Biomar Sensatori Resort",
+   "typ": "Hotel",
+   "lat": 39.582207,
+   "lon": 3.37897,
+   "sterne": 5.0,
+   "marke": "Protur Hotels",
+   "website": "https://www.proturbiomargranhotel.com/",
+   "adresse": "Carrer dels Baladres, 07560 Sa Coma",
+   "zimmer": "350",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 650,
+     "fuss": {
+      "m": 961,
+      "min": 13,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w630138288",
+   "name": "Safari Park",
+   "typ": "Hotel",
+   "lat": 39.581758,
+   "lon": 3.37525,
+   "sterne": null,
+   "marke": "Proturhotels",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 689,
+     "fuss": {
+      "m": 1018,
+      "min": 14,
+      "ziel": "Platja de sa Coma"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10216521647",
+   "name": "Restaurante Residencia Son Floriana",
+   "typ": "Hotel",
+   "lat": 39.611612,
+   "lon": 3.384037,
+   "sterne": null,
+   "marke": "Protur Hotels",
+   "website": "https://protur-hotels.com/hoteles-en-mallorca/residencia-son-floriana-restaurante/",
+   "adresse": "Avenida Magnolia, 07550 Cala Bona",
+   "zimmer": "8",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 533,
+     "fuss": {
+      "m": 1019,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w450355312",
+   "name": "Holiday Village Majorca (Protur Monte Safari)",
+   "typ": "Hotel",
+   "lat": 39.598111,
+   "lon": 3.368794,
+   "sterne": null,
+   "marke": "First Choice Holiday Villages",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1339,
+     "fuss": {
+      "m": 1690,
+      "min": 23,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11472416569",
+   "name": "Casa Primavera",
+   "typ": "Hostel",
+   "lat": 39.607505,
+   "lon": 3.368073,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:19Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1640,
+     "fuss": {
+      "m": 2054,
+      "min": 27,
+      "ziel": "Platja de Cala Millor"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

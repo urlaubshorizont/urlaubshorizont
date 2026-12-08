@@ -557,6 +557,24 @@ def linie_im_rechteck(pts, x0, y0, x1, y1):
     return [t for t in teile if len(t) >= 2]
 
 
+def bis_zum_rand(k, x0, y0, x1, y1):
+    """Küstenlinien enden manchmal knapp vor dem Bildrand (Abruf endet am Datenausschnitt).
+    Liegt ein offenes Ende nahe am Rand, die Linie gerade bis über den Rand verlängern."""
+    if len(k) < 2 or k[0] == k[-1]:
+        return k
+    grenze = max(x1 - x0, y1 - y0) * 0.06
+
+    def raus(p):
+        x, y = p
+        if not (x0 < x < x1 and y0 < y < y1):
+            return None
+        abst = [(x - x0, (x0 - 1, y)), (x1 - x, (x1 + 1, y)), (y - y0, (x, y0 - 1)), (y1 - y, (x, y1 + 1))]
+        d, q = min(abst)
+        return q if d <= grenze else None
+    a, b = raus(k[0]), raus(k[-1])
+    return ([a] if a else []) + list(k) + ([b] if b else [])
+
+
 def meer_flaechen(kueste, x0, y0, x1, y1):
     """Meer aus Küstenlinien (Land links, Meer rechts). Gibt (Meer-Polygone, Inseln, Hintergrund ist Meer) zurück
     oder None, wenn die Linien nicht sauber am Rand enden (dann nur Linie zeichnen)."""
@@ -578,10 +596,13 @@ def meer_flaechen(kueste, x0, y0, x1, y1):
     U = 2 * (w + h)
     offen, inseln = [], []
     for k in kueste:
+        if len(k) < 4 and math.hypot(k[0][0] - k[-1][0], k[0][1] - k[-1][1]) <= eps * 10:
+            continue   # winzige geschlossene Ringe (Felsen aus 2 Punkten) ohne Fläche
         if len(k) >= 4 and math.hypot(k[0][0] - k[-1][0], k[0][1] - k[-1][1]) <= eps * 10:
             if all(x0 <= x <= x1 and y0 <= y <= y1 for x, y in k):
                 inseln.append(k)
                 continue
+        k = bis_zum_rand(k, x0, y0, x1, y1)
         for teil in linie_im_rechteck(k, x0, y0, x1, y1):
             te, tx = t_von(teil[0]), t_von(teil[-1])
             if te is None or tx is None:
@@ -660,6 +681,12 @@ def grund_svg(r, grund):
             teile.append(f'<path fill="{MEER}" d="{"".join(pfad_m(p, zu_m) for p in polys)}"/>')
         if inseln:
             teile.append(f'<path fill="{LAND}" d="{"".join(pfad_m(p, zu_m) for p in inseln)}"/>')
+    # Meer noch einmal über die Grünflächen legen (Schutzgebiete reichen oft ins Meer), Inseln als Löcher
+    meer_teile = []
+    if meer is not None and (meer[0] or meer[2]):
+        polys, inseln, alles_meer = meer
+        d = (f"M0 0H{W}V{H}H0Z" if alles_meer else "") + "".join(pfad_m(p, zu_m) for p in polys + inseln)
+        meer_teile = [f'<path fill="{MEER}" fill-rule="evenodd" d="{d}"/>']
     for name, (art, farbe, breite) in GRUND_STIL.items():
         feat = e.get(name) or []
         if not feat:
@@ -667,6 +694,8 @@ def grund_svg(r, grund):
         if art == "flaeche":
             d = "".join(pfad(ring, zu) + "Z" for feld in feat for ring in feld)
             teile.append(f'<path fill="{farbe}" fill-rule="evenodd" d="{d}"/>')
+            if name == "gruen" and meer_teile:
+                teile += meer_teile   # Schutzgebiete reichen oft ins Meer: Meer über Grün legen
             continue
         d = "".join(pfad(l, zu) for l in feat)
         if art == "strasse":

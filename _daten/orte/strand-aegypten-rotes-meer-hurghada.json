@@ -852,33 +852,6 @@
    ]
   },
   {
-   "id": "osm-r21259425",
-   "name": "سيجل بيتش ريزورت",
-   "typ": "Hotel",
-   "lat": 27.215604,
-   "lon": 33.84038,
-   "sterne": 4.0,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": "yes",
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-08T12:12Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 108,
-     "fuss": {
-      "m": 108,
-      "min": 1
-     },
-     "auto": null
-    }
-   ]
-  },
-  {
    "id": "osm-n13977719562",
    "name": "Hurghada porto view",
    "typ": "Hotel",
@@ -927,33 +900,6 @@
      "fuss": {
       "m": 111,
       "min": 1
-     },
-     "auto": null
-    }
-   ]
-  },
-  {
-   "id": "osm-w99771311",
-   "name": "منتجع جيفتون آزور",
-   "typ": "Hotel",
-   "lat": 27.184022,
-   "lon": 33.828265,
-   "sterne": 3.0,
-   "marke": null,
-   "website": "https://www.azurhospitality.com/",
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-08T12:12Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 143,
-     "fuss": {
-      "m": 118,
-      "min": 2
      },
      "auto": null
     }
@@ -1035,33 +981,6 @@
      "luftlinie_m": 188,
      "fuss": {
       "m": 132,
-      "min": 2
-     },
-     "auto": null
-    }
-   ]
-  },
-  {
-   "id": "osm-n14241377301",
-   "name": "Сиагулл новый",
-   "typ": "Motel",
-   "lat": 27.215963,
-   "lon": 33.839786,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-08T12:12Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 149,
-     "fuss": {
-      "m": 138,
       "min": 2
      },
      "auto": null

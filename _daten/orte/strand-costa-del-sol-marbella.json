@@ -1,0 +1,1113 @@
+{
+ "anker": {
+  "id": "costa-del-sol-marbella",
+  "nische": "strand",
+  "name": "Marbella",
+  "ort": "Costa del Sol",
+  "ziel": "costa-del-sol",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 36.508,
+   "lon": -4.885,
+   "gefunden": true,
+   "lat_osm": 36.506731,
+   "lon_osm": -4.88462,
+   "ziele": [
+    [
+     36.507065,
+     -4.882231
+    ],
+    [
+     36.507142,
+     -4.880692
+    ],
+    [
+     36.506925,
+     -4.883362
+    ],
+    [
+     36.506948,
+     -4.886085
+    ],
+    [
+     36.507009,
+     -4.887332
+    ],
+    [
+     36.507079,
+     -4.890621
+    ],
+    [
+     36.506471,
+     -4.903706
+    ],
+    [
+     36.506476,
+     -4.903586
+    ],
+    [
+     36.507382,
+     -4.894432
+    ],
+    [
+     36.507698,
+     -4.879041
+    ],
+    [
+     36.506799,
+     -4.88112
+    ],
+    [
+     36.506973,
+     -4.894225
+    ],
+    [
+     36.507382,
+     -4.896115
+    ],
+    [
+     36.50636,
+     -4.889892
+    ],
+    [
+     36.506414,
+     -4.906441
+    ],
+    [
+     36.50619,
+     -4.908089
+    ],
+    [
+     36.507215,
+     -4.897405
+    ],
+    [
+     36.506997,
+     -4.896927
+    ],
+    [
+     36.506767,
+     -4.882511
+    ],
+    [
+     36.506936,
+     -4.892089
+    ],
+    [
+     36.506731,
+     -4.88462
+    ],
+    [
+     36.506917,
+     -4.899828
+    ],
+    [
+     36.506636,
+     -4.901273
+    ],
+    [
+     36.508156,
+     -4.877619
+    ]
+   ],
+   "ziel_namen": [
+    "Playa de Venus",
+    "Playa de Venus",
+    "Playa de Venus",
+    "Playa de Venus",
+    "Playa de Venus",
+    "Playa del Faro",
+    "Playa de la Fontanilla",
+    "Playa de la Fontanilla",
+    "Playa de la Fontanilla",
+    "Playa de la Bajadilla",
+    "Playa de Venus",
+    "Playa de la Fontanilla",
+    "Playa de la Fontanilla",
+    "Playa del Faro",
+    "Playa de la Fontanilla",
+    "Playa de la Fontanilla",
+    "Playa de la Fontanilla",
+    "Playa de la Fontanilla",
+    "Playa de Venus",
+    "Playa del Faro",
+    "Playa de Venus",
+    "Playa de la Fontanilla",
+    "Playa de la Fontanilla",
+    "Playa de la Bajadilla"
+   ],
+   "strände": 7,
+   "osm_treffer": [
+    "Playa de Casablanca",
+    "Playa de Venus",
+    "Playa de la Bajadilla",
+    "Playa de la Fontanilla",
+    "Playa del Cable",
+    "Playa del Faro"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:49Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w177186332",
+   "name": "Aparthotel Puerto Azul",
+   "typ": "Hotel",
+   "lat": 36.507673,
+   "lon": -4.894087,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 45,
+     "fuss": {
+      "m": 47,
+      "min": 1,
+      "ziel": "Playa de la Fontanilla"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r2366834",
+   "name": "Apartamentos Marina mariola",
+   "typ": "Hostel",
+   "lat": 36.507004,
+   "lon": -4.90375,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.marinamariola.com/es/inicio",
+   "adresse": "Pepe Carletón 1, 29602 Marbella",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 59,
+     "fuss": {
+      "m": 93,
+      "min": 1,
+      "ziel": "Playa de la Fontanilla"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9311340670",
+   "name": "Amàre Beach",
+   "typ": "Hotel",
+   "lat": 36.508237,
+   "lon": -4.881168,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.amarehotels.com/amare-marbella",
+   "adresse": "Avenida de Severo Ochoa 25, 29601 Marbella",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 129,
+     "fuss": {
+      "m": 130,
+      "min": 2,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w518873226",
+   "name": "Hotel Lima",
+   "typ": "Hotel",
+   "lat": 36.50818,
+   "lon": -4.887328,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 130,
+     "fuss": {
+      "m": 152,
+      "min": 2,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w110534448",
+   "name": "Hapimag Marbella",
+   "typ": "Hotel",
+   "lat": 36.507734,
+   "lon": -4.897038,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 66,
+     "fuss": {
+      "m": 173,
+      "min": 2,
+      "ziel": "Playa de la Fontanilla"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w473906368",
+   "name": "Hotel El Fuerte",
+   "typ": "Hotel",
+   "lat": 36.507392,
+   "lon": -4.884581,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 74,
+     "fuss": {
+      "m": 179,
+      "min": 2,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9282711252",
+   "name": "Lucero 12",
+   "typ": "Hotel",
+   "lat": 36.508854,
+   "lon": -4.881,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hostalluceromarbella.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 192,
+     "fuss": {
+      "m": 180,
+      "min": 2,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w518872231",
+   "name": "El Faro",
+   "typ": "Hotel",
+   "lat": 36.508506,
+   "lon": -4.890052,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 167,
+     "fuss": {
+      "m": 202,
+      "min": 3,
+      "ziel": "Playa del Faro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w981628228",
+   "name": "Pensión Juan",
+   "typ": "Pension",
+   "lat": 36.508793,
+   "lon": -4.88157,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 200,
+     "fuss": {
+      "m": 242,
+      "min": 3,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w981628192",
+   "name": "Hostal Tak",
+   "typ": "Pension",
+   "lat": 36.508412,
+   "lon": -4.881843,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 154,
+     "fuss": {
+      "m": 256,
+      "min": 3,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w965931756",
+   "name": "Hotel El Rodeo",
+   "typ": "Hotel",
+   "lat": 36.509235,
+   "lon": -4.887123,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 248,
+     "fuss": {
+      "m": 270,
+      "min": 4,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w981249966",
+   "name": "Hostal La Estrella",
+   "typ": "Pension",
+   "lat": 36.508344,
+   "lon": -4.882255,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hostallaestrella.es",
+   "adresse": "Calle San Cristóbal 36, 29601",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 142,
+     "fuss": {
+      "m": 283,
+      "min": 4,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w982965536",
+   "name": "Hostal La Luna",
+   "typ": "Pension",
+   "lat": 36.509164,
+   "lon": -4.881266,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 231,
+     "fuss": {
+      "m": 298,
+      "min": 4,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w981628201",
+   "name": "Hostal San Ramón",
+   "typ": "Pension",
+   "lat": 36.508856,
+   "lon": -4.88184,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 202,
+     "fuss": {
+      "m": 305,
+      "min": 4,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5603806036",
+   "name": "Ona Princesa Playa",
+   "typ": "Hotel",
+   "lat": 36.507355,
+   "lon": -4.883006,
+   "sterne": null,
+   "marke": "Ona Hotels & Apartments",
+   "website": "https://www.onahotels.com/apart-hotel-princesa-playa-marbella.html",
+   "adresse": "Paseo Maritimo, 29602 Marbella",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 57,
+     "fuss": {
+      "m": 306,
+      "min": 4,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w981545620",
+   "name": "La Pilarica",
+   "typ": "Pension",
+   "lat": 36.508615,
+   "lon": -4.882131,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 173,
+     "fuss": {
+      "m": 311,
+      "min": 4,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w177824158",
+   "name": "Hotel Sultán",
+   "typ": "Hotel",
+   "lat": 36.509271,
+   "lon": -4.900923,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 279,
+     "fuss": {
+      "m": 327,
+      "min": 4,
+      "ziel": "Playa de la Fontanilla"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w966398021",
+   "name": "Hotel Finlandia",
+   "typ": "Hotel",
+   "lat": 36.508845,
+   "lon": -4.888908,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 248,
+     "fuss": {
+      "m": 330,
+      "min": 4,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r12926655",
+   "name": "Hotel San Cristóbal",
+   "typ": "Hotel",
+   "lat": 36.50935,
+   "lon": -4.885909,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelsancristobal.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 268,
+     "fuss": {
+      "m": 372,
+      "min": 5,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w981628203",
+   "name": "Hostal Berlín",
+   "typ": "Pension",
+   "lat": 36.50904,
+   "lon": -4.881812,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 223,
+     "fuss": {
+      "m": 376,
+      "min": 5,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12625579801",
+   "name": "The Town House Marbella",
+   "typ": "Hotel",
+   "lat": 36.509173,
+   "lon": -4.883805,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle de Alderete 7, 29601",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 253,
+     "fuss": {
+      "m": 404,
+      "min": 5,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1405106345",
+   "name": "Hotel Senator Marbella Spa",
+   "typ": "Hotel",
+   "lat": 36.509993,
+   "lon": -4.903931,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 392,
+     "fuss": {
+      "m": 425,
+      "min": 6,
+      "ziel": "Playa de la Fontanilla"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1017774360",
+   "name": "Hotel Baviera",
+   "typ": "Hotel",
+   "lat": 36.510766,
+   "lon": -4.890048,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 413,
+     "fuss": {
+      "m": 484,
+      "min": 6,
+      "ziel": "Playa del Faro"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12669535302",
+   "name": "The Old House",
+   "typ": "Hotel",
+   "lat": 36.50968,
+   "lon": -4.883131,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 302,
+     "fuss": {
+      "m": 502,
+      "min": 7,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w393873182",
+   "name": "Guadalpin",
+   "typ": "Hotel",
+   "lat": 36.509557,
+   "lon": -4.907381,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 359,
+     "fuss": {
+      "m": 506,
+      "min": 7,
+      "ziel": "Playa de la Fontanilla"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w932193151",
+   "name": "Hostal El Castillo",
+   "typ": "Hotel",
+   "lat": 36.510588,
+   "lon": -4.883938,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 411,
+     "fuss": {
+      "m": 540,
+      "min": 7,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395277496",
+   "name": "Ona Marbella Inn",
+   "typ": "Hotel",
+   "lat": 36.510984,
+   "lon": -4.889629,
+   "sterne": null,
+   "marke": "Ona Hotels & Apartments",
+   "website": "https://www.onahotels.com/apart-hotel-marbella-inn.html",
+   "adresse": "Calle de Juan Ramón Jiménez, 29601 Marbella",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 443,
+     "fuss": {
+      "m": 581,
+      "min": 8,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w962569516",
+   "name": "Hotel Don Alfredo",
+   "typ": "Hotel",
+   "lat": 36.511573,
+   "lon": -4.883843,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 519,
+     "fuss": {
+      "m": 631,
+      "min": 8,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w474084257",
+   "name": "Hotel Gran Meliá Don Pepe",
+   "typ": "Hotel",
+   "lat": 36.507452,
+   "lon": -4.902831,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gran-melia-don-pepe.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 128,
+     "fuss": {
+      "m": 679,
+      "min": 9,
+      "ziel": "Playa de la Fontanilla"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r12928064",
+   "name": "La morada más hermosa",
+   "typ": "Hotel",
+   "lat": 36.511694,
+   "lon": -4.885135,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 535,
+     "fuss": {
+      "m": 715,
+      "min": 10,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r19430144",
+   "name": "La Villa Marbella",
+   "typ": "Hotel",
+   "lat": 36.512128,
+   "lon": -4.885024,
+   "sterne": null,
+   "marke": null,
+   "website": "https://lavillamarbella.com/",
+   "adresse": "Calle Principe 10, 29600 Marbella",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 584,
+     "fuss": {
+      "m": 847,
+      "min": 11,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w126306608",
+   "name": "Albergue Juvenil Marbella",
+   "typ": "Hostel",
+   "lat": 36.514536,
+   "lon": -4.885458,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 846,
+     "fuss": {
+      "m": 1102,
+      "min": 15,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1021111860",
+   "name": "Club Med Magna Marbella",
+   "typ": "Hotel",
+   "lat": 36.52536,
+   "lon": -4.891968,
+   "sterne": null,
+   "marke": "Club Med",
+   "website": null,
+   "adresse": "Calle Padre Paco Ostos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2011,
+     "fuss": {
+      "m": 2359,
+      "min": 31,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w678606541",
+   "name": "Hotel Villa San Fransisco",
+   "typ": "Hotel",
+   "lat": 36.523929,
+   "lon": -4.883433,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelvsf.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:49Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1829,
+     "fuss": {
+      "m": 2652,
+      "min": 35,
+      "ziel": "Playa de Venus"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}
