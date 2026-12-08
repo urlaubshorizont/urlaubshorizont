@@ -40,19 +40,5 @@
   "pos": "center 55%",
   "quelle": "Wikimedia Commons",
   "seite": "https://commons.wikimedia.org/wiki/File:Ostseekai,_Kiel,_MSC_Poesia-3520.jpg"
- },
- "start": {
-  "abruf": "2026-12-08T12:42Z",
-  "alt": "Bunter Wegweiser am Strand mit Entfernungen zu Städten wie Istanbul, Dubai und Paris",
-  "bild_url": "https://images.pexels.com/photos/6585307/pexels-photo-6585307.jpeg?cs=srgb&fm=jpg&w=2400",
-  "fotograf": "Roman Odintsov",
-  "fotograf_url": "https://www.pexels.com/de-de/@roman-odintsov/",
-  "gross": "bilder/start-1800.webp",
-  "klein": "bilder/start-900.webp",
-  "lizenz": "Pexels-Lizenz",
-  "lizenz_url": "https://www.pexels.com/de-de/lizenz/",
-  "pos": "center 45%",
-  "quelle": "Pexels",
-  "seite": "https://www.pexels.com/de-de/foto/meer-strand-sand-ufer-6585307/"
  }
 }

@@ -403,7 +403,8 @@ def buchen_link(h, ort):
 
 
 # ---------------------------------------------------------------- Karte (SVG, ohne externe Kacheln)
-def karte(o, hotels):
+def karten_rahmen(o, hotels):
+    """Ausschnitt und Projektion der Karte. Wird auch von pipeline/kartengrund.py genutzt (gleicher Ausschnitt)."""
     W, H = 640, 440
     pts = [p for p in o["punkte"] if p.get("gefunden")]
     lat0 = sum(p["lat_osm"] for p in pts) / len(pts)
@@ -423,7 +424,21 @@ def karte(o, hotels):
 
     def px(x, y):
         return W / 2 + (x - cx) * s, H / 2 - (y - cy) * s
+
+    def bbox(rand=0.0):
+        """(süd, west, nord, ost) des Ausschnitts, rand = Zuschlag je Seite als Anteil."""
+        hx, hy = W / 2 / s * (1 + rand), H / 2 / s * (1 + rand)
+        return (lat0 + (cy - hy) / ky, lon0 + (cx - hx) / kx, lat0 + (cy + hy) / ky, lon0 + (cx + hx) / kx)
+    return {"W": W, "H": H, "s": s, "pts": pts, "alle": alle, "xy": xy, "px": px, "bbox": bbox,
+            "breite_m": W / s}
+
+
+def karte(o, hotels, grund=None):
+    r = karten_rahmen(o, hotels)
+    W, H, s, pts, alle, xy, px = r["W"], r["H"], r["s"], r["pts"], r["alle"], r["xy"], r["px"]
     teile = [f'<rect width="{W}" height="{H}" fill="#F3F6F7"/>']
+    if grund:
+        teile.append(f'<image href="{grund}" x="0" y="0" width="{W}" height="{H}"/>')
     farbe = FARBE.get(o["a"]["nische"], "#2C6966")
     # Entfernungsringe um den ersten Punkt
     p0 = px(*xy(pts[0]["lat_osm"], pts[0]["lon_osm"]))
@@ -444,8 +459,9 @@ def karte(o, hotels):
                      f'<text x="{x + 12:.1f}" y="{y + 4:.1f}" font-size="12" font-weight="700" fill="#0F2D3F" font-family="system-ui, sans-serif" paint-order="stroke" stroke="#F3F6F7" stroke-width="3">{E(p["name"])}</text>')
     svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Lageskizze: {E(o["a"]["name"])} und die {len(hotels)} nächsten Unterkünfte">'
            + "".join(teile) + "</svg>")
-    return (f'<figure class="karte">{svg}<figcaption>Lageskizze, nicht maßstabsgetreu im Detail. Ringe: Luftlinie. '
-            f'Kartendaten © OpenStreetMap-Mitwirkende.</figcaption></figure>')
+    unter = ("Ringe: Luftlinie. Kartendaten © OpenStreetMap-Mitwirkende (ODbL)." if grund else
+             "Lageskizze, nicht maßstabsgetreu im Detail. Ringe: Luftlinie. Kartendaten © OpenStreetMap-Mitwirkende.")
+    return f'<figure class="karte">{svg}<figcaption>{unter}</figcaption></figure>'
 
 
 # ---------------------------------------------------------------- Finder-Seite
