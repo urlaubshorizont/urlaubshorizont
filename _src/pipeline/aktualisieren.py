@@ -18,6 +18,11 @@ import time
 import urllib.parse
 import urllib.request
 
+# Windows-Konsole kann Namen wie „Hersonissos“ in Griechisch nicht ausgeben: immer UTF-8, sonst bricht der Lauf ab
+for _s in (sys.stdout, sys.stderr):
+    if hasattr(_s, "reconfigure"):
+        _s.reconfigure(encoding="utf-8", errors="replace")
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.dirname(HERE)
 ROOT = os.path.dirname(SRC)
