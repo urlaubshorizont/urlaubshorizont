@@ -1,11 +1,11 @@
 # Grundeinstellungen der Website. Logik steht in build.py, Nischen in nischen.py.
 SITE = {
-    "name": "Urlaubshorizont",
-    "domain": "urlaubshorizont.de",
-    "url": "https://urlaubshorizont.de",
+    "name": "Urlaubsweiser",
+    "domain": "urlaubsweiser.de",
+    "url": "https://urlaubsweiser.de",
     "claim": "Hotels für den Anlass: Flughafen, Kreuzfahrt, Konzert und Messe",
     "autor": "Steffen",           # Vorname in Texten; voller Name nur im Impressum
-    "email": "info@urlaubshorizont.de",
+    "email": "info@urlaubsweiser.de",
     "pinterest": "",              # Profil-Link, leer = kein Link
     "pinterest_verify": "",       # Meta-Tag-Code von Pinterest zur Domain-Bestätigung
     # Google-Tag (Tag Manager). Lädt NUR nach Einwilligung im Banner (TDDDG § 25). Leer = kein Tag, kein Banner.

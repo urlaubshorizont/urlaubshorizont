@@ -23,7 +23,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATEI = os.path.join(ROOT, "_daten", "bilder.json")
-UA = "urlaubshorizont.de-bilder/1.0 (+https://urlaubshorizont.de)"
+UA = "urlaubsweiser.de-bilder/1.0 (+https://urlaubsweiser.de)"
 
 
 def main():

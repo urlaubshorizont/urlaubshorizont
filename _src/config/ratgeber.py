@@ -159,7 +159,7 @@ Bewertungen, Versicherung und die Shuttlezeiten bei der Rückkehr.</p>
     },
     {
         "slug": "wie-wege-berechnet-werden",
-        "titel": "Wie die Geh- und Fahrzeiten auf Urlaubshorizont berechnet werden",
+        "titel": "Wie die Geh- und Fahrzeiten auf Urlaubsweiser berechnet werden",
         "kurz": "Datenquellen, Rechenweg und Grenzen der angezeigten Wege und Zeiten.",
         "nische": None,
         "stand": "Dezember 2026",

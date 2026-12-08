@@ -25,7 +25,7 @@ sys.path.insert(0, os.path.join(SRC, "config"))
 from nischen import ANKER, NISCHEN, WEGE  # noqa: E402
 
 OUT = os.path.join(ROOT, "_daten", "orte")
-UA = "urlaubshorizont.de-datenlauf/1.0 (+https://urlaubshorizont.de)"
+UA = "urlaubsweiser.de-datenlauf/1.0 (+https://urlaubsweiser.de)"
 OVERPASS = ["https://overpass-api.de/api/interpreter",
             "https://overpass.private.coffee/api/interpreter",
             "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]

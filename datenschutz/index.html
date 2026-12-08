@@ -20,7 +20,7 @@ document.querySelectorAll("[data-einwilligung]").forEach(function(x){x.addEventL
 });})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datenschutz | Urlaubshorizont</title>
+<title>Datenschutz | Urlaubsweiser</title>
 <meta name="description" content="Datenschutzerklärung">
 <meta name="robots" content="noindex, nofollow">
 <style>html.gate body>*:not(#gate){display:none!important}
@@ -34,7 +34,7 @@ function ok(){try{return localStorage.getItem(K)===H}catch(e){return false}}
 if(ok())return;var d=document.documentElement;d.classList.add("gate");
 document.addEventListener("DOMContentLoaded",function(){
 var f=document.createElement("form");f.id="gate";
-f.innerHTML='<h1>Urlaubshorizont</h1><p>Diese Seite ist noch in Vorbereitung.</p>'+
+f.innerHTML='<h1>Urlaubsweiser</h1><p>Diese Seite ist noch in Vorbereitung.</p>'+
 '<label for="gate-pw">Passwort</label><input id="gate-pw" type="password" autocomplete="current-password" required>'+
 '<button type="submit">Weiter</button><p class="err" role="alert"></p>';
 document.body.prepend(f);var i=f.querySelector("input");i.focus();
@@ -43,19 +43,19 @@ crypto.subtle.digest("SHA-256",new TextEncoder().encode(i.value)).then(function(
 var x=Array.from(new Uint8Array(b)).map(function(n){return n.toString(16).padStart(2,"0")}).join("");
 if(x===H){try{localStorage.setItem(K,H)}catch(e){}d.classList.remove("gate");f.remove();}
 else{f.querySelector(".err").textContent="Falsches Passwort.";i.select();}});});});})();</script>
-<link rel="canonical" href="https://urlaubshorizont.de/datenschutz/">
+<link rel="canonical" href="https://urlaubsweiser.de/datenschutz/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Urlaubshorizont">
-<meta property="og:title" content="Datenschutz | Urlaubshorizont">
+<meta property="og:site_name" content="Urlaubsweiser">
+<meta property="og:title" content="Datenschutz | Urlaubsweiser">
 <meta property="og:description" content="Datenschutzerklärung">
-<meta property="og:url" content="https://urlaubshorizont.de/datenschutz/">
+<meta property="og:url" content="https://urlaubsweiser.de/datenschutz/">
 <meta property="og:locale" content="de_DE">
 
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="theme-color" content="#0F2D3F">
 <style>
-/* Urlaubshorizont: Systemschrift, blauer Kopf, Boxen mit Icon je Anlass, Linien in Tabellen.
+/* Urlaubsweiser: Systemschrift, blauer Kopf, Boxen mit Icon je Anlass, Linien in Tabellen.
    Farben aus dem Logo: Tiefsee-Tinte, Seegras, Leuchtfeuer-Magenta (nur für Buchungslinks). */
 :root {
   --bg: #fff;
@@ -101,7 +101,7 @@ header.site, footer.site .innen, main > section:not(.band), .band > .innen { wid
 .kopfleiste { background: var(--head); }
 header.site { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .8rem 0; }
 .brand { display: block; line-height: 0; }
-.brand img { height: 2.1rem; width: auto; }
+.brand img { height: 2.4rem; width: auto; }
 header.site nav { display: flex; gap: 1.4rem; flex-wrap: wrap; font-size: .95rem; }
 header.site nav a { color: #dfe8ed; text-decoration: none; padding: .25rem 0; }
 header.site nav a:hover { color: #fff; }
@@ -255,7 +255,7 @@ footer.site .note { color: #a9bcc7; }
 <body class="n-none">
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <div class="kopfleiste"><header class="site">
-  <a class="brand" href="../"><img src="../logo/logo-hell.svg" alt="Urlaubshorizont" width="190" height="35"></a>
+  <a class="brand" href="../"><img src="../logo/logo-hell.svg" alt="Urlaubsweiser" width="167" height="38"></a>
   <nav aria-label="Hauptnavigation"><a href="../reiseziele/">Reiseziele</a><a href="../hotels-nach-anlass/">Hotels nach Anlass</a><a href="../ratgeber/">Ratgeber</a><a href="../ueber-mich/">Über mich</a></nav>
 </header></div>
 <main id="inhalt">
@@ -263,7 +263,7 @@ footer.site .note { color: #a9bcc7; }
 <section class="plain prose legal">
   <h1>Datenschutzerklärung</h1>
   <h2>Verantwortlicher</h2>
-  <p>Verantwortlich ist der Betreiber dieser Website. Name und Anschrift findest du im <a href="../impressum/">Impressum</a>. E-Mail: <a href="mailto:info@urlaubshorizont.de">info@urlaubshorizont.de</a></p>
+  <p>Verantwortlich ist der Betreiber dieser Website. Name und Anschrift findest du im <a href="../impressum/">Impressum</a>. E-Mail: <a href="mailto:info@urlaubsweiser.de">info@urlaubsweiser.de</a></p>
   <h2>Hosting</h2>
   <p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., USA. Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Daten, insbesondere die IP-Adresse, Datum und Uhrzeit des Zugriffs sowie Browserinformationen, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt in einer sicheren und zuverlässigen Bereitstellung der Website. Dabei kann eine Übermittlung in die USA stattfinden. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert; die Übermittlung stützt sich auf den Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).</p>
   <h2>Schriften und Karten</h2>
@@ -292,7 +292,7 @@ footer.site .note { color: #a9bcc7; }
 <footer class="site"><div class="innen">
   <div class="foot-grid">
     <div>
-      <p class="foot-brand"><img src="../logo/logo-hell.svg" alt="Urlaubshorizont" width="173" height="32"></p>
+      <p class="foot-brand"><img src="../logo/logo-hell.svg" alt="Urlaubsweiser" width="141" height="32"></p>
       <p class="note">Hotels für den Anlass: Flughafen, Kreuzfahrt, Konzert und Messe.</p>
       <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de. Fotos bereitgestellt von <a href="https://www.pexels.com" rel="noopener">Pexels</a> (Photos provided by Pexels).</p>
     </div>
@@ -306,8 +306,8 @@ footer.site .note { color: #a9bcc7; }
       
     </nav>
   </div>
-  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Bei einer Buchung darüber erhält Urlaubshorizont eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
-  <p class="copy">© 2026 Urlaubshorizont</p>
+  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Bei einer Buchung darüber erhält Urlaubsweiser eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
+  <p class="copy">© 2026 Urlaubsweiser</p>
 </div></footer>
 
 <div class="consent" id="consent" role="dialog" aria-labelledby="consent-h" hidden>

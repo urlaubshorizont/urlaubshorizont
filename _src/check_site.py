@@ -1,4 +1,4 @@
-"""Website-Check für urlaubshorizont.de (nur Python-Standardbibliothek).
+"""Website-Check für urlaubsweiser.de (nur Python-Standardbibliothek).
 
 Prüft:
   1. Pflichtseiten: Start, Über mich, Impressum, Datenschutz
@@ -37,7 +37,7 @@ import build  # noqa: E402  (nur Funktionen/Daten, kein Bau)
 
 PARTNER = build.PARTNER_DOMAINS + ("awin1.com", "dpbolvw.net", "anrdoezrs.net", "jdoqocy.com", "kqzyfj.com", "tkqlhce.com")
 
-UA = "urlaubshorizont-website-check/1.0 (+https://urlaubshorizont.de)"
+UA = "urlaubsweiser-website-check/1.0 (+https://urlaubsweiser.de)"
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):

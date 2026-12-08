@@ -1,4 +1,4 @@
-/* Urlaubshorizont: Systemschrift, blauer Kopf, Boxen mit Icon je Anlass, Linien in Tabellen.
+/* Urlaubsweiser: Systemschrift, blauer Kopf, Boxen mit Icon je Anlass, Linien in Tabellen.
    Farben aus dem Logo: Tiefsee-Tinte, Seegras, Leuchtfeuer-Magenta (nur für Buchungslinks). */
 :root {
   --bg: #fff;
@@ -44,7 +44,7 @@ header.site, footer.site .innen, main > section:not(.band), .band > .innen { wid
 .kopfleiste { background: var(--head); }
 header.site { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .8rem 0; }
 .brand { display: block; line-height: 0; }
-.brand img { height: 2.1rem; width: auto; }
+.brand img { height: 2.4rem; width: auto; }
 header.site nav { display: flex; gap: 1.4rem; flex-wrap: wrap; font-size: .95rem; }
 header.site nav a { color: #dfe8ed; text-decoration: none; padding: .25rem 0; }
 header.site nav a:hover { color: #fff; }

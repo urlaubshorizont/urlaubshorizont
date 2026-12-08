@@ -1,4 +1,4 @@
-# urlaubshorizont.de
+# urlaubsweiser.de
 
 Hotels für den Anlass: am Flughafen, vor der Kreuzfahrt, nahe Arenen und Messen. Statische Website auf GitHub Pages,
 erzeugt aus offenen Daten (OpenStreetMap) mit berechneten Wegen.

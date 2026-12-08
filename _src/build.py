@@ -1,4 +1,4 @@
-"""Erzeugt die Website urlaubshorizont.de aus Konfiguration (_src/config/) und Daten (_daten/orte/).
+"""Erzeugt die Website urlaubsweiser.de aus Konfiguration (_src/config/) und Daten (_daten/orte/).
 
 Aufruf (im Projektordner):  python _src/build.py
 Daten vorher holen/aktualisieren:  python _src/pipeline/aktualisieren.py
@@ -199,7 +199,7 @@ function ok(){try{return localStorage.getItem(K)===H}catch(e){return false}}
 if(ok())return;var d=document.documentElement;d.classList.add("gate");
 document.addEventListener("DOMContentLoaded",function(){
 var f=document.createElement("form");f.id="gate";
-f.innerHTML='<h1>Urlaubshorizont</h1><p>Diese Seite ist noch in Vorbereitung.</p>'+
+f.innerHTML='<h1>Urlaubsweiser</h1><p>Diese Seite ist noch in Vorbereitung.</p>'+
 '<label for="gate-pw">Passwort</label><input id="gate-pw" type="password" autocomplete="current-password" required>'+
 '<button type="submit">Weiter</button><p class="err" role="alert"></p>';
 document.body.prepend(f);var i=f.querySelector("input");i.focus();
@@ -310,7 +310,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None, farbe=None
 <body class="n-{farbe or active or 'none'}">
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <div class="kopfleiste"><header class="site">
-  <a class="brand" href="{root}"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="190" height="35"></a>
+  <a class="brand" href="{root}"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="167" height="38"></a>
   <nav aria-label="Hauptnavigation">{nav}</nav>
 </header></div>
 <main id="inhalt">
@@ -319,7 +319,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None, farbe=None
 <footer class="site"><div class="innen">
   <div class="foot-grid">
     <div>
-      <p class="foot-brand"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="173" height="32"></p>
+      <p class="foot-brand"><img src="{root}logo/logo-hell.svg" alt="{SITE['name']}" width="141" height="32"></p>
       <p class="note">{E(SITE['claim'])}.</p>
       <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de.{PEXELS}</p>
     </div>
@@ -333,7 +333,7 @@ def page(path, title, desc, body, active="", index=True, jsonld=None, farbe=None
       {pin}
     </nav>
   </div>
-  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Bei einer Buchung darüber erhält Urlaubshorizont eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
+  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Bei einer Buchung darüber erhält Urlaubsweiser eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
   <p class="copy">© {SITE['year']} {SITE['name']}</p>
 </div></footer>
 {CONSENT_HTML if gtag else ""}
@@ -686,7 +686,7 @@ def baue_start(orte, aktive):
 def baue_textseiten():
     about = f'<section class="plain prose"><h1>Über mich</h1>{texte.UEBER_MICH}<h2>Kontakt</h2><p><a href="mailto:{SITE["email"]}">{SITE["email"]}</a></p></section>'
     write("ueber-mich/index.html", page("ueber-mich/index.html", f"Über mich | {SITE['name']}",
-          "Wer hinter Urlaubshorizont steckt, welche Datenquellen genutzt werden und wie verglichen wird.", about, "about"))
+          "Wer hinter Urlaubsweiser steckt, welche Datenquellen genutzt werden und wie verglichen wird.", about, "about"))
     weiterleitung("ueber-uns/index.html", f"{SITE['url']}/ueber-mich/", "Diese Seite heißt jetzt „Über mich“.")
 
     imp = f"""

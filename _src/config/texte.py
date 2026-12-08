@@ -44,7 +44,7 @@ METHODE_KURZ = ("So entsteht der Vergleich: Alle Unterkünfte stammen aus OpenSt
                 "eingetragen sind. Preise folgen, sobald die Partnerdaten angebunden sind.")
 
 UEBER_MICH = """
-<p class="lead">Ich bin Steffen und betreibe Urlaubshorizont nebenbei. Wenn ich vor einem Flug, einer Kreuzfahrt
+<p class="lead">Ich bin Steffen und betreibe Urlaubsweiser nebenbei. Wenn ich vor einem Flug, einer Kreuzfahrt
 oder einem Konzert ein Hotel suche, will ich vor allem wissen, wie weit es bis zum Ziel ist. Genau das zeigt diese Seite.</p>
 <h2>Wie verglichen wird</h2>
 <p>Jede Seite gehört zu einem festen Ort: einem Flughafen, einem Kreuzfahrtterminal, einer Arena oder einem Messegelände.

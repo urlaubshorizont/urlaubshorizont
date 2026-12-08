@@ -1,4 +1,4 @@
-"""Erzeugt alle Logo-Dateien von Urlaubshorizont (Richtung „Seekarte“).
+"""Erzeugt alle Logo-Dateien von Urlaubsweiser (Entwurf B: freistehender Wegweiser mit Sonne und Reiseweg).
 
 Aufruf (im Projektordner):  python _src/make_logo.py
 Braucht: pip install fonttools brotli uharfbuzz pillow
@@ -12,8 +12,8 @@ Ausgabe (veröffentlicht):
   apple-touch-icon.png       180 × 180 für Handy-Startbildschirme
 Ausgabe (privat): _agent/fonts/*.ttf für die Pin-Grafiken.
 
-Der Schriftzug ist in Pfade umgewandelt: Das Logo sieht überall gleich aus,
-auch wo die Schrift nicht installiert ist.
+Schriftzug: Atkinson Hyperlegible Bold (SIL Open Font License), in Pfade umgewandelt, damit das Logo
+überall gleich aussieht. „Urlaubs“ in Dunkelblau, „weiser“ in Magenta.
 """
 import io
 import math
@@ -29,25 +29,39 @@ from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 FONTS = os.path.join(ROOT, "fonts")
+NAME = "Urlaubsweiser"
 
-# Farben Richtung „Seekarte“
-PAPER, INK, SHALLOW, LIGHT, LIGHT_ON_DARK = "#F4F7F6", "#0F2D3F", "#BFD9E6", "#A8235F", "#E0679B"
+PAPER, INK, MAG, MAG_HELL = "#F4F7F6", "#0F2D3F", "#A8235F", "#E0679B"
+
+# ---------------------------------------------------------------- Zeichen (Raster 64 × 64)
+# Pfosten, oberes Schild nach rechts (Dunkelblau), unteres Schild nach links (Magenta), Sonne oben rechts,
+# Sockel und ein gestrichelter Reiseweg, der zum Wegweiser führt.
+PFOSTEN = (29.75, 8, 34.25, 56)
+SCHILD_OBEN = [(12, 14), (42, 14), (48, 20.5), (42, 27), (12, 27)]
+SCHILD_UNTEN = [(52, 32), (22, 32), (16, 38.5), (22, 45), (52, 45)]
+SONNE = (52, 10, 5.5)
+SOCKEL = (22, 57, 42, 57)
+WEG = ((6, 58), (18, 58), (20, 48), (32, 52))
 
 
-# ---------------------------------------------------------------- Zeichen
-def mark_svg(fg=INK, bg=PAPER, sea=SHALLOW, sun=LIGHT, waves=2, stroke=3.0, cid="c"):
-    """Kreis mit Horizontlinie, halber Sonne (Leuchtfeuer-Magenta) und Tiefenlinien."""
-    wave_d = ["M2 45 q7.5 -3.2 15 0 t15 0 t15 0 t15 0", "M2 53 q7.5 -3.2 15 0 t15 0 t15 0 t15 0"][:waves]
-    wave = "".join(
-        f'<path d="{d}" fill="none" stroke="{fg}" stroke-width="{1.6 if waves == 2 else 2.6}" '
-        f'stroke-linecap="round"{" opacity=\".55\"" if i else ""}/>' for i, d in enumerate(wave_d))
-    sea_rect = f'<rect x="0" y="36" width="64" height="28" fill="{sea}"/>' if sea else ""
-    return (f'<clipPath id="{cid}"><circle cx="32" cy="32" r="28.5"/></clipPath>'
-            f'<circle cx="32" cy="32" r="30" fill="{bg}"/>'
-            f'<g clip-path="url(#{cid})">{sea_rect}{wave}</g>'
-            f'<path d="M21 36 A11 11 0 0 1 43 36 Z" fill="{sun}"/>'
-            f'<line x1="3" y1="36" x2="61" y2="36" stroke="{fg}" stroke-width="{stroke}"/>'
-            f'<circle cx="32" cy="32" r="30" fill="none" stroke="{fg}" stroke-width="{stroke}"/>')
+def mark_svg(fg=INK, akzent=MAG, weg=True):
+    x0, y0, x1, y1 = PFOSTEN
+    pts = lambda P: " ".join(f"{x:g},{y:g}" for x, y in P)
+    (a, b_, c, d) = WEG
+    w = (f'<path d="M{a[0]} {a[1]} C {b_[0]} {b_[1]}, {c[0]} {c[1]}, {d[0]} {d[1]}" fill="none" stroke="{fg}" '
+         f'stroke-width="2.4" stroke-dasharray="3 3" stroke-linecap="round" opacity=".6"/>') if weg else ""
+    return (w + f'<circle cx="{SONNE[0]}" cy="{SONNE[1]}" r="{SONNE[2]}" fill="{akzent}"/>'
+            f'<rect x="{x0}" y="{y0}" width="{x1 - x0:g}" height="{y1 - y0:g}" rx="1.2" fill="{fg}"/>'
+            f'<polygon points="{pts(SCHILD_OBEN)}" fill="{fg}"/>'
+            f'<polygon points="{pts(SCHILD_UNTEN)}" fill="{akzent}"/>'
+            f'<line x1="{SOCKEL[0]}" y1="{SOCKEL[1]}" x2="{SOCKEL[2]}" y2="{SOCKEL[3]}" stroke="{fg}" '
+            f'stroke-width="3" stroke-linecap="round"/>')
+
+
+def favicon_svg():
+    """Für 16 px: helle runde Fläche (auch in dunklen Tabs sichtbar), ohne Reiseweg, Formen etwas größer."""
+    return (f'<rect width="64" height="64" rx="14" fill="{PAPER}"/>'
+            f'<g transform="translate(32 33) scale(1.08) translate(-32 -33)">{mark_svg(weg=False)}</g>')
 
 
 def svg_doc(w, h, inner, title):
@@ -56,10 +70,10 @@ def svg_doc(w, h, inner, title):
 
 
 # ---------------------------------------------------------------- Schriftzug
-def brygada_600():
-    f = TTFont(os.path.join(FONTS, "brygada-1918-latin-wght-normal.woff2"))
+def atkinson_bold():
+    f = TTFont(os.path.join(FONTS, "atkinson-hyperlegible-latin-700-normal.woff2"))
     f.flavor = None
-    return instantiateVariableFont(f, {"wght": 600})
+    return f
 
 
 def text_paths(font, text, size):
@@ -102,64 +116,74 @@ def mark_png(size, pad=0.0, bg=None):
     S = size * k
     img = Image.new("RGBA", (S, S), bg or (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    inner = S * (1 - 2 * pad)
+    u = S * (1 - 2 * pad) / 64
     off = S * pad
-    u = inner / 64  # 1 Einheit des 64er-Rasters
 
     def P(x, y):
         return (off + x * u, off + y * u)
 
-    # Kreisfläche
-    d.ellipse([P(2, 2), P(62, 62)], fill=PAPER)
-    # Meer (nur innerhalb des Kreises): Maske
-    sea = Image.new("RGBA", (S, S), (0, 0, 0, 0))
-    sd = ImageDraw.Draw(sea)
-    sd.rectangle([P(0, 36), P(64, 64)], fill=SHALLOW)
-    for i, y0 in enumerate((45, 53)):
-        pts = [P(2 + t, y0 - 1.6 * math.sin(math.pi * t / 15)) for t in [j * 0.25 for j in range(0, 241)]]
-        col = INK if i == 0 else "#7A94A3"
-        sd.line(pts, fill=col, width=max(1, round(1.6 * u)), joint="curve")
-    mask = Image.new("L", (S, S), 0)
-    ImageDraw.Draw(mask).ellipse([P(3.5, 3.5), P(60.5, 60.5)], fill=255)
-    img.paste(sea, (0, 0), Image.composite(sea, Image.new("RGBA", (S, S)), mask).split()[3])
-    # Sonne (Halbkreis)
-    d.pieslice([P(21, 25), P(43, 47)], 180, 360, fill=LIGHT)
-    # Horizont und Ring
-    w = round(3 * u)
-    d.line([P(3, 36), P(61, 36)], fill=INK, width=w)
-    d.ellipse([P(2 - 1.5, 2 - 1.5), P(62 + 1.5, 62 + 1.5)], outline=INK, width=w)
+    # gestrichelter Weg (Bézierkurve, abwechselnd 3 Einheiten Strich, 3 Lücke)
+    a, b, c, e = WEG
+    kurve = []
+    for i in range(401):
+        t = i / 400
+        kurve.append(tuple((1 - t) ** 3 * a[j] + 3 * (1 - t) ** 2 * t * b[j] + 3 * (1 - t) * t ** 2 * c[j] + t ** 3 * e[j]
+                           for j in range(2)))
+    weg_farbe = (0x0F, 0x2D, 0x3F, 153)
+    lage, strich = 0.0, []
+    for p0, p1 in zip(kurve, kurve[1:]):
+        lage += math.dist(p0, p1)
+        if (lage % 6) < 3:
+            strich.append(p1)
+        elif strich:
+            d.line([P(*q) for q in strich], fill=weg_farbe, width=round(2.4 * u), joint="curve")
+            strich = []
+    if strich:
+        d.line([P(*q) for q in strich], fill=weg_farbe, width=round(2.4 * u), joint="curve")
+    sx, sy, r = SONNE
+    d.ellipse([P(sx - r, sy - r), P(sx + r, sy + r)], fill=MAG)
+    x0, y0, x1, y1 = PFOSTEN
+    d.rounded_rectangle([P(x0, y0), P(x1, y1)], radius=1.2 * u, fill=INK)
+    d.polygon([P(*q) for q in SCHILD_OBEN], fill=INK)
+    d.polygon([P(*q) for q in SCHILD_UNTEN], fill=MAG)
+    w = 3 * u
+    d.line([P(SOCKEL[0], SOCKEL[1]), P(SOCKEL[2], SOCKEL[3])], fill=INK, width=round(w))
+    for x in (SOCKEL[0], SOCKEL[2]):
+        d.ellipse([P(x - 1.5, SOCKEL[1] - 1.5), P(x + 1.5, SOCKEL[1] + 1.5)], fill=INK)
     return img.resize((size, size), Image.LANCZOS)
 
 
 def main():
-    font = brygada_600()
-    size = 34
-    paths, width = text_paths(font, "Urlaubshorizont", size)
-    gap, mark = 14, 64
-    baseline = 43.5          # Schriftzug optisch auf Höhe der Horizontlinie
-    W = mark + gap + width + 2
-    t = f'translate({mark + gap:.2f} {baseline})'
+    font = atkinson_bold()
+    size = 30
+    p1, w1 = text_paths(font, "Urlaubs", size)
+    p2, w2 = text_paths(font, "weiser", size)
+    x, baseline = 78, 42
+    W = x + w1 + w2 + 2
 
-    write("logo/logo.svg", svg_doc(W, 64, mark_svg(cid="l1") + f'<path transform="{t}" fill="{INK}" d="{paths}"/>',
-                                   "Urlaubshorizont"))
-    write("logo/logo-hell.svg", svg_doc(W, 64, mark_svg(fg=PAPER, bg=INK, sea=None, sun=LIGHT_ON_DARK, cid="l2")
-                                        + f'<path transform="{t}" fill="{PAPER}" d="{paths}"/>', "Urlaubshorizont"))
-    write("logo/zeichen.svg", svg_doc(64, 64, mark_svg(cid="z"), "Urlaubshorizont"))
-    # Favicon: nur eine, kräftigere Tiefenlinie, dickere Striche – bleibt bei 16 px erkennbar
-    write("favicon.svg", svg_doc(64, 64, mark_svg(waves=1, stroke=4.5, cid="f"), "Urlaubshorizont"))
+    def wort(fg, akzent):
+        return (f'<path transform="translate({x} {baseline})" fill="{fg}" d="{p1}"/>'
+                f'<path transform="translate({x + w1:.2f} {baseline})" fill="{akzent}" d="{p2}"/>')
+
+    write("logo/logo.svg", svg_doc(W, 64, mark_svg() + wort(INK, MAG), NAME))
+    write("logo/logo-hell.svg", svg_doc(W, 64, mark_svg(fg=PAPER, akzent=MAG_HELL) + wort(PAPER, MAG_HELL), NAME))
+    write("logo/zeichen.svg", svg_doc(64, 64, mark_svg(), NAME))
+    write("favicon.svg", svg_doc(64, 64, favicon_svg(), NAME))
 
     buf = io.BytesIO()
-    mark_png(512, pad=0.06, bg=SHALLOW).save(buf, "PNG", optimize=True)
+    mark_png(512, pad=0.1, bg=PAPER).save(buf, "PNG", optimize=True)
     write("logo/zeichen-512.png", buf.getvalue(), "wb")
     buf = io.BytesIO()
-    mark_png(180, pad=0.1, bg=PAPER).convert("RGB").save(buf, "PNG", optimize=True)
+    mark_png(180, pad=0.12, bg=PAPER).convert("RGB").save(buf, "PNG", optimize=True)
     write("apple-touch-icon.png", buf.getvalue(), "wb")
 
     # Statische TTF-Schriften für die Pin-Grafiken (Pillow liest kein woff2)
     out = os.path.join(ROOT, "_agent", "fonts")
     if os.path.isdir(os.path.join(ROOT, "_agent")):
         os.makedirs(out, exist_ok=True)
-        font.save(os.path.join(out, "Brygada1918-SemiBold.ttf"))
+        f = TTFont(os.path.join(FONTS, "brygada-1918-latin-wght-normal.woff2"))
+        f.flavor = None
+        instantiateVariableFont(f, {"wght": 600}).save(os.path.join(out, "Brygada1918-SemiBold.ttf"))
         it = TTFont(os.path.join(FONTS, "brygada-1918-latin-wght-italic.woff2"))
         it.flavor = None
         instantiateVariableFont(it, {"wght": 400}).save(os.path.join(out, "Brygada1918-Italic.ttf"))

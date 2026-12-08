@@ -1,4 +1,4 @@
-# Datenlauf für urlaubshorizont.de
+# Datenlauf für urlaubsweiser.de
 #
 # Wöchentlich (Sonntag früh) und per Hand: holt die Hotels aus OpenStreetMap, berechnet die Wege,
 # baut die Website neu und veröffentlicht nur, wenn sich etwas geändert hat.

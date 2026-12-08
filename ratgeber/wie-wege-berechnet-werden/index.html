@@ -20,7 +20,7 @@ document.querySelectorAll("[data-einwilligung]").forEach(function(x){x.addEventL
 });})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wie die Geh- und Fahrzeiten auf Urlaubshorizont berechnet werden | Urlaubshorizont</title>
+<title>Wie die Geh- und Fahrzeiten auf Urlaubsweiser berechnet werden | Urlaubsweiser</title>
 <meta name="description" content="Datenquellen, Rechenweg und Grenzen der angezeigten Wege und Zeiten.">
 <meta name="robots" content="noindex, nofollow">
 <style>html.gate body>*:not(#gate){display:none!important}
@@ -34,7 +34,7 @@ function ok(){try{return localStorage.getItem(K)===H}catch(e){return false}}
 if(ok())return;var d=document.documentElement;d.classList.add("gate");
 document.addEventListener("DOMContentLoaded",function(){
 var f=document.createElement("form");f.id="gate";
-f.innerHTML='<h1>Urlaubshorizont</h1><p>Diese Seite ist noch in Vorbereitung.</p>'+
+f.innerHTML='<h1>Urlaubsweiser</h1><p>Diese Seite ist noch in Vorbereitung.</p>'+
 '<label for="gate-pw">Passwort</label><input id="gate-pw" type="password" autocomplete="current-password" required>'+
 '<button type="submit">Weiter</button><p class="err" role="alert"></p>';
 document.body.prepend(f);var i=f.querySelector("input");i.focus();
@@ -43,19 +43,19 @@ crypto.subtle.digest("SHA-256",new TextEncoder().encode(i.value)).then(function(
 var x=Array.from(new Uint8Array(b)).map(function(n){return n.toString(16).padStart(2,"0")}).join("");
 if(x===H){try{localStorage.setItem(K,H)}catch(e){}d.classList.remove("gate");f.remove();}
 else{f.querySelector(".err").textContent="Falsches Passwort.";i.select();}});});});})();</script>
-<link rel="canonical" href="https://urlaubshorizont.de/ratgeber/wie-wege-berechnet-werden/">
+<link rel="canonical" href="https://urlaubsweiser.de/ratgeber/wie-wege-berechnet-werden/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Urlaubshorizont">
-<meta property="og:title" content="Wie die Geh- und Fahrzeiten auf Urlaubshorizont berechnet werden | Urlaubshorizont">
+<meta property="og:site_name" content="Urlaubsweiser">
+<meta property="og:title" content="Wie die Geh- und Fahrzeiten auf Urlaubsweiser berechnet werden | Urlaubsweiser">
 <meta property="og:description" content="Datenquellen, Rechenweg und Grenzen der angezeigten Wege und Zeiten.">
-<meta property="og:url" content="https://urlaubshorizont.de/ratgeber/wie-wege-berechnet-werden/">
+<meta property="og:url" content="https://urlaubsweiser.de/ratgeber/wie-wege-berechnet-werden/">
 <meta property="og:locale" content="de_DE">
 
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <meta name="theme-color" content="#0F2D3F">
 <style>
-/* Urlaubshorizont: Systemschrift, blauer Kopf, Boxen mit Icon je Anlass, Linien in Tabellen.
+/* Urlaubsweiser: Systemschrift, blauer Kopf, Boxen mit Icon je Anlass, Linien in Tabellen.
    Farben aus dem Logo: Tiefsee-Tinte, Seegras, Leuchtfeuer-Magenta (nur für Buchungslinks). */
 :root {
   --bg: #fff;
@@ -101,7 +101,7 @@ header.site, footer.site .innen, main > section:not(.band), .band > .innen { wid
 .kopfleiste { background: var(--head); }
 header.site { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .8rem 0; }
 .brand { display: block; line-height: 0; }
-.brand img { height: 2.1rem; width: auto; }
+.brand img { height: 2.4rem; width: auto; }
 header.site nav { display: flex; gap: 1.4rem; flex-wrap: wrap; font-size: .95rem; }
 header.site nav a { color: #dfe8ed; text-decoration: none; padding: .25rem 0; }
 header.site nav a:hover { color: #fff; }
@@ -250,19 +250,19 @@ footer.site .note { color: #a9bcc7; }
 }
 
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Wie die Geh- und Fahrzeiten auf Urlaubshorizont berechnet werden", "description": "Datenquellen, Rechenweg und Grenzen der angezeigten Wege und Zeiten.", "inLanguage": "de", "author": {"@type": "Person", "name": "Steffen", "url": "https://urlaubshorizont.de/ueber-mich/"}, "publisher": {"@type": "Organization", "name": "Urlaubshorizont", "url": "https://urlaubshorizont.de"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Wie die Geh- und Fahrzeiten auf Urlaubsweiser berechnet werden", "description": "Datenquellen, Rechenweg und Grenzen der angezeigten Wege und Zeiten.", "inLanguage": "de", "author": {"@type": "Person", "name": "Steffen", "url": "https://urlaubsweiser.de/ueber-mich/"}, "publisher": {"@type": "Organization", "name": "Urlaubsweiser", "url": "https://urlaubsweiser.de"}}</script>
 </head>
 <body class="n-ratgeber">
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <div class="kopfleiste"><header class="site">
-  <a class="brand" href="../../"><img src="../../logo/logo-hell.svg" alt="Urlaubshorizont" width="190" height="35"></a>
+  <a class="brand" href="../../"><img src="../../logo/logo-hell.svg" alt="Urlaubsweiser" width="167" height="38"></a>
   <nav aria-label="Hauptnavigation"><a href="../../reiseziele/">Reiseziele</a><a href="../../hotels-nach-anlass/">Hotels nach Anlass</a><a href="../../ratgeber/" aria-current="page">Ratgeber</a><a href="../../ueber-mich/">Über mich</a></nav>
 </header></div>
 <main id="inhalt">
 
 <section class="band kopf"><div class="innen">
   <p class="crumbs"><a href="../../">Start</a> / <a href="../">Ratgeber</a></p>
-  <h1>Wie die Geh- und Fahrzeiten auf Urlaubshorizont berechnet werden</h1>
+  <h1>Wie die Geh- und Fahrzeiten auf Urlaubsweiser berechnet werden</h1>
   <p class="stand">Stand: Dezember 2026</p>
 </div></section>
 <section class="plain prose">
@@ -293,7 +293,7 @@ sind nicht eingerechnet. Für knappe Termine lohnt sich ein Puffer.</p>
 <footer class="site"><div class="innen">
   <div class="foot-grid">
     <div>
-      <p class="foot-brand"><img src="../../logo/logo-hell.svg" alt="Urlaubshorizont" width="173" height="32"></p>
+      <p class="foot-brand"><img src="../../logo/logo-hell.svg" alt="Urlaubsweiser" width="141" height="32"></p>
       <p class="note">Hotels für den Anlass: Flughafen, Kreuzfahrt, Konzert und Messe.</p>
       <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de. Fotos bereitgestellt von <a href="https://www.pexels.com" rel="noopener">Pexels</a> (Photos provided by Pexels).</p>
     </div>
@@ -307,8 +307,8 @@ sind nicht eingerechnet. Für knappe Termine lohnt sich ein Puffer.</p>
       
     </nav>
   </div>
-  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Bei einer Buchung darüber erhält Urlaubshorizont eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
-  <p class="copy">© 2026 Urlaubshorizont</p>
+  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Bei einer Buchung darüber erhält Urlaubsweiser eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
+  <p class="copy">© 2026 Urlaubsweiser</p>
 </div></footer>
 
 <div class="consent" id="consent" role="dialog" aria-labelledby="consent-h" hidden>
