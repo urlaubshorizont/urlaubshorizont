@@ -63,7 +63,8 @@ def kopf_band(klasse, innen, b, root):
     lizenz = (f'<a href="{E(b["lizenz_url"])}" rel="noopener">{E(b["lizenz"])}</a>' if b.get("lizenz_url")
               else E(b["lizenz"]))
     v = "?v=" + "".join(c for c in b.get("abruf", "") if c.isdigit())   # neue Version = neue Adresse, kein alter Cache
-    return (f'<section class="band {klasse} mit-bild">'
+    seite = " text-rechts" if b.get("text") == "rechts" else ""   # Motiv links im Bild: Text und Abdunklung rechts
+    return (f'<section class="band {klasse} mit-bild{seite}">'
             f'<img class="kopfbild" src="{root}{b["gross"]}{v}" srcset="{root}{b["klein"]}{v} 900w, {root}{b["gross"]}{v} 1800w" '
             f'sizes="100vw" alt="{E(b["alt"])}" title="Foto: {E(b["fotograf"])}, {E(b["quelle"])}, {E(b["lizenz"])}" '
             f'fetchpriority="high" decoding="async" style="object-position:{E(b.get("pos", "center"))}">'

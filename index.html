@@ -238,8 +238,10 @@ footer.site .note { color: #a9bcc7; }
 .band.mit-bild .crumbs, .band.mit-bild .crumbs a, .band.mit-bild .stand, .band.mit-bild .lead { color: #dfe8ed; }
 .band.mit-bild .symbol { box-shadow: 0 0 0 2px rgba(255,255,255,.85); }
 .band.hero.mit-bild { padding-bottom: 6rem; }
+.band.mit-bild.text-rechts::before { background: linear-gradient(270deg, rgba(15,45,63,.88) 0%, rgba(15,45,63,.66) 50%, rgba(15,45,63,.12) 100%); }
+.band.mit-bild.text-rechts > .innen > * { max-width: 32rem; margin-left: auto; }
 @media (max-width: 34rem) {
-  .band.mit-bild::before { background: rgba(15,45,63,.72); }
+  .band.mit-bild::before, .band.mit-bild.text-rechts::before { background: rgba(15,45,63,.72); }
   .band.kopf.mit-bild { padding-top: 3.5rem; }
 }
 
@@ -254,7 +256,7 @@ footer.site .note { color: #a9bcc7; }
 </header></div>
 <main id="inhalt">
 
-<section class="band hero"><div class="innen">
+<section class="band hero mit-bild text-rechts"><img class="kopfbild" src="bilder/start-1800.webp?v=202612081331" srcset="bilder/start-900.webp?v=202612081331 900w, bilder/start-1800.webp?v=202612081331 1800w" sizes="100vw" alt="Bunter Wegweiser unter Palmen an der Küste mit Entfernungen zu Zielen wie Portugal, Griechenland, Kenia und Hawaii" title="Foto: Christopher Politano, Pexels, Pexels-Lizenz" fetchpriority="high" decoding="async" style="object-position:center 40%"><div class="innen">
   <h1>Hotels mit kurzen Wegen zum Strand, zum Flughafen, zum Schiff und zur Arena</h1>
   <p class="lead">Hotels im Vergleich danach, wie weit sie vom Strand, vom Terminal, vom Hafen oder von der Halle entfernt sind. Fußweg und Fahrzeit sind aus Kartendaten berechnet, nicht aus Angaben der Hotels übernommen.</p>
 </div></section>

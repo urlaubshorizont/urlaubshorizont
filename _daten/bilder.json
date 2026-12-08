@@ -40,5 +40,20 @@
   "pos": "center 55%",
   "quelle": "Wikimedia Commons",
   "seite": "https://commons.wikimedia.org/wiki/File:Ostseekai,_Kiel,_MSC_Poesia-3520.jpg"
+ },
+ "start": {
+  "abruf": "2026-12-08T13:31Z",
+  "alt": "Bunter Wegweiser unter Palmen an der Küste mit Entfernungen zu Zielen wie Portugal, Griechenland, Kenia und Hawaii",
+  "bild_url": "https://images.pexels.com/photos/15349733/pexels-photo-15349733.jpeg?cs=srgb&fm=jpg&w=2400",
+  "fotograf": "Christopher Politano",
+  "fotograf_url": "https://www.pexels.com/de-de/@christopher-politano-978995/",
+  "gross": "bilder/start-1800.webp",
+  "klein": "bilder/start-900.webp",
+  "lizenz": "Pexels-Lizenz",
+  "lizenz_url": "https://www.pexels.com/de-de/lizenz/",
+  "pos": "center 40%",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/de-de/foto/meer-strand-dorf-kuste-15349733/",
+  "text": "rechts"
  }
 }

@@ -201,7 +201,9 @@ footer.site .note { color: #a9bcc7; }
 .band.mit-bild .crumbs, .band.mit-bild .crumbs a, .band.mit-bild .stand, .band.mit-bild .lead { color: #dfe8ed; }
 .band.mit-bild .symbol { box-shadow: 0 0 0 2px rgba(255,255,255,.85); }
 .band.hero.mit-bild { padding-bottom: 6rem; }
+.band.mit-bild.text-rechts::before { background: linear-gradient(270deg, rgba(15,45,63,.88) 0%, rgba(15,45,63,.66) 50%, rgba(15,45,63,.12) 100%); }
+.band.mit-bild.text-rechts > .innen > * { max-width: 32rem; margin-left: auto; }
 @media (max-width: 34rem) {
-  .band.mit-bild::before { background: rgba(15,45,63,.72); }
+  .band.mit-bild::before, .band.mit-bild.text-rechts::before { background: rgba(15,45,63,.72); }
   .band.kopf.mit-bild { padding-top: 3.5rem; }
 }
