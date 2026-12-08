@@ -15,6 +15,6 @@ SITE = {
     # Vorschau-Modus: Passwortabfrage auf jeder Seite + für Suchmaschinen gesperrt (noindex).
     # Nur ein Sichtschutz, KEIN echter Schutz (Inhalte stehen im öffentlichen Repo).
     # Zum Freischalten: "private": False, bauen, pushen.
-    "private": True,
+    "private": False,
     "password_sha256": "9bfc806be3be0739d914cfd34ca7e18e1ac8a0faaa7bcd526034322fb211816a",
 }
