@@ -691,7 +691,7 @@ def tipps(o, hotels, verkehr):
         gesehen.add(hotels[0]["id"])
     vier = next((h for h in hotels if (h.get("sterne") or 0) >= 4 and h["id"] not in gesehen), None)
     if vier:
-        out.append(("Nächstes Haus mit 4+ Sternen", vier, weg_kurz(bester_weg(vier, verkehr), verkehr)))
+        out.append(("Nächstes Hotel mit 4+ Sternen", vier, weg_kurz(bester_weg(vier, verkehr), verkehr)))
         gesehen.add(vier["id"])
     kette = next((h for h in hotels if h.get("marke") and h["id"] not in gesehen), None)
     if kette:
