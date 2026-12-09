@@ -933,17 +933,21 @@ def orts_zeile(o, pfad):
             f'<span class="mono">{E(weg_kurz(bester_weg(o["hotels"][0], v), v))}</span></li>')
 
 
-def anlass_boxen(orte, aktive, root=""):
-    teile = ""
+def anlass_boxen(orte, aktive, root="", max_orte=5):
+    teile, anzahl = "", 0
     for k, n in NISCHEN.items():
         eigene = sorted([o for o in orte if o["ok"] and o["a"]["nische"] == k], key=lambda o: o["a"]["name"])
         if k in aktive and eigene:
+            anzahl += 1
+            if max_orte < len(eigene):   # kurze Kacheln: die Orte mit den meisten Hotels
+                eigene = sorted(sorted(eigene, key=lambda o: -len(o["hotels"]))[:max_orte], key=lambda o: o["a"]["name"])
             pf = f'{root}{n["slug"]}/'
             teile += (f'<li class="anlass n-{k}">{bildfeld("anlass:" + k, k, root, ersatz=("nische:" + k,))}<div class="anlass-kopf">{symbol(k)}<h2><a href="{pf}">{E(n["titel"])}</a></h2></div>'
-                      f'<p>{E(n["kurz"])}</p><ul class="orte">{"".join(orts_zeile(o, pf) for o in eigene[:5])}</ul>'
+                      f'<p>{E(n["kurz"])}</p><ul class="orte">{"".join(orts_zeile(o, pf) for o in eigene[:max_orte])}</ul>'
                       f'<a class="alle" href="{pf}">Alle Orte ansehen</a></li>')
         # Anlässe ohne veröffentlichte Seiten erscheinen nicht (kein „Seiten in Arbeit“ auf der Live-Seite)
-    return f'<ul class="anlaesse">{teile}</ul>'
+    zwei = " zwei" if anzahl % 2 == 0 else ""   # gerade Anzahl: 2 Kacheln je Zeile, keine halbe letzte Zeile
+    return f'<ul class="anlaesse{zwei}">{teile}</ul>'
 
 
 def ratgeber_liste(root, nur=None, ohne=None):
@@ -953,7 +957,7 @@ def ratgeber_liste(root, nur=None, ohne=None):
 
 def baue_start(orte, aktive):
     st = texte.STARTSEITE
-    teile = anlass_boxen(orte, aktive)
+    teile = anlass_boxen(orte, aktive, max_orte=2)
     # Startseite: die Ziele mit den meisten Hotels, kompakt als Kacheln; alle unter /reiseziele/
     gewicht = {ort: sum(len(o["hotels"]) for o in REISEZIELE[ort]) for ort in REISEZIELE}
     top = sorted(REISEZIELE, key=lambda o: (o not in ZIEL_NACH_NAME, -gewicht[o]))[:8]
