@@ -942,9 +942,7 @@ def anlass_boxen(orte, aktive, root=""):
             teile += (f'<li class="anlass n-{k}">{bildfeld("anlass:" + k, k, root, ersatz=("nische:" + k,))}<div class="anlass-kopf">{symbol(k)}<h2><a href="{pf}">{E(n["titel"])}</a></h2></div>'
                       f'<p>{E(n["kurz"])}</p><ul class="orte">{"".join(orts_zeile(o, pf) for o in eigene[:5])}</ul>'
                       f'<a class="alle" href="{pf}">Alle Orte ansehen</a></li>')
-        else:
-            teile += (f'<li class="anlass leise n-{k}">{bildfeld("anlass:" + k, k, root, ersatz=("nische:" + k,))}<div class="anlass-kopf">{symbol(k)}<h2>{E(n["titel"])}</h2></div>'
-                      f'<p>{E(n["kurz"])}</p><p class="bald">Seiten in Arbeit</p></li>')
+        # Anlässe ohne veröffentlichte Seiten erscheinen nicht (kein „Seiten in Arbeit“ auf der Live-Seite)
     return f'<ul class="anlaesse">{teile}</ul>'
 
 
