@@ -823,7 +823,7 @@ def baue_finder(o, alle):
         info = ", ".join(x for x in (h["typ"], sterne(h), h.get("marke") or "") if x)
         zellen = "".join(f'<td class="weg">{weg_html(h["wege"][i], verkehr)}</td>' for i in gef)
         zeilen += (f'<tr><td class="nr">{nr}</td><td class="hotel"><div class="hotel-zeile">'
-                   f'{bildfeld("hotel:" + h["id"], a["nische"], "../../", "hotelbild")}<div>{E(h["name"])}<small>{E(info)}</small>'
+                   f'{bildfeld("hotel:" + h["id"], a["nische"], "../../", "hotelbild") if bild("hotel:" + h["id"]) else ""}<div>{E(h["name"])}<small>{E(info)}</small>'
                    f'{"<small>" + E(h["adresse"]) + "</small>" if h.get("adresse") else ""}</div></div></td>{zellen}'
                    f'<td class="links">{links}</td></tr>')
 
