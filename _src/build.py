@@ -39,12 +39,14 @@ def bild(*schluessel):
     return None
 
 
-def bildfeld(schluessel, nische=None, root="", cls="bildfeld"):
+def bildfeld(schluessel, nische=None, root="", cls="bildfeld", ersatz=()):
     """Bild für Kachel oder Hotelzeile. Ohne Bild ein Platzhalter mit dem Anlass-Zeichen;
     data-bild nennt den Schlüssel, unter dem das Bild später in _daten/bilder.json eingetragen wird."""
-    b = bild(schluessel)
+    b = bild(schluessel, *ersatz)
     if b:
-        return f'<img class="{cls}" src="{root}{b["klein"]}" alt="{E(b.get("alt", ""))}" loading="lazy">'
+        v = "?v=" + "".join(c for c in b.get("abruf", "") if c.isdigit())
+        return (f'<img class="{cls}" src="{root}{b["klein"]}{v}" alt="{E(b.get("alt", ""))}" loading="lazy" decoding="async" '
+                f'title="Foto: {E(b["fotograf"])}, {E(b["quelle"])}" style="object-position:{E(b.get("pos", "center"))}">')
     n = f" n-{nische}" if nische else ""
     return (f'<span class="{cls} platzhalter{n}" data-bild="{E(schluessel)}" aria-hidden="true">'
             f'{symbol(nische or "", "platz-symbol")}</span>')
@@ -937,11 +939,11 @@ def anlass_boxen(orte, aktive, root=""):
         eigene = sorted([o for o in orte if o["ok"] and o["a"]["nische"] == k], key=lambda o: o["a"]["name"])
         if k in aktive and eigene:
             pf = f'{root}{n["slug"]}/'
-            teile += (f'<li class="anlass n-{k}">{bildfeld("anlass:" + k, k, root)}<div class="anlass-kopf">{symbol(k)}<h2><a href="{pf}">{E(n["titel"])}</a></h2></div>'
+            teile += (f'<li class="anlass n-{k}">{bildfeld("anlass:" + k, k, root, ersatz=("nische:" + k,))}<div class="anlass-kopf">{symbol(k)}<h2><a href="{pf}">{E(n["titel"])}</a></h2></div>'
                       f'<p>{E(n["kurz"])}</p><ul class="orte">{"".join(orts_zeile(o, pf) for o in eigene[:5])}</ul>'
                       f'<a class="alle" href="{pf}">Alle Orte ansehen</a></li>')
         else:
-            teile += (f'<li class="anlass leise n-{k}">{bildfeld("anlass:" + k, k, root)}<div class="anlass-kopf">{symbol(k)}<h2>{E(n["titel"])}</h2></div>'
+            teile += (f'<li class="anlass leise n-{k}">{bildfeld("anlass:" + k, k, root, ersatz=("nische:" + k,))}<div class="anlass-kopf">{symbol(k)}<h2>{E(n["titel"])}</h2></div>'
                       f'<p>{E(n["kurz"])}</p><p class="bald">Seiten in Arbeit</p></li>')
     return f'<ul class="anlaesse">{teile}</ul>'
 
@@ -1240,7 +1242,7 @@ def ziel_kachel(ort, root):
         zeichen += f'<span class="n-reisezeit">{symbol("reisezeit", "mini")}</span>'
     land = f'<span class="ziel-land">{E(z["land"])}</span>' if z else ""
     return (f'<li><a class="ziel" href="{reiseziel_link(ort, root)}">'
-            f'{bildfeld("ziel:" + ort, seiten[0]["a"]["nische"], root)}'
+            f'{bildfeld("ziel:" + ort, seiten[0]["a"]["nische"], root, ersatz=("ort:" + ort, *(o["a"]["nische"] + "-" + o["a"]["id"] for o in seiten)))}'
             f'<span class="ziel-kopf"><strong>{E(ort)}</strong>{land}</span>'
             f'<span class="ziel-inhalt">{E(inhalt_text(ort))}</span>'
             f'<span class="ziel-zeichen">{zeichen}</span></a></li>')
