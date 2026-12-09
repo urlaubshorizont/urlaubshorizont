@@ -1,0 +1,5725 @@
+{
+ "anker": {
+  "id": "nuernberg",
+  "nische": "flughafen",
+  "name": "Flughafen Nürnberg",
+  "ort": "Nürnberg",
+  "code": "NUE"
+ },
+ "punkte": [
+  {
+   "name": "Terminals",
+   "osm": "nwr[\"aeroway\"=\"terminal\"]",
+   "lat": 49.499,
+   "lon": 11.078,
+   "gefunden": true,
+   "lat_osm": 49.494407,
+   "lon_osm": 11.076887,
+   "ziele": [
+    [
+     49.494311,
+     11.078454
+    ],
+    [
+     49.494501,
+     11.071057
+    ],
+    [
+     49.494242,
+     11.07972
+    ],
+    [
+     49.49439,
+     11.077336
+    ],
+    [
+     49.494591,
+     11.077865
+    ]
+   ],
+   "osm_treffer": [
+    "Abflug 2 | Airport NUE",
+    "GAT",
+    "Abflug 1 | Airport NUE",
+    "Ankunft | Airport NUE",
+    "Flughafen-Terminal"
+   ]
+  }
+ ],
+ "radius_m": 8000,
+ "verkehr": "auto",
+ "abruf": "2026-12-09T15:13Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w23345235",
+   "name": "Mövenpick Hotel Nürnberg Airport",
+   "typ": "Hotel",
+   "lat": 49.493161,
+   "lon": 11.079916,
+   "sterne": 4.0,
+   "marke": "Mövenpick",
+   "website": "https://www.movenpick.com/en/europe/germany/nuernberg/hotel-nuernberg/",
+   "adresse": "Flughafenstraße 100, 90411 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 121,
+     "fuss": {
+      "m": 151,
+      "min": 2
+     },
+     "auto": {
+      "m": 213,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w320595772",
+   "name": "Schlötzer",
+   "typ": "Hotel",
+   "lat": 49.488109,
+   "lon": 11.072285,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-schloetzer.de",
+   "adresse": "Loher Hauptstraße 118, 90427 Nürnberg",
+   "zimmer": "23",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 716,
+     "fuss": {
+      "m": 1164,
+      "min": 14
+     },
+     "auto": {
+      "m": 2436,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1523076923",
+   "name": "Alpha Hotel",
+   "typ": "Hotel",
+   "lat": 49.488401,
+   "lon": 11.105264,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-alpha.de",
+   "adresse": "Ziegelsteinstraße 197, 90411 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1956,
+     "fuss": {
+      "m": 2302,
+      "min": 27
+     },
+     "auto": {
+      "m": 3488,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w55377854",
+   "name": "Hotel Kreuzeck",
+   "typ": "Hotel",
+   "lat": 49.476811,
+   "lon": 11.061792,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-kreuzeck.de/",
+   "adresse": "Schnepfenreuther Weg 1, 90425 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2078,
+     "fuss": {
+      "m": 2729,
+      "min": 36
+     },
+     "auto": {
+      "m": 4240,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n134110715",
+   "name": "Jugend-Hotel Nürnberg",
+   "typ": "Hotel",
+   "lat": 49.50104,
+   "lon": 11.102209,
+   "sterne": null,
+   "marke": null,
+   "website": "https://jugendhotel-nuernberg.mydirectstay.com/de/index.html",
+   "adresse": "Rathsbergstraße 300, 90411 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1791,
+     "fuss": {
+      "m": 3188,
+      "min": 41
+     },
+     "auto": {
+      "m": 4938,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1515576044",
+   "name": "Centro Hotel Nürnberg",
+   "typ": "Hotel",
+   "lat": 49.467653,
+   "lon": 11.068335,
+   "sterne": null,
+   "marke": "Centro Hotels",
+   "website": "https://www.wyndhamhotels.com/de-de/trademark/nurnberg-germany/centro-hotel-nurnberg-trademark-collection/overview",
+   "adresse": "Bucher Straße 125, 90419 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2992,
+     "fuss": {
+      "m": 3650,
+      "min": 48
+     },
+     "auto": {
+      "m": 5122,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n265274046",
+   "name": "Easy Entry Hotel",
+   "typ": "Hotel",
+   "lat": 49.489737,
+   "lon": 11.114449,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.easyentry24.de/",
+   "adresse": "Bierweg 71, 90411 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2558,
+     "fuss": {
+      "m": 3717,
+      "min": 51
+     },
+     "auto": {
+      "m": 3988,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w42129464",
+   "name": "bfw Hotel Nürnberg",
+   "typ": "Hotel",
+   "lat": 49.474555,
+   "lon": 11.049185,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.bfwhotel.de/",
+   "adresse": "Schleswiger Straße 101, 90427 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2723,
+     "fuss": {
+      "m": 3722,
+      "min": 49
+     },
+     "auto": {
+      "m": 4870,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w137276388",
+   "name": "Premier Inn Nürnberg City Nordost",
+   "typ": "Hotel",
+   "lat": 49.473131,
+   "lon": 11.103929,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/de/de/hotels/deutschland/bayern/nuernberg/nuernberg-city-nordost.html",
+   "adresse": "Leipziger Platz 22, 90491 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2927,
+     "fuss": {
+      "m": 4184,
+      "min": 56
+     },
+     "auto": {
+      "m": 4423,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n856544658",
+   "name": "Burgbräustübl",
+   "typ": "Hotel",
+   "lat": 49.460772,
+   "lon": 11.072232,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Jagdstraße 1, 90419 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3751,
+     "fuss": {
+      "m": 4196,
+      "min": 54
+     },
+     "auto": {
+      "m": 5943,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1505705611",
+   "name": "Cristal",
+   "typ": "Hotel",
+   "lat": 49.467521,
+   "lon": 11.099503,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelcristal.de",
+   "adresse": "Willibaldstraße 5 - 7, 90491 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3297,
+     "fuss": {
+      "m": 4266,
+      "min": 57
+     },
+     "auto": {
+      "m": 5041,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1527037330",
+   "name": "INVITE Hotel an der Kaiserburg",
+   "typ": "Hotel",
+   "lat": 49.461046,
+   "lon": 11.077178,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.invite-hotels.de/content/unsere-hotels/nuernberg/invite-hotel-an-der-kaiserburg/kontakt-_-infos/",
+   "adresse": "Kaulbachstraße 1, 90408 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3696,
+     "fuss": {
+      "m": 4373,
+      "min": 56
+     },
+     "auto": {
+      "m": 6197,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n680967671",
+   "name": "Landgasthof Hotel Grüner Baum GbR",
+   "typ": "Hotel",
+   "lat": 49.51955,
+   "lon": 11.050472,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gruener-baum.com/",
+   "adresse": "Obere Dorfstraße 21, 90427 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3157,
+     "fuss": {
+      "m": 4489,
+      "min": 60
+     },
+     "auto": {
+      "m": 7465,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14282919045",
+   "name": "Pension Döppert",
+   "typ": "Pension",
+   "lat": 49.51429,
+   "lon": 11.03203,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3575,
+     "fuss": {
+      "m": 4490,
+      "min": 60
+     },
+     "auto": {
+      "m": 7024,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1528865656",
+   "name": "Design Hotel Vosteen",
+   "typ": "Hotel",
+   "lat": 49.459927,
+   "lon": 11.087651,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-vosteen.de/",
+   "adresse": "Lindenaststraße 12, 90409 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3858,
+     "fuss": {
+      "m": 4508,
+      "min": 57
+     },
+     "auto": {
+      "m": 6343,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w240053229",
+   "name": "Hotel Burgschmiet",
+   "typ": "Hotel",
+   "lat": 49.457877,
+   "lon": 11.071659,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-burgschmiet.de/",
+   "adresse": "Burgschmietstraße 8, 90419 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4073,
+     "fuss": {
+      "m": 4615,
+      "min": 60
+     },
+     "auto": {
+      "m": 6461,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1528865641",
+   "name": "Dürer-Hotel",
+   "typ": "Hotel",
+   "lat": 49.456963,
+   "lon": 11.073438,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.duerer-hotel.de/",
+   "adresse": "Neutormauer 32, 90403 Nürnberg",
+   "zimmer": "102",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4169,
+     "fuss": {
+      "m": 4682,
+      "min": 60
+     },
+     "auto": {
+      "m": 6634,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12874681364",
+   "name": "White Pearl Hostel",
+   "typ": "Hostel",
+   "lat": 49.456943,
+   "lon": 11.075056,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Bergstraße 17",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4161,
+     "fuss": {
+      "m": 4692,
+      "min": 60
+     },
+     "auto": {
+      "m": 7436,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n23659722",
+   "name": "Jugendherberge Nürnberg",
+   "typ": "Hostel",
+   "lat": 49.4582,
+   "lon": 11.077904,
+   "sterne": null,
+   "marke": null,
+   "website": "https://nuernberg.jugendherberge.de/",
+   "adresse": "Burg 2, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4010,
+     "fuss": {
+      "m": 4766,
+      "min": 61
+     },
+     "auto": {
+      "m": 7071,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1528865622",
+   "name": "Agneshof",
+   "typ": "Hotel",
+   "lat": 49.456234,
+   "lon": 11.074708,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://agneshof-nuernberg.de/",
+   "adresse": "Agnesgasse 10, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4242,
+     "fuss": {
+      "m": 4790,
+      "min": 61
+     },
+     "auto": {
+      "m": 6662,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n747236527",
+   "name": "Zur alten Tenne",
+   "typ": "Pension",
+   "lat": 49.521897,
+   "lon": 11.047493,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Untere Dorfstraße 40, 90427 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3489,
+     "fuss": {
+      "m": 4804,
+      "min": 64
+     },
+     "auto": {
+      "m": 7780,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1528865630",
+   "name": "Burghotel",
+   "typ": "Hotel",
+   "lat": 49.455841,
+   "lon": 11.073887,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.burghotel-nuernberg.de/",
+   "adresse": "Lammsgasse 3, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4290,
+     "fuss": {
+      "m": 4817,
+      "min": 62
+     },
+     "auto": {
+      "m": 6570,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1585605937",
+   "name": "Gasthof Kirchberger",
+   "typ": "Hotel",
+   "lat": 49.501279,
+   "lon": 11.011818,
+   "sterne": null,
+   "marke": null,
+   "website": "https://gasthof-kirchberger.de/",
+   "adresse": "Sacker Hauptstraße 9, 90765 Fürth",
+   "zimmer": "22",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4344,
+     "fuss": {
+      "m": 4868,
+      "min": 65
+     },
+     "auto": {
+      "m": 8259,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1528865655",
+   "name": "Hotel Elch",
+   "typ": "Hotel",
+   "lat": 49.455475,
+   "lon": 11.073305,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-elch.eu/de/",
+   "adresse": "Irrerstraße 9, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4334,
+     "fuss": {
+      "m": 4910,
+      "min": 63
+     },
+     "auto": {
+      "m": 6532,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w136652328",
+   "name": "Burghotel Stammhaus",
+   "typ": "Hotel",
+   "lat": 49.457283,
+   "lon": 11.079313,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Schildgasse 14, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4110,
+     "fuss": {
+      "m": 4975,
+      "min": 64
+     },
+     "auto": {
+      "m": 6991,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4117589051",
+   "name": "Central",
+   "typ": "Hotel",
+   "lat": 49.454563,
+   "lon": 11.075551,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-central-nuernberg.de/",
+   "adresse": "Augustinerstraße 2, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4422,
+     "fuss": {
+      "m": 4998,
+      "min": 64
+     },
+     "auto": {
+      "m": 6991,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3641348345",
+   "name": "apart N",
+   "typ": "Pension",
+   "lat": 49.45406,
+   "lon": 11.075822,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.apartn.de",
+   "adresse": "Winklerstraße 15, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4477,
+     "fuss": {
+      "m": 5056,
+      "min": 65
+     },
+     "auto": {
+      "m": 7005,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2710021181",
+   "name": "SORAT Hotel Saxx",
+   "typ": "Hotel",
+   "lat": 49.454291,
+   "lon": 11.076516,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sorat-hotels.com/de/hotel/saxx-nuernberg.html",
+   "adresse": "Hauptmarkt 17, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4448,
+     "fuss": {
+      "m": 5097,
+      "min": 65
+     },
+     "auto": {
+      "m": 7017,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6535921255",
+   "name": "Karl August",
+   "typ": "Hotel",
+   "lat": 49.453674,
+   "lon": 11.075737,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://karlaugust.de/",
+   "adresse": "Augustinerhof 1, 90403 Nürnberg",
+   "zimmer": "120",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4520,
+     "fuss": {
+      "m": 5118,
+      "min": 65
+     },
+     "auto": {
+      "m": 7043,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3651189238",
+   "name": "Hotel Five",
+   "typ": "Hotel",
+   "lat": 49.454788,
+   "lon": 11.078281,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelfive.de/",
+   "adresse": "Obstmarkt 5, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4388,
+     "fuss": {
+      "m": 5121,
+      "min": 65
+     },
+     "auto": {
+      "m": 7303,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w397157344",
+   "name": "Jura Hotel",
+   "typ": "Hotel",
+   "lat": 49.467008,
+   "lon": 11.04065,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Am Nordwestbahnhof 8, 90425 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3764,
+     "fuss": {
+      "m": 5178,
+      "min": 66
+     },
+     "auto": {
+      "m": 7453,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1585912097",
+   "name": "Hotel Schindlerhof",
+   "typ": "Hotel",
+   "lat": 49.516487,
+   "lon": 11.023558,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.schindlerhof.de",
+   "adresse": "Steinacher Straße 6-10, 90427 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4212,
+     "fuss": {
+      "m": 5191,
+      "min": 69
+     },
+     "auto": {
+      "m": 7725,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w52352150",
+   "name": "Hotel Klughardt",
+   "typ": "Hotel",
+   "lat": 49.462227,
+   "lon": 11.108151,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Tauroggenstraße 40, 90491 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4110,
+     "fuss": {
+      "m": 5228,
+      "min": 70
+     },
+     "auto": {
+      "m": 6257,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n333103021",
+   "name": "Hotel Elisei",
+   "typ": "Hotel",
+   "lat": 49.460459,
+   "lon": 11.100362,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Mathildenstraße 13, 90489 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4042,
+     "fuss": {
+      "m": 5231,
+      "min": 70
+     },
+     "auto": {
+      "m": 6005,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1503636413",
+   "name": "das PAUL",
+   "typ": "Hotel",
+   "lat": 49.452418,
+   "lon": 11.075481,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.daspaul.com/",
+   "adresse": "Kaiserstraße 22, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4661,
+     "fuss": {
+      "m": 5287,
+      "min": 68
+     },
+     "auto": {
+      "m": 7570,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1583561972",
+   "name": "Hotel Hauser",
+   "typ": "Hotel",
+   "lat": 49.452804,
+   "lon": 11.072398,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://hotel-hauser.eu/",
+   "adresse": "Unschlittplatz 7, 90403 Nürnberg",
+   "zimmer": "21",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4636,
+     "fuss": {
+      "m": 5290,
+      "min": 68
+     },
+     "auto": {
+      "m": 7100,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1510454578",
+   "name": "Behringers City Hotel",
+   "typ": "Hotel",
+   "lat": 49.459997,
+   "lon": 11.103658,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://web.archive.org/web/20180502063739/http://hdln.info:80/",
+   "adresse": "Äußere Sulzbacher Straße 1, 90489 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4182,
+     "fuss": {
+      "m": 5311,
+      "min": 71
+     },
+     "auto": {
+      "m": 6546,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10075790361",
+   "name": "Aparthotel by dasPaul",
+   "typ": "Hotel",
+   "lat": 49.451954,
+   "lon": 11.075281,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Adlerstraße 28, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4713,
+     "fuss": {
+      "m": 5314,
+      "min": 68
+     },
+     "auto": {
+      "m": 7554,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13108633994",
+   "name": "Hotel Prinzregent",
+   "typ": "Hotel",
+   "lat": 49.452445,
+   "lon": 11.088713,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.prinzregent.net/",
+   "adresse": "Prinzregentenufer 11, 90489 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4693,
+     "fuss": {
+      "m": 5339,
+      "min": 67
+     },
+     "auto": {
+      "m": 7020,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539266262",
+   "name": "Hotel Avenue",
+   "typ": "Hotel",
+   "lat": 49.451726,
+   "lon": 11.07338,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.avenuehotelnuremberg.com/",
+   "adresse": "Josephsplatz 10, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4749,
+     "fuss": {
+      "m": 5344,
+      "min": 69
+     },
+     "auto": {
+      "m": 7415,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3148220080",
+   "name": "stattotel",
+   "typ": "Pension",
+   "lat": 49.453853,
+   "lon": 11.080951,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.esw.de/index.php?id=267",
+   "adresse": "Neue Gasse 4, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4492,
+     "fuss": {
+      "m": 5369,
+      "min": 69
+     },
+     "auto": {
+      "m": 7309,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14214329825",
+   "name": "Sandkorn",
+   "typ": "Hotel",
+   "lat": 49.451505,
+   "lon": 11.072159,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4781,
+     "fuss": {
+      "m": 5436,
+      "min": 70
+     },
+     "auto": {
+      "m": 7323,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539266257",
+   "name": "Garden Hotel",
+   "typ": "Hotel",
+   "lat": 49.451285,
+   "lon": 11.071255,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.gardenhotel-nuernberg.de/",
+   "adresse": "Vordere Ledergasse 12, 90403 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4805,
+     "fuss": {
+      "m": 5505,
+      "min": 71
+     },
+     "auto": {
+      "m": 7254,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n792622042",
+   "name": "Lorenz Apartments",
+   "typ": "Pension",
+   "lat": 49.45036,
+   "lon": 11.077621,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Pfannenschmiedsgasse 4 - 6, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4882,
+     "fuss": {
+      "m": 5603,
+      "min": 72
+     },
+     "auto": {
+      "m": 8478,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n798626066",
+   "name": "Mitwohnzentrale Franken",
+   "typ": "Pension",
+   "lat": 49.450386,
+   "lon": 11.07874,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mitwohnzentrale-franken.de",
+   "adresse": "Königstraße 25, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4877,
+     "fuss": {
+      "m": 5629,
+      "min": 72
+     },
+     "auto": {
+      "m": 7709,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3942389960",
+   "name": "No Shoes",
+   "typ": "Hotel",
+   "lat": 49.451408,
+   "lon": 11.08041,
+   "sterne": null,
+   "marke": null,
+   "website": "https://noshoes.de/",
+   "adresse": "Nonnengasse 8 - 10, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4763,
+     "fuss": {
+      "m": 5630,
+      "min": 72
+     },
+     "auto": {
+      "m": 7810,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539261957",
+   "name": "Adina Apartment Hotel Nuremberg",
+   "typ": "Hotel",
+   "lat": 49.449179,
+   "lon": 11.073353,
+   "sterne": null,
+   "marke": "Adina Hotels",
+   "website": "https://www.adinahotels.com/de/hotel/nuremberg/",
+   "adresse": "Dr.-Kurt-Schumacher-Straße 1, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5032,
+     "fuss": {
+      "m": 5658,
+      "min": 73
+     },
+     "auto": {
+      "m": 8196,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1517592730",
+   "name": "Hotel Erlenstegen",
+   "typ": "Hotel",
+   "lat": 49.46646,
+   "lon": 11.123466,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelerlenstegen-nuernberg.de/",
+   "adresse": "Äußere Sulzbacher Straße 157, 90491 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4419,
+     "fuss": {
+      "m": 5682,
+      "min": 74
+     },
+     "auto": {
+      "m": 6523,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5057174019",
+   "name": "Melter",
+   "typ": "Hotel",
+   "lat": 49.449654,
+   "lon": 11.079334,
+   "sterne": null,
+   "marke": null,
+   "website": "https://melter.xyz",
+   "adresse": "Königstraße 41, 90402 Nürnberg",
+   "zimmer": "53",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4958,
+     "fuss": {
+      "m": 5689,
+      "min": 73
+     },
+     "auto": {
+      "m": 7709,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n797805236",
+   "name": "Steichele",
+   "typ": "Hotel",
+   "lat": 49.449394,
+   "lon": 11.070899,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.steichele.de",
+   "adresse": "Knorrstraße 2-8, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5016,
+     "fuss": {
+      "m": 5701,
+      "min": 74
+     },
+     "auto": {
+      "m": 8375,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3967026822",
+   "name": "Gideon",
+   "typ": "Hotel",
+   "lat": 49.449585,
+   "lon": 11.079608,
+   "sterne": null,
+   "marke": null,
+   "website": "https://gideonhotels.de/",
+   "adresse": "Königstraße 45, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4966,
+     "fuss": {
+      "m": 5753,
+      "min": 74
+     },
+     "auto": {
+      "m": 7709,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n338438557",
+   "name": "Deutscher Kaiser",
+   "typ": "Hotel",
+   "lat": 49.449206,
+   "lon": 11.079778,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.deutscher-kaiser-hotel.de/",
+   "adresse": "Königstraße 55, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5008,
+     "fuss": {
+      "m": 5758,
+      "min": 74
+     },
+     "auto": {
+      "m": 7844,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w55311212",
+   "name": "Mercure Hotel",
+   "typ": "Hotel",
+   "lat": 49.482202,
+   "lon": 11.003388,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": null,
+   "adresse": "Laubenweg 6, 90765 Fürth",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5076,
+     "fuss": {
+      "m": 5767,
+      "min": 79
+     },
+     "auto": {
+      "m": 9141,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1582449790",
+   "name": "Pfälzer Hof",
+   "typ": "Hotel",
+   "lat": 49.448418,
+   "lon": 11.073982,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.pfalzerhof.de",
+   "adresse": "Am Gräslein 10, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5112,
+     "fuss": {
+      "m": 5796,
+      "min": 75
+     },
+     "auto": {
+      "m": 8266,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3115553538",
+   "name": "Franconia City Hotel",
+   "typ": "Hotel",
+   "lat": 49.448698,
+   "lon": 11.070624,
+   "sterne": null,
+   "marke": null,
+   "website": "https://franconia-city.de",
+   "adresse": "Zirkelschmiedsgasse 12, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5093,
+     "fuss": {
+      "m": 5798,
+      "min": 76
+     },
+     "auto": {
+      "m": 8243,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9753270649",
+   "name": "N9 Hotels",
+   "typ": "Hotel",
+   "lat": 49.447678,
+   "lon": 11.072091,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.n9h.de/",
+   "adresse": "Färberstraße 45, 90402 Nürnberg",
+   "zimmer": "32",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5206,
+     "fuss": {
+      "m": 5798,
+      "min": 75
+     },
+     "auto": {
+      "m": 7935,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1582440714",
+   "name": "Drei Raben",
+   "typ": "Hotel",
+   "lat": 49.448838,
+   "lon": 11.080189,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hoteldreiraben.de",
+   "adresse": "Königstraße 63, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5049,
+     "fuss": {
+      "m": 5811,
+      "min": 75
+     },
+     "auto": {
+      "m": 7815,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5514754181",
+   "name": "City Hostel",
+   "typ": "Hostel",
+   "lat": 49.448828,
+   "lon": 11.078448,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Klaragasse 12, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5051,
+     "fuss": {
+      "m": 5812,
+      "min": 75
+     },
+     "auto": {
+      "m": 7944,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w401381021",
+   "name": "Albergo Business Residence",
+   "typ": "Hotel",
+   "lat": 49.448511,
+   "lon": 11.068913,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Ottostraße 7, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5116,
+     "fuss": {
+      "m": 5823,
+      "min": 76
+     },
+     "auto": {
+      "m": 7890,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w321055171",
+   "name": "Holiday Inn",
+   "typ": "Hotel",
+   "lat": 49.44829,
+   "lon": 11.069225,
+   "sterne": 4.0,
+   "marke": "Holiday Inn",
+   "website": "https://www.hi-nuernberg.de/",
+   "adresse": "Engelhardsgasse 12, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5140,
+     "fuss": {
+      "m": 5826,
+      "min": 76
+     },
+     "auto": {
+      "m": 8007,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1529569866",
+   "name": "Hotel am Jakobsmarkt",
+   "typ": "Hotel",
+   "lat": 49.448278,
+   "lon": 11.070322,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-am-jakobsmarkt.de/",
+   "adresse": "Schottengasse 5, 90402 Nürnberg",
+   "zimmer": "66",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5140,
+     "fuss": {
+      "m": 5874,
+      "min": 77
+     },
+     "auto": {
+      "m": 8318,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4264448104",
+   "name": "Kolpinghaus",
+   "typ": "Hostel",
+   "lat": 49.447807,
+   "lon": 11.073717,
+   "sterne": null,
+   "marke": null,
+   "website": "https://nuernberg.kolpinghaeuser.eu/",
+   "adresse": "Kolpinggasse 23 - 27, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5182,
+     "fuss": {
+      "m": 5881,
+      "min": 76
+     },
+     "auto": {
+      "m": 8109,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n782153823",
+   "name": "Continental",
+   "typ": "Hotel",
+   "lat": 49.448237,
+   "lon": 11.078687,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelcontinental.de/",
+   "adresse": "Luitpoldstraße 14, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5116,
+     "fuss": {
+      "m": 5892,
+      "min": 76
+     },
+     "auto": {
+      "m": 7932,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w86543837",
+   "name": "Otto-Felix-Kanitz-Haus",
+   "typ": "Hostel",
+   "lat": 49.464543,
+   "lon": 11.025239,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ofkh.de/",
+   "adresse": "Adolf-Braun-Straße 42, 90429 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4696,
+     "fuss": {
+      "m": 5898,
+      "min": 78
+     },
+     "auto": {
+      "m": 7110,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4038147217",
+   "name": "Reichenhaller Hof",
+   "typ": "Pension",
+   "lat": 49.448167,
+   "lon": 11.067762,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ottostraße 31, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5158,
+     "fuss": {
+      "m": 5906,
+      "min": 76
+     },
+     "auto": {
+      "m": 7799,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n338778320",
+   "name": "ibis-Hotel Altstadt",
+   "typ": "Hotel",
+   "lat": 49.448056,
+   "lon": 11.080566,
+   "sterne": 2.0,
+   "marke": "Ibis",
+   "website": "https://www.ibishotel.com",
+   "adresse": "Königstraße 74, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5136,
+     "fuss": {
+      "m": 5917,
+      "min": 76
+     },
+     "auto": {
+      "m": 8416,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n309716009",
+   "name": "Gasthof Pillhofer",
+   "typ": "Hotel",
+   "lat": 49.447868,
+   "lon": 11.08088,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pillhofer.net/",
+   "adresse": "Königstraße 78, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5157,
+     "fuss": {
+      "m": 5920,
+      "min": 76
+     },
+     "auto": {
+      "m": 8416,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1582449782",
+   "name": "Five Reasons",
+   "typ": "Hostel",
+   "lat": 49.447451,
+   "lon": 11.074245,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.five-reasons.de/",
+   "adresse": "Frauentormauer 42, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5218,
+     "fuss": {
+      "m": 5924,
+      "min": 76
+     },
+     "auto": {
+      "m": 8319,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n782153829",
+   "name": "Frankenhof",
+   "typ": "Hotel",
+   "lat": 49.448265,
+   "lon": 11.079495,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-frankenhof.de",
+   "adresse": "Luitpoldstraße 8, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5112,
+     "fuss": {
+      "m": 5925,
+      "min": 76
+     },
+     "auto": {
+      "m": 7873,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n775957701",
+   "name": "Hotel Keiml",
+   "typ": "Hotel",
+   "lat": 49.447954,
+   "lon": 11.079509,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hotel-keiml.de/",
+   "adresse": "Luitpoldstraße 7, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5147,
+     "fuss": {
+      "m": 5926,
+      "min": 76
+     },
+     "auto": {
+      "m": 8304,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n775957702",
+   "name": "Probst",
+   "typ": "Hotel",
+   "lat": 49.44796,
+   "lon": 11.079337,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.probst.bayern/",
+   "adresse": "Luitpoldstraße 9, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5146,
+     "fuss": {
+      "m": 5939,
+      "min": 76
+     },
+     "auto": {
+      "m": 8296,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n309715739",
+   "name": "Victoria",
+   "typ": "Hotel",
+   "lat": 49.447746,
+   "lon": 11.080946,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelvictoria.de/",
+   "adresse": "Königstraße 80, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5171,
+     "fuss": {
+      "m": 5958,
+      "min": 77
+     },
+     "auto": {
+      "m": 8416,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4302164992",
+   "name": "B&B Hotel Nürnberg-City",
+   "typ": "Hotel",
+   "lat": 49.446786,
+   "lon": 11.073456,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotelbb.de/de/nuernberg-city",
+   "adresse": "Frauentorgraben 37, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5296,
+     "fuss": {
+      "m": 6004,
+      "min": 77
+     },
+     "auto": {
+      "m": 8214,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w589092219",
+   "name": "Premier Inn Nürnberg City Opernhaus",
+   "typ": "Hotel",
+   "lat": 49.446693,
+   "lon": 11.07025,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/de/de/hotels/deutschland/bayern/nuernberg/nuernberg-city-opernhaus.html",
+   "adresse": "Frauentorgraben 53, 90443 Nürnberg",
+   "zimmer": "241",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5316,
+     "fuss": {
+      "m": 6008,
+      "min": 78
+     },
+     "auto": {
+      "m": 7986,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1582449768",
+   "name": "Hotel Fackelmann",
+   "typ": "Hotel",
+   "lat": 49.44606,
+   "lon": 11.072418,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-fackelmann.de",
+   "adresse": "Essenweinstraße 10, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5383,
+     "fuss": {
+      "m": 6044,
+      "min": 78
+     },
+     "auto": {
+      "m": 8121,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539339256",
+   "name": "ibis Hotel Nürnberg Hauptbahnhof",
+   "typ": "Hotel",
+   "lat": 49.448577,
+   "lon": 11.082968,
+   "sterne": 2.0,
+   "marke": "Ibis",
+   "website": "https://www.ibishotel.com",
+   "adresse": "Königstorgraben 9, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5083,
+     "fuss": {
+      "m": 6044,
+      "min": 78
+     },
+     "auto": {
+      "m": 7565,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539339113",
+   "name": "Le Méridien Grand Hotel Nürnberg",
+   "typ": "Hotel",
+   "lat": 49.44782,
+   "lon": 11.082774,
+   "sterne": null,
+   "marke": "Le Méridien",
+   "website": "https://www.marriott.com/en-us/hotels/nuemd-le-meridien-grand-hotel-nuremberg/overview/?EM=DNM_LEMERIDIENNUERNBERG.COM",
+   "adresse": "Bahnhofstraße 1-3, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5167,
+     "fuss": {
+      "m": 6046,
+      "min": 77
+     },
+     "auto": {
+      "m": 8036,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4067311414",
+   "name": "Pension Nova",
+   "typ": "Pension",
+   "lat": 49.453174,
+   "lon": 11.050012,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pension-nova.de/",
+   "adresse": "Sielstraße 4, 90429 Nürnberg",
+   "zimmer": "24",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4840,
+     "fuss": {
+      "m": 6057,
+      "min": 77
+     },
+     "auto": {
+      "m": 7998,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539285483",
+   "name": "Scandic Nürnberg Central",
+   "typ": "Hotel",
+   "lat": 49.446378,
+   "lon": 11.078235,
+   "sterne": null,
+   "marke": "Scandic",
+   "website": "https://www.scandichotels.de/hotelsuche/deutschland/nurnberg/scandic-nuernberg-central",
+   "adresse": "Frauentorgraben 11, 90443 Nürnberg",
+   "zimmer": "311",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5323,
+     "fuss": {
+      "m": 6082,
+      "min": 77
+     },
+     "auto": {
+      "m": 7956,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3187574663",
+   "name": "Park Plaza Hotels",
+   "typ": "Hotel",
+   "lat": 49.447714,
+   "lon": 11.083301,
+   "sterne": null,
+   "marke": "Park Plaza",
+   "website": "https://www.parkplaza.de/nuremberg-hotel-de-90402/deuppnu",
+   "adresse": "Bahnhofstraße 5, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5180,
+     "fuss": {
+      "m": 6086,
+      "min": 77
+     },
+     "auto": {
+      "m": 8075,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1582455072",
+   "name": "Hotel Astoria",
+   "typ": "Hotel",
+   "lat": 49.446259,
+   "lon": 11.073401,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-astoria-nuernberg.de/",
+   "adresse": "Weidenkellerstraße 4, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5355,
+     "fuss": {
+      "m": 6092,
+      "min": 78
+     },
+     "auto": {
+      "m": 8239,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1529570423",
+   "name": "Ibis Nürnberg City am Plärrer",
+   "typ": "Hotel",
+   "lat": 49.446793,
+   "lon": 11.067734,
+   "sterne": null,
+   "marke": "Ibis",
+   "website": "https://all.accor.com/hotel/0888/index.de.shtml",
+   "adresse": "Steinbühler Straße 2, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5310,
+     "fuss": {
+      "m": 6129,
+      "min": 79
+     },
+     "auto": {
+      "m": 8391,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1529570384",
+   "name": "Smile Hotel",
+   "typ": "Hotel",
+   "lat": 49.446528,
+   "lon": 11.067109,
+   "sterne": null,
+   "marke": null,
+   "website": "https://smilehotel.de/",
+   "adresse": "Zufuhrstraße 4, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5342,
+     "fuss": {
+      "m": 6155,
+      "min": 79
+     },
+     "auto": {
+      "m": 8176,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2578534797",
+   "name": "B&B Hotel Nürnberg-Hbf",
+   "typ": "Hotel",
+   "lat": 49.448678,
+   "lon": 11.085826,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotelbb.de/de/nuernberg-hbf",
+   "adresse": "Marienstraße 10, 90402 Nürnberg",
+   "zimmer": "135",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5086,
+     "fuss": {
+      "m": 6157,
+      "min": 79
+     },
+     "auto": {
+      "m": 7554,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8839853367",
+   "name": "The Cloud One Nürnberg",
+   "typ": "Hotel",
+   "lat": 49.446903,
+   "lon": 11.083165,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.the-cloud-one.com/de/hotels/nuernberg/hotel-nuernberg/",
+   "adresse": "Bahnhofsplatz 1, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5270,
+     "fuss": {
+      "m": 6170,
+      "min": 79
+     },
+     "auto": {
+      "m": 7648,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1519935592",
+   "name": "NOVINA HOTEL Wöhrdersee",
+   "typ": "Hotel",
+   "lat": 49.449199,
+   "lon": 11.096856,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.novina-woehrdersee.de",
+   "adresse": "Dürrenhofstraße 8, 90402 Nürnberg",
+   "zimmer": "148",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5159,
+     "fuss": {
+      "m": 6171,
+      "min": 78
+     },
+     "auto": {
+      "m": 8292,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8839853366",
+   "name": "Leonardo Royal",
+   "typ": "Hotel",
+   "lat": 49.447116,
+   "lon": 11.084013,
+   "sterne": null,
+   "marke": "Leonardo Boutique",
+   "website": "https://www.leonardo-hotels.de/leonardo-royal-hotel-nuernberg",
+   "adresse": "Bahnhofsplatz 3, 90402 Nürnberg",
+   "zimmer": "238",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5249,
+     "fuss": {
+      "m": 6178,
+      "min": 79
+     },
+     "auto": {
+      "m": 8062,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w316658243",
+   "name": "Park Inn by Radisson Nürnberg",
+   "typ": "Hotel",
+   "lat": 49.446448,
+   "lon": 11.068926,
+   "sterne": null,
+   "marke": "Park Inn",
+   "website": "https://www.parkinn.de/hotel-nuernberg",
+   "adresse": "Sandstraße 2-8, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5345,
+     "fuss": {
+      "m": 6187,
+      "min": 80
+     },
+     "auto": {
+      "m": 8060,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539339254",
+   "name": "art & business Hotel",
+   "typ": "Hotel",
+   "lat": 49.448254,
+   "lon": 11.084164,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Gleißbühlstraße 15, 90402 Nürnberg",
+   "zimmer": "49",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5124,
+     "fuss": {
+      "m": 6194,
+      "min": 80
+     },
+     "auto": {
+      "m": 7444,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539285471",
+   "name": "Carlton",
+   "typ": "Hotel",
+   "lat": 49.445609,
+   "lon": 11.078056,
+   "sterne": 5.0,
+   "marke": "Sheraton",
+   "website": "https://carlton-nuernberg.de",
+   "adresse": "Eilgutstraße 15, 90443 Nürnberg",
+   "zimmer": "168",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5409,
+     "fuss": {
+      "m": 6198,
+      "min": 78
+     },
+     "auto": {
+      "m": 8139,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n522753907",
+   "name": "Motel One Nürnberg-Plärrer",
+   "typ": "Hotel",
+   "lat": 49.445283,
+   "lon": 11.069104,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/nuernberg/hotel-nuernberg-plaerrer/",
+   "adresse": "Steinbühler Straße 13, 90443 Nürnberg",
+   "zimmer": "201",
+   "rollstuhl": "yes",
+   "hunde": "yes",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5475,
+     "fuss": {
+      "m": 6270,
+      "min": 81
+     },
+     "auto": {
+      "m": 7840,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n873481157",
+   "name": "DERAG Living Hotel Nürnberg",
+   "typ": "Hotel",
+   "lat": 49.448587,
+   "lon": 11.058715,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.deraghotels.de/hotels/nuernberg/",
+   "adresse": "Obere Kanalstraße 11, 90429 Nürnberg",
+   "zimmer": "284",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5183,
+     "fuss": {
+      "m": 6280,
+      "min": 82
+     },
+     "auto": {
+      "m": 7853,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w289798025",
+   "name": "Hotel Nürnberg City Center by Leonardo Hotels",
+   "typ": "Hotel",
+   "lat": 49.445408,
+   "lon": 11.079293,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.leonardo-hotels.de/",
+   "adresse": "Eilgutstraße 8, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5430,
+     "fuss": {
+      "m": 6284,
+      "min": 80
+     },
+     "auto": {
+      "m": 8225,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w140583790",
+   "name": "marienbad",
+   "typ": "Hotel",
+   "lat": 49.445766,
+   "lon": 11.079522,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Eilgutstraße 5, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5390,
+     "fuss": {
+      "m": 6311,
+      "min": 80
+     },
+     "auto": {
+      "m": 8252,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w293470614",
+   "name": "Novotel Nürnberg Centre Ville",
+   "typ": "Hotel",
+   "lat": 49.446879,
+   "lon": 11.085832,
+   "sterne": 4.0,
+   "marke": "Novotel",
+   "website": "https://novo-nuernberg.de/",
+   "adresse": "Bahnhofstraße 12, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": "no",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5285,
+     "fuss": {
+      "m": 6315,
+      "min": 81
+     },
+     "auto": {
+      "m": 7926,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7415498820",
+   "name": "B&B Hotel Nürnberg-Plärrer",
+   "typ": "Hotel",
+   "lat": 49.445164,
+   "lon": 11.068511,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/en/hotel/nuernberg-plaerrer",
+   "adresse": "Steinbühler Straße 30, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5489,
+     "fuss": {
+      "m": 6319,
+      "min": 82
+     },
+     "auto": {
+      "m": 9004,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3129002145",
+   "name": "A&O Hostel",
+   "typ": "Hotel",
+   "lat": 49.447381,
+   "lon": 11.08612,
+   "sterne": null,
+   "marke": "A&O",
+   "website": "https://www.aohostels.com/de/nuernberg/",
+   "adresse": "Bahnhofstraße 13-15, 90402 Nürnberg",
+   "zimmer": "116",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5231,
+     "fuss": {
+      "m": 6340,
+      "min": 81
+     },
+     "auto": {
+      "m": 7729,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9626080232",
+   "name": "City Hostel Nürnberg Fürth Erlangen",
+   "typ": "Hotel",
+   "lat": 49.468328,
+   "lon": 11.014697,
+   "sterne": null,
+   "marke": null,
+   "website": "https://city-hostel-nuernberg.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5005,
+     "fuss": {
+      "m": 6354,
+      "min": 84
+     },
+     "auto": {
+      "m": 7706,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n606964474",
+   "name": "Art-Hotel City",
+   "typ": "Hotel",
+   "lat": 49.444908,
+   "lon": 11.060207,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.arthotel-city.de/",
+   "adresse": "Bauerngasse 32, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5570,
+     "fuss": {
+      "m": 6367,
+      "min": 83
+     },
+     "auto": {
+      "m": 8564,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3194252566",
+   "name": "Premier Inn",
+   "typ": "Hotel",
+   "lat": 49.447043,
+   "lon": 11.086661,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/de/de/hotels/deutschland/bayern/nuernberg/nuernberg-city-centre.html",
+   "adresse": "Bahnhofstraße 14, 90402 Nürnberg",
+   "zimmer": "124",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5272,
+     "fuss": {
+      "m": 6375,
+      "min": 82
+     },
+     "auto": {
+      "m": 7867,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1814315183",
+   "name": "Leonardo",
+   "typ": "Hotel",
+   "lat": 49.445048,
+   "lon": 11.067256,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.leonardo-hotels.de/deutschland-hotels/hotel-nurnberg",
+   "adresse": "Zufuhrstraße 22, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5506,
+     "fuss": {
+      "m": 6402,
+      "min": 83
+     },
+     "auto": {
+      "m": 8195,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3194252563",
+   "name": "Hampton by Hilton Nuremberg City Centre",
+   "typ": "Hotel",
+   "lat": 49.447041,
+   "lon": 11.087068,
+   "sterne": 3.0,
+   "marke": "Hampton",
+   "website": "https://www.hilton.com/en/hotels/nuecchx-hampton-nuremberg-city-centre/",
+   "adresse": "Bahnhofstraße 16, 90402 Nürnberg",
+   "zimmer": "80",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5275,
+     "fuss": {
+      "m": 6405,
+      "min": 82
+     },
+     "auto": {
+      "m": 7837,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3648024032",
+   "name": "espressotel",
+   "typ": "Hotel",
+   "lat": 49.458444,
+   "lon": 11.037057,
+   "sterne": null,
+   "marke": null,
+   "website": "https://espressotel.de/",
+   "adresse": "Schumannstraße 16, 90429 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4702,
+     "fuss": {
+      "m": 6417,
+      "min": 83
+     },
+     "auto": {
+      "m": 7938,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539339259",
+   "name": "NH Collection Nürnberg City",
+   "typ": "Hotel",
+   "lat": 49.447388,
+   "lon": 11.087348,
+   "sterne": 4.0,
+   "marke": "NH Hotels",
+   "website": "https://www.nh-collection.com/de/hotel/nh-collection-nuernberg-city",
+   "adresse": "Bahnhofstraße 19, 90402 Nürnberg",
+   "zimmer": "244",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5239,
+     "fuss": {
+      "m": 6431,
+      "min": 83
+     },
+     "auto": {
+      "m": 7820,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9604118165",
+   "name": "Steinacher Hof",
+   "typ": "Hotel",
+   "lat": 49.513063,
+   "lon": 11.001238,
+   "sterne": null,
+   "marke": null,
+   "website": "https://steinacherhof.de/",
+   "adresse": "Steinacher Hauptstraße 33, 90765 Fürth",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5448,
+     "fuss": {
+      "m": 6459,
+      "min": 86
+     },
+     "auto": {
+      "m": 9413,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539208460",
+   "name": "Vater Jahn",
+   "typ": "Hotel",
+   "lat": 49.442837,
+   "lon": 11.07505,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-vaterjahn-parma.de/",
+   "adresse": "Jahnstraße 13, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5726,
+     "fuss": {
+      "m": 6466,
+      "min": 83
+     },
+     "auto": {
+      "m": 8615,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w136307007",
+   "name": "Motel One Nürnberg-City",
+   "typ": "Hotel",
+   "lat": 49.447046,
+   "lon": 11.088048,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/nuernberg/hotel-nuernberg-city/",
+   "adresse": "Bahnhofstraße 18, 90402 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5282,
+     "fuss": {
+      "m": 6469,
+      "min": 83
+     },
+     "auto": {
+      "m": 7793,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3648023861",
+   "name": "Best Western Nürnberg City West",
+   "typ": "Hotel",
+   "lat": 49.458807,
+   "lon": 11.035533,
+   "sterne": 3.0,
+   "marke": "Best Western",
+   "website": "https://bestwestern-nuernberg.de/",
+   "adresse": "Regerstraße 6, 90429 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4727,
+     "fuss": {
+      "m": 6506,
+      "min": 84
+     },
+     "auto": {
+      "m": 8061,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3660072784",
+   "name": "Pension Marga",
+   "typ": "Pension",
+   "lat": 49.444176,
+   "lon": 11.060899,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5644,
+     "fuss": {
+      "m": 6560,
+      "min": 86
+     },
+     "auto": {
+      "m": 8578,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539285492",
+   "name": "Ringhotel Loew's Merkur",
+   "typ": "Hotel",
+   "lat": 49.443463,
+   "lon": 11.081218,
+   "sterne": null,
+   "marke": null,
+   "website": "https://loews-hotel-merkur.de/",
+   "adresse": "Pillenreuther Straße 1, 90459 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5647,
+     "fuss": {
+      "m": 6564,
+      "min": 84
+     },
+     "auto": {
+      "m": 8139,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539363982",
+   "name": "Central Hotel",
+   "typ": "Hotel",
+   "lat": 49.443339,
+   "lon": 11.082307,
+   "sterne": null,
+   "marke": "Garni",
+   "website": null,
+   "adresse": "Comeniusstraße 1, 90459 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5663,
+     "fuss": {
+      "m": 6584,
+      "min": 85
+     },
+     "auto": {
+      "m": 8247,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w163755346",
+   "name": "Hotel Central Hbf",
+   "typ": "Hotel",
+   "lat": 49.443342,
+   "lon": 11.082353,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.central-hbf.de/",
+   "adresse": "Comeniusstraße 1, 90459 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": "yes",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5663,
+     "fuss": {
+      "m": 6584,
+      "min": 85
+     },
+     "auto": {
+      "m": 8248,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5640287621",
+   "name": "Stern",
+   "typ": "Hotel",
+   "lat": 49.461736,
+   "lon": 11.018441,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5265,
+     "fuss": {
+      "m": 6597,
+      "min": 88
+     },
+     "auto": {
+      "m": 7878,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1539301981",
+   "name": "Best Western Hotel Nürnberg",
+   "typ": "Hotel",
+   "lat": 49.443745,
+   "lon": 11.08638,
+   "sterne": null,
+   "marke": "Best Western",
+   "website": "https://www.bestwestern.de/hotels/Nuernberg/Best-Western-Hotel-Nuernberg-am-Hauptbahnhof",
+   "adresse": "Allersberger Straße 34, 90461 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5636,
+     "fuss": {
+      "m": 6612,
+      "min": 85
+     },
+     "auto": {
+      "m": 8368,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2063958817",
+   "name": "Tokus",
+   "typ": "Hotel",
+   "lat": 49.446992,
+   "lon": 11.100896,
+   "sterne": null,
+   "marke": null,
+   "website": "http://apartments-tokus.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5472,
+     "fuss": {
+      "m": 6700,
+      "min": 84
+     },
+     "auto": {
+      "m": 8608,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w228759220",
+   "name": "Apartments Thommen",
+   "typ": "Pension",
+   "lat": 49.443218,
+   "lon": 11.086071,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.apartments-thommen.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5692,
+     "fuss": {
+      "m": 6710,
+      "min": 87
+     },
+     "auto": {
+      "m": 8209,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1540461311",
+   "name": "City Rooms",
+   "typ": "Pension",
+   "lat": 49.443017,
+   "lon": 11.087393,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Galgenhofstraße 58, 90459 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5723,
+     "fuss": {
+      "m": 6747,
+      "min": 87
+     },
+     "auto": {
+      "m": 8308,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w74083033",
+   "name": "Zur Friedenslinde",
+   "typ": "Hotel",
+   "lat": 49.461104,
+   "lon": 11.131476,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.zurfriedenslinde.de/",
+   "adresse": "Mögeldorfer Hauptstraße 63, 90482 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5250,
+     "fuss": {
+      "m": 6795,
+      "min": 88
+     },
+     "auto": {
+      "m": 8338,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n705242722",
+   "name": "Lindengarten",
+   "typ": "Pension",
+   "lat": 49.527122,
+   "lon": 11.013777,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Hans-Fellner-Straße 1, 90427 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5501,
+     "fuss": {
+      "m": 6800,
+      "min": 90
+     },
+     "auto": {
+      "m": 10734,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1538718089",
+   "name": "Pension Peter Henlein",
+   "typ": "Pension",
+   "lat": 49.441143,
+   "lon": 11.071865,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5931,
+     "fuss": {
+      "m": 6823,
+      "min": 88
+     },
+     "auto": {
+      "m": 8633,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w96108095",
+   "name": "Pension Muggenhof",
+   "typ": "Pension",
+   "lat": 49.457709,
+   "lon": 11.01886,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Sigmundstraße 41, 90431 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5564,
+     "fuss": {
+      "m": 6840,
+      "min": 91
+     },
+     "auto": {
+      "m": 8027,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8615843917",
+   "name": "the niu Leo",
+   "typ": "Hotel",
+   "lat": 49.442715,
+   "lon": 11.056214,
+   "sterne": null,
+   "marke": "the niu",
+   "website": "https://the.niu.de/hotels/deutschland/nuernberg/the-niu-leo",
+   "adresse": "Am Leonhardspark 6, 90439 Nürnberg",
+   "zimmer": "209",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5857,
+     "fuss": {
+      "m": 6887,
+      "min": 89
+     },
+     "auto": {
+      "m": 9019,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4814974821",
+   "name": "Paradies",
+   "typ": "Hotel",
+   "lat": 49.449441,
+   "lon": 11.038694,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Hans-Bunte-Straße 11, 90431 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5529,
+     "fuss": {
+      "m": 6937,
+      "min": 85
+     },
+     "auto": {
+      "m": 8290,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10875279305",
+   "name": "eco smart apartments",
+   "typ": "Pension",
+   "lat": 49.442058,
+   "lon": 11.087994,
+   "sterne": null,
+   "marke": null,
+   "website": "https://socity.eco-smart-apartments.de",
+   "adresse": "Breitscheidstraße 60, 90459 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5833,
+     "fuss": {
+      "m": 6943,
+      "min": 90
+     },
+     "auto": {
+      "m": 8479,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1540323024",
+   "name": "Hotel Advantage",
+   "typ": "Hotel",
+   "lat": 49.441846,
+   "lon": 11.088418,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-advantage.de/",
+   "adresse": "Dallingerstraße 5, 90459 Nürnberg",
+   "zimmer": "49",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5860,
+     "fuss": {
+      "m": 6966,
+      "min": 90
+     },
+     "auto": {
+      "m": 8531,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1535764341",
+   "name": "Invite",
+   "typ": "Hotel",
+   "lat": 49.43994,
+   "lon": 11.066168,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Landgrabenstraße 25, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6077,
+     "fuss": {
+      "m": 6994,
+      "min": 90
+     },
+     "auto": {
+      "m": 8589,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10091668519",
+   "name": "B&B Hotel Nürnberg-West",
+   "typ": "Hotel",
+   "lat": 49.443375,
+   "lon": 11.056753,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/nuernberg-west",
+   "adresse": "Am Leonhardspark 3, 90439 Nürnberg",
+   "zimmer": "141",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5778,
+     "fuss": {
+      "m": 7010,
+      "min": 90
+     },
+     "auto": {
+      "m": 8950,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w96108977",
+   "name": "Pension Globus",
+   "typ": "Pension",
+   "lat": 49.455366,
+   "lon": 11.017201,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5838,
+     "fuss": {
+      "m": 7089,
+      "min": 93
+     },
+     "auto": {
+      "m": 8267,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4218272655",
+   "name": "Pension Sofia",
+   "typ": "Pension",
+   "lat": 49.44518,
+   "lon": 11.050107,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Holzschuherstraße 27, 90439 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5689,
+     "fuss": {
+      "m": 7224,
+      "min": 95
+     },
+     "auto": {
+      "m": 9763,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12487956405",
+   "name": "myHOME by Lehrieder",
+   "typ": "Hotel",
+   "lat": 49.457172,
+   "lon": 11.012915,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5906,
+     "fuss": {
+      "m": 7268,
+      "min": 97
+     },
+     "auto": {
+      "m": 8456,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1536001664",
+   "name": "Bardolino",
+   "typ": "Hotel",
+   "lat": 49.436983,
+   "lon": 11.068403,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelbardolino.info/",
+   "adresse": "Humboldtstraße 5, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6399,
+     "fuss": {
+      "m": 7297,
+      "min": 94
+     },
+     "auto": {
+      "m": 8879,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w311522053",
+   "name": "Hotel Westend",
+   "typ": "Hotel",
+   "lat": 49.45659,
+   "lon": 11.014579,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelwestend.de/",
+   "adresse": "Karl-Martell-Straße 42-44, 90431 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5867,
+     "fuss": {
+      "m": 7303,
+      "min": 97
+     },
+     "auto": {
+      "m": 8540,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10970275207",
+   "name": "Das Falk Apartmenthaus",
+   "typ": "Pension",
+   "lat": 49.439234,
+   "lon": 11.090968,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Wilhelminenstraße 6, 90461 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6170,
+     "fuss": {
+      "m": 7312,
+      "min": 94
+     },
+     "auto": {
+      "m": 8936,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10016956680",
+   "name": "Rinno",
+   "typ": "Pension",
+   "lat": 49.44608,
+   "lon": 11.048782,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5620,
+     "fuss": {
+      "m": 7358,
+      "min": 96
+     },
+     "auto": {
+      "m": 9897,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2205919309",
+   "name": "Hotel Käferstein",
+   "typ": "Hotel",
+   "lat": 49.533865,
+   "lon": 11.023756,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-kaeferstein.de/",
+   "adresse": "Reutleser Straße 67, 90427 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5552,
+     "fuss": {
+      "m": 7359,
+      "min": 100
+     },
+     "auto": {
+      "m": 9669,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1565169645",
+   "name": "St. Peter",
+   "typ": "Hotel",
+   "lat": 49.442681,
+   "lon": 11.095789,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Harsdörfferstraße 30, 90478 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5850,
+     "fuss": {
+      "m": 7401,
+      "min": 96
+     },
+     "auto": {
+      "m": 8745,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12335560051",
+   "name": "Schwarzes Kreuz",
+   "typ": "Hotel",
+   "lat": 49.477711,
+   "lon": 10.989371,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-schwarzes-kreuz.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6189,
+     "fuss": {
+      "m": 7418,
+      "min": 100
+     },
+     "auto": {
+      "m": 10340,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n805674412",
+   "name": "Höfler",
+   "typ": "Pension",
+   "lat": 49.533444,
+   "lon": 11.022683,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-hoefler.de/",
+   "adresse": "Reutleser Straße 61, 90427 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5563,
+     "fuss": {
+      "m": 7500,
+      "min": 102
+     },
+     "auto": {
+      "m": 9757,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w209986355",
+   "name": "Evermore",
+   "typ": "Hotel",
+   "lat": 49.470051,
+   "lon": 10.99907,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Nürnberger Straße 54, 90762 Fürth",
+   "zimmer": "46",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5868,
+     "fuss": {
+      "m": 7597,
+      "min": 101
+     },
+     "auto": {
+      "m": 9529,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7329959359",
+   "name": "Hotel Kennedy",
+   "typ": "Hotel",
+   "lat": 49.450718,
+   "lon": 11.029132,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hotelkennedy.de/",
+   "adresse": "Leyher Straße 52, 90431 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5734,
+     "fuss": {
+      "m": 7606,
+      "min": 97
+     },
+     "auto": {
+      "m": 8848,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1540157463",
+   "name": "Luga",
+   "typ": "Hotel",
+   "lat": 49.435597,
+   "lon": 11.081041,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Gabelsbergerstraße 49, 90459 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6522,
+     "fuss": {
+      "m": 7624,
+      "min": 98
+     },
+     "auto": {
+      "m": 9185,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5576670364",
+   "name": "Pension Lacin",
+   "typ": "Pension",
+   "lat": 49.456375,
+   "lon": 11.009772,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pension-lacin.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6130,
+     "fuss": {
+      "m": 7632,
+      "min": 102
+     },
+     "auto": {
+      "m": 9160,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1602066591",
+   "name": "Pension im Bett",
+   "typ": "Hotel",
+   "lat": 49.457821,
+   "lon": 11.010537,
+   "sterne": null,
+   "marke": null,
+   "website": "https://imbett.com/",
+   "adresse": "Höfener Straße 87, 90431 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5980,
+     "fuss": {
+      "m": 7636,
+      "min": 102
+     },
+     "auto": {
+      "m": 8990,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5766230166",
+   "name": "Sebo",
+   "typ": "Pension",
+   "lat": 49.456843,
+   "lon": 11.009099,
+   "sterne": null,
+   "marke": null,
+   "website": "http://pension-sebo.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6130,
+     "fuss": {
+      "m": 7659,
+      "min": 102
+     },
+     "auto": {
+      "m": 9178,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1565168816",
+   "name": "Hotel Restaurant Petzengarten",
+   "typ": "Hotel",
+   "lat": 49.440783,
+   "lon": 11.098489,
+   "sterne": null,
+   "marke": null,
+   "website": "https://petzengarten.de/",
+   "adresse": "Wilhelm-Spaeth-Straße 47, 90461 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6097,
+     "fuss": {
+      "m": 7672,
+      "min": 99
+     },
+     "auto": {
+      "m": 9221,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5576664417",
+   "name": "Pension Bukarest",
+   "typ": "Pension",
+   "lat": 49.457558,
+   "lon": 11.009075,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pension-bukarest.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6077,
+     "fuss": {
+      "m": 7710,
+      "min": 102
+     },
+     "auto": {
+      "m": 9229,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10721077541",
+   "name": "Holiday Inn Express Fürth",
+   "typ": "Hotel",
+   "lat": 49.479058,
+   "lon": 10.983712,
+   "sterne": null,
+   "marke": "Holiday Inn Express",
+   "website": "https://www.ihg.com",
+   "adresse": "Rosenstraße 44, 90762 Fürth",
+   "zimmer": "149",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6539,
+     "fuss": {
+      "m": 7758,
+      "min": 105
+     },
+     "auto": {
+      "m": 11200,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14155539101",
+   "name": "Stayery",
+   "typ": "Hotel",
+   "lat": 49.474918,
+   "lon": 10.991127,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6171,
+     "fuss": {
+      "m": 7761,
+      "min": 105
+     },
+     "auto": {
+      "m": 10078,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n379585391",
+   "name": "Pension Central",
+   "typ": "Hotel",
+   "lat": 49.477162,
+   "lon": 10.984571,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6538,
+     "fuss": {
+      "m": 7765,
+      "min": 104
+     },
+     "auto": {
+      "m": 10733,
+      "min": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6251318822",
+   "name": "Franken Motel",
+   "typ": "Motel",
+   "lat": 49.463197,
+   "lon": 11.001983,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6084,
+     "fuss": {
+      "m": 7805,
+      "min": 103
+     },
+     "auto": {
+      "m": 9197,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n565459547",
+   "name": "Altstadt-Hotel",
+   "typ": "Hotel",
+   "lat": 49.476603,
+   "lon": 10.984354,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6572,
+     "fuss": {
+      "m": 7821,
+      "min": 105
+     },
+     "auto": {
+      "m": 10651,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1602111979",
+   "name": "Hotel am Stadtpark",
+   "typ": "Hotel",
+   "lat": 49.471942,
+   "lon": 10.993911,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hotel-am-stadtpark.com/",
+   "adresse": "Nürnberger Straße 8, 90762 Fürth",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6112,
+     "fuss": {
+      "m": 7830,
+      "min": 104
+     },
+     "auto": {
+      "m": 9852,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1354679609",
+   "name": "Hotel PrimaVera parco",
+   "typ": "Hotel",
+   "lat": 49.462525,
+   "lon": 11.002572,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-primavera.de/",
+   "adresse": "Waldstraße 44, 90763 Fürth",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6093,
+     "fuss": {
+      "m": 7898,
+      "min": 105
+     },
+     "auto": {
+      "m": 9244,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w37895982",
+   "name": "Dormero Hotel Fürth",
+   "typ": "Hotel",
+   "lat": 49.472867,
+   "lon": 10.992788,
+   "sterne": 4.0,
+   "marke": "Dormero",
+   "website": "https://www.dormero.de/hotel-fuerth/",
+   "adresse": "Königstraße 140, 90762 Fürth",
+   "zimmer": "118",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6145,
+     "fuss": {
+      "m": 7934,
+      "min": 106
+     },
+     "auto": {
+      "m": 10366,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w515420516",
+   "name": "the niu Saddle",
+   "typ": "Hotel",
+   "lat": 49.46918,
+   "lon": 10.995274,
+   "sterne": null,
+   "marke": "the niu",
+   "website": "https://the.niu.de/hotels/deutschland/fuerth/holiday-inn---the-niu-saddle-fuerth",
+   "adresse": "Gebhardtstraße 8a, 90762 Fürth",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6156,
+     "fuss": {
+      "m": 7952,
+      "min": 105
+     },
+     "auto": {
+      "m": 9370,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2022669306",
+   "name": "Hotel Prima Vera Centro",
+   "typ": "Hotel",
+   "lat": 49.474984,
+   "lon": 10.985032,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Mathildenstraße 26, 90762 Fürth",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6582,
+     "fuss": {
+      "m": 7968,
+      "min": 107
+     },
+     "auto": {
+      "m": 10464,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1599215828",
+   "name": "Max Aparthotel",
+   "typ": "Hotel",
+   "lat": 49.480168,
+   "lon": 10.980732,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Foerstermühle 2, 90762 Fürth",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6716,
+     "fuss": {
+      "m": 7976,
+      "min": 108
+     },
+     "auto": {
+      "m": 10862,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1354676566",
+   "name": "Hotel O'Haras Family Lodge",
+   "typ": "Hotel",
+   "lat": 49.464683,
+   "lon": 10.998784,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6185,
+     "fuss": {
+      "m": 7978,
+      "min": 106
+     },
+     "auto": {
+      "m": 9264,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1573822411",
+   "name": "Gerhard",
+   "typ": "Hotel",
+   "lat": 49.431306,
+   "lon": 11.086299,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-gerhard.de/",
+   "adresse": "Pillenreuther Straße 144, 90459 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7014,
+     "fuss": {
+      "m": 8046,
+      "min": 104
+     },
+     "auto": {
+      "m": 10077,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1573822421",
+   "name": "Lichtenhof",
+   "typ": "Hotel",
+   "lat": 49.430857,
+   "lon": 11.086216,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-lichtenhof.de/",
+   "adresse": "Pillenreuther Straße 150, 90459 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7064,
+     "fuss": {
+      "m": 8097,
+      "min": 105
+     },
+     "auto": {
+      "m": 10026,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5755070221",
+   "name": "Belle Vue",
+   "typ": "Pension",
+   "lat": 49.472912,
+   "lon": 10.983285,
+   "sterne": null,
+   "marke": null,
+   "website": "https://bellevue-fuerth.de/",
+   "adresse": "Theresienstraße 25, 90762 Fürth",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6780,
+     "fuss": {
+      "m": 8210,
+      "min": 110
+     },
+     "auto": {
+      "m": 10210,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1538754424",
+   "name": "Ibis Budget",
+   "typ": "Hotel",
+   "lat": 49.429223,
+   "lon": 11.073581,
+   "sterne": null,
+   "marke": "Ibis Budget",
+   "website": null,
+   "adresse": "Ulmenstraße 52b, 90443 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7243,
+     "fuss": {
+      "m": 8251,
+      "min": 107
+     },
+     "auto": {
+      "m": 10397,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2572958499",
+   "name": "Werners Hotel",
+   "typ": "Hotel",
+   "lat": 49.472099,
+   "lon": 10.989051,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.werners-hotel.de/",
+   "adresse": "Friedrichstraße 22, 90762 Fürth",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6427,
+     "fuss": {
+      "m": 8289,
+      "min": 110
+     },
+     "auto": {
+      "m": 10019,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w30111196",
+   "name": "Ramada Nürnberg Parkhotel",
+   "typ": "Hotel",
+   "lat": 49.436605,
+   "lon": 11.103428,
+   "sterne": null,
+   "marke": "Ramada",
+   "website": "https://www.ramada-nuernberg.de/",
+   "adresse": "Münchener Straße 25, 90478 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6634,
+     "fuss": {
+      "m": 8385,
+      "min": 109
+     },
+     "auto": {
+      "m": 9230,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w43860185",
+   "name": "Lacin Hotel",
+   "typ": "Hotel",
+   "lat": 49.434157,
+   "lon": 11.045378,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://hotel-lacin.com",
+   "adresse": "Eisenstraße 30, 90441 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6962,
+     "fuss": {
+      "m": 8406,
+      "min": 109
+     },
+     "auto": {
+      "m": 10344,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w203630890",
+   "name": "Garner Hotel Erlangen Süd by IHG",
+   "typ": "Hotel",
+   "lat": 49.543748,
+   "lon": 11.028807,
+   "sterne": 4.0,
+   "marke": "IHG",
+   "website": "https://www.ihg.com/garner-hotels/hotels/gb/en/erlangen/zczwt/hoteldetail",
+   "adresse": "Wetterkreuz 7, 91058 Erlangen",
+   "zimmer": "126",
+   "rollstuhl": "yes",
+   "hunde": "yes",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6268,
+     "fuss": {
+      "m": 8414,
+      "min": 107
+     },
+     "auto": {
+      "m": 10554,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3520821841",
+   "name": "Impact Citypension",
+   "typ": "Pension",
+   "lat": 49.471262,
+   "lon": 10.987213,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6585,
+     "fuss": {
+      "m": 8479,
+      "min": 113
+     },
+     "auto": {
+      "m": 9864,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w245111382",
+   "name": "B&B Hotel Erlangen-Tennenlohe",
+   "typ": "Hotel",
+   "lat": 49.541612,
+   "lon": 11.023301,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": null,
+   "adresse": "Am Weichselgarten 24a, 91058 Erlangen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6271,
+     "fuss": {
+      "m": 8601,
+      "min": 109
+     },
+     "auto": {
+      "m": 11086,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6151942402",
+   "name": "Das SP Hotel Fürth",
+   "typ": "Hotel",
+   "lat": 49.490411,
+   "lon": 10.974954,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.das-sp-hotel.com/",
+   "adresse": "Friedrich-Ebert-Straße 166, 90766 Fürth",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6956,
+     "fuss": {
+      "m": 8651,
+      "min": 108
+     },
+     "auto": {
+      "m": 12719,
+      "min": 21
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w45098354",
+   "name": "Novina Hotel Tillypark",
+   "typ": "Hotel",
+   "lat": 49.437629,
+   "lon": 11.032759,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Wallensteinstraße 71, 90431 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6903,
+     "fuss": {
+      "m": 8724,
+      "min": 115
+     },
+     "auto": {
+      "m": 9664,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1580750775",
+   "name": "Jägerheim",
+   "typ": "Hotel",
+   "lat": 49.439701,
+   "lon": 11.127736,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-jaegerheim.de/",
+   "adresse": "Valznerweiherstraße 75, 90480 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6987,
+     "fuss": {
+      "m": 8749,
+      "min": 113
+     },
+     "auto": {
+      "m": 9307,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n302956512",
+   "name": "Tennenloher Hof",
+   "typ": "Hotel",
+   "lat": 49.545122,
+   "lon": 11.022084,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.tennenloherhof.de/",
+   "adresse": "Wetterkreuz 32, 91058 Erlangen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": "outside",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6647,
+     "fuss": {
+      "m": 8775,
+      "min": 111
+     },
+     "auto": {
+      "m": 10980,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1011893950",
+   "name": "Pension Bauer Nürnberg",
+   "typ": "Pension",
+   "lat": 49.429234,
+   "lon": 11.044665,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pension-bauer-nbg.de/",
+   "adresse": "Friesenstraße 3, 90441 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7504,
+     "fuss": {
+      "m": 8861,
+      "min": 114
+     },
+     "auto": {
+      "m": 10778,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8691047945",
+   "name": "FÜ Hotel",
+   "typ": "Motel",
+   "lat": 49.498371,
+   "lon": 10.968298,
+   "sterne": null,
+   "marke": null,
+   "website": "https://fue-hotel.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7434,
+     "fuss": {
+      "m": 8864,
+      "min": 115
+     },
+     "auto": {
+      "m": 14633,
+      "min": 24
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w439008910",
+   "name": "B&B Hôtel Erlangen-Süd",
+   "typ": "Hotel",
+   "lat": 49.542938,
+   "lon": 11.020805,
+   "sterne": 2.0,
+   "marke": "B&B Hotels",
+   "website": null,
+   "adresse": "Wetterkreuz 33, 91058 Erlangen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6494,
+     "fuss": {
+      "m": 9044,
+      "min": 115
+     },
+     "auto": {
+      "m": 11243,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6603628617",
+   "name": "Excelsior Hotel Nürnberg Fürth",
+   "typ": "Hotel",
+   "lat": 49.448925,
+   "lon": 10.998926,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gchhotelgroup.com/de/hotel/excelsior-nuernberg-fuerth",
+   "adresse": "Europaallee 1, 90763 Fürth",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7270,
+     "fuss": {
+      "m": 9153,
+      "min": 122
+     },
+     "auto": {
+      "m": 10535,
+      "min": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n315853180",
+   "name": "Lachnerhof",
+   "typ": "Hotel",
+   "lat": 49.550967,
+   "lon": 11.026534,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lachnerhof.de/",
+   "adresse": "Märterleinsweg 2, 91058 Erlangen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7053,
+     "fuss": {
+      "m": 9180,
+      "min": 117
+     },
+     "auto": {
+      "m": 11632,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2179956050",
+   "name": "Hotel Five Seasons",
+   "typ": "Hotel",
+   "lat": 49.460933,
+   "lon": 10.984727,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-five-seasons.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7269,
+     "fuss": {
+      "m": 9182,
+      "min": 122
+     },
+     "auto": {
+      "m": 10392,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1343659671",
+   "name": "Foehrenhof",
+   "typ": "Hotel",
+   "lat": 49.526129,
+   "lon": 11.162771,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6966,
+     "fuss": {
+      "m": 9186,
+      "min": 112
+     },
+     "auto": {
+      "m": 10707,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10708125805",
+   "name": "Apartments House",
+   "typ": "Pension",
+   "lat": 49.436753,
+   "lon": 11.116782,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6931,
+     "fuss": {
+      "m": 9218,
+      "min": 119
+     },
+     "auto": {
+      "m": 9675,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11866737724",
+   "name": "stay stay",
+   "typ": "Hostel",
+   "lat": 49.467085,
+   "lon": 11.159213,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.staystay.de/",
+   "adresse": "Laufamholzstraße 216c, 90482 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6488,
+     "fuss": {
+      "m": 9263,
+      "min": 119
+     },
+     "auto": {
+      "m": 13915,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7064865385",
+   "name": "Eythstraße 13",
+   "typ": "Pension",
+   "lat": 49.427706,
+   "lon": 11.040786,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Eythstraße 13, 90441 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7743,
+     "fuss": {
+      "m": 9306,
+      "min": 119
+     },
+     "auto": {
+      "m": 10666,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1244791876",
+   "name": "Park-Hotel Laufamholz",
+   "typ": "Hotel",
+   "lat": 49.463675,
+   "lon": 11.16279,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Brandstraße 64, 90482 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6897,
+     "fuss": {
+      "m": 9538,
+      "min": 123
+     },
+     "auto": {
+      "m": 14199,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w47073917",
+   "name": "Seminaris Nuremberg Hotel",
+   "typ": "Hotel",
+   "lat": 49.43531,
+   "lon": 11.132034,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Valznerweiherstraße 200, 90480 Nürnberg",
+   "zimmer": "152",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7565,
+     "fuss": {
+      "m": 9622,
+      "min": 117
+     },
+     "auto": {
+      "m": 10353,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w98621832",
+   "name": "Hotel Rottner",
+   "typ": "Hotel",
+   "lat": 49.435686,
+   "lon": 11.020842,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.rottner-hotel.de/",
+   "adresse": "Winterstraße 17, 90431 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7479,
+     "fuss": {
+      "m": 9666,
+      "min": 127
+     },
+     "auto": {
+      "m": 10610,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1584895258",
+   "name": "Rotes Roß",
+   "typ": "Hotel",
+   "lat": 49.538027,
+   "lon": 11.155377,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7317,
+     "fuss": {
+      "m": 9688,
+      "min": 119
+     },
+     "auto": {
+      "m": 13474,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w363273506",
+   "name": "Hof 19",
+   "typ": "Hotel",
+   "lat": 49.536962,
+   "lon": 11.155597,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hof19.com/",
+   "adresse": "Hauptstraße 19, 90562 Heroldsberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7251,
+     "fuss": {
+      "m": 9808,
+      "min": 119
+     },
+     "auto": {
+      "m": 10745,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w133603413",
+   "name": "Zur Hammerschmiede",
+   "typ": "Pension",
+   "lat": 49.468837,
+   "lon": 11.167898,
+   "sterne": null,
+   "marke": null,
+   "website": "http://restaurant-zur-hammerschmiede.de",
+   "adresse": "Laufamholzstraße 300, 90482 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6968,
+     "fuss": {
+      "m": 10055,
+      "min": 130
+     },
+     "auto": {
+      "m": 13059,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n707642341",
+   "name": "Creativ Park Hotel",
+   "typ": "Hotel",
+   "lat": 49.431931,
+   "lon": 11.130349,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.creativ-park-hotel.de/",
+   "adresse": "Regensburger Straße 334, 90480 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7835,
+     "fuss": {
+      "m": 10556,
+      "min": 136
+     },
+     "auto": {
+      "m": 10569,
+      "min": 17
+     }
+    }
+   ]
+  }
+ ]
+}

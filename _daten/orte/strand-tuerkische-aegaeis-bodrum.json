@@ -1,0 +1,2185 @@
+{
+ "anker": {
+  "id": "tuerkische-aegaeis-bodrum",
+  "nische": "strand",
+  "name": "Bodrum",
+  "ort": "Türkische Ägäis",
+  "ziel": "tuerkische-aegaeis",
+  "land": "Türkei"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 37.035,
+   "lon": 27.43,
+   "gefunden": true,
+   "lat_osm": 37.033189,
+   "lon_osm": 27.433825,
+   "ziele": [
+    [
+     37.0285,
+     27.417111
+    ],
+    [
+     37.032892,
+     27.434985
+    ],
+    [
+     37.028598,
+     27.417086
+    ],
+    [
+     37.033189,
+     27.433825
+    ],
+    [
+     37.032263,
+     27.437338
+    ],
+    [
+     37.031983,
+     27.437536
+    ],
+    [
+     37.032944,
+     27.435139
+    ],
+    [
+     37.028111,
+     27.416697
+    ],
+    [
+     37.030173,
+     27.407564
+    ],
+    [
+     37.032629,
+     27.436305
+    ],
+    [
+     37.031482,
+     27.438258
+    ],
+    [
+     37.02847,
+     27.440648
+    ],
+    [
+     37.030691,
+     27.40611
+    ],
+    [
+     37.031198,
+     27.438379
+    ],
+    [
+     37.030414,
+     27.406314
+    ],
+    [
+     37.02847,
+     27.440648
+    ],
+    [
+     37.029469,
+     27.439464
+    ],
+    [
+     37.031232,
+     27.405125
+    ],
+    [
+     37.032542,
+     27.436195
+    ],
+    [
+     37.022979,
+     27.441755
+    ],
+    [
+     37.02364,
+     27.440731
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "Bodrum Halk Plajı",
+    "",
+    "Bodrum Halk Plajı",
+    "Bodrum Halk Plajı",
+    "Bodrum Halk Plajı",
+    "Bodrum Halk Plajı",
+    "",
+    "",
+    "Bodrum Halk Plajı",
+    "Bodrum Halk Plajı",
+    "Kumbahçe Plajı",
+    "",
+    "Bodrum Halk Plajı",
+    "",
+    "Kumbahçe Plajı",
+    "Kumbahçe Halk Plajı",
+    "",
+    "Bodrum Halk Plajı",
+    "",
+    ""
+   ],
+   "strände": 10,
+   "osm_treffer": [
+    "Bodrum Halk Plajı",
+    "Kumbahçe Halk Plajı",
+    "Kumbahçe Plajı"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T14:18Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n12324878702",
+   "name": "Gözegir Hotel",
+   "typ": "Hotel",
+   "lat": 37.03142,
+   "lon": 27.438488,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Cumhuriyet Caddesi, 48400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 22,
+     "fuss": {
+      "m": 23,
+      "min": 1,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13052306893",
+   "name": "Neşe Pansiyon",
+   "typ": "Hostel",
+   "lat": 37.032798,
+   "lon": 27.43585,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 42,
+     "fuss": {
+      "m": 39,
+      "min": 1,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n944302332",
+   "name": "Diamond of Bodrum",
+   "typ": "Hotel",
+   "lat": 37.028568,
+   "lon": 27.441492,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 76,
+     "fuss": {
+      "m": 60,
+      "min": 1,
+      "ziel": "Kumbahçe Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n944302660",
+   "name": "Maerhaba Otel",
+   "typ": "Hotel",
+   "lat": 37.031029,
+   "lon": 27.438994,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 58,
+     "fuss": {
+      "m": 73,
+      "min": 1,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13052218505",
+   "name": "Akkan Beach Hotel",
+   "typ": "Hotel",
+   "lat": 37.029348,
+   "lon": 27.440258,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 80,
+      "min": 1,
+      "ziel": "Kumbahçe Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5228409692",
+   "name": "White & Blue Hotel",
+   "typ": "Hotel",
+   "lat": 37.033533,
+   "lon": 27.434154,
+   "sterne": null,
+   "marke": null,
+   "website": "http://whiteandbluebodrum.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 48,
+     "fuss": {
+      "m": 80,
+      "min": 1,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10090022575",
+   "name": "Otel Gulet",
+   "typ": "Hotel",
+   "lat": 37.03069,
+   "lon": 27.438886,
+   "sterne": null,
+   "marke": null,
+   "website": "https://bodrumguletotel.com/",
+   "adresse": "Cumhuriyet Caddesi 177, Bodrum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 82,
+      "min": 1,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3951685726",
+   "name": "Bodrum Merkez Pansiyon",
+   "typ": "Hotel",
+   "lat": 37.033889,
+   "lon": 27.432931,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Dar Sk. 16, 48400 bodrum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 111,
+     "fuss": {
+      "m": 120,
+      "min": 2,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14209388648",
+   "name": "Bardakçı Otel",
+   "typ": "Hotel",
+   "lat": 37.027004,
+   "lon": 27.416484,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 125,
+     "fuss": {
+      "m": 122,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1207433419",
+   "name": "Labranda TMT Resort",
+   "typ": "Hotel",
+   "lat": 37.023382,
+   "lon": 27.442747,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 99,
+     "fuss": {
+      "m": 124,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11126813745",
+   "name": "Hotel Istanköy",
+   "typ": "Hotel",
+   "lat": 37.033212,
+   "lon": 27.437814,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 114,
+     "fuss": {
+      "m": 128,
+      "min": 2,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n944301834",
+   "name": "Cactus Hotel",
+   "typ": "Hotel",
+   "lat": 37.033697,
+   "lon": 27.435609,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 94,
+     "fuss": {
+      "m": 132,
+      "min": 2,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1016667309",
+   "name": "Denizati Pension",
+   "typ": "Pension",
+   "lat": 37.033713,
+   "lon": 27.434078,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Sanat Okulu Caddesi 11, 48400 Bodrum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 62,
+     "fuss": {
+      "m": 136,
+      "min": 2,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4975642831",
+   "name": "Eskici",
+   "typ": "Pension",
+   "lat": 37.031552,
+   "lon": 27.439738,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 127,
+     "fuss": {
+      "m": 149,
+      "min": 2,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5228403312",
+   "name": "Mia Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 37.03367,
+   "lon": 27.432258,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 149,
+     "fuss": {
+      "m": 153,
+      "min": 2,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11126813754",
+   "name": "The Hotel 48",
+   "typ": "Hotel",
+   "lat": 37.033228,
+   "lon": 27.437376,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 107,
+     "fuss": {
+      "m": 156,
+      "min": 2,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12237312201",
+   "name": "Agan Pansiyon",
+   "typ": "Hotel",
+   "lat": 37.032927,
+   "lon": 27.438323,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Atatürk Caddesi 75",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 114,
+     "fuss": {
+      "m": 160,
+      "min": 2,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7313672960",
+   "name": "Ena Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 37.032632,
+   "lon": 27.439307,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 158,
+     "fuss": {
+      "m": 192,
+      "min": 3,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13733868382",
+   "name": "Pay otel",
+   "typ": "Hostel",
+   "lat": 37.034216,
+   "lon": 27.436055,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 163,
+     "fuss": {
+      "m": 196,
+      "min": 3,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w410351907",
+   "name": "Prive Hotel",
+   "typ": "Hotel",
+   "lat": 37.027695,
+   "lon": 27.416065,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 73,
+     "fuss": {
+      "m": 196,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6009594604",
+   "name": "Duruk Butik Otel",
+   "typ": "Hotel",
+   "lat": 37.033949,
+   "lon": 27.436445,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Atatürk Caddesi 57",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 147,
+     "fuss": {
+      "m": 215,
+      "min": 3,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13733868376",
+   "name": "La Luna",
+   "typ": "Hostel",
+   "lat": 37.034208,
+   "lon": 27.435426,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 143,
+     "fuss": {
+      "m": 217,
+      "min": 3,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11126813737",
+   "name": "Uğur Pansion",
+   "typ": "Hostel",
+   "lat": 37.032639,
+   "lon": 27.438878,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 140,
+     "fuss": {
+      "m": 219,
+      "min": 3,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2665117593",
+   "name": "Club La Luna",
+   "typ": "Hotel",
+   "lat": 37.030099,
+   "lon": 27.409673,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 187,
+     "fuss": {
+      "m": 239,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5866234185",
+   "name": "Villa Bakış Otel",
+   "typ": "Hostel",
+   "lat": 37.030322,
+   "lon": 27.441244,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 184,
+     "fuss": {
+      "m": 240,
+      "min": 3,
+      "ziel": "Kumbahçe Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w942288426",
+   "name": "Gulec",
+   "typ": "Hotel",
+   "lat": 37.034622,
+   "lon": 27.436225,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 210,
+     "fuss": {
+      "m": 242,
+      "min": 3,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n944389834",
+   "name": "Club Hotel Flora",
+   "typ": "Hotel",
+   "lat": 37.029228,
+   "lon": 27.410338,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 268,
+     "fuss": {
+      "m": 263,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11126813740",
+   "name": "Halikarnas Pansion",
+   "typ": "Hostel",
+   "lat": 37.034884,
+   "lon": 27.436046,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 230,
+     "fuss": {
+      "m": 271,
+      "min": 4,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n944302352",
+   "name": "Paradise Apart Otel",
+   "typ": "Hotel",
+   "lat": 37.033919,
+   "lon": 27.438387,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 206,
+     "fuss": {
+      "m": 291,
+      "min": 4,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w309536801",
+   "name": "Salmakis Resort & Spa",
+   "typ": "Hotel",
+   "lat": 37.028802,
+   "lon": 27.415716,
+   "sterne": null,
+   "marke": null,
+   "website": "https://salmakishotel.com/",
+   "adresse": "Bardakçı Koyu, 48400 Bodrum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 116,
+     "fuss": {
+      "m": 304,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n944302829",
+   "name": "Delfi Hotel Spa",
+   "typ": "Hotel",
+   "lat": 37.034991,
+   "lon": 27.438002,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 303,
+     "fuss": {
+      "m": 324,
+      "min": 4,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n944388872",
+   "name": "Cecars",
+   "typ": "Hotel",
+   "lat": 37.032264,
+   "lon": 27.407762,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 228,
+     "fuss": {
+      "m": 329,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5001135211",
+   "name": "El Vino",
+   "typ": "Hotel",
+   "lat": 37.035805,
+   "lon": 27.433761,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.elvinobodrum.com/",
+   "adresse": "Umurça Mahallesi, Pamili Sk., 48400 Bodrum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 291,
+     "fuss": {
+      "m": 355,
+      "min": 5,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6518607461",
+   "name": "Dilek Hotel",
+   "typ": "Hotel",
+   "lat": 37.032725,
+   "lon": 27.407685,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 266,
+     "fuss": {
+      "m": 381,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n944302201",
+   "name": "Atrium",
+   "typ": "Hotel",
+   "lat": 37.035856,
+   "lon": 27.435764,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 329,
+     "fuss": {
+      "m": 394,
+      "min": 5,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n944302674",
+   "name": "Club Cavala",
+   "typ": "Hotel",
+   "lat": 37.035108,
+   "lon": 27.43875,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 340,
+     "fuss": {
+      "m": 415,
+      "min": 6,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n947045074",
+   "name": "Bantur & Naz Hotels",
+   "typ": "Hotel",
+   "lat": 37.034442,
+   "lon": 27.440003,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 339,
+     "fuss": {
+      "m": 416,
+      "min": 6,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13691689863",
+   "name": "Casa Malino",
+   "typ": "Hotel",
+   "lat": 37.030368,
+   "lon": 27.411789,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 376,
+     "fuss": {
+      "m": 432,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7306662976",
+   "name": "Mandarin Resort",
+   "typ": "Hotel",
+   "lat": 37.034471,
+   "lon": 27.438751,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 276,
+     "fuss": {
+      "m": 451,
+      "min": 6,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2665017005",
+   "name": "Vera Club Hotel Tmt",
+   "typ": "Hotel",
+   "lat": 37.029522,
+   "lon": 27.443442,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 274,
+     "fuss": {
+      "m": 478,
+      "min": 6,
+      "ziel": "Kumbahçe Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n947044878",
+   "name": "Eden Hotel Bodrum",
+   "typ": "Hotel",
+   "lat": 37.035487,
+   "lon": 27.440883,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 477,
+     "fuss": {
+      "m": 597,
+      "min": 8,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11800071769",
+   "name": "Leila Villa",
+   "typ": "Pension",
+   "lat": 37.030469,
+   "lon": 27.445094,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Cobanlar Sokak 3",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 453,
+     "fuss": {
+      "m": 616,
+      "min": 8,
+      "ziel": "Kumbahçe Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10241768253",
+   "name": "Asmin hotel",
+   "typ": "Hotel",
+   "lat": 37.03711,
+   "lon": 27.431603,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 479,
+     "fuss": {
+      "m": 621,
+      "min": 8,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10203495725",
+   "name": "Degirmenburnu Residence",
+   "typ": "Hotel",
+   "lat": 37.029702,
+   "lon": 27.413721,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://degirmenburnu.com.tr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 318,
+     "fuss": {
+      "m": 678,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9961576013",
+   "name": "Şenlik Pansiyon",
+   "typ": "Hostel",
+   "lat": 37.037498,
+   "lon": 27.430627,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 557,
+     "fuss": {
+      "m": 683,
+      "min": 9,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n947044581",
+   "name": "Seckin Best Otel",
+   "typ": "Hotel",
+   "lat": 37.035856,
+   "lon": 27.441634,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 552,
+     "fuss": {
+      "m": 686,
+      "min": 9,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1205149262",
+   "name": "Costa Maya Bodrum",
+   "typ": "Hotel",
+   "lat": 37.037516,
+   "lon": 27.428925,
+   "sterne": null,
+   "marke": "Costa Group Hotels",
+   "website": null,
+   "adresse": "Gerence Sokak 33, 48400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 649,
+     "fuss": {
+      "m": 759,
+      "min": 10,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8591814396",
+   "name": "Casa Mare Bodrum",
+   "typ": "Hotel",
+   "lat": 37.029634,
+   "lon": 27.416417,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.casamarebodrum.com/",
+   "adresse": "Kaptan Kalesi Sokak no.10 10, Bardakçı Koyu Bodrum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 130,
+     "fuss": {
+      "m": 760,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w260904180",
+   "name": "Dolce",
+   "typ": "Hotel",
+   "lat": 37.029478,
+   "lon": 27.416227,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 124,
+     "fuss": {
+      "m": 765,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w28264284",
+   "name": "Azka Otel",
+   "typ": "Hotel",
+   "lat": 37.029282,
+   "lon": 27.416937,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 77,
+     "fuss": {
+      "m": 805,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12324268801",
+   "name": "La Quinta by Wyndham Bodrum",
+   "typ": "Hotel",
+   "lat": 37.02966,
+   "lon": 27.417992,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Bardakçı Plajı 29, 48400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 143,
+     "fuss": {
+      "m": 840,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6687809598",
+   "name": "Costa Marina Hotel",
+   "typ": "Hotel",
+   "lat": 37.036538,
+   "lon": 27.427526,
+   "sterne": null,
+   "marke": "Costa Group Hotels",
+   "website": null,
+   "adresse": "Neyzen Tevfik Caddesi 54, 48400 Bodrum",
+   "zimmer": "14",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 672,
+     "fuss": {
+      "m": 850,
+      "min": 11,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1234800984",
+   "name": "Sedan Pansiyon",
+   "typ": "Motel",
+   "lat": 37.037637,
+   "lon": 27.429976,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 601,
+     "fuss": {
+      "m": 856,
+      "min": 11,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13718812802",
+   "name": "Derin",
+   "typ": "Hotel",
+   "lat": 37.035339,
+   "lon": 27.408369,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 540,
+     "fuss": {
+      "m": 859,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w260904211",
+   "name": "Hotel Mavi Kamsal",
+   "typ": "Hotel",
+   "lat": 37.029549,
+   "lon": 27.418264,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 149,
+     "fuss": {
+      "m": 875,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11915855069",
+   "name": "Oya Butik Hotel",
+   "typ": "Hotel",
+   "lat": 37.038978,
+   "lon": 27.437102,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 693,
+     "fuss": {
+      "m": 878,
+      "min": 12,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4942731093",
+   "name": "Mavi Otel",
+   "typ": "Hotel",
+   "lat": 37.0293,
+   "lon": 27.419123,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 197,
+     "fuss": {
+      "m": 957,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4939273098",
+   "name": "Otel Albatros",
+   "typ": "Hotel",
+   "lat": 37.036476,
+   "lon": 27.427114,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 699,
+     "fuss": {
+      "m": 990,
+      "min": 13,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3508415535",
+   "name": "Çamlıköşk",
+   "typ": "Hotel",
+   "lat": 37.033575,
+   "lon": 27.418714,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 572,
+     "fuss": {
+      "m": 1119,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n944389277",
+   "name": "Club Voyage Bodrum Village",
+   "typ": "Hotel",
+   "lat": 37.029874,
+   "lon": 27.420294,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 318,
+     "fuss": {
+      "m": 1135,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9712114062",
+   "name": "Stone House",
+   "typ": "Hotel",
+   "lat": 37.037461,
+   "lon": 27.426407,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 812,
+     "fuss": {
+      "m": 1147,
+      "min": 15,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8868349817",
+   "name": "Historical Museum Resort",
+   "typ": "Hotel",
+   "lat": 37.036423,
+   "lon": 27.412261,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 810,
+     "fuss": {
+      "m": 1267,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n944388951",
+   "name": "Lambrance Resort Bodrum",
+   "typ": "Hotel",
+   "lat": 37.036202,
+   "lon": 27.412474,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 800,
+     "fuss": {
+      "m": 1290,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11241215672",
+   "name": "Eskicesme",
+   "typ": "Hotel",
+   "lat": 37.033747,
+   "lon": 27.420336,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.eskiceshme.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 641,
+     "fuss": {
+      "m": 1299,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4939305359",
+   "name": "Marina Go Hotel",
+   "typ": "Hotel",
+   "lat": 37.034011,
+   "lon": 27.420832,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 688,
+     "fuss": {
+      "m": 1387,
+      "min": 19
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1412865643",
+   "name": "Seckin Konaklar Hotel",
+   "typ": "Hotel",
+   "lat": 37.033505,
+   "lon": 27.421222,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 658,
+     "fuss": {
+      "m": 1418,
+      "min": 19
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4939305358",
+   "name": "DoubleTree by Hilton Bodrum Marina Vista",
+   "typ": "Hotel",
+   "lat": 37.034683,
+   "lon": 27.421841,
+   "sterne": null,
+   "marke": "DoubleTree",
+   "website": "https://www.hilton.com/en/hotels/bjvmvdi-doubletree-bodrum-marina-vista/",
+   "adresse": "Neyzen Tevfik Caddesi 168, 48400 Bodrum",
+   "zimmer": "92",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 797,
+     "fuss": {
+      "m": 1513,
+      "min": 20,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4377607873",
+   "name": "Hotel Centro Bodrum",
+   "typ": "Hotel",
+   "lat": 37.035531,
+   "lon": 27.41501,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelcentrobodrum.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 793,
+     "fuss": {
+      "m": 1519,
+      "min": 20
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10936244047",
+   "name": "The Karia Princess",
+   "typ": "Hotel",
+   "lat": 37.037098,
+   "lon": 27.416129,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 949,
+     "fuss": {
+      "m": 1624,
+      "min": 22
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1011226751",
+   "name": "Hâlâ Bodrum",
+   "typ": "Hotel",
+   "lat": 37.035948,
+   "lon": 27.420428,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.halabodrum.com/",
+   "adresse": "Davulcu Ali sokak 17, 48400 Bodrum",
+   "zimmer": "4",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 869,
+     "fuss": {
+      "m": 1629,
+      "min": 22
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1071561854",
+   "name": "Başka Resort Bodrum",
+   "typ": "Hotel",
+   "lat": 37.023692,
+   "lon": 27.416713,
+   "sterne": null,
+   "marke": "Başka Resort Bodrum",
+   "website": "https://www.baskaresort.com/",
+   "adresse": "Haremtan Sokak 11, 48400 muğla",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 491,
+     "fuss": {
+      "m": 1637,
+      "min": 22
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1209148493",
+   "name": "Holiday Inn Resort Bodrum",
+   "typ": "Hotel",
+   "lat": 37.02327,
+   "lon": 27.41658,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 538,
+     "fuss": {
+      "m": 1673,
+      "min": 22
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1209148489",
+   "name": "METT Hotel & Beach Resort Bodrum",
+   "typ": "Hotel",
+   "lat": 37.023177,
+   "lon": 27.414167,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 593,
+     "fuss": {
+      "m": 1728,
+      "min": 23
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n848818367",
+   "name": "The Marmara",
+   "typ": "Hotel",
+   "lat": 37.041716,
+   "lon": 27.440474,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1076,
+     "fuss": {
+      "m": 2057,
+      "min": 27,
+      "ziel": "Bodrum Halk Plajı"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

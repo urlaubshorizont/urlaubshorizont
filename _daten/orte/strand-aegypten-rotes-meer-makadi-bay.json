@@ -1,0 +1,1024 @@
+{
+ "anker": {
+  "id": "aegypten-rotes-meer-makadi-bay",
+  "nische": "strand",
+  "name": "Makadi Bay",
+  "ort": "Ägypten (Rotes Meer)",
+  "ziel": "aegypten-rotes-meer",
+  "land": "Ägypten"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 26.985,
+   "lon": 33.905,
+   "gefunden": true,
+   "lat_osm": 26.987087,
+   "lon_osm": 33.904778,
+   "ziele": [
+    [
+     26.991115,
+     33.899693
+    ],
+    [
+     26.991912,
+     33.899168
+    ],
+    [
+     26.99059,
+     33.899986
+    ],
+    [
+     26.984436,
+     33.912425
+    ],
+    [
+     26.993643,
+     33.898349
+    ],
+    [
+     26.98707,
+     33.903715
+    ],
+    [
+     26.987087,
+     33.904778
+    ],
+    [
+     26.989221,
+     33.901824
+    ],
+    [
+     26.990047,
+     33.900831
+    ],
+    [
+     26.991912,
+     33.899168
+    ],
+    [
+     26.984172,
+     33.91309
+    ],
+    [
+     26.998474,
+     33.905586
+    ],
+    [
+     26.994759,
+     33.898491
+    ],
+    [
+     27.001578,
+     33.910977
+    ],
+    [
+     27.000697,
+     33.910504
+    ],
+    [
+     26.992573,
+     33.898536
+    ],
+    [
+     26.982166,
+     33.916238
+    ],
+    [
+     26.98065,
+     33.917819
+    ],
+    [
+     26.997095,
+     33.903608
+    ],
+    [
+     26.996507,
+     33.902669
+    ],
+    [
+     26.983343,
+     33.913643
+    ],
+    [
+     26.998131,
+     33.906597
+    ],
+    [
+     26.988604,
+     33.902519
+    ],
+    [
+     26.987919,
+     33.903348
+    ],
+    [
+     26.998004,
+     33.904575
+    ],
+    [
+     26.967037,
+     33.920232
+    ],
+    [
+     26.966213,
+     33.919692
+    ],
+    [
+     26.972773,
+     33.922003
+    ],
+    [
+     26.971888,
+     33.922231
+    ],
+    [
+     26.995553,
+     33.899014
+    ],
+    [
+     26.998641,
+     33.908625
+    ],
+    [
+     26.998932,
+     33.909608
+    ],
+    [
+     27.002594,
+     33.911091
+    ],
+    [
+     27.003492,
+     33.911313
+    ],
+    [
+     26.999818,
+     33.910132
+    ],
+    [
+     26.999564,
+     33.910321
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "strände": 13,
+   "osm_treffer": []
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T14:45Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w327116905",
+   "name": "The Makadi Spa",
+   "typ": "Hotel",
+   "lat": 26.999999,
+   "lon": 33.909455,
+   "sterne": 5.0,
+   "marke": "Red Sea Hotels",
+   "website": "https://redseahotels.com/resorts/makadi-bay/the-makadi-spa/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 70,
+     "fuss": {
+      "m": 13,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3648496671",
+   "name": "Jaz Makadina",
+   "typ": "Hotel",
+   "lat": 26.991395,
+   "lon": 33.898855,
+   "sterne": 5.0,
+   "marke": "JAZ",
+   "website": null,
+   "adresse": "Makadi Bay",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 65,
+     "fuss": {
+      "m": 52,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5312134",
+   "name": "Iberotel Makadi Beach",
+   "typ": "Hotel",
+   "lat": 26.989138,
+   "lon": 33.901226,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 60,
+     "fuss": {
+      "m": 109,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w327114918",
+   "name": "The Grand Makadi",
+   "typ": "Hotel",
+   "lat": 27.002848,
+   "lon": 33.910096,
+   "sterne": 5.0,
+   "marke": "Red Sea Hotels",
+   "website": "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 103,
+     "fuss": {
+      "m": 184,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99751800",
+   "name": "Cleopatra Luxury Resort Makadi Bay",
+   "typ": "Hotel",
+   "lat": 26.986014,
+   "lon": 33.903733,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Safaga Road, Makadi Bay",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 117,
+     "fuss": {
+      "m": 195,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w164688608",
+   "name": "Xanadu Club Makadi Bay",
+   "typ": "Hotel",
+   "lat": 26.992437,
+   "lon": 33.896763,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.xanaduhotels.com.tr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 176,
+     "fuss": {
+      "m": 208,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13985550730",
+   "name": "Sunrise Royal Makadi Resort",
+   "typ": "Hotel",
+   "lat": 26.99675,
+   "lon": 33.897841,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.sunrise-resorts.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 177,
+     "fuss": {
+      "m": 239,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99751805",
+   "name": "Serenity Alpha Beach",
+   "typ": "Hotel",
+   "lat": 26.9723,
+   "lon": 33.919841,
+   "sterne": 5.0,
+   "marke": "Serenity",
+   "website": "https://serenitygroupegypt.com/serenity-alpha-beach/",
+   "adresse": "36km Safaga Road, Makadi Bay, Hurghada",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 244,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99751798",
+   "name": "JAZ Palmariva Beach",
+   "typ": "Hotel",
+   "lat": 26.982807,
+   "lon": 33.911486,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "505",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 204,
+     "fuss": {
+      "m": 246,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99751364",
+   "name": "Prima Life Makadi Resort",
+   "typ": "Hotel",
+   "lat": 27.000189,
+   "lon": 33.904629,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "http://www.primalife-egypt.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 213,
+     "fuss": {
+      "m": 246,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5144361821",
+   "name": "Sunwing Makadi Waterworld",
+   "typ": "Hotel",
+   "lat": 27.000161,
+   "lon": 33.907943,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 182,
+     "fuss": {
+      "m": 274,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w327114916",
+   "name": "The Makadi Palace",
+   "typ": "Hotel",
+   "lat": 27.001957,
+   "lon": 33.908981,
+   "sterne": 4.0,
+   "marke": "Red Sea Hotels",
+   "website": "https://redseahotels.com/resorts/makadi-bay/the-makadi-palace/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 202,
+     "fuss": {
+      "m": 291,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8796442117",
+   "name": "The Makadi Palace Hotel",
+   "typ": "Hotel",
+   "lat": 27.002053,
+   "lon": 33.907178,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.redseahotels.com/en/resorts/makadi-bay/the-makadi-palace-hotel",
+   "adresse": "Makadi bay, Hurghada, Red Sea Governorate, Ägypten",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 362,
+     "fuss": {
+      "m": 422,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99751804",
+   "name": "Albatros Makadi Resort",
+   "typ": "Hotel",
+   "lat": 26.979697,
+   "lon": 33.914462,
+   "sterne": 5.0,
+   "marke": "Pickalbatros",
+   "website": "https://www.pickalbatros.com/makadi-resort",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 326,
+     "fuss": {
+      "m": 434,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5311593",
+   "name": "Fort Arabesque",
+   "typ": "Hotel",
+   "lat": 26.998673,
+   "lon": 33.90208,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.fortarabesque.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 232,
+     "fuss": {
+      "m": 455,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2326810629",
+   "name": "Macadi Club Hotel",
+   "typ": "Hotel",
+   "lat": 26.990695,
+   "lon": 33.898337,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 142,
+     "fuss": {
+      "m": 456,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5312138",
+   "name": "Tui Blue Makadi Gardens",
+   "typ": "Hotel",
+   "lat": 26.989905,
+   "lon": 33.896271,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 364,
+     "fuss": {
+      "m": 457,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5312140",
+   "name": "Jaz Makadi Oasis",
+   "typ": "Hotel",
+   "lat": 26.987282,
+   "lon": 33.898884,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 362,
+     "fuss": {
+      "m": 485,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w327116904",
+   "name": "Makadi Palace Family Star",
+   "typ": "Hotel",
+   "lat": 27.000429,
+   "lon": 33.906778,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 247,
+     "fuss": {
+      "m": 486,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5312135",
+   "name": "Jaz Makadi Star & Spa",
+   "typ": "Hotel",
+   "lat": 26.989314,
+   "lon": 33.89525,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 484,
+     "fuss": {
+      "m": 523,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13985948769",
+   "name": "Makadi waterworld",
+   "typ": "Hotel",
+   "lat": 26.986649,
+   "lon": 33.90066,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 285,
+     "fuss": {
+      "m": 534,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5313832",
+   "name": "Jaz Makadi Saraya Resort",
+   "typ": "Hotel",
+   "lat": 26.987986,
+   "lon": 33.896934,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 419,
+     "fuss": {
+      "m": 578,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5311790",
+   "name": "Xanadu Makadi Bay",
+   "typ": "Hotel",
+   "lat": 26.993116,
+   "lon": 33.89316,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.xanaduhotels.com.tr/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 517,
+     "fuss": {
+      "m": 724,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10722005005",
+   "name": "Xanadu Makadi Bay",
+   "typ": "Hotel",
+   "lat": 26.995401,
+   "lon": 33.892269,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.xanaduhotels.com.tr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 621,
+     "fuss": {
+      "m": 873,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13985948768",
+   "name": "Labranda Royal Makadi",
+   "typ": "Hotel",
+   "lat": 26.982389,
+   "lon": 33.910511,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 296,
+     "fuss": {
+      "m": 938,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1464948996",
+   "name": "JAZ Neo Saraya Palms",
+   "typ": "Hotel",
+   "lat": 26.985973,
+   "lon": 33.894173,
+   "sterne": null,
+   "marke": "JAZ",
+   "website": null,
+   "adresse": "Hurgada 1, Makadi Bay",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 772,
+     "fuss": {
+      "m": 977,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w216979474",
+   "name": "Serenity Alma Heights",
+   "typ": "Hotel",
+   "lat": 26.969857,
+   "lon": 33.913901,
+   "sterne": 5.0,
+   "marke": "Serenity",
+   "website": "https://serenitygroupegypt.com/serenity-alma-heights/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 701,
+     "fuss": {
+      "m": 1207,
+      "min": 16
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6107246650",
+   "name": "Steigenberger Makadi Golf Hotel",
+   "typ": "Hotel",
+   "lat": 26.984122,
+   "lon": 33.887271,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1451,
+     "fuss": {
+      "m": 1808,
+      "min": 24
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w585927923",
+   "name": "Lemon & Soul Makadi Bay",
+   "typ": "Hotel",
+   "lat": 26.974467,
+   "lon": 33.904621,
+   "sterne": 4.0,
+   "marke": "Labranda",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1332,
+     "fuss": {
+      "m": 1852,
+      "min": 25
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w370212841",
+   "name": "Stella Gardens Resort & Spa",
+   "typ": "Hotel",
+   "lat": 26.980152,
+   "lon": 33.904757,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://orienthg.com/en/stella-gardens-resort-spa",
+   "adresse": null,
+   "zimmer": "750",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 771,
+     "fuss": {
+      "m": 2574,
+      "min": 34
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

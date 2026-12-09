@@ -1,0 +1,1390 @@
+{
+ "anker": {
+  "id": "hannover",
+  "nische": "flughafen",
+  "name": "Flughafen Hannover",
+  "ort": "Hannover",
+  "code": "HAJ"
+ },
+ "punkte": [
+  {
+   "name": "Terminals",
+   "osm": "nwr[\"aeroway\"=\"terminal\"]",
+   "lat": 52.46,
+   "lon": 9.685,
+   "gefunden": true,
+   "lat_osm": 52.459288,
+   "lon_osm": 9.697074,
+   "ziele": [
+    [
+     52.458669,
+     9.698425
+    ],
+    [
+     52.458423,
+     9.703303
+    ],
+    [
+     52.462861,
+     9.694104
+    ],
+    [
+     52.459893,
+     9.693993
+    ],
+    [
+     52.458756,
+     9.695507
+    ],
+    [
+     52.459205,
+     9.694257
+    ],
+    [
+     52.458253,
+     9.700308
+    ],
+    [
+     52.458243,
+     9.696698
+    ]
+   ],
+   "osm_treffer": [
+    "",
+    "D",
+    "GAT-1",
+    "",
+    "",
+    "A",
+    "C",
+    "B"
+   ]
+  }
+ ],
+ "radius_m": 8000,
+ "verkehr": "auto",
+ "abruf": "2026-12-09T15:12Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w41526089",
+   "name": "Maritim Airport Hotel Hannover",
+   "typ": "Hotel",
+   "lat": 52.459845,
+   "lon": 9.698525,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.maritim.de/de/hotels/deutschland/airport-hotel-hannover",
+   "adresse": "Maritimstraße 1, 30855 Langenhagen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 131,
+     "fuss": {
+      "m": 87,
+      "min": 1
+     },
+     "auto": {
+      "m": 459,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w41526090",
+   "name": "Leonardo Hotel",
+   "typ": "Hotel",
+   "lat": 52.460124,
+   "lon": 9.704074,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Petzelstraße 60, 30855 Langenhagen",
+   "zimmer": "213",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 196,
+     "fuss": {
+      "m": 476,
+      "min": 6
+     },
+     "auto": {
+      "m": 358,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4496842398",
+   "name": "Hotel Hannover Airport",
+   "typ": "Hotel",
+   "lat": 52.450339,
+   "lon": 9.742792,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.basic-hotels.com/hotels/hannover-basic-hotel-hannover-airport/",
+   "adresse": "Walsroder Straße 151, 30853 Langenhagen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2823,
+     "fuss": {
+      "m": 3537,
+      "min": 47
+     },
+     "auto": {
+      "m": 3887,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13698819528",
+   "name": "Hotel & Restaurant Jägerhof",
+   "typ": "Hotel",
+   "lat": 52.464503,
+   "lon": 9.738201,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.der-jaegerhof.de/",
+   "adresse": "Walsroder Straße 251, 30855 Langenhagen",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2459,
+     "fuss": {
+      "m": 3585,
+      "min": 44
+     },
+     "auto": {
+      "m": 4046,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n447409958",
+   "name": "Gasthof Tegtmeyer Zum alten Krug",
+   "typ": "Hotel",
+   "lat": 52.448023,
+   "lon": 9.653813,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-tegtmeyer.de",
+   "adresse": "Resser Straße 1, 30855 Langenhagen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3009,
+     "fuss": {
+      "m": 3654,
+      "min": 49
+     },
+     "auto": {
+      "m": 9659,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1246870008",
+   "name": "Hotel Frick",
+   "typ": "Hotel",
+   "lat": 52.438843,
+   "lon": 9.712869,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.fricks-hotel.de/",
+   "adresse": "Alt-Godshorn 45, 30855 Langenhagen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2272,
+     "fuss": {
+      "m": 3925,
+      "min": 52
+     },
+     "auto": {
+      "m": 4302,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n301623081",
+   "name": "Dormero",
+   "typ": "Hotel",
+   "lat": 52.440996,
+   "lon": 9.736523,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.dormero.de/hotel-hannover-airport/",
+   "adresse": "Walsroder Straße 105, 30853 Langenhagen",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2970,
+     "fuss": {
+      "m": 4060,
+      "min": 53
+     },
+     "auto": {
+      "m": 5450,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2141333814",
+   "name": "Tulip Inn Hotel Ambient",
+   "typ": "Hotel",
+   "lat": 52.4396,
+   "lon": 9.734772,
+   "sterne": null,
+   "marke": "Best Western",
+   "website": "https://tulip-inn-ambiente-langen-hagen.goldentulip.com/",
+   "adresse": "Walsroder Straße 70, 30853 Langenhagen",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2988,
+     "fuss": {
+      "m": 4199,
+      "min": 55
+     },
+     "auto": {
+      "m": 4656,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n280981720",
+   "name": "Hotel Wegner",
+   "typ": "Hotel",
+   "lat": 52.431779,
+   "lon": 9.731864,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Walsroder Straße 39-41, 30851 Langenhagen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3539,
+     "fuss": {
+      "m": 4854,
+      "min": 64
+     },
+     "auto": {
+      "m": 5344,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w256348646",
+   "name": "Stelinger Hof",
+   "typ": "Hotel",
+   "lat": 52.446861,
+   "lon": 9.635193,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Engelbosteler Straße 51, 30827 Garbsen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4231,
+     "fuss": {
+      "m": 5034,
+      "min": 67
+     },
+     "auto": {
+      "m": 10558,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w240840098",
+   "name": "Aalto Hotel Garni",
+   "typ": "Hotel",
+   "lat": 52.434269,
+   "lon": 9.721917,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Hans-Böckler-Straße 12, 30851 Langenhagen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2967,
+     "fuss": {
+      "m": 5042,
+      "min": 67
+     },
+     "auto": {
+      "m": 5278,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10974490824",
+   "name": "Pension Berliner Allee",
+   "typ": "Pension",
+   "lat": 52.433508,
+   "lon": 9.682132,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Berliner Allee 8, 30855 Langenhagen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2922,
+     "fuss": {
+      "m": 5588,
+      "min": 74
+     },
+     "auto": {
+      "m": 7749,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w116350257",
+   "name": "Avento Hotel Hannover",
+   "typ": "Hotel",
+   "lat": 52.424284,
+   "lon": 9.732159,
+   "sterne": null,
+   "marke": null,
+   "website": "https://aventohotel.de",
+   "adresse": "Vahrenwalder Straße 327, 30851 Langenhagen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4270,
+     "fuss": {
+      "m": 5837,
+      "min": 77
+     },
+     "auto": {
+      "m": 6144,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14180391736",
+   "name": "Apart Hotel Vinnhorst",
+   "typ": "Hotel",
+   "lat": 52.420002,
+   "lon": 9.69525,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4253,
+     "fuss": {
+      "m": 6643,
+      "min": 87
+     },
+     "auto": {
+      "m": 7244,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1898602993",
+   "name": "Hotel Mecklenheide",
+   "typ": "Hotel",
+   "lat": 52.419911,
+   "lon": 9.694948,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mecklenheide-hotel.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4264,
+     "fuss": {
+      "m": 6656,
+      "min": 88
+     },
+     "auto": {
+      "m": 9468,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w265984015",
+   "name": "Pension Werner",
+   "typ": "Pension",
+   "lat": 52.447745,
+   "lon": 9.609218,
+   "sterne": null,
+   "marke": null,
+   "website": "https://pension-werner.net/",
+   "adresse": "Siemensstraße 20, 30827 Garbsen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5901,
+     "fuss": {
+      "m": 6842,
+      "min": 91
+     },
+     "auto": {
+      "m": 12841,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w59779580",
+   "name": "Sportpark Hotel",
+   "typ": "Hotel",
+   "lat": 52.449685,
+   "lon": 9.78264,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "3a",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5463,
+     "fuss": {
+      "m": 6854,
+      "min": 91
+     },
+     "auto": {
+      "m": 7107,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w214435195",
+   "name": "Hotel Münkel",
+   "typ": "Hotel",
+   "lat": 52.428108,
+   "lon": 9.649939,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-muenkel.de/",
+   "adresse": "Alter Damm 13, 30419 Hannover",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4580,
+     "fuss": {
+      "m": 7082,
+      "min": 93
+     },
+     "auto": {
+      "m": 11017,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13615361249",
+   "name": "Hotel Stern",
+   "typ": "Hotel",
+   "lat": 52.420523,
+   "lon": 9.744977,
+   "sterne": null,
+   "marke": null,
+   "website": "https://stern-hotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5073,
+     "fuss": {
+      "m": 7324,
+      "min": 97
+     },
+     "auto": {
+      "m": 7174,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12887745883",
+   "name": "Tenniscenter Stelingen",
+   "typ": "Hotel",
+   "lat": 52.449643,
+   "lon": 9.60524,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.tenniscenter-stelingen.de/hotel/",
+   "adresse": "Dieselstraße 4, 30827 Garbsen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6121,
+     "fuss": {
+      "m": 7251,
+      "min": 97
+     },
+     "auto": {
+      "m": 12902,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n281495183",
+   "name": "Zur Hahnmühle",
+   "typ": "Hotel",
+   "lat": 52.45119,
+   "lon": 9.600488,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.zur-hahnmuehle.de/",
+   "adresse": "Zur Hahnmühle 97, 30827 Garbsen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6409,
+     "fuss": {
+      "m": 7554,
+      "min": 101
+     },
+     "auto": {
+      "m": 13157,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w302967149",
+   "name": "Globotel",
+   "typ": "Hotel",
+   "lat": 52.431814,
+   "lon": 9.619788,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Porschestraße 8, 30827 Garbsen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5895,
+     "fuss": {
+      "m": 7681,
+      "min": 102
+     },
+     "auto": {
+      "m": 13176,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w307200357",
+   "name": "Löns Hotel",
+   "typ": "Hotel",
+   "lat": 52.435662,
+   "lon": 9.605441,
+   "sterne": null,
+   "marke": null,
+   "website": "https://loenshotel.de/",
+   "adresse": "Hermann-Löns-Straße 29, 30827 Garbsen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6564,
+     "fuss": {
+      "m": 7775,
+      "min": 106
+     },
+     "auto": {
+      "m": 13945,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w238060625",
+   "name": "Fora Hotel Hannover",
+   "typ": "Hotel",
+   "lat": 52.406994,
+   "lon": 9.737868,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.fora.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6180,
+     "fuss": {
+      "m": 8237,
+      "min": 109
+     },
+     "auto": {
+      "m": 8416,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1455023337",
+   "name": "Haus Pegasus",
+   "typ": "Pension",
+   "lat": 52.429416,
+   "lon": 9.615504,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Bremer Straße 17a, 30827 Garbsen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6282,
+     "fuss": {
+      "m": 8289,
+      "min": 112
+     },
+     "auto": {
+      "m": 12738,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1041509374",
+   "name": "Hotel Garni im CCB",
+   "typ": "Pension",
+   "lat": 52.435773,
+   "lon": 9.597393,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Bremer Straße 57, 30827 Garbsen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7063,
+     "fuss": {
+      "m": 8321,
+      "min": 113
+     },
+     "auto": {
+      "m": 14104,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13017711777",
+   "name": "loftstyle Hotel Hannover",
+   "typ": "Hotel",
+   "lat": 52.406414,
+   "lon": 9.740389,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.loftstylehotels.de/hotel-hannover.html",
+   "adresse": "Gradestraße 22, 30163 Hannover",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6306,
+     "fuss": {
+      "m": 8427,
+      "min": 111
+     },
+     "auto": {
+      "m": 8786,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w238064168",
+   "name": "Hotel Aden",
+   "typ": "Hotel",
+   "lat": 52.40546,
+   "lon": 9.730422,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Büttnerstraße 19, 30165 Hannover",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6170,
+     "fuss": {
+      "m": 9074,
+      "min": 120
+     },
+     "auto": {
+      "m": 8472,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w895716408",
+   "name": "Pension Garbsen",
+   "typ": "Pension",
+   "lat": 52.434297,
+   "lon": 9.593087,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pension-garbsen.com/",
+   "adresse": "Seeweg 9, 30827 Garbsen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7395,
+     "fuss": {
+      "m": 8633,
+      "min": 117
+     },
+     "auto": {
+      "m": 14403,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w656772310",
+   "name": "Hotel Café Galerie",
+   "typ": "Hotel",
+   "lat": 52.437164,
+   "lon": 9.591975,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-cafe-galerie.de/",
+   "adresse": "Erlenweg 22, 30827",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7352,
+     "fuss": {
+      "m": 8715,
+      "min": 118
+     },
+     "auto": {
+      "m": 15164,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2636437485",
+   "name": "Hotel Klappenburg garni",
+   "typ": "Hotel",
+   "lat": 52.413232,
+   "lon": 9.651772,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-klappenburg.de",
+   "adresse": "Alte Stöckener Straße 67, 30419 Hannover",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5859,
+     "fuss": {
+      "m": 8732,
+      "min": 117
+     },
+     "auto": {
+      "m": 12615,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1582333024",
+   "name": "Plaza Inn",
+   "typ": "Hotel",
+   "lat": 52.402634,
+   "lon": 9.735182,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sorat-hotels.com/de/hotel/vahrenwalder_hannover.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6569,
+     "fuss": {
+      "m": 9405,
+      "min": 124
+     },
+     "auto": {
+      "m": 8964,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w566059045",
+   "name": "Hotel Auszeit",
+   "typ": "Hotel",
+   "lat": 52.478484,
+   "lon": 9.798301,
+   "sterne": null,
+   "marke": null,
+   "website": "https://auszeit-isernhagen.de/",
+   "adresse": "Burgwedeler Straße 151, 30916 Isernhagen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6811,
+     "fuss": {
+      "m": 9013,
+      "min": 122
+     },
+     "auto": {
+      "m": 9431,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w259788759",
+   "name": "Landhaus am See",
+   "typ": "Hotel",
+   "lat": 52.43366,
+   "lon": 9.586854,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Seeweg 27, 30827 Garbsen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7814,
+     "fuss": {
+      "m": 9030,
+      "min": 122
+     },
+     "auto": {
+      "m": 14801,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12625748350",
+   "name": "Schmidt",
+   "typ": "Pension",
+   "lat": 52.461509,
+   "lon": 9.585654,
+   "sterne": null,
+   "marke": null,
+   "website": "http://schmidts-hof.de/pension/",
+   "adresse": "Hauptstraße 265, 30826 Garbsen",
+   "zimmer": "5",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7342,
+     "fuss": {
+      "m": 9152,
+      "min": 122
+     },
+     "auto": {
+      "m": 15278,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n253269259",
+   "name": "ibis Hannover City",
+   "typ": "Hotel",
+   "lat": 52.395952,
+   "lon": 9.735243,
+   "sterne": 2.0,
+   "marke": "Ibis",
+   "website": "http://www.ibis.com/de/hotel-3365-ibis-hannover-city/index.shtml",
+   "adresse": "Vahrenwalder Straße 113, 30165 Hannover",
+   "zimmer": "125",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7276,
+     "fuss": {
+      "m": 10274,
+      "min": 136
+     },
+     "auto": {
+      "m": 9259,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n294766772",
+   "name": "Mercure Hotel am Entenfang",
+   "typ": "Hotel",
+   "lat": 52.406493,
+   "lon": 9.6804,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5859,
+     "fuss": {
+      "m": 9291,
+      "min": 123
+     },
+     "auto": {
+      "m": 12002,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3966282261",
+   "name": "Hotel Am Schloss",
+   "typ": "Hotel",
+   "lat": 52.391905,
+   "lon": 9.689195,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-am-schloss.hannover-hotel.net/",
+   "adresse": "Alte Herrenhäuser Straße 36, 30419 Hannover",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7394,
+     "fuss": {
+      "m": 10074,
+      "min": 132
+     },
+     "auto": {
+      "m": 10845,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n292366470",
+   "name": "Hotel in Herrenhausen",
+   "typ": "Hotel",
+   "lat": 52.39336,
+   "lon": 9.682666,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-in-herrenhausen.de",
+   "adresse": "Markgrafstraße 5, 30419 Hannover",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7277,
+     "fuss": {
+      "m": 10249,
+      "min": 134
+     },
+     "auto": {
+      "m": 16295,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w122920734",
+   "name": "Werkhof Hotel",
+   "typ": "Hotel",
+   "lat": 52.388861,
+   "lon": 9.719072,
+   "sterne": null,
+   "marke": null,
+   "website": "https://werkhof-hannover.de/hotel",
+   "adresse": "Kniestraße 33, 30167 Hannover",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7808,
+     "fuss": {
+      "m": 10402,
+      "min": 130
+     },
+     "auto": {
+      "m": 10966,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w197341017",
+   "name": "Gaststätte Kaiser",
+   "typ": "Pension",
+   "lat": 52.388435,
+   "lon": 9.716496,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gaststaette-kaiser.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7834,
+     "fuss": {
+      "m": 10492,
+      "min": 131
+     },
+     "auto": {
+      "m": 11018,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w237130369",
+   "name": "Gästehaus am Herrenhäuser Garten",
+   "typ": "Hotel",
+   "lat": 52.391919,
+   "lon": 9.709621,
+   "sterne": null,
+   "marke": null,
+   "website": "https://mit-h.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7403,
+     "fuss": {
+      "m": 10619,
+      "min": 139
+     },
+     "auto": {
+      "m": 11582,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w237130365",
+   "name": "Appartementhaus Herrenhäuser Gärten",
+   "typ": "Hotel",
+   "lat": 52.391949,
+   "lon": 9.709755,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.appartementhaus-hannover.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7400,
+     "fuss": {
+      "m": 10629,
+      "min": 139
+     },
+     "auto": {
+      "m": 11573,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w24148347",
+   "name": "Hotel Gaststätte Zur Krone",
+   "typ": "Hotel",
+   "lat": 52.396296,
+   "lon": 9.642244,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-zurkrone.eu",
+   "adresse": "Berliner Straße 12, 30926 Seelze",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:12Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7815,
+     "fuss": {
+      "m": 11165,
+      "min": 149
+     },
+     "auto": {
+      "m": 14270,
+      "min": 15
+     }
+    }
+   ]
+  }
+ ]
+}

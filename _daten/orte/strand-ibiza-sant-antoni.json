@@ -2938,34 +2938,6 @@
    ]
   },
   {
-   "id": "osm-w1283228474",
-   "name": "M",
-   "typ": "Hotel",
-   "lat": 38.984359,
-   "lon": 1.303339,
-   "sterne": null,
-   "marke": "Azuline",
-   "website": "https://www.azulinehotels.com/ibiza/san-antonio/azuline-hotel-m",
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-08T12:23Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 561,
-     "fuss": {
-      "m": 635,
-      "min": 8,
-      "ziel": "Caló des Moro"
-     },
-     "auto": null
-    }
-   ]
-  },
-  {
    "id": "osm-n3213641136",
    "name": "Marino",
    "typ": "Hotel",

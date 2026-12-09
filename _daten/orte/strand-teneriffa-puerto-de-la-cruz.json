@@ -1,0 +1,2581 @@
+{
+ "anker": {
+  "id": "teneriffa-puerto-de-la-cruz",
+  "nische": "strand",
+  "name": "Puerto de la Cruz",
+  "ort": "Teneriffa",
+  "ziel": "teneriffa",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 28.416,
+   "lon": -16.548,
+   "gefunden": true,
+   "lat_osm": 28.417417,
+   "lon_osm": -16.546785,
+   "ziele": [
+    [
+     28.417417,
+     -16.546785
+    ],
+    [
+     28.416653,
+     -16.54031
+    ],
+    [
+     28.417829,
+     -16.550667
+    ],
+    [
+     28.4172,
+     -16.541149
+    ],
+    [
+     28.413283,
+     -16.558483
+    ],
+    [
+     28.412706,
+     -16.559275
+    ],
+    [
+     28.418064,
+     -16.541495
+    ],
+    [
+     28.414276,
+     -16.558943
+    ],
+    [
+     28.41754,
+     -16.540901
+    ],
+    [
+     28.412613,
+     -16.55935
+    ],
+    [
+     28.414276,
+     -16.558943
+    ],
+    [
+     28.418438,
+     -16.541368
+    ],
+    [
+     28.41087,
+     -16.564274
+    ],
+    [
+     28.411186,
+     -16.56391
+    ],
+    [
+     28.419019,
+     -16.541911
+    ]
+   ],
+   "ziel_namen": [
+    "Playa de San Telmo",
+    "Playa Martiánez",
+    "Playa de Puerto",
+    "Playa Martiánez",
+    "Playa Castillo",
+    "Playa Castillo",
+    "Playa Martiánez",
+    "Playa Castillo",
+    "Playa Martiánez",
+    "Playa Jardín",
+    "Playa Castillo",
+    "Playa Martiánez",
+    "Playa Punta Brava",
+    "Playa Punta Brava",
+    "Playa Martiánez"
+   ],
+   "strände": 8,
+   "osm_treffer": [
+    "Playa Castillo",
+    "Playa Charcón",
+    "Playa Jardín",
+    "Playa Martiánez",
+    "Playa Punta Brava",
+    "Playa de Puerto",
+    "Playa de San Telmo"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:30Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w1337777670",
+   "name": "Silken Saaj Maar",
+   "typ": "Hotel",
+   "lat": 28.417145,
+   "lon": -16.546477,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hoteles-silken.com/",
+   "adresse": "Calle de San Telmo 18, 38400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 43,
+     "fuss": {
+      "m": 134,
+      "min": 2,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w75076513",
+   "name": "Tenerife Playa",
+   "typ": "Hotel",
+   "lat": 28.41849,
+   "lon": -16.54287,
+   "sterne": 4.0,
+   "marke": "H10 Hotels",
+   "website": "https://www.h10hotels.com/es/hoteles-tenerife/h10-tenerife-playa",
+   "adresse": "Avenida Cristóbal Colón 12",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 111,
+     "fuss": {
+      "m": 138,
+      "min": 2,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1443419738",
+   "name": "Bahia Principe Sunlight San Felipe",
+   "typ": "Hotel",
+   "lat": 28.416209,
+   "lon": -16.541865,
+   "sterne": 4.0,
+   "marke": "Hyatt",
+   "website": "https://www.bahia-principe.com/en/hotels-in-spain/costa-san-felipe/",
+   "adresse": "Avenida Cristóbal Colón 22, 38400 Puerto de la Cruz",
+   "zimmer": "261",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 131,
+     "fuss": {
+      "m": 164,
+      "min": 2,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w61650753",
+   "name": "Concordia Playa",
+   "typ": "Hotel",
+   "lat": 28.417702,
+   "lon": -16.542736,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 128,
+     "fuss": {
+      "m": 174,
+      "min": 2,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w489018795",
+   "name": "Sol Costa Atlantis",
+   "typ": "Hotel",
+   "lat": 28.417516,
+   "lon": -16.542212,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 93,
+     "fuss": {
+      "m": 213,
+      "min": 3,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6499463223",
+   "name": "Carmencita",
+   "typ": "Pension",
+   "lat": 28.416813,
+   "lon": -16.552002,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle San Felipe 9",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 173,
+     "fuss": {
+      "m": 222,
+      "min": 3,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w75076613",
+   "name": "Catalonia Las Vegas",
+   "typ": "Hotel",
+   "lat": 28.417231,
+   "lon": -16.544674,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 207,
+     "fuss": {
+      "m": 228,
+      "min": 3,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n525710079",
+   "name": "Monopol",
+   "typ": "Hotel",
+   "lat": 28.417306,
+   "lon": -16.548525,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.monopoltf.com/",
+   "adresse": "Calle Quintana 15, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 171,
+     "fuss": {
+      "m": 233,
+      "min": 3,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w75076498",
+   "name": "Valle Mar",
+   "typ": "Hotel",
+   "lat": 28.417513,
+   "lon": -16.544405,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 233,
+     "fuss": {
+      "m": 242,
+      "min": 3,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1540648272",
+   "name": "Astoria-Bambi",
+   "typ": "Hotel",
+   "lat": 28.416504,
+   "lon": -16.545318,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 176,
+     "fuss": {
+      "m": 245,
+      "min": 3,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8199946557",
+   "name": "Puerto Nest Hostel",
+   "typ": "Hostel",
+   "lat": 28.410729,
+   "lon": -16.565467,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Víctor Machado 12, Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 118,
+     "fuss": {
+      "m": 249,
+      "min": 3,
+      "ziel": "Playa Punta Brava"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1333282832",
+   "name": "Tropical",
+   "typ": "Hotel",
+   "lat": 28.416146,
+   "lon": -16.551193,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "35",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 194,
+     "fuss": {
+      "m": 257,
+      "min": 3,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n440742705",
+   "name": "Los Geranios",
+   "typ": "Hotel",
+   "lat": 28.417217,
+   "lon": -16.552575,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Del Lomo 14, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 199,
+     "fuss": {
+      "m": 264,
+      "min": 4,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w94962670",
+   "name": "Apartamentos Alta",
+   "typ": "Hotel",
+   "lat": 28.416655,
+   "lon": -16.543068,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 197,
+     "fuss": {
+      "m": 268,
+      "min": 4,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n532107509",
+   "name": "Marquesa",
+   "typ": "Hotel",
+   "lat": 28.41721,
+   "lon": -16.549018,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 175,
+     "fuss": {
+      "m": 282,
+      "min": 4,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w43870668",
+   "name": "Anatolia",
+   "typ": "Hotel",
+   "lat": 28.412111,
+   "lon": -16.556676,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 220,
+     "fuss": {
+      "m": 284,
+      "min": 4,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n886090406",
+   "name": "Santo Domingo",
+   "typ": "Hotel",
+   "lat": 28.417831,
+   "lon": -16.549159,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 147,
+     "fuss": {
+      "m": 288,
+      "min": 4,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w25031573",
+   "name": "Teneguia",
+   "typ": "Hotel",
+   "lat": 28.413649,
+   "lon": -16.556687,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 180,
+     "fuss": {
+      "m": 304,
+      "min": 4,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1333165890",
+   "name": "Apartamentos Park Plaza",
+   "typ": "Hotel",
+   "lat": 28.415995,
+   "lon": -16.551359,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle José de Arroyo 4, Puerto de la Cruz",
+   "zimmer": "49",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 215,
+     "fuss": {
+      "m": 314,
+      "min": 4,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2129429300",
+   "name": "Puerto Azul",
+   "typ": "Hotel",
+   "lat": 28.417107,
+   "lon": -16.553156,
+   "sterne": null,
+   "marke": null,
+   "website": "https://puerto-azul.com/",
+   "adresse": "Calle Del Lomo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 256,
+     "fuss": {
+      "m": 323,
+      "min": 4,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w75076476",
+   "name": "Hotel Orotava Palace",
+   "typ": "Hotel",
+   "lat": 28.416274,
+   "lon": -16.543517,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 253,
+     "fuss": {
+      "m": 330,
+      "min": 4,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n886090025",
+   "name": "Sol Puerto de la Cruz",
+   "typ": "Hotel",
+   "lat": 28.414916,
+   "lon": -16.556767,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida Jose del Campo Llanera 2, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 224,
+     "fuss": {
+      "m": 342,
+      "min": 5,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w49804655",
+   "name": "Be Life Hotel Tenerife",
+   "typ": "Hotel",
+   "lat": 28.411627,
+   "lon": -16.556065,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida Blas Pérez Gonzalez 11, 38400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 300,
+     "fuss": {
+      "m": 347,
+      "min": 5,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w78316527",
+   "name": "Apartamentos Florida",
+   "typ": "Hotel",
+   "lat": 28.413062,
+   "lon": -16.556671,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 179,
+     "fuss": {
+      "m": 349,
+      "min": 5,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w78316516",
+   "name": "Skyview (Tenerife Ving)",
+   "typ": "Hotel",
+   "lat": 28.412458,
+   "lon": -16.556199,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 241,
+     "fuss": {
+      "m": 358,
+      "min": 5,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9785420950",
+   "name": "DWO Nopal",
+   "typ": "Hotel",
+   "lat": 28.415905,
+   "lon": -16.549482,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.dwonopal.com/",
+   "adresse": "Calle San Juan 17",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 243,
+     "fuss": {
+      "m": 361,
+      "min": 5,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n886103077",
+   "name": "4Dreams Chimisay",
+   "typ": "Hotel",
+   "lat": 28.416501,
+   "lon": -16.549325,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Augustín de Betancourt 14, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 198,
+     "fuss": {
+      "m": 364,
+      "min": 5,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w78316517",
+   "name": "Alua Tenerife",
+   "typ": "Hotel",
+   "lat": 28.410076,
+   "lon": -16.558238,
+   "sterne": 4.0,
+   "marke": "Alua Hotels & Resorts",
+   "website": "https://www.hyattinclusivecollection.com/en/resorts-hotels/alua-hotels/tenerife/tenerife/",
+   "adresse": "C. Antonio Ruiz Álvarez 7, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 302,
+     "fuss": {
+      "m": 365,
+      "min": 5,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4532555589",
+   "name": "Apartment \"Centrum\"",
+   "typ": "Hotel",
+   "lat": 28.415332,
+   "lon": -16.551514,
+   "sterne": null,
+   "marke": null,
+   "website": "http://Tenerife.io",
+   "adresse": "Calle Doctor Ingram 8",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 290,
+     "fuss": {
+      "m": 389,
+      "min": 5,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w682986620",
+   "name": "My City",
+   "typ": "Hotel",
+   "lat": 28.415173,
+   "lon": -16.550092,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Blanco 13, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 301,
+     "fuss": {
+      "m": 390,
+      "min": 5,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2752471733",
+   "name": "Sun Holidays",
+   "typ": "Hotel",
+   "lat": 28.416848,
+   "lon": -16.553786,
+   "sterne": 1.0,
+   "marke": null,
+   "website": "https://www.hotelsunholidays.com/",
+   "adresse": "Calle La Peñita 6, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 324,
+     "fuss": {
+      "m": 390,
+      "min": 5,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9124989073",
+   "name": "Atypicap Capsule Hostel",
+   "typ": "Hotel",
+   "lat": 28.416018,
+   "lon": -16.549082,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.atypicap.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 254,
+     "fuss": {
+      "m": 400,
+      "min": 5,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w75076610",
+   "name": "Canaima",
+   "typ": "Hotel",
+   "lat": 28.414414,
+   "lon": -16.555995,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Augustín Espinosa 15-17, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 274,
+     "fuss": {
+      "m": 418,
+      "min": 6,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12895652794",
+   "name": "Maga Boutique",
+   "typ": "Hotel",
+   "lat": 28.415581,
+   "lon": -16.549578,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 272,
+     "fuss": {
+      "m": 418,
+      "min": 6,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w50171707",
+   "name": "Noelia Playa",
+   "typ": "Hotel",
+   "lat": 28.412196,
+   "lon": -16.555479,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 318,
+     "fuss": {
+      "m": 420,
+      "min": 6,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n886089149",
+   "name": "Catrin",
+   "typ": "Hotel",
+   "lat": 28.415864,
+   "lon": -16.545981,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 190,
+     "fuss": {
+      "m": 429,
+      "min": 6,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1337553393",
+   "name": "San Borondon",
+   "typ": "Hotel",
+   "lat": 28.414972,
+   "lon": -16.555808,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Augustín Espinosa 2, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 316,
+     "fuss": {
+      "m": 432,
+      "min": 6,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w70850058",
+   "name": "Seguro de Sol",
+   "typ": "Hotel",
+   "lat": 28.412661,
+   "lon": -16.555537,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 296,
+     "fuss": {
+      "m": 446,
+      "min": 6,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n587757005",
+   "name": "Marte",
+   "typ": "Hotel",
+   "lat": 28.415242,
+   "lon": -16.55229,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 329,
+     "fuss": {
+      "m": 456,
+      "min": 6,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w75076600",
+   "name": "Don Manolito",
+   "typ": "Hotel",
+   "lat": 28.415792,
+   "lon": -16.555573,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 370,
+     "fuss": {
+      "m": 462,
+      "min": 6,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w75076557",
+   "name": "Apartamentos Florida Plaza",
+   "typ": "Hotel",
+   "lat": 28.415971,
+   "lon": -16.553452,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.belivehotels.com/de/hotels-teneriffa/apartamentos-be-smart-florida-plaza/",
+   "adresse": "Calle Puerto Viejo 30, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 342,
+     "fuss": {
+      "m": 476,
+      "min": 6,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n886090608",
+   "name": "Xibana Park",
+   "typ": "Hotel",
+   "lat": 28.415037,
+   "lon": -16.545867,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Valois 22, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 279,
+     "fuss": {
+      "m": 482,
+      "min": 6,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n301235188",
+   "name": "Hotel Valle Orotova",
+   "typ": "Hotel",
+   "lat": 28.41477,
+   "lon": -16.552119,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotelafvalleorotava.com/",
+   "adresse": "Calle Cupido 12, 38400 Puerto de la Cruz",
+   "zimmer": "215",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 369,
+     "fuss": {
+      "m": 522,
+      "min": 7,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n886088553",
+   "name": "Tejuma",
+   "typ": "Hotel",
+   "lat": 28.413446,
+   "lon": -16.551087,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Pérez Zamora 49",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 489,
+     "fuss": {
+      "m": 595,
+      "min": 8,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w75076574",
+   "name": "Trovador",
+   "typ": "Hotel",
+   "lat": 28.415749,
+   "lon": -16.554462,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Puerto Viejo 40, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 437,
+     "fuss": {
+      "m": 599,
+      "min": 8,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n532107515",
+   "name": "El Tope",
+   "typ": "Hotel",
+   "lat": 28.414393,
+   "lon": -16.543635,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 396,
+     "fuss": {
+      "m": 604,
+      "min": 8,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1322645540",
+   "name": "Pensión Casa Alta",
+   "typ": "Pension",
+   "lat": 28.414223,
+   "lon": -16.54289,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 370,
+     "fuss": {
+      "m": 604,
+      "min": 8,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n525710016",
+   "name": "Apartamentos Casablanca",
+   "typ": "Hotel",
+   "lat": 28.41365,
+   "lon": -16.542898,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.apartamentosclubcasablanca.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 419,
+     "fuss": {
+      "m": 629,
+      "min": 8,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n886089469",
+   "name": "Dilani",
+   "typ": "Hotel",
+   "lat": 28.413689,
+   "lon": -16.55046,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 461,
+     "fuss": {
+      "m": 645,
+      "min": 9,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w136033376",
+   "name": "FERGUS Puerto de la Cruz",
+   "typ": "Hotel",
+   "lat": 28.414223,
+   "lon": -16.541818,
+   "sterne": 4.0,
+   "marke": "FERGUS Hotels",
+   "website": "https://www.fergushotels.com/en/fergus-puerto-de-la-cruz",
+   "adresse": "Calz. Martiánez 17, 38400 Puerto de la Cruz",
+   "zimmer": "301",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 308,
+     "fuss": {
+      "m": 694,
+      "min": 9,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141119015",
+   "name": "Chinyero",
+   "typ": "Hotel",
+   "lat": 28.412914,
+   "lon": -16.543676,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "29",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 530,
+     "fuss": {
+      "m": 841,
+      "min": 11,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w25058946",
+   "name": "Gran Hotel Taoro",
+   "typ": "Hotel",
+   "lat": 28.412326,
+   "lon": -16.548211,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://granhoteltaoro.com/es/",
+   "adresse": "Carretera Taoro 2, 38400 Puerto de la Cruz",
+   "zimmer": "199",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 583,
+     "fuss": {
+      "m": 844,
+      "min": 11,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w75076647",
+   "name": "Pez Azul",
+   "typ": "Hotel",
+   "lat": 28.412544,
+   "lon": -16.542705,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Rector Benito Rodríguez Ríos 1, 38400 Puerto de la Cruz",
+   "zimmer": "135",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 513,
+     "fuss": {
+      "m": 849,
+      "min": 11,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7147078906",
+   "name": "Hotel Tigaiga",
+   "typ": "Hotel",
+   "lat": 28.411341,
+   "lon": -16.550797,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 722,
+     "fuss": {
+      "m": 881,
+      "min": 12,
+      "ziel": "Playa de Puerto"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141118826",
+   "name": "Atlantic Hills Hotel",
+   "typ": "Hotel",
+   "lat": 28.411783,
+   "lon": -16.547136,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://atlantic-hills.es/",
+   "adresse": "Parque Taoro 23",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 627,
+     "fuss": {
+      "m": 917,
+      "min": 12,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w101617795",
+   "name": "La Paz (closed)",
+   "typ": "Hotel",
+   "lat": 28.414071,
+   "lon": -16.53974,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 292,
+     "fuss": {
+      "m": 926,
+      "min": 12,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w75076582",
+   "name": "Apartamentos La Carabela",
+   "typ": "Hotel",
+   "lat": 28.413615,
+   "lon": -16.539637,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "76",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 344,
+     "fuss": {
+      "m": 960,
+      "min": 13,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141429137",
+   "name": "Ikarus",
+   "typ": "Hotel",
+   "lat": 28.415968,
+   "lon": -16.539172,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 135,
+     "fuss": {
+      "m": 1038,
+      "min": 14,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n440743523",
+   "name": "Tigaiga Suites",
+   "typ": "Hotel",
+   "lat": 28.409625,
+   "lon": -16.550373,
+   "sterne": null,
+   "marke": null,
+   "website": "https://tigaiga.com/es/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 891,
+     "fuss": {
+      "m": 1070,
+      "min": 14,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13350829204",
+   "name": "Villa Rosalva",
+   "typ": "Hotel",
+   "lat": 28.406141,
+   "lon": -16.556335,
+   "sterne": null,
+   "marke": null,
+   "website": "https://villarosalva.com",
+   "adresse": null,
+   "zimmer": "14",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 778,
+     "fuss": {
+      "m": 1095,
+      "min": 15,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11553543508",
+   "name": "Hotel Don Candido",
+   "typ": "Hotel",
+   "lat": 28.410334,
+   "lon": -16.545976,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.doncandido.com/",
+   "adresse": "Calle Portugal 10",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 792,
+     "fuss": {
+      "m": 1135,
+      "min": 15,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w143263757",
+   "name": "Tigaiga",
+   "typ": "Hotel",
+   "lat": 28.41055,
+   "lon": -16.549337,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.tigaiga.com/",
+   "adresse": "Parque Taoro 28, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 803,
+     "fuss": {
+      "m": 1170,
+      "min": 16,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w42616853",
+   "name": "Apartamentos Masaru",
+   "typ": "Hotel",
+   "lat": 28.414567,
+   "lon": -16.537849,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 334,
+     "fuss": {
+      "m": 1195,
+      "min": 16,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w42616859",
+   "name": "Teide Mar",
+   "typ": "Hotel",
+   "lat": 28.414766,
+   "lon": -16.536832,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 400,
+     "fuss": {
+      "m": 1237,
+      "min": 16,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141669922",
+   "name": "Casa del Sol",
+   "typ": "Hotel",
+   "lat": 28.409599,
+   "lon": -16.544381,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "54",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 880,
+     "fuss": {
+      "m": 1246,
+      "min": 17,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n252526594",
+   "name": "Hotel Atlantic Mirage",
+   "typ": "Hotel",
+   "lat": 28.416438,
+   "lon": -16.536927,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 332,
+     "fuss": {
+      "m": 1275,
+      "min": 17,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7280414436",
+   "name": "Los Dragos del Norte",
+   "typ": "Hotel",
+   "lat": 28.406696,
+   "lon": -16.551888,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hoteles-losdragos.com",
+   "adresse": "Avenida 8 de Marzo 4",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 976,
+     "fuss": {
+      "m": 1276,
+      "min": 17,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141669847",
+   "name": "TRH Taoro Garden",
+   "typ": "Hotel",
+   "lat": 28.410979,
+   "lon": -16.546443,
+   "sterne": 4.0,
+   "marke": "TRH Hoteles",
+   "website": "https://www.taorogarden.com/",
+   "adresse": "Calle de Dinamarca 3, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 717,
+     "fuss": {
+      "m": 1279,
+      "min": 16,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1426413350",
+   "name": "Puerto Palace",
+   "typ": "Hotel",
+   "lat": 28.407908,
+   "lon": -16.550446,
+   "sterne": null,
+   "marke": "Hotel Puerto Palace",
+   "website": "https://www.puertopalace.com/",
+   "adresse": "Calle Doctor Cobiella Zaera 2, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 987,
+     "fuss": {
+      "m": 1291,
+      "min": 17,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n546855485",
+   "name": "LTI La Chiripa",
+   "typ": "Hotel",
+   "lat": 28.408467,
+   "lon": -16.545582,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1002,
+     "fuss": {
+      "m": 1306,
+      "min": 17,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141429156",
+   "name": "BLEASEA Puerto Resort Bonanza Palace",
+   "typ": "Hotel",
+   "lat": 28.414765,
+   "lon": -16.535815,
+   "sterne": 4.0,
+   "marke": "BLUESEA Hotels",
+   "website": "https://www.blueseahotels.com/es/hotel-tenerife/hotel-blue-sea-puerto-resort",
+   "adresse": "Calle Aceviño 14, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 487,
+     "fuss": {
+      "m": 1349,
+      "min": 18,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n737659227",
+   "name": "Molino Blanco",
+   "typ": "Hotel",
+   "lat": 28.412911,
+   "lon": -16.536945,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 531,
+     "fuss": {
+      "m": 1359,
+      "min": 18,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141429207",
+   "name": "BLUESEA Interpalace",
+   "typ": "Hotel",
+   "lat": 28.415714,
+   "lon": -16.535552,
+   "sterne": 4.0,
+   "marke": "BLUESEA Hotels",
+   "website": "https://www.blueseahotels.com/hoteles/destinos/tenerife/puerto-de-la-cruz/bluesea-interpalace",
+   "adresse": "Calle Aceviño 21, 38400 Puerto de la Cruz",
+   "zimmer": "234",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 477,
+     "fuss": {
+      "m": 1380,
+      "min": 18,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w378630177",
+   "name": "Radisson Resort & Residences Tenerife",
+   "typ": "Hotel",
+   "lat": 28.407983,
+   "lon": -16.54874,
+   "sterne": 5.0,
+   "marke": "Radisson",
+   "website": null,
+   "adresse": "Carretera General Puerto Cruz Arenas 51, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1066,
+     "fuss": {
+      "m": 1396,
+      "min": 19,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n252526596",
+   "name": "Semiramis",
+   "typ": "Hotel",
+   "lat": 28.416245,
+   "lon": -16.535262,
+   "sterne": 5.0,
+   "marke": "Best Hotels",
+   "website": "https://www.besthotels.es/en/destinations-and-hotels/best-semiramis.html",
+   "adresse": "Calle Leopoldo Cologan Zulueta 12",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 496,
+     "fuss": {
+      "m": 1396,
+      "min": 19,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n736440411",
+   "name": "Globales Acuario",
+   "typ": "Hotel",
+   "lat": 28.40438,
+   "lon": -16.551878,
+   "sterne": 2.0,
+   "marke": "Hoteles Globales",
+   "website": "https://www.globales.com/en/hotels/spain/tenerife/puerto-de-la-cruz/globales-acuario/",
+   "adresse": "Calle Parque de Las Flores 36, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1171,
+     "fuss": {
+      "m": 1415,
+      "min": 19,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n585377621",
+   "name": "La Chiripa Garden (closed 2010, Ruine)",
+   "typ": "Hotel",
+   "lat": 28.408395,
+   "lon": -16.546448,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1004,
+     "fuss": {
+      "m": 1485,
+      "min": 20,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141429223",
+   "name": "Blue Sea Canarife Palace",
+   "typ": "Hotel",
+   "lat": 28.414833,
+   "lon": -16.534739,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Aceviño, 38400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 581,
+     "fuss": {
+      "m": 1545,
+      "min": 21,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n890641235",
+   "name": "Parque Vacacional Eden (Esplanade)",
+   "typ": "Hotel",
+   "lat": 28.409159,
+   "lon": -16.543546,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.bluebayresorts.com/en/hotels/spain/canary-islands/tenerife/bluebay-hotel-eden/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 891,
+     "fuss": {
+      "m": 1556,
+      "min": 21,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141511802",
+   "name": "Tajinaste II",
+   "typ": "Hotel",
+   "lat": 28.411996,
+   "lon": -16.534101,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 798,
+     "fuss": {
+      "m": 1630,
+      "min": 22,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141670285",
+   "name": "Sefora Park Hotel",
+   "typ": "Hotel",
+   "lat": 28.403549,
+   "lon": -16.549951,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "0",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1364,
+     "fuss": {
+      "m": 1689,
+      "min": 23,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n737639678",
+   "name": "Tarahal",
+   "typ": "Hotel",
+   "lat": 28.415699,
+   "lon": -16.532026,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://www.clubtarahaltenerife.com",
+   "adresse": "Calle Aceviño 49, 38400",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 817,
+     "fuss": {
+      "m": 1694,
+      "min": 23,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141670316",
+   "name": "Hotel Internacional",
+   "typ": "Hotel",
+   "lat": 28.402915,
+   "lon": -16.549797,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1427,
+     "fuss": {
+      "m": 1695,
+      "min": 23,
+      "ziel": "Playa Castillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141531854",
+   "name": "BLUESEA Costa Jardin Spa",
+   "typ": "Hotel",
+   "lat": 28.4056,
+   "lon": -16.539728,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1230,
+     "fuss": {
+      "m": 1845,
+      "min": 25,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w567489985",
+   "name": "Hotel Riu Garoe",
+   "typ": "Hotel",
+   "lat": 28.413272,
+   "lon": -16.531907,
+   "sterne": 4.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/en/hotel/spain/tenerife/hotel-riu-garoe/",
+   "adresse": "Calle Doctor Celestino Gonzàlez Padrón 3, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 904,
+     "fuss": {
+      "m": 1910,
+      "min": 25,
+      "ziel": "Playa Martiánez"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n890641919",
+   "name": "Parque Vacacional Eden (Luz)",
+   "typ": "Hotel",
+   "lat": 28.408764,
+   "lon": -16.542489,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 903,
+     "fuss": {
+      "m": 2071,
+      "min": 28,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n937035015",
+   "name": "Perla",
+   "typ": "Hotel",
+   "lat": 28.408193,
+   "lon": -16.54106,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 944,
+     "fuss": {
+      "m": 2111,
+      "min": 28,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w242687144",
+   "name": "Las Aguilas",
+   "typ": "Hotel",
+   "lat": 28.400663,
+   "lon": -16.545798,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Doctor Barajas 19, 38400 Puerto de la Cruz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1857,
+     "fuss": {
+      "m": 2706,
+      "min": 36,
+      "ziel": "Playa de San Telmo"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

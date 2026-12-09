@@ -1,0 +1,1564 @@
+{
+ "anker": {
+  "id": "aegypten-rotes-meer-sharm-el-sheikh",
+  "nische": "strand",
+  "name": "Sharm el-Sheikh (Naama Bay)",
+  "ort": "Ägypten (Rotes Meer)",
+  "ziel": "aegypten-rotes-meer",
+  "land": "Ägypten"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 27.912,
+   "lon": 34.33,
+   "gefunden": true,
+   "lat_osm": 27.912126,
+   "lon_osm": 34.328817,
+   "ziele": [
+    [
+     27.908959,
+     34.32647
+    ],
+    [
+     27.907946,
+     34.326503
+    ],
+    [
+     27.909201,
+     34.326554
+    ],
+    [
+     27.907327,
+     34.327447
+    ],
+    [
+     27.915394,
+     34.335122
+    ],
+    [
+     27.910145,
+     34.326865
+    ],
+    [
+     27.915394,
+     34.335122
+    ],
+    [
+     27.913809,
+     34.329532
+    ],
+    [
+     27.915124,
+     34.332125
+    ],
+    [
+     27.910545,
+     34.327022
+    ],
+    [
+     27.914406,
+     34.330533
+    ],
+    [
+     27.915124,
+     34.332125
+    ],
+    [
+     27.915515,
+     34.334073
+    ],
+    [
+     27.909201,
+     34.326554
+    ],
+    [
+     27.911537,
+     34.327474
+    ],
+    [
+     27.912395,
+     34.327951
+    ],
+    [
+     27.912395,
+     34.327951
+    ],
+    [
+     27.908233,
+     34.32714
+    ],
+    [
+     27.913029,
+     34.328935
+    ],
+    [
+     27.915402,
+     34.333544
+    ],
+    [
+     27.911557,
+     34.327484
+    ],
+    [
+     27.911537,
+     34.327474
+    ],
+    [
+     27.910065,
+     34.327104
+    ],
+    [
+     27.9131,
+     34.340192
+    ],
+    [
+     27.913049,
+     34.339174
+    ],
+    [
+     27.915191,
+     34.332511
+    ],
+    [
+     27.908188,
+     34.327045
+    ],
+    [
+     27.914582,
+     34.331238
+    ],
+    [
+     27.914367,
+     34.349525
+    ],
+    [
+     27.914175,
+     34.34972
+    ],
+    [
+     27.914406,
+     34.330533
+    ]
+   ],
+   "ziel_namen": [
+    "Dessole Cataract Layalina",
+    "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort",
+    "Viva Beach",
+    "Beach Helnan Marina Sharm",
+    "Gafy Resort",
+    "Kanabesh",
+    "Gafy Resort",
+    "Fayrouz Resort 4*+ Sharm Dreams Resort 5*",
+    "Novotel Beach 5*",
+    "",
+    "Fayrouz Resort 4*+ Sharm Dreams Resort 5*",
+    "Novotel Beach 5*",
+    "Gafy Resort",
+    "New Tiran Beach",
+    "",
+    "Ghazala Beach 4*",
+    "Ghazala Beach 4*",
+    "Beach Helnan Marina Sharm",
+    "Fayrouz Resort 4*+ Sharm Dreams Resort 5*",
+    "Naama Bay Promenade",
+    "Ghazala Beach 4*",
+    "",
+    "",
+    "",
+    "",
+    "Naama Bay Promenade",
+    "Beach Helnan Marina Sharm",
+    "Novotel Beach 5*",
+    "Main beach",
+    "Main beach",
+    "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+   ],
+   "strände": 24,
+   "osm_treffer": [
+    "Al Bostan Park",
+    "Beach Helnan Marina Sharm",
+    "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort",
+    "Delta Sharm Resort",
+    "Dessole Cataract Layalina",
+    "Fayrouz Resort 4*+ Sharm Dreams Resort 5*",
+    "Gafy Resort",
+    "Ghazala Beach 4*"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-09T15:32Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-r13067306",
+   "name": "Naama Bay Suites & SPA",
+   "typ": "Hotel",
+   "lat": 27.908263,
+   "lon": 34.326417,
+   "sterne": null,
+   "marke": null,
+   "website": "www.trophyhotels.com",
+   "adresse": "SHARM EL Sheikh",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 36,
+     "fuss": {
+      "m": 2,
+      "min": 1,
+      "ziel": "Beach Helnan Marina Sharm"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r12204076",
+   "name": "Al Bostan",
+   "typ": "Hotel",
+   "lat": 27.916309,
+   "lon": 34.333723,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 95,
+     "fuss": {
+      "m": 22,
+      "min": 1,
+      "ziel": "Naama Bay Promenade"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w185274636",
+   "name": "Desole Cataract Resort Laya Lina",
+   "typ": "Hotel",
+   "lat": 27.908948,
+   "lon": 34.325794,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 66,
+     "fuss": {
+      "m": 61,
+      "min": 1,
+      "ziel": "Dessole Cataract Layalina"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99362734",
+   "name": "Helnan Marina Sharm",
+   "typ": "Hotel",
+   "lat": 27.907198,
+   "lon": 34.32667,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 78,
+     "fuss": {
+      "m": 61,
+      "min": 1,
+      "ziel": "Beach Helnan Marina Sharm"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w25687905",
+   "name": "Park Regency Sharm El Sheikh Resort",
+   "typ": "Hotel",
+   "lat": 27.916835,
+   "lon": 34.348958,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.parkregency.net/",
+   "adresse": "Peace Road",
+   "zimmer": "432",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 280,
+     "fuss": {
+      "m": 98,
+      "min": 1,
+      "ziel": "Main beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w92939166",
+   "name": "Kanabesh",
+   "typ": "Hotel",
+   "lat": 27.910049,
+   "lon": 34.32621,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 65,
+     "fuss": {
+      "m": 100,
+      "min": 1,
+      "ziel": "Viva Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w185274647",
+   "name": "New Tiran",
+   "typ": "Hotel",
+   "lat": 27.908521,
+   "lon": 34.325564,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 101,
+     "fuss": {
+      "m": 103,
+      "min": 1,
+      "ziel": "Beach Helnan Marina Sharm"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r12204075",
+   "name": "Gafy Resort",
+   "typ": "Hotel",
+   "lat": 27.916477,
+   "lon": 34.334843,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 124,
+     "fuss": {
+      "m": 125,
+      "min": 2,
+      "ziel": "Gafy Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366383",
+   "name": "Iberotel Lido Sharm",
+   "typ": "Hotel",
+   "lat": 27.90723,
+   "lon": 34.328579,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 112,
+     "fuss": {
+      "m": 159,
+      "min": 2,
+      "ziel": "Beach Helnan Marina Sharm"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w92931462",
+   "name": "Ghazala Beach",
+   "typ": "Hotel",
+   "lat": 27.912672,
+   "lon": 34.32587,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 201,
+     "fuss": {
+      "m": 197,
+      "min": 3,
+      "ziel": "Ghazala Beach 4*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w185274621",
+   "name": "Camel Dive Club & Hotel",
+   "typ": "Hotel",
+   "lat": 27.909498,
+   "lon": 34.324812,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.cameldive.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 174,
+     "fuss": {
+      "m": 224,
+      "min": 3,
+      "ziel": "Dessole Cataract Layalina"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99362730",
+   "name": "Jolie Ville Resort & Casino",
+   "typ": "Hotel",
+   "lat": 27.911863,
+   "lon": 34.324984,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 247,
+     "fuss": {
+      "m": 242,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366396",
+   "name": "Kahramana",
+   "typ": "Hotel",
+   "lat": 27.911315,
+   "lon": 34.324325,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 278,
+     "fuss": {
+      "m": 276,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r12204078",
+   "name": "Novotel Beach",
+   "typ": "Hotel",
+   "lat": 27.915346,
+   "lon": 34.331128,
+   "sterne": null,
+   "marke": "Novotel",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 86,
+     "fuss": {
+      "m": 311,
+      "min": 4,
+      "ziel": "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2000859121",
+   "name": "Sanafir",
+   "typ": "Hotel",
+   "lat": 27.910179,
+   "lon": 34.324955,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 330,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w185274614",
+   "name": "Dessole Cataract Sharm Resort",
+   "typ": "Hotel",
+   "lat": 27.910322,
+   "lon": 34.324011,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 279,
+     "fuss": {
+      "m": 346,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9310241946",
+   "name": "Novotel Palm",
+   "typ": "Hotel",
+   "lat": 27.917103,
+   "lon": 34.330268,
+   "sterne": null,
+   "marke": "Novotel",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 286,
+     "fuss": {
+      "m": 425,
+      "min": 6,
+      "ziel": "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366378",
+   "name": "Tropicana Rosetta",
+   "typ": "Hotel",
+   "lat": 27.916124,
+   "lon": 34.328318,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 284,
+     "fuss": {
+      "m": 443,
+      "min": 6,
+      "ziel": "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r12204077",
+   "name": "Naama Bay Promenade Beach Resort",
+   "typ": "Hotel",
+   "lat": 27.915989,
+   "lon": 34.332586,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "El Salam Road, Sharm El Sheikh",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 89,
+     "fuss": {
+      "m": 494,
+      "min": 7,
+      "ziel": "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w185274631",
+   "name": "Naama Inn",
+   "typ": "Hotel",
+   "lat": 27.909353,
+   "lon": 34.323075,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 336,
+     "fuss": {
+      "m": 544,
+      "min": 7,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366402",
+   "name": "Marriott Mountain",
+   "typ": "Hotel",
+   "lat": 27.918706,
+   "lon": 34.331522,
+   "sterne": null,
+   "marke": "Marriott",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 403,
+     "fuss": {
+      "m": 576,
+      "min": 8,
+      "ziel": "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r12204073",
+   "name": "Mövenpick Resort Sharm el Sheikh",
+   "typ": "Hotel",
+   "lat": 27.913555,
+   "lon": 34.339913,
+   "sterne": 5.0,
+   "marke": "Mövenpick",
+   "website": null,
+   "adresse": "South Sinai Governorate, Naama Bay, 46619 Sharm el-Sheikh",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 58,
+     "fuss": {
+      "m": 581,
+      "min": 8,
+      "ziel": "Gafy Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366364",
+   "name": "Ghazala Gardens",
+   "typ": "Hotel",
+   "lat": 27.914357,
+   "lon": 34.322789,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 552,
+     "fuss": {
+      "m": 586,
+      "min": 8,
+      "ziel": "Ghazala Beach 4*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w185274596",
+   "name": "Maritim Jolie Ville Resort",
+   "typ": "Hotel",
+   "lat": 27.911535,
+   "lon": 34.323222,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 389,
+     "fuss": {
+      "m": 592,
+      "min": 8,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r13054194",
+   "name": "Naama Bay Hotel & Resort",
+   "typ": "Hotel",
+   "lat": 27.907143,
+   "lon": 34.323537,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 305,
+     "fuss": {
+      "m": 615,
+      "min": 8,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366361",
+   "name": "Oriental Rivoli",
+   "typ": "Hotel",
+   "lat": 27.918549,
+   "lon": 34.334879,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 347,
+     "fuss": {
+      "m": 622,
+      "min": 8,
+      "ziel": "Gafy Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9310241943",
+   "name": "Tropicana Rosetta & Jasmine Club 4*",
+   "typ": "Hotel",
+   "lat": 27.91693,
+   "lon": 34.326402,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 464,
+     "fuss": {
+      "m": 650,
+      "min": 9,
+      "ziel": "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6594291551",
+   "name": "Naama Blue Hotel",
+   "typ": "Hotel",
+   "lat": 27.910039,
+   "lon": 34.320912,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.naamabluehotel.com/",
+   "adresse": "King Abdullah Street, Naama Bay, Sharm-el-Sheikh",
+   "zimmer": "114",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 559,
+     "fuss": {
+      "m": 679,
+      "min": 9,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366385",
+   "name": "Noria Resort",
+   "typ": "Hotel",
+   "lat": 27.914991,
+   "lon": 34.323618,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 514,
+     "fuss": {
+      "m": 697,
+      "min": 9,
+      "ziel": "Ghazala Beach 4*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r12250203",
+   "name": "Jaz Sharm Dreams Resort 5*",
+   "typ": "Hotel",
+   "lat": 27.916601,
+   "lon": 34.326037,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 463,
+     "fuss": {
+      "m": 700,
+      "min": 9,
+      "ziel": "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9310241945",
+   "name": "Sinai Sunset",
+   "typ": "Hotel",
+   "lat": 27.917393,
+   "lon": 34.327996,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 415,
+     "fuss": {
+      "m": 717,
+      "min": 10,
+      "ziel": "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99369370",
+   "name": "Royal Oasis Naama Bay Resort",
+   "typ": "Hotel",
+   "lat": 27.907583,
+   "lon": 34.321933,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 451,
+     "fuss": {
+      "m": 754,
+      "min": 10,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9310241942",
+   "name": "Sharm Dreams Vacation Club",
+   "typ": "Hotel",
+   "lat": 27.917752,
+   "lon": 34.325254,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "46D, 46911",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 607,
+     "fuss": {
+      "m": 794,
+      "min": 11,
+      "ziel": "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366391",
+   "name": "Sunshine Resort",
+   "typ": "Hotel",
+   "lat": 27.91291,
+   "lon": 34.319822,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 755,
+     "fuss": {
+      "m": 813,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r13053783",
+   "name": "Falcon Naama Star",
+   "typ": "Hotel",
+   "lat": 27.909484,
+   "lon": 34.318933,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 743,
+     "fuss": {
+      "m": 908,
+      "min": 12,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2001287088",
+   "name": "Hotel Royal Plaza",
+   "typ": "Hotel",
+   "lat": 27.911165,
+   "lon": 34.319508,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 726,
+     "fuss": {
+      "m": 991,
+      "min": 13,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1133252203",
+   "name": "Sharm Cliff Resort",
+   "typ": "Hotel",
+   "lat": 27.906944,
+   "lon": 34.320847,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 567,
+     "fuss": {
+      "m": 1021,
+      "min": 14,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366392",
+   "name": "Sun Shine",
+   "typ": "Hotel",
+   "lat": 27.913138,
+   "lon": 34.317668,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 963,
+     "fuss": {
+      "m": 1069,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1219293494",
+   "name": "Fun & Sun Naama Waves",
+   "typ": "Hotel",
+   "lat": 27.90501,
+   "lon": 34.32262,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "طريق حلومي 215, 46911 Sharm El-Sheikh",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 502,
+     "fuss": {
+      "m": 1083,
+      "min": 14,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1139733379",
+   "name": "Naama Waves",
+   "typ": "Hotel",
+   "lat": 27.904688,
+   "lon": 34.322515,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 534,
+     "fuss": {
+      "m": 1221,
+      "min": 16,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366363",
+   "name": "Sonesta Club",
+   "typ": "Hotel",
+   "lat": 27.921602,
+   "lon": 34.337967,
+   "sterne": null,
+   "marke": "Sonesta",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 745,
+     "fuss": {
+      "m": 1231,
+      "min": 16,
+      "ziel": "Gafy Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w92791517",
+   "name": "Neema Bay View Village",
+   "typ": "Hotel",
+   "lat": 27.922856,
+   "lon": 34.328382,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 935,
+     "fuss": {
+      "m": 1241,
+      "min": 17,
+      "ziel": "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366370",
+   "name": "Sharm Holiday",
+   "typ": "Hotel",
+   "lat": 27.908617,
+   "lon": 34.316898,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 941,
+     "fuss": {
+      "m": 1452,
+      "min": 19,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w185274619",
+   "name": "Eden Rock",
+   "typ": "Hotel",
+   "lat": 27.905935,
+   "lon": 34.326624,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 175,
+     "fuss": {
+      "m": 1465,
+      "min": 20,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9368597243",
+   "name": "\"Naama Heights\"",
+   "typ": "Hotel",
+   "lat": 27.921927,
+   "lon": 34.32266,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1127,
+     "fuss": {
+      "m": 1508,
+      "min": 20,
+      "ziel": "Fayrouz Resort 4*+ Sharm Dreams Resort 5*"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366376",
+   "name": "Tropicana Garden",
+   "typ": "Hotel",
+   "lat": 27.924315,
+   "lon": 34.340926,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1144,
+     "fuss": {
+      "m": 1625,
+      "min": 22,
+      "ziel": "Gafy Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r12204074",
+   "name": "Sonesta Beach",
+   "typ": "Hotel",
+   "lat": 27.917394,
+   "lon": 34.33826,
+   "sterne": null,
+   "marke": "Sonesta",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 380,
+     "fuss": {
+      "m": 1632,
+      "min": 22,
+      "ziel": "Gafy Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10103125317",
+   "name": "Stella din Mare",
+   "typ": "Hotel",
+   "lat": 27.904948,
+   "lon": 34.329991,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 364,
+     "fuss": {
+      "m": 1735,
+      "min": 23,
+      "ziel": "Beach of Tropitel Naama Bay + Noria Resort +Amerotel Royal Oasis Resort"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99366360",
+   "name": "Fantasia",
+   "typ": "Hotel",
+   "lat": 27.916232,
+   "lon": 34.337162,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 1750,
+      "min": 23,
+      "ziel": "Gafy Resort"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

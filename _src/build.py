@@ -1035,7 +1035,7 @@ def baue_textseiten():
   <h2>Hosting</h2>
   <p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., USA. Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Daten, insbesondere die IP-Adresse, Datum und Uhrzeit des Zugriffs sowie Browserinformationen, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt in einer sicheren und zuverlässigen Bereitstellung der Website. Dabei kann eine Übermittlung in die USA stattfinden. GitHub ist unter dem EU-US Data Privacy Framework zertifiziert; die Übermittlung stützt sich auf den Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).</p>
   <h2>Schriften und Karten</h2>
-  <p>Schriften liegen auf diesem Server, es werden keine Schriften von fremden Servern geladen. Die Lageskizzen werden aus OpenStreetMap-Daten vorab erzeugt; beim Aufruf werden keine Kartendienste Dritter kontaktiert.</p>
+  <p>Die Website nutzt die Schriften deines Geräts und lädt keine Schriften von fremden Servern. Die Lageskizzen werden aus OpenStreetMap-Daten vorab erzeugt; beim Aufruf werden keine Kartendienste Dritter kontaktiert.</p>
   {google}
   <h2>Links zu Buchungsportalen</h2>
   <p>Diese Website enthält Links zu Buchungsportalen, die Affiliate-Links sein können. Erst wenn du einen solchen Link anklickst, wirst du zur Website des Anbieters weitergeleitet. Dort kann der Anbieter beziehungsweise ein Partnernetzwerk Cookies oder ähnliche Technologien einsetzen, um eine Buchung zuzuordnen. Dafür ist der jeweilige Anbieter verantwortlich; es gelten dessen Datenschutzhinweise.</p>

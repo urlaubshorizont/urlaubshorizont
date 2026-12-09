@@ -1,0 +1,1446 @@
+{
+ "anker": {
+  "id": "algarve-albufeira",
+  "nische": "strand",
+  "name": "Albufeira",
+  "ort": "Algarve",
+  "ziel": "algarve",
+  "land": "Portugal"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 37.087,
+   "lon": -8.25,
+   "gefunden": true,
+   "lat_osm": 37.087026,
+   "lon_osm": -8.250023,
+   "ziele": [
+    [
+     37.087026,
+     -8.250023
+    ],
+    [
+     37.086688,
+     -8.251112
+    ],
+    [
+     37.085721,
+     -8.228371
+    ],
+    [
+     37.086067,
+     -8.25534
+    ],
+    [
+     37.084095,
+     -8.236564
+    ],
+    [
+     37.085932,
+     -8.227245
+    ],
+    [
+     37.086652,
+     -8.25447
+    ],
+    [
+     37.086705,
+     -8.253256
+    ],
+    [
+     37.085654,
+     -8.24229
+    ],
+    [
+     37.084484,
+     -8.23778
+    ],
+    [
+     37.085333,
+     -8.241121
+    ],
+    [
+     37.086004,
+     -8.244531
+    ],
+    [
+     37.085856,
+     -8.243391
+    ],
+    [
+     37.085672,
+     -8.255464
+    ],
+    [
+     37.083755,
+     -8.235473
+    ],
+    [
+     37.08623,
+     -8.245885
+    ],
+    [
+     37.086868,
+     -8.248585
+    ],
+    [
+     37.084867,
+     -8.238845
+    ],
+    [
+     37.086093,
+     -8.25241
+    ],
+    [
+     37.086346,
+     -8.247003
+    ],
+    [
+     37.083489,
+     -8.234355
+    ],
+    [
+     37.083111,
+     -8.231732
+    ],
+    [
+     37.085056,
+     -8.240025
+    ]
+   ],
+   "ziel_namen": [
+    "Praia dos Pescadores",
+    "Praia dos Pescadores",
+    "",
+    "Praia do Peneco",
+    "Praia dos Alemães",
+    "Praia da Oura",
+    "Praia do Peneco",
+    "Praia do Peneco",
+    "Praia do Inatel",
+    "Praia dos Alemães",
+    "Praia dos Alemães",
+    "Praia do Inatel",
+    "Praia do Inatel",
+    "Praia do Peneco",
+    "Praia dos Alemães",
+    "Praia do Inatel",
+    "Praia dos Pescadores",
+    "Praia dos Alemães",
+    "Praia do Peneco",
+    "Praia do Inatel",
+    "Praia dos Alemães",
+    "Praia dos Aveiros",
+    "Praia dos Alemães"
+   ],
+   "strände": 10,
+   "osm_treffer": [
+    "Praia da Baleeira",
+    "Praia da Oura",
+    "Praia do Inatel",
+    "Praia do Peneco",
+    "Praia do Risco",
+    "Praia dos Alemães",
+    "Praia dos Aveiros",
+    "Praia dos Pescadores"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:52Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w153099219",
+   "name": "Sol e Mar",
+   "typ": "Hotel",
+   "lat": 37.086945,
+   "lon": -8.252617,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.baratahotels.com/solemar/",
+   "adresse": "Rua Bernardino De Sousa, 8200-146 Albufeira",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 63,
+     "fuss": {
+      "m": 59,
+      "min": 1,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10221769738",
+   "name": "Sereia Ponte",
+   "typ": "Pension",
+   "lat": 37.087265,
+   "lon": -8.252857,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 111,
+      "min": 1,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w91173562",
+   "name": "Mónica Isabel Beach Resort",
+   "typ": "Hotel",
+   "lat": 37.085052,
+   "lon": -8.236388,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Forte São João, 8200-325 Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 108,
+     "fuss": {
+      "m": 121,
+      "min": 2,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r10477288",
+   "name": "INATEL Albufeira",
+   "typ": "Hotel",
+   "lat": 37.086899,
+   "lon": -8.243289,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 116,
+     "fuss": {
+      "m": 131,
+      "min": 2,
+      "ziel": "Praia do Inatel"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1195458057",
+   "name": "Dianamar",
+   "typ": "Pension",
+   "lat": 37.085035,
+   "lon": -8.256442,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 112,
+     "fuss": {
+      "m": 138,
+      "min": 2,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1429429365",
+   "name": "Alísios",
+   "typ": "Hotel",
+   "lat": 37.086206,
+   "lon": -8.241969,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelalisios.com/",
+   "adresse": "Avenida Infante Dom Henrique 83, 8200-916 Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 68,
+     "fuss": {
+      "m": 159,
+      "min": 2,
+      "ziel": "Praia do Inatel"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10221766788",
+   "name": "Peneco",
+   "typ": "Pension",
+   "lat": 37.087742,
+   "lon": -8.25325,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 115,
+     "fuss": {
+      "m": 162,
+      "min": 2,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10271076709",
+   "name": "Hotel Baltum",
+   "typ": "Hotel",
+   "lat": 37.087781,
+   "lon": -8.249763,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 87,
+     "fuss": {
+      "m": 191,
+      "min": 3,
+      "ziel": "Praia dos Pescadores"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w411301223",
+   "name": "Auramar Beach Resort",
+   "typ": "Hotel",
+   "lat": 37.08454,
+   "lon": -8.232998,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rua dos Aveiros, Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 168,
+     "fuss": {
+      "m": 224,
+      "min": 3,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w170187395",
+   "name": "Residencial Vila Bela",
+   "typ": "Pension",
+   "lat": 37.085389,
+   "lon": -8.257654,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 197,
+     "fuss": {
+      "m": 238,
+      "min": 3,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1581842261",
+   "name": "Hotel Indigo",
+   "typ": "Hotel",
+   "lat": 37.088105,
+   "lon": -8.25162,
+   "sterne": null,
+   "marke": "Hotel Indigo",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 164,
+     "fuss": {
+      "m": 274,
+      "min": 4,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w174491340",
+   "name": "Rocamar Exclusive",
+   "typ": "Hotel",
+   "lat": 37.086641,
+   "lon": -8.255238,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.rocamarhotels.com/",
+   "adresse": "Largo Jacinto de Ayet 7",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 284,
+      "min": 4,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w99354455",
+   "name": "Boa Vista",
+   "typ": "Pension",
+   "lat": 37.0854,
+   "lon": -8.25817,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 242,
+     "fuss": {
+      "m": 311,
+      "min": 4,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10216910870",
+   "name": "Vila Recife Hotel",
+   "typ": "Hotel",
+   "lat": 37.087738,
+   "lon": -8.254546,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.baratahotels.com/vilarecife/",
+   "adresse": "Rua Miguel Bombarda 12",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 121,
+     "fuss": {
+      "m": 313,
+      "min": 4,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w91173534",
+   "name": "Luna Clube Oceano",
+   "typ": "Hotel",
+   "lat": 37.086636,
+   "lon": -8.236339,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lunahoteis.com/luna-oceano/o-hotel.html",
+   "adresse": "Rua Columbano Bordalo Pinheiro, Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 271,
+     "fuss": {
+      "m": 321,
+      "min": 4,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13581372800",
+   "name": "BnB Homes Property Management. Apartments for rent. +351917282868",
+   "typ": "Pension",
+   "lat": 37.088594,
+   "lon": -8.243865,
+   "sterne": null,
+   "marke": null,
+   "website": "https://bnb-home.com/",
+   "adresse": "Rua do Oceano 24, 8200-163 Albufeira",
+   "zimmer": "1",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 294,
+     "fuss": {
+      "m": 350,
+      "min": 5,
+      "ziel": "Praia do Inatel"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1581842171",
+   "name": "Vegas Residence",
+   "typ": "Hotel",
+   "lat": 37.08825,
+   "lon": -8.251349,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.vegasresidence.portugaljourney.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 175,
+     "fuss": {
+      "m": 364,
+      "min": 5,
+      "ziel": "Praia dos Pescadores"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4715992824",
+   "name": "Apts Elma",
+   "typ": "Hotel",
+   "lat": 37.086333,
+   "lon": -8.235487,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.aptselma.com/",
+   "adresse": "Rua Columbano Bordalo Pinheiro, Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 267,
+     "fuss": {
+      "m": 374,
+      "min": 5,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9686638873",
+   "name": "Casa Amarela",
+   "typ": "Hotel",
+   "lat": 37.088006,
+   "lon": -8.257448,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 285,
+     "fuss": {
+      "m": 422,
+      "min": 6,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w170580363",
+   "name": "Clube do Mónaco",
+   "typ": "Hotel",
+   "lat": 37.088614,
+   "lon": -8.248499,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 194,
+     "fuss": {
+      "m": 439,
+      "min": 6,
+      "ziel": "Praia do Inatel"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w174748382",
+   "name": "Almar Apartotel",
+   "typ": "Hotel",
+   "lat": 37.08872,
+   "lon": -8.246257,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.almarhotel.com/en/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 272,
+     "fuss": {
+      "m": 572,
+      "min": 8,
+      "ziel": "Praia do Inatel"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w443208484",
+   "name": "Topazio",
+   "typ": "Hotel",
+   "lat": 37.08732,
+   "lon": -8.231073,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.detailshotels.com/topazio-vibe/",
+   "adresse": "Rua Vasco da Gama, 8200-294 Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 298,
+     "fuss": {
+      "m": 577,
+      "min": 8,
+      "ziel": "Praia dos Aveiros"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w174768779",
+   "name": "Cerro Mar",
+   "typ": "Pension",
+   "lat": 37.090756,
+   "lon": -8.251615,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 438,
+     "fuss": {
+      "m": 660,
+      "min": 9,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w170195896",
+   "name": "Alfagar Cerro Malpique",
+   "typ": "Hotel",
+   "lat": 37.091045,
+   "lon": -8.251049,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.alfagar.com/alfagar-cerro-malpique.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 456,
+     "fuss": {
+      "m": 663,
+      "min": 9,
+      "ziel": "Praia dos Pescadores"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w443208106",
+   "name": "Areias Village - Hotel Apartamentos",
+   "typ": "Hotel",
+   "lat": 37.087596,
+   "lon": -8.231787,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 368,
+     "fuss": {
+      "m": 673,
+      "min": 9,
+      "ziel": "Praia dos Aveiros"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w90260926",
+   "name": "Vila Galé - Cerro Alagoa",
+   "typ": "Hotel",
+   "lat": 37.09023,
+   "lon": -8.243842,
+   "sterne": null,
+   "marke": "Vila Galé",
+   "website": "https://vilagale.com/pt/hoteis/algarve/vila-gale-cerro-alagoa",
+   "adresse": "Rua do Município",
+   "zimmer": "310",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 474,
+     "fuss": {
+      "m": 681,
+      "min": 9,
+      "ziel": "Praia do Inatel"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w170195890",
+   "name": "Cerro Mar Atlântico",
+   "typ": "Hotel",
+   "lat": 37.091075,
+   "lon": -8.251655,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.cerromar.pt/en/hotels/cerro-mar-atlantico-en",
+   "adresse": "Rua António Aleixo, 8200-091 Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 473,
+     "fuss": {
+      "m": 695,
+      "min": 9,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w170195898",
+   "name": "Hotel Cerro Mar Garden ****",
+   "typ": "Hotel",
+   "lat": 37.090902,
+   "lon": -8.252566,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Rua António Aleixo, 8200-091 Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 471,
+     "fuss": {
+      "m": 736,
+      "min": 10,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3971729383",
+   "name": "Albufeira Lounge KR Hotels",
+   "typ": "Hotel",
+   "lat": 37.088467,
+   "lon": -8.234224,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://hotelalbufeiralounge.top/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 529,
+     "fuss": {
+      "m": 746,
+      "min": 10,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4750861735",
+   "name": "Cerro da Marina",
+   "typ": "Hotel",
+   "lat": 37.087414,
+   "lon": -8.261055,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rua do Cerro Grande",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 529,
+     "fuss": {
+      "m": 774,
+      "min": 10,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w355799894",
+   "name": "Forte do Vale",
+   "typ": "Hotel",
+   "lat": 37.089375,
+   "lon": -8.234952,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Rua Dunfermeline, Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 599,
+     "fuss": {
+      "m": 776,
+      "min": 10,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1200679199",
+   "name": "Alfagar Cerro alpique 2",
+   "typ": "Hotel",
+   "lat": 37.091888,
+   "lon": -8.250463,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 542,
+     "fuss": {
+      "m": 800,
+      "min": 11,
+      "ziel": "Praia dos Pescadores"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w90260898",
+   "name": "Brisa Sol",
+   "typ": "Hotel",
+   "lat": 37.090462,
+   "lon": -8.242307,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelbrisasol.com/home.html",
+   "adresse": "Rua do Município",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 521,
+     "fuss": {
+      "m": 806,
+      "min": 11,
+      "ziel": "Praia do Inatel"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w92526655",
+   "name": "Valmangude Jardim",
+   "typ": "Hotel",
+   "lat": 37.091742,
+   "lon": -8.234019,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 836,
+     "fuss": {
+      "m": 1074,
+      "min": 14,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1913125675",
+   "name": "Altaoura",
+   "typ": "Hotel",
+   "lat": 37.09106,
+   "lon": -8.232879,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 716,
+     "fuss": {
+      "m": 1097,
+      "min": 15,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5764570728",
+   "name": "Villa Plus Neptuno Sol",
+   "typ": "Pension",
+   "lat": 37.091476,
+   "lon": -8.230865,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 677,
+     "fuss": {
+      "m": 1116,
+      "min": 15,
+      "ziel": "Praia da Oura"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10276308810",
+   "name": "Paladim Alagao Mar",
+   "typ": "Hotel",
+   "lat": 37.091217,
+   "lon": -8.239902,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 654,
+     "fuss": {
+      "m": 1141,
+      "min": 15,
+      "ziel": "Praia do Inatel"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w174804457",
+   "name": "Ondamar",
+   "typ": "Hotel",
+   "lat": 37.091625,
+   "lon": -8.235709,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ondamar.pt/en/",
+   "adresse": "Rua Miguel Torga 20",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 801,
+     "fuss": {
+      "m": 1156,
+      "min": 15,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w92526741",
+   "name": "Luna Miramar",
+   "typ": "Hotel",
+   "lat": 37.089295,
+   "lon": -8.240727,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lunahoteis.com/",
+   "adresse": "Rua do Pacifico, 8200-166 Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 428,
+     "fuss": {
+      "m": 1219,
+      "min": 16,
+      "ziel": "Praia do Inatel"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w92526657",
+   "name": "Eirasol",
+   "typ": "Hotel",
+   "lat": 37.09303,
+   "lon": -8.233208,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 919,
+     "fuss": {
+      "m": 1271,
+      "min": 17,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6971607952",
+   "name": "Paraíso de Albufeira",
+   "typ": "Hotel",
+   "lat": 37.091579,
+   "lon": -8.237552,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.mgehotels.com/Hotel-Paraiso-de-Albufeira/",
+   "adresse": "Rua do Município, Lote 31, 8200-161 Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 755,
+     "fuss": {
+      "m": 1288,
+      "min": 17,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5739595139",
+   "name": "Luna Hotel da Oura ****",
+   "typ": "Hotel",
+   "lat": 37.093263,
+   "lon": -8.23224,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 906,
+     "fuss": {
+      "m": 1318,
+      "min": 18,
+      "ziel": "Praia dos Alemães"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w210143432",
+   "name": "Pateo Village",
+   "typ": "Hotel",
+   "lat": 37.094009,
+   "lon": -8.263215,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1126,
+     "fuss": {
+      "m": 1390,
+      "min": 19,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1917223159",
+   "name": "Holiday Inn Algarve Albufeira",
+   "typ": "Hotel",
+   "lat": 37.095929,
+   "lon": -8.239391,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rua do Estádio, 8200-127 Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1171,
+     "fuss": {
+      "m": 1512,
+      "min": 20,
+      "ziel": "Praia do Inatel"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2539611461",
+   "name": "Janelas do Mar",
+   "typ": "Hotel",
+   "lat": 37.098751,
+   "lon": -8.235754,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.janelasdomar.com/",
+   "adresse": "Rua da Correeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1566,
+     "fuss": {
+      "m": 2033,
+      "min": 27,
+      "ziel": "Praia do Inatel"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2539587190",
+   "name": "Eden Resort",
+   "typ": "Hotel",
+   "lat": 37.102186,
+   "lon": -8.261225,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "8200-053 Albufeira",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1828,
+     "fuss": {
+      "m": 2242,
+      "min": 30,
+      "ziel": "Praia do Peneco"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

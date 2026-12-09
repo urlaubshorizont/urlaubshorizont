@@ -1,0 +1,1415 @@
+{
+ "anker": {
+  "id": "fuerteventura-corralejo",
+  "nische": "strand",
+  "name": "Corralejo",
+  "ort": "Fuerteventura",
+  "ziel": "fuerteventura",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 28.728,
+   "lon": -13.866,
+   "gefunden": true,
+   "lat_osm": 28.731644,
+   "lon_osm": -13.863469,
+   "ziele": [
+    [
+     28.731644,
+     -13.863469
+    ],
+    [
+     28.730732,
+     -13.86053
+    ],
+    [
+     28.733179,
+     -13.866385
+    ],
+    [
+     28.733919,
+     -13.867085
+    ],
+    [
+     28.738989,
+     -13.867199
+    ],
+    [
+     28.739811,
+     -13.866855
+    ],
+    [
+     28.733451,
+     -13.866369
+    ],
+    [
+     28.734027,
+     -13.866806
+    ],
+    [
+     28.742404,
+     -13.871737
+    ],
+    [
+     28.727967,
+     -13.854888
+    ],
+    [
+     28.735852,
+     -13.867579
+    ],
+    [
+     28.733112,
+     -13.865349
+    ],
+    [
+     28.743168,
+     -13.871298
+    ],
+    [
+     28.734982,
+     -13.866988
+    ],
+    [
+     28.731478,
+     -13.859693
+    ],
+    [
+     28.729017,
+     -13.855165
+    ],
+    [
+     28.726797,
+     -13.852301
+    ],
+    [
+     28.727327,
+     -13.84676
+    ],
+    [
+     28.73152,
+     -13.859924
+    ]
+   ],
+   "ziel_namen": [
+    "Popcorn Beach",
+    "Bajo del Medio",
+    "La Galera",
+    "Waikiki Beach",
+    "",
+    "",
+    "La Galera",
+    "Waikiki Beach",
+    "",
+    "Playa las Agujas",
+    "Waikiki Beach",
+    "La Galera",
+    "",
+    "Waikiki Beach",
+    "Bajo del Medio",
+    "Playa las Agujas",
+    "Playa las Agujas",
+    "Playa del Pozo",
+    "Bajo del Medio"
+   ],
+   "strände": 9,
+   "osm_treffer": [
+    "Bajo del Medio",
+    "La Galera",
+    "Playa del Pozo",
+    "Playa las Agujas",
+    "Popcorn Beach",
+    "Waikiki Beach"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:41Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n2765877545",
+   "name": "Galera Beach Villas Y Apartamentos",
+   "typ": "Hotel",
+   "lat": 28.732625,
+   "lon": -13.865735,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.galerabeach.net/project/galera-beach/",
+   "adresse": "Calle Poseidon 1, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 66,
+     "fuss": {
+      "m": 80,
+      "min": 1,
+      "ziel": "La Galera"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3038499759",
+   "name": "Tao Caleta Playa",
+   "typ": "Hotel",
+   "lat": 28.733054,
+   "lon": -13.867219,
+   "sterne": null,
+   "marke": "Tao Hotels & Apartments",
+   "website": null,
+   "adresse": "Avenida Grandes Playas 9, 35660 Corralejo",
+   "zimmer": "40",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 82,
+     "fuss": {
+      "m": 133,
+      "min": 2,
+      "ziel": "La Galera"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2757465058",
+   "name": "Avanti Hotel Boutique Fuerteventura",
+   "typ": "Hotel",
+   "lat": 28.738218,
+   "lon": -13.867627,
+   "sterne": null,
+   "marke": null,
+   "website": "https://avantihotelboutique.com/",
+   "adresse": "Avenida Marítima, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 95,
+     "fuss": {
+      "m": 190,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2960408960",
+   "name": "Hotel Corralejo Beach",
+   "typ": "Hotel",
+   "lat": 28.737093,
+   "lon": -13.868073,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.corralejobeach.com/",
+   "adresse": "Calle Victor Grau Bassas 1, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 146,
+     "fuss": {
+      "m": 190,
+      "min": 3,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n319715832",
+   "name": "H10 Ocean Dunas",
+   "typ": "Hotel",
+   "lat": 28.73405,
+   "lon": -13.869049,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 192,
+     "fuss": {
+      "m": 216,
+      "min": 3,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2757314845",
+   "name": "Apartamentos Los Delfines",
+   "typ": "Hotel",
+   "lat": 28.72918,
+   "lon": -13.859922,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle El Pozo 3, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 182,
+     "fuss": {
+      "m": 243,
+      "min": 3,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n319092377",
+   "name": "Apptos Hoplaco",
+   "typ": "Hotel",
+   "lat": 28.736052,
+   "lon": -13.868436,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 86,
+     "fuss": {
+      "m": 260,
+      "min": 3,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1000703590",
+   "name": "Sol Y Mar",
+   "typ": "Hostel",
+   "lat": 28.741491,
+   "lon": -13.867876,
+   "sterne": null,
+   "marke": null,
+   "website": "https://flagbeach.com/accommodation/sol-y-mar/",
+   "adresse": null,
+   "zimmer": "10",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 212,
+     "fuss": {
+      "m": 283,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10655472070",
+   "name": "Nomad Surf Hostel",
+   "typ": "Hostel",
+   "lat": 28.741607,
+   "lon": -13.868453,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 253,
+     "fuss": {
+      "m": 338,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13769787001",
+   "name": "Casa Hilda",
+   "typ": "Hostel",
+   "lat": 28.740602,
+   "lon": -13.869623,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.homegrown.es/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 284,
+     "fuss": {
+      "m": 342,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n319530560",
+   "name": "Estrella del Mar",
+   "typ": "Hotel",
+   "lat": 28.729962,
+   "lon": -13.863259,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 366,
+      "min": 5,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n321781461",
+   "name": "La Branda",
+   "typ": "Hotel",
+   "lat": 28.731555,
+   "lon": -13.868852,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 301,
+     "fuss": {
+      "m": 380,
+      "min": 5,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1064688503",
+   "name": "Fuentepark Apartments",
+   "typ": "Hotel",
+   "lat": 28.733602,
+   "lon": -13.8708,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.fuentepark.com",
+   "adresse": "Calle Anguila 1, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 364,
+     "fuss": {
+      "m": 385,
+      "min": 5,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4575662340",
+   "name": "appartamento elcano",
+   "typ": "Pension",
+   "lat": 28.735999,
+   "lon": -13.870254,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "4",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 261,
+     "fuss": {
+      "m": 389,
+      "min": 5,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w533536908",
+   "name": "Barceló Corralejo Bay",
+   "typ": "Hotel",
+   "lat": 28.732188,
+   "lon": -13.867499,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida Grandes Playas 12, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 155,
+     "fuss": {
+      "m": 399,
+      "min": 5,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n321781463",
+   "name": "Dunas Caleta",
+   "typ": "Hotel",
+   "lat": 28.731624,
+   "lon": -13.869418,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 342,
+     "fuss": {
+      "m": 425,
+      "min": 6,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2722371934",
+   "name": "Hotel Boutique Caleta Mar",
+   "typ": "Hotel",
+   "lat": 28.726311,
+   "lon": -13.849925,
+   "sterne": null,
+   "marke": "Tao Hotels & Apartments",
+   "website": "https://taoapartamentos.com/alojamientos-en-fuerteventura/tao-caleta-mar/",
+   "adresse": "Avenida Grandes Playas 125, 35660 Corralejo",
+   "zimmer": "44",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 238,
+     "fuss": {
+      "m": 449,
+      "min": 6,
+      "ziel": "Playa las Agujas"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n318903999",
+   "name": "Barcelo Corralejo Beach",
+   "typ": "Hotel",
+   "lat": 28.732941,
+   "lon": -13.870774,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 376,
+     "fuss": {
+      "m": 460,
+      "min": 6,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5835057685",
+   "name": "surfing colors",
+   "typ": "Hotel",
+   "lat": 28.74236,
+   "lon": -13.870254,
+   "sterne": null,
+   "marke": null,
+   "website": "https://en.surfingcolors.com/m2/",
+   "adresse": "Calle Pejin 2, 35660",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 136,
+     "fuss": {
+      "m": 492,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5949341615",
+   "name": "Garden & Relax",
+   "typ": "Hostel",
+   "lat": 28.742871,
+   "lon": -13.865977,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 351,
+     "fuss": {
+      "m": 540,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4696323533",
+   "name": "Bristol Sunset Beach",
+   "typ": "Hotel",
+   "lat": 28.741587,
+   "lon": -13.870665,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 138,
+     "fuss": {
+      "m": 567,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1680897433",
+   "name": "Dunas Club",
+   "typ": "Hotel",
+   "lat": 28.743159,
+   "lon": -13.864938,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.dunasclub-fuerteventura.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 417,
+     "fuss": {
+      "m": 571,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2214564885",
+   "name": "Atlantic Garden Resort",
+   "typ": "Hotel",
+   "lat": 28.729938,
+   "lon": -13.865819,
+   "sterne": null,
+   "marke": null,
+   "website": "https://grandholidaysclub.com/",
+   "adresse": "Avenida Gran Canaria 7, 35259",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 297,
+     "fuss": {
+      "m": 577,
+      "min": 8,
+      "ziel": "La Galera"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n731807949",
+   "name": "Playa Park Zensation",
+   "typ": "Hotel",
+   "lat": 28.727,
+   "lon": -13.863089,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.playaparkcorralejo.com/",
+   "adresse": "Av. Grandes Playas, Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 484,
+     "fuss": {
+      "m": 579,
+      "min": 8,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2787587324",
+   "name": "Villas Chemas",
+   "typ": "Hotel",
+   "lat": 28.72722,
+   "lon": -13.861177,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle la Gomera, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 396,
+     "fuss": {
+      "m": 642,
+      "min": 9,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2787595937",
+   "name": "Arena Suite",
+   "typ": "Hotel",
+   "lat": 28.725939,
+   "lon": -13.859286,
+   "sterne": 4.0,
+   "marke": "Arena Fuerteventura",
+   "website": "https://www.arenahotelesfuerteventura.com/",
+   "adresse": "Calle El Moro 2, 35660 Corralejo",
+   "zimmer": "101",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 485,
+     "fuss": {
+      "m": 645,
+      "min": 9,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n319530559",
+   "name": "Maxorata Beach",
+   "typ": "Hotel",
+   "lat": 28.730813,
+   "lon": -13.867056,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.maxoratabeach.com",
+   "adresse": "Avenida Gran Canaria, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 271,
+     "fuss": {
+      "m": 665,
+      "min": 9,
+      "ziel": "La Galera"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2787634043",
+   "name": "Infiniti Fuerteventura",
+   "typ": "Hotel",
+   "lat": 28.72629,
+   "lon": -13.860086,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.fuerteventuranaturistsunclub.com/",
+   "adresse": "Calle Los Matos 10, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 496,
+     "fuss": {
+      "m": 675,
+      "min": 9,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n319059034",
+   "name": "H10 Ocean Dreams",
+   "typ": "Hotel",
+   "lat": 28.732186,
+   "lon": -13.8721,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 526,
+     "fuss": {
+      "m": 684,
+      "min": 9,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n319059032",
+   "name": "H10 Ocean Suites",
+   "typ": "Hotel",
+   "lat": 28.731667,
+   "lon": -13.872128,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 552,
+     "fuss": {
+      "m": 687,
+      "min": 9,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w270718631",
+   "name": "Bambú Hostel",
+   "typ": "Hostel",
+   "lat": 28.727467,
+   "lon": -13.864934,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 486,
+     "fuss": {
+      "m": 693,
+      "min": 9,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2757351167",
+   "name": "HD Lobos Natura",
+   "typ": "Hotel",
+   "lat": 28.7283,
+   "lon": -13.866331,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida Fuerteventura 3, Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 465,
+     "fuss": {
+      "m": 768,
+      "min": 10,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6401796732",
+   "name": "Alisios Playa",
+   "typ": "Hotel",
+   "lat": 28.730784,
+   "lon": -13.868136,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 316,
+     "fuss": {
+      "m": 770,
+      "min": 10,
+      "ziel": "La Galera"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1575340627",
+   "name": "Garden Bahía de Lobos",
+   "typ": "Hotel",
+   "lat": 28.730156,
+   "lon": -13.872291,
+   "sterne": 4.0,
+   "marke": "Garden Hotel Group",
+   "website": "https://www.gardenhotels.com/en/bahia-de-lobos/",
+   "adresse": "Calle Gran Canaria 2, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 658,
+     "fuss": {
+      "m": 781,
+      "min": 10,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10655441582",
+   "name": "La Fresa",
+   "typ": "Hostel",
+   "lat": 28.727493,
+   "lon": -13.865351,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "37",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 497,
+     "fuss": {
+      "m": 814,
+      "min": 11,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5321615930",
+   "name": "Arena Beach Fuerteventura",
+   "typ": "Hotel",
+   "lat": 28.725586,
+   "lon": -13.862594,
+   "sterne": null,
+   "marke": "Arena Fuertevnetura",
+   "website": "https://www.arenahotelesfuerteventura.com/",
+   "adresse": "Calle la Gomera 5, 35660 Corralejo",
+   "zimmer": "136",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 607,
+     "fuss": {
+      "m": 838,
+      "min": 11,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n318698813",
+   "name": "Hesperia Bristol Playa",
+   "typ": "Hotel",
+   "lat": 28.743723,
+   "lon": -13.86952,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hesperia.com/es/hoteles/espana/fuerteventura/apartamentos-hesperia-bristol-playa",
+   "adresse": "Lago de Bristol 1, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 184,
+     "fuss": {
+      "m": 839,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w257804743",
+   "name": "Aloe Club Resort",
+   "typ": "Hotel",
+   "lat": 28.725155,
+   "lon": -13.861092,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelaloeclub.com/",
+   "adresse": "Avenida Pedro Y Guy Vandaele, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 623,
+     "fuss": {
+      "m": 867,
+      "min": 12,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4738198524",
+   "name": "Surf Riders Hostel",
+   "typ": "Hotel",
+   "lat": 28.72718,
+   "lon": -13.866049,
+   "sterne": null,
+   "marke": null,
+   "website": "https://surfridersfuerteventura.com/",
+   "adresse": "Calle Médano 14",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 556,
+     "fuss": {
+      "m": 877,
+      "min": 12,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12378763301",
+   "name": "Hostel Moana Surfhouse",
+   "typ": "Hostel",
+   "lat": 28.724608,
+   "lon": -13.863965,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.nomadsurfcamp.com/accommodation",
+   "adresse": "Avenida Pedro Y Guy Vandaele 8, 35660 Corralejo",
+   "zimmer": "4",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 759,
+     "fuss": {
+      "m": 910,
+      "min": 12,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n319530558",
+   "name": "Oasis Duna",
+   "typ": "Hotel",
+   "lat": 28.729281,
+   "lon": -13.86917,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.oasisduna.es/",
+   "adresse": "Avenida Gran Canaria 3, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 511,
+     "fuss": {
+      "m": 932,
+      "min": 12,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12384022795",
+   "name": "Hostel Aloha Surfhouse",
+   "typ": "Hostel",
+   "lat": 28.724519,
+   "lon": -13.864419,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.nomadsurfcamp.com/accommodation",
+   "adresse": "Avenida Pedro Y Guy Vandaele 14, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 788,
+     "fuss": {
+      "m": 955,
+      "min": 13,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n762216265",
+   "name": "Appartamentos Las Marismas",
+   "typ": "Hotel",
+   "lat": 28.726018,
+   "lon": -13.868629,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 803,
+     "fuss": {
+      "m": 1535,
+      "min": 20,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2496325430",
+   "name": "Oasis Tamarindo",
+   "typ": "Hotel",
+   "lat": 28.722681,
+   "lon": -13.867047,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Guirre, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1056,
+     "fuss": {
+      "m": 1810,
+      "min": 24,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1970266274",
+   "name": "Oasis Papagayo",
+   "typ": "Hotel",
+   "lat": 28.722366,
+   "lon": -13.872006,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.oasispapagayo.com/",
+   "adresse": "Avenida Islas Canarias 19, 35660 Corralejo",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1321,
+     "fuss": {
+      "m": 1927,
+      "min": 26,
+      "ziel": "Waikiki Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1368188613",
+   "name": "ISLAND HOME CORRALEJO",
+   "typ": "Hotel",
+   "lat": 28.714971,
+   "lon": -13.869953,
+   "sterne": null,
+   "marke": null,
+   "website": "https://islandhomefuerteventura.com",
+   "adresse": "Calle Guirre 2, 35660 Oliva",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:41Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1959,
+     "fuss": {
+      "m": 2537,
+      "min": 34,
+      "ziel": "Bajo del Medio"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

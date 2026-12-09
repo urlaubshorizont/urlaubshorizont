@@ -1,0 +1,2586 @@
+{
+ "anker": {
+  "id": "zypern-ayia-napa",
+  "nische": "strand",
+  "name": "Ayia Napa",
+  "ort": "Zypern",
+  "ziel": "zypern",
+  "land": "Zypern"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 34.983,
+   "lon": 34.0,
+   "gefunden": true,
+   "lat_osm": 34.982211,
+   "lon_osm": 33.998769,
+   "ziele": [
+    [
+     34.984839,
+     33.99097
+    ],
+    [
+     34.985292,
+     33.989999
+    ],
+    [
+     34.98376,
+     34.004897
+    ],
+    [
+     34.983554,
+     34.004533
+    ],
+    [
+     34.984221,
+     34.006003
+    ],
+    [
+     34.982211,
+     33.998769
+    ],
+    [
+     34.982541,
+     34.003648
+    ],
+    [
+     34.98428,
+     34.012181
+    ],
+    [
+     34.983886,
+     34.011188
+    ],
+    [
+     34.98471,
+     33.990842
+    ],
+    [
+     34.987366,
+     33.980051
+    ],
+    [
+     34.984658,
+     34.008665
+    ],
+    [
+     34.984311,
+     34.007446
+    ],
+    [
+     34.984843,
+     33.982655
+    ],
+    [
+     34.984309,
+     34.007509
+    ],
+    [
+     34.984871,
+     33.9841
+    ],
+    [
+     34.986851,
+     33.979872
+    ],
+    [
+     34.983227,
+     34.004528
+    ],
+    [
+     34.987313,
+     33.978839
+    ],
+    [
+     34.984843,
+     33.982655
+    ],
+    [
+     34.986484,
+     33.980492
+    ],
+    [
+     34.984282,
+     34.010107
+    ],
+    [
+     34.98433,
+     34.008863
+    ],
+    [
+     34.983885,
+     34.006077
+    ]
+   ],
+   "ziel_namen": [
+    "Katsarka",
+    "Katsarka",
+    "Paradisos",
+    "Glyki Nero Beach",
+    "Glyki Nero Beach",
+    "",
+    "Glyki Nero Beach",
+    "Glyki Nero Beach",
+    "Glyki Nero Beach",
+    "Katsarka",
+    "Vathia Gonia",
+    "",
+    "Glyki Nero Beach",
+    "Pernera",
+    "Glyki Nero Beach",
+    "Pernera",
+    "Vathia Gonia",
+    "Glyki Nero Beach",
+    "Vathia Gonia",
+    "Pernera",
+    "Vathia Gonia",
+    "",
+    "",
+    "Glyki Nero Beach"
+   ],
+   "strände": 10,
+   "osm_treffer": [
+    "Ammos Kambouri",
+    "Glyki Nero Beach",
+    "Katsarka",
+    "Paradisos",
+    "Pernera",
+    "Vathia Gonia"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T13:59Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n3741607302",
+   "name": "Theophan",
+   "typ": "Hotel",
+   "lat": 34.984542,
+   "lon": 34.006465,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 55,
+     "fuss": {
+      "m": 67,
+      "min": 1,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131711091",
+   "name": "Limanaki",
+   "typ": "Hotel",
+   "lat": 34.982852,
+   "lon": 34.002479,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 112,
+     "fuss": {
+      "m": 112,
+      "min": 1,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w351966543",
+   "name": "Anonymous",
+   "typ": "Hotel",
+   "lat": 34.988227,
+   "lon": 33.979688,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.marcusorientalhotels.com/hotel-Anonymous-Beach-Hotel-17080.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 101,
+     "fuss": {
+      "m": 133,
+      "min": 2,
+      "ziel": "Vathia Gonia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1545697199",
+   "name": "Pavlo Napa",
+   "typ": "Hotel",
+   "lat": 34.988444,
+   "lon": 33.97921,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 130,
+     "fuss": {
+      "m": 143,
+      "min": 2,
+      "ziel": "Vathia Gonia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w132011551",
+   "name": "Karousos Hotel and Restaurant",
+   "typ": "Hotel",
+   "lat": 34.983126,
+   "lon": 34.003762,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Oktovriou 1 19, 5330 Agia Napa",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 66,
+     "fuss": {
+      "m": 178,
+      "min": 2,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131710548",
+   "name": "Okeanos Beach",
+   "typ": "Hotel",
+   "lat": 34.983545,
+   "lon": 34.003615,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Oktovriou 1",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 84,
+     "fuss": {
+      "m": 190,
+      "min": 3,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131765232",
+   "name": "Alexia",
+   "typ": "Hotel",
+   "lat": 34.983943,
+   "lon": 34.002577,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 183,
+     "fuss": {
+      "m": 206,
+      "min": 3,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13057950201",
+   "name": "Electra Holiday Village",
+   "typ": "Hotel",
+   "lat": 34.985895,
+   "lon": 33.984711,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 127,
+     "fuss": {
+      "m": 224,
+      "min": 3,
+      "ziel": "Pernera"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w129561599",
+   "name": "Melissi Beach",
+   "typ": "Hotel",
+   "lat": 34.985546,
+   "lon": 34.009379,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 118,
+     "fuss": {
+      "m": 246,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w82757369",
+   "name": "Florida",
+   "typ": "Hotel",
+   "lat": 34.986504,
+   "lon": 34.010233,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 247,
+     "fuss": {
+      "m": 258,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w81970114",
+   "name": "Blue Harbour Boutique",
+   "typ": "Hotel",
+   "lat": 34.982662,
+   "lon": 34.001134,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 261,
+      "min": 3,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n963424116",
+   "name": "Tasia Maris Sands Beach Hotel",
+   "typ": "Hotel",
+   "lat": 34.986763,
+   "lon": 33.981112,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.tasiamarishotels.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 276,
+      "min": 4,
+      "ziel": "Vathia Gonia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w82757382",
+   "name": "Tasia Maris Beach Hotel",
+   "typ": "Hotel",
+   "lat": 34.988408,
+   "lon": 33.98056,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.tasiamarishotels.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 125,
+     "fuss": {
+      "m": 277,
+      "min": 4,
+      "ziel": "Vathia Gonia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4960202821",
+   "name": "Block 54",
+   "typ": "Pension",
+   "lat": 34.984972,
+   "lon": 33.982124,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "54",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 50,
+     "fuss": {
+      "m": 287,
+      "min": 4,
+      "ziel": "Vathia Gonia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131710552",
+   "name": "Nelia Beach",
+   "typ": "Hotel",
+   "lat": 34.984344,
+   "lon": 34.003787,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 111,
+     "fuss": {
+      "m": 289,
+      "min": 4,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131710551",
+   "name": "Stamatia",
+   "typ": "Hotel",
+   "lat": 34.984325,
+   "lon": 34.003404,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 134,
+     "fuss": {
+      "m": 293,
+      "min": 4,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w220722309",
+   "name": "Simos magic beach hotel",
+   "typ": "Hotel",
+   "lat": 34.986213,
+   "lon": 33.986524,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 267,
+     "fuss": {
+      "m": 312,
+      "min": 4,
+      "ziel": "Pernera"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131724335",
+   "name": "Faros",
+   "typ": "Hotel",
+   "lat": 34.983457,
+   "lon": 34.000555,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 214,
+     "fuss": {
+      "m": 333,
+      "min": 4,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131710676",
+   "name": "Grecian Bay Hotel Cyprus",
+   "typ": "Hotel",
+   "lat": 34.985155,
+   "lon": 34.007829,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Leoforos Kryou Nerou 32, 5340 Αγία Νάπα",
+   "zimmer": "273",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 94,
+     "fuss": {
+      "m": 341,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w220642602",
+   "name": "Freij resort",
+   "typ": "Hotel",
+   "lat": 34.986979,
+   "lon": 33.990597,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 195,
+     "fuss": {
+      "m": 369,
+      "min": 5,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w81970031",
+   "name": "Alion Beach Hotel",
+   "typ": "Hotel",
+   "lat": 34.984856,
+   "lon": 34.011441,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://alion.com",
+   "adresse": "Λεωφόρος Κριού Νερού 38, 5343 Αγία Νάπα",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 93,
+     "fuss": {
+      "m": 398,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5503597",
+   "name": "Nestor",
+   "typ": "Hotel",
+   "lat": 34.985291,
+   "lon": 34.002188,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 288,
+     "fuss": {
+      "m": 398,
+      "min": 5,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n414696125",
+   "name": "Callisto Village Hotel",
+   "typ": "Hotel",
+   "lat": 34.986336,
+   "lon": 33.98292,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 168,
+     "fuss": {
+      "m": 406,
+      "min": 5,
+      "ziel": "Vathia Gonia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w654565605",
+   "name": "Evabelle",
+   "typ": "Hotel",
+   "lat": 34.988269,
+   "lon": 33.990479,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.evabellenapa.com/",
+   "adresse": "Leoforos Nissi 38, Ayia Napa",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 334,
+     "fuss": {
+      "m": 433,
+      "min": 6,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n827290258",
+   "name": "Panas Holiday Village",
+   "typ": "Hotel",
+   "lat": 34.986605,
+   "lon": 33.987021,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 308,
+     "fuss": {
+      "m": 433,
+      "min": 6,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4138974389",
+   "name": "Pierre ann",
+   "typ": "Hotel",
+   "lat": 34.983801,
+   "lon": 33.996741,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 256,
+     "fuss": {
+      "m": 436,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12691203860",
+   "name": "Chrysomare Beach Hotel & Resort",
+   "typ": "Hotel",
+   "lat": 34.987376,
+   "lon": 33.982414,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 201,
+     "fuss": {
+      "m": 454,
+      "min": 6,
+      "ziel": "Vathia Gonia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w227522236",
+   "name": "Grecian Sands",
+   "typ": "Hotel",
+   "lat": 34.984654,
+   "lon": 34.013658,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.greciansands.com/",
+   "adresse": "Αγία Νάπα",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 141,
+     "fuss": {
+      "m": 455,
+      "min": 6,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4377406996",
+   "name": "Margadina Lounge Hotel",
+   "typ": "Hotel",
+   "lat": 34.986913,
+   "lon": 34.005742,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 300,
+     "fuss": {
+      "m": 455,
+      "min": 6,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w132016334",
+   "name": "Gaia Sun N Blue Hotel",
+   "typ": "Hotel",
+   "lat": 34.986156,
+   "lon": 34.007663,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sunnblue.com",
+   "adresse": "Kryou Nerou 28, 5340 Αγία Νάπα",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 190,
+     "fuss": {
+      "m": 460,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w227521716",
+   "name": "Napa Mermaid",
+   "typ": "Hotel",
+   "lat": 34.986049,
+   "lon": 34.012532,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://napamermaidhotel.com/",
+   "adresse": "Λεωφόρος Κριού Νερού 45, 5344 Αγία Νάπα",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 199,
+     "fuss": {
+      "m": 462,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12691276846",
+   "name": "Nelia Gardens",
+   "typ": "Hotel",
+   "lat": 34.985763,
+   "lon": 34.001661,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 359,
+     "fuss": {
+      "m": 472,
+      "min": 6,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5503596",
+   "name": "Atlantica Sancta Napa",
+   "typ": "Hotel",
+   "lat": 34.985505,
+   "lon": 34.003583,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 228,
+     "fuss": {
+      "m": 490,
+      "min": 7,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w222035529",
+   "name": "Tofinis Hotel",
+   "typ": "Hotel",
+   "lat": 34.985331,
+   "lon": 34.015422,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 318,
+     "fuss": {
+      "m": 506,
+      "min": 7,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w81969908",
+   "name": "Sun Garden",
+   "typ": "Hotel",
+   "lat": 34.984459,
+   "lon": 34.014785,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 238,
+     "fuss": {
+      "m": 507,
+      "min": 7,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w227521769",
+   "name": "Bella Napa Bay",
+   "typ": "Hotel",
+   "lat": 34.985914,
+   "lon": 34.014171,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 257,
+     "fuss": {
+      "m": 510,
+      "min": 7,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6133388926",
+   "name": "Kaos",
+   "typ": "Hotel",
+   "lat": 34.988243,
+   "lon": 33.988171,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 368,
+     "fuss": {
+      "m": 510,
+      "min": 7,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4377441992",
+   "name": "Hotel Margadina Anex",
+   "typ": "Hotel",
+   "lat": 34.987312,
+   "lon": 34.005996,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 344,
+     "fuss": {
+      "m": 518,
+      "min": 7,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4219022882",
+   "name": "Eleana Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 34.987052,
+   "lon": 34.00666,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 313,
+     "fuss": {
+      "m": 534,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131710550",
+   "name": "Androthea",
+   "typ": "Hotel",
+   "lat": 34.985227,
+   "lon": 34.001124,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 362,
+     "fuss": {
+      "m": 590,
+      "min": 8,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w220642803",
+   "name": "Euronapa",
+   "typ": "Hotel",
+   "lat": 34.988718,
+   "lon": 33.990153,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 381,
+     "fuss": {
+      "m": 594,
+      "min": 8,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w772160291",
+   "name": "Napa blue apartment",
+   "typ": "Hotel",
+   "lat": 34.988539,
+   "lon": 33.992634,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Γιούρι Γκαγκάριν, Ayia Napa",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 434,
+     "fuss": {
+      "m": 594,
+      "min": 8,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5504196",
+   "name": "Nicholas Color Hotel",
+   "typ": "Hotel",
+   "lat": 34.985369,
+   "lon": 33.999681,
+   "sterne": null,
+   "marke": null,
+   "website": "https://nicholascolorhotel.com/",
+   "adresse": null,
+   "zimmer": "100",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 361,
+     "fuss": {
+      "m": 620,
+      "min": 8,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1213100977",
+   "name": "Corfu",
+   "typ": "Hotel",
+   "lat": 34.987907,
+   "lon": 34.00745,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.corfuhotel.com.cy/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 378,
+     "fuss": {
+      "m": 634,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5504217",
+   "name": "Seasons hotel",
+   "typ": "Hotel",
+   "lat": 34.985587,
+   "lon": 33.999274,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 378,
+     "fuss": {
+      "m": 638,
+      "min": 9,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w76373763",
+   "name": "Marina",
+   "typ": "Hotel",
+   "lat": 34.985946,
+   "lon": 34.015985,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 393,
+     "fuss": {
+      "m": 645,
+      "min": 9,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w132016338",
+   "name": "Hotel Kkaras",
+   "typ": "Hotel",
+   "lat": 34.9876,
+   "lon": 34.005523,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 378,
+     "fuss": {
+      "m": 670,
+      "min": 9,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w95806266",
+   "name": "Panthea Holiday Village",
+   "typ": "Hotel",
+   "lat": 34.98631,
+   "lon": 33.995474,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 442,
+     "fuss": {
+      "m": 671,
+      "min": 9,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w762018548",
+   "name": "Tsokkos Holiday Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 34.988478,
+   "lon": 33.994635,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.tsokkos.com/hotel/Tsokkos-Holiday-Hotel-Apartments/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 525,
+     "fuss": {
+      "m": 697,
+      "min": 9,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w279359771",
+   "name": "Cleopatra Apartments",
+   "typ": "Hotel",
+   "lat": 34.988839,
+   "lon": 33.993824,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 515,
+     "fuss": {
+      "m": 704,
+      "min": 9,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4240022514",
+   "name": "River Rock Hotel",
+   "typ": "Hotel",
+   "lat": 34.988259,
+   "lon": 34.003422,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Leoforos Kryou Nerou 21",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 507,
+     "fuss": {
+      "m": 711,
+      "min": 9,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w222374477",
+   "name": "Fedra",
+   "typ": "Hotel",
+   "lat": 34.990771,
+   "lon": 33.982359,
+   "sterne": null,
+   "marke": null,
+   "website": "https://fedraniahotel.com/",
+   "adresse": "Chavares",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 433,
+     "fuss": {
+      "m": 742,
+      "min": 10,
+      "ziel": "Vathia Gonia"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4253738689",
+   "name": "Tasia Maris Oasis",
+   "typ": "Hotel",
+   "lat": 34.988749,
+   "lon": 34.003517,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 552,
+     "fuss": {
+      "m": 749,
+      "min": 10,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1180176244",
+   "name": "New Famagusta",
+   "typ": "Hotel",
+   "lat": 34.986849,
+   "lon": 34.003738,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Leoforos Kryou Nerou",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 358,
+     "fuss": {
+      "m": 752,
+      "min": 10,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w200182812",
+   "name": "Marenapa Apartments",
+   "typ": "Hotel",
+   "lat": 34.9887,
+   "lon": 34.003091,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 564,
+     "fuss": {
+      "m": 753,
+      "min": 10,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4882250021",
+   "name": "Napa Jay Hotel",
+   "typ": "Hotel",
+   "lat": 34.986686,
+   "lon": 33.99644,
+   "sterne": null,
+   "marke": null,
+   "website": "https://napajayhotel.com",
+   "adresse": "Leoforos Nissi 13",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 539,
+     "fuss": {
+      "m": 761,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2095645429",
+   "name": "Salmary Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 34.990858,
+   "lon": 33.99212,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 648,
+     "fuss": {
+      "m": 764,
+      "min": 10,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1485272209",
+   "name": "Sun Plaza Suites",
+   "typ": "Hotel",
+   "lat": 34.989627,
+   "lon": 33.992437,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sunplazasuites.com",
+   "adresse": "Agias Mavris 29, 5330 Ayia Napa",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 531,
+     "fuss": {
+      "m": 769,
+      "min": 10,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w200047981",
+   "name": "Cornelia",
+   "typ": "Hotel",
+   "lat": 34.98781,
+   "lon": 34.000649,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 591,
+     "fuss": {
+      "m": 780,
+      "min": 10,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w200182815",
+   "name": "Vias Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 34.987635,
+   "lon": 34.001315,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "http://www.viashotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 540,
+     "fuss": {
+      "m": 789,
+      "min": 11,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131992815",
+   "name": "A. Tsokkos Hotels",
+   "typ": "Hotel",
+   "lat": 34.987871,
+   "lon": 33.996013,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Katalimaton",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 570,
+     "fuss": {
+      "m": 790,
+      "min": 11,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9676400251",
+   "name": "La Casa Di Napa",
+   "typ": "Hotel",
+   "lat": 34.990406,
+   "lon": 33.98979,
+   "sterne": null,
+   "marke": null,
+   "website": "https://lacasadinapa.com/",
+   "adresse": "48, 5330",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 569,
+     "fuss": {
+      "m": 792,
+      "min": 11,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5503595",
+   "name": "Anesis",
+   "typ": "Hotel",
+   "lat": 34.986415,
+   "lon": 34.003063,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.anesishotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 339,
+     "fuss": {
+      "m": 796,
+      "min": 11,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w200193593",
+   "name": "Eligonia Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 34.988877,
+   "lon": 34.00088,
+   "sterne": null,
+   "marke": null,
+   "website": "https://eligonia.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 677,
+     "fuss": {
+      "m": 838,
+      "min": 11,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5503815",
+   "name": "Melpo Antia",
+   "typ": "Hotel",
+   "lat": 34.986991,
+   "lon": 33.999586,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.melpoantia.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 537,
+     "fuss": {
+      "m": 845,
+      "min": 11,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1034382609",
+   "name": "SOHO Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 34.986842,
+   "lon": 34.015368,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Leforos Kavo Gkrekon",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 407,
+     "fuss": {
+      "m": 845,
+      "min": 11,
+      "ziel": "Glyki Nero Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6142558884",
+   "name": "Green Bungalows",
+   "typ": "Hotel",
+   "lat": 34.988424,
+   "lon": 33.996105,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 615,
+     "fuss": {
+      "m": 846,
+      "min": 11,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2095645424",
+   "name": "Petrosana Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 34.991495,
+   "lon": 33.992735,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 733,
+     "fuss": {
+      "m": 853,
+      "min": 11,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5990653090",
+   "name": "Rio Napa Gardens",
+   "typ": "Hotel",
+   "lat": 34.989835,
+   "lon": 34.003375,
+   "sterne": null,
+   "marke": null,
+   "website": "https://riogardenshotelapts.com/",
+   "adresse": "Misiaouli & Kavazoglou 17",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 669,
+     "fuss": {
+      "m": 882,
+      "min": 12,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w131992792",
+   "name": "Anthea",
+   "typ": "Hotel",
+   "lat": 34.98703,
+   "lon": 33.998581,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 536,
+     "fuss": {
+      "m": 891,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5503816",
+   "name": "Napa Plaza",
+   "typ": "Hotel",
+   "lat": 34.987831,
+   "lon": 33.999475,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://napaplaza.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 628,
+     "fuss": {
+      "m": 906,
+      "min": 12,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5761588530",
+   "name": "Maria apartments",
+   "typ": "Hotel",
+   "lat": 34.989905,
+   "lon": 34.003085,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 686,
+     "fuss": {
+      "m": 910,
+      "min": 12,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w608082546",
+   "name": "River View Boutique Apts",
+   "typ": "Hotel",
+   "lat": 34.990156,
+   "lon": 34.002595,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Misiaouli & Kavazoglou 14",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 729,
+     "fuss": {
+      "m": 985,
+      "min": 13,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w132435560",
+   "name": "Elenapa Holiday Apartments",
+   "typ": "Hotel",
+   "lat": 34.989543,
+   "lon": 34.000593,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Archiepiskopou Makariou III 7",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 753,
+     "fuss": {
+      "m": 993,
+      "min": 13,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4374639489",
+   "name": "Tsokkos Maria Hotel Apts",
+   "typ": "Hotel",
+   "lat": 34.990375,
+   "lon": 34.002374,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.tsokkos.com/",
+   "adresse": "Misiaouli & Kavazoglou 16, 5330",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 760,
+     "fuss": {
+      "m": 1015,
+      "min": 14,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w132063414",
+   "name": "Pirates Inn",
+   "typ": "Hotel",
+   "lat": 34.989545,
+   "lon": 33.997504,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Agias Mavris",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 793,
+     "fuss": {
+      "m": 1044,
+      "min": 14,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w685177812",
+   "name": "Flora Maria Apartments",
+   "typ": "Hotel",
+   "lat": 34.990321,
+   "lon": 33.995042,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Odyssea Elyti 24, 5330 Αγία Νάπα",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 714,
+     "fuss": {
+      "m": 1069,
+      "min": 14,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5761693698",
+   "name": "Cinderella flats",
+   "typ": "Hostel",
+   "lat": 34.990367,
+   "lon": 34.00018,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 851,
+     "fuss": {
+      "m": 1108,
+      "min": 15,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w199664251",
+   "name": "Senator",
+   "typ": "Hotel",
+   "lat": 34.992037,
+   "lon": 33.994755,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 866,
+     "fuss": {
+      "m": 1116,
+      "min": 15,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9196359618",
+   "name": "Cosmo Napa Hotel",
+   "typ": "Hotel",
+   "lat": 34.991498,
+   "lon": 33.995571,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 851,
+     "fuss": {
+      "m": 1195,
+      "min": 16,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w199664210",
+   "name": "Napa Prince Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 34.993024,
+   "lon": 33.993761,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.napaprince.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 926,
+     "fuss": {
+      "m": 1215,
+      "min": 16,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6055272753",
+   "name": "Fania Bliss",
+   "typ": "Hostel",
+   "lat": 34.992539,
+   "lon": 33.995245,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Nikou Kazantzaki 14",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 937,
+     "fuss": {
+      "m": 1262,
+      "min": 17,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8880830749",
+   "name": "Paloma Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 34.992247,
+   "lon": 34.001074,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Dimokratias 22, Ayia Napa",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 999,
+     "fuss": {
+      "m": 1268,
+      "min": 17,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4124835995",
+   "name": "Pandelis",
+   "typ": "Hostel",
+   "lat": 34.992445,
+   "lon": 33.995709,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Tefkrou Anthia",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 950,
+     "fuss": {
+      "m": 1386,
+      "min": 18,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w82757367",
+   "name": "Hotel Napa Suites",
+   "typ": "Hotel",
+   "lat": 34.993848,
+   "lon": 34.000513,
+   "sterne": null,
+   "marke": null,
+   "website": "https://napasuites.com",
+   "adresse": "Dimokratias 23-31, 5330 Ayia Napa",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1182,
+     "fuss": {
+      "m": 1490,
+      "min": 20,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5080876611",
+   "name": "Cristabelle",
+   "typ": "Hotel",
+   "lat": 34.992657,
+   "lon": 33.997302,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1043,
+     "fuss": {
+      "m": 1534,
+      "min": 20,
+      "ziel": "Katsarka"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5010858922",
+   "name": "Sunny Blue",
+   "typ": "Hotel",
+   "lat": 34.993023,
+   "lon": 33.997604,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T13:59Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1092,
+     "fuss": {
+      "m": 1592,
+      "min": 21,
+      "ziel": "Paradisos"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3291 @@
+{
+ "anker": {
+  "id": "stuttgart",
+  "nische": "flughafen",
+  "name": "Flughafen Stuttgart",
+  "ort": "Stuttgart",
+  "code": "STR"
+ },
+ "punkte": [
+  {
+   "name": "Terminals",
+   "osm": "nwr[\"aeroway\"=\"terminal\"]",
+   "lat": 48.69,
+   "lon": 9.192,
+   "gefunden": true,
+   "lat_osm": 48.690169,
+   "lon_osm": 9.194088,
+   "ziele": [
+    [
+     48.69054,
+     9.193175
+    ],
+    [
+     48.69049,
+     9.192906
+    ],
+    [
+     48.689939,
+     9.191681
+    ],
+    [
+     48.68965,
+     9.19181
+    ]
+   ],
+   "osm_treffer": [
+    "Terminal 1",
+    "Terminal 2",
+    "Terminal 3",
+    "Terminal 0",
+    "Terminal 4"
+   ]
+  }
+ ],
+ "radius_m": 8000,
+ "verkehr": "auto",
+ "abruf": "2026-12-09T15:07Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n568182998",
+   "name": "Mövenpick Hotel Stuttgart Airport",
+   "typ": "Hotel",
+   "lat": 48.691581,
+   "lon": 9.193468,
+   "sterne": 4.0,
+   "marke": "Mövenpick",
+   "website": "https://www.movenpick.com/en/europe/germany/stuttgart/hotel-stuttgart-airport/",
+   "adresse": "Flughafenstraße 50, 70629 Stuttgart",
+   "zimmer": "326",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 118,
+     "fuss": {
+      "m": 333,
+      "min": 4
+     },
+     "auto": {
+      "m": 925,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w661607926",
+   "name": "Mövenpick Messe & Congress",
+   "typ": "Hotel",
+   "lat": 48.69214,
+   "lon": 9.191097,
+   "sterne": null,
+   "marke": "Mövenpick",
+   "website": "https://www.movenpick.com/de/europe/germany/stuttgart/stuttgart-messe.html",
+   "adresse": "Flughafenstraße 43, 70629 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "designated",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 226,
+     "fuss": {
+      "m": 362,
+      "min": 5
+     },
+     "auto": {
+      "m": 752,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w44811603",
+   "name": "Wyndham",
+   "typ": "Hotel",
+   "lat": 48.692712,
+   "lon": 9.1934,
+   "sterne": null,
+   "marke": "Wyndham",
+   "website": null,
+   "adresse": "51",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 242,
+     "fuss": {
+      "m": 395,
+      "min": 5
+     },
+     "auto": {
+      "m": 550,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n697268202",
+   "name": "Pension21",
+   "typ": "Hotel",
+   "lat": 48.690719,
+   "lon": 9.167491,
+   "sterne": null,
+   "marke": null,
+   "website": "https://pension21.jimdo.com/unsere-objekte/l-echterdingen/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1778,
+     "fuss": {
+      "m": 2429,
+      "min": 32
+     },
+     "auto": {
+      "m": 2152,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r13504240",
+   "name": "Parkhotel Stuttgart Airport-Messe",
+   "typ": "Hotel",
+   "lat": 48.69169,
+   "lon": 9.168092,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.parkhotel-stuttgart.de",
+   "adresse": "Filderbahnstraße 2, 70771 Leinfelden-Echterdingen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1742,
+     "fuss": {
+      "m": 2444,
+      "min": 33
+     },
+     "auto": {
+      "m": 2233,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w91014413",
+   "name": "Essential by Dorint Stuttgart-Airport",
+   "typ": "Hotel",
+   "lat": 48.696367,
+   "lon": 9.170019,
+   "sterne": null,
+   "marke": null,
+   "website": "hotel-stuttgart-airport.dorint.com/de/",
+   "adresse": "Heilbronner Straße 15-17, 70771 Leinfelden-Echterdingen",
+   "zimmer": "155",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1743,
+     "fuss": {
+      "m": 2252,
+      "min": 30
+     },
+     "auto": {
+      "m": 2356,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n618488679",
+   "name": "Sonne Hotel Garni",
+   "typ": "Hotel",
+   "lat": 48.689666,
+   "lon": 9.167196,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-sonne-echterdingen.de/",
+   "adresse": "Hauptstraße 86, 70771 Leinfelden-Echterdingen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1798,
+     "fuss": {
+      "m": 2350,
+      "min": 31
+     },
+     "auto": {
+      "m": 2270,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n662943653",
+   "name": "Filderhof",
+   "typ": "Hotel",
+   "lat": 48.688943,
+   "lon": 9.165458,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-filderhof.de/",
+   "adresse": "Obergasse 18, 70771 Leinfelden-Echterdingen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1928,
+     "fuss": {
+      "m": 2401,
+      "min": 32
+     },
+     "auto": {
+      "m": 2474,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w90355243",
+   "name": "My Airport Hotel und Pension",
+   "typ": "Hotel",
+   "lat": 48.691108,
+   "lon": 9.163859,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.my-airporthotel.com/",
+   "adresse": "Leinfelder Straße 33, 70771 Leinfelden-Echterdingen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2046,
+     "fuss": {
+      "m": 2870,
+      "min": 38
+     },
+     "auto": {
+      "m": 2413,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n662935641",
+   "name": "Ibis-Hotel Stuttgart Airport Messe",
+   "typ": "Hotel",
+   "lat": 48.695337,
+   "lon": 9.168481,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "http://www.ibishotel.com",
+   "adresse": "Heilbronner Straße 4, 70771 Leinfelden-Echterdingen",
+   "zimmer": "139",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1806,
+     "fuss": {
+      "m": 2424,
+      "min": 32
+     },
+     "auto": {
+      "m": 2528,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n862282165",
+   "name": "Waldhorn",
+   "typ": "Hotel",
+   "lat": 48.685664,
+   "lon": 9.166023,
+   "sterne": null,
+   "marke": null,
+   "website": "https://waldhorn-le.de/",
+   "adresse": "Hauptstraße 25, 70771 Leinfelden-Echterdingen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1943,
+     "fuss": {
+      "m": 2633,
+      "min": 35
+     },
+     "auto": {
+      "m": 2756,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w53169698",
+   "name": "Premier Inn Stuttgart Airport/Messe",
+   "typ": "Hotel",
+   "lat": 48.697514,
+   "lon": 9.166432,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/de/de/hotels/deutschland/baden-wuerttemberg/stuttgart/stuttgart-airport-messe.html",
+   "adresse": "Dieselstraße 20, 70771 Leinfelden-Echterdingen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2036,
+     "fuss": {
+      "m": 2641,
+      "min": 35
+     },
+     "auto": {
+      "m": 3941,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w521359587",
+   "name": "Moxy Stuttgart Airport/Messe",
+   "typ": "Hotel",
+   "lat": 48.697906,
+   "lon": 9.166023,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Dieselstraße 22, 70771 Leinfelden-Echterdingen",
+   "zimmer": "176",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2081,
+     "fuss": {
+      "m": 2683,
+      "min": 36
+     },
+     "auto": {
+      "m": 3948,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w132070732",
+   "name": "Gasthof zur Sonne",
+   "typ": "Hotel",
+   "lat": 48.699497,
+   "lon": 9.215695,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sonne-plieningen.de/",
+   "adresse": "Bernhauser Straße 9, 70599 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1930,
+     "fuss": {
+      "m": 2787,
+      "min": 37
+     },
+     "auto": {
+      "m": 2988,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9192825067",
+   "name": "Aparthotel Adagio Access Stuttgart Airport Messe",
+   "typ": "Hotel",
+   "lat": 48.698264,
+   "lon": 9.16576,
+   "sterne": null,
+   "marke": "Adagio",
+   "website": "https://www.adagio-city.com/de/hotel-b3h4-adagio-access-stuttgart-airport-messe.shtml",
+   "adresse": "Bertha-Benz-Platz 5, 70771 Leinfelden-Echterdingen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2116,
+     "fuss": {
+      "m": 2791,
+      "min": 37
+     },
+     "auto": {
+      "m": 4042,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w131406650",
+   "name": "Gästehaus Sonne",
+   "typ": "Hotel",
+   "lat": 48.699687,
+   "lon": 9.215627,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sonne-plieningen.de/",
+   "adresse": "Bernhauser Straße 7, 70599 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1936,
+     "fuss": {
+      "m": 2807,
+      "min": 37
+     },
+     "auto": {
+      "m": 3009,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2105435407",
+   "name": "Flair Das Appartmenthaus",
+   "typ": "Hotel",
+   "lat": 48.700148,
+   "lon": 9.215124,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.das-apartmenthaus.de/index.php",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1933,
+     "fuss": {
+      "m": 2866,
+      "min": 38
+     },
+     "auto": {
+      "m": 3067,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n283476125",
+   "name": "Filderland",
+   "typ": "Hotel",
+   "lat": 48.684004,
+   "lon": 9.163911,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.filderland.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2142,
+     "fuss": {
+      "m": 2891,
+      "min": 39
+     },
+     "auto": {
+      "m": 3046,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2333331499",
+   "name": "Hotel Garni Martins Klause",
+   "typ": "Hotel",
+   "lat": 48.684058,
+   "lon": 9.163063,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelmartinsklause.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2200,
+     "fuss": {
+      "m": 2922,
+      "min": 39
+     },
+     "auto": {
+      "m": 3128,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w132328031",
+   "name": "Airport-Hotel Filderpost",
+   "typ": "Hotel",
+   "lat": 48.700968,
+   "lon": 9.214619,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.filderpost.de/",
+   "adresse": "Schoellstraße 4-6, 70599 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1955,
+     "fuss": {
+      "m": 2964,
+      "min": 39
+     },
+     "auto": {
+      "m": 3436,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4466918713",
+   "name": "Traube",
+   "typ": "Hotel",
+   "lat": 48.701703,
+   "lon": 9.21367,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-traube-stuttgart.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1950,
+     "fuss": {
+      "m": 3012,
+      "min": 40
+     },
+     "auto": {
+      "m": 3427,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w132328041",
+   "name": "Apart Business Hotel",
+   "typ": "Hotel",
+   "lat": 48.702219,
+   "lon": 9.214979,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Scharnhauser Straße 4, 70599 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2061,
+     "fuss": {
+      "m": 3090,
+      "min": 41
+     },
+     "auto": {
+      "m": 3516,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n452773591",
+   "name": "Fritzi's Hotel",
+   "typ": "Hotel",
+   "lat": 48.683103,
+   "lon": 9.218649,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2045,
+     "fuss": {
+      "m": 3156,
+      "min": 42
+     },
+     "auto": {
+      "m": 3393,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1570280564",
+   "name": "PLAZA INN Stuttgart Airport Messe",
+   "typ": "Hotel",
+   "lat": 48.675032,
+   "lon": 9.195792,
+   "sterne": null,
+   "marke": null,
+   "website": "https://plazahotels.de/hotel-stuttgart-filderstadt/",
+   "adresse": "Karl-Benz-Straße 25, 70794 Filderstadt-Bernhausen",
+   "zimmer": "106",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1652,
+     "fuss": {
+      "m": 3306,
+      "min": 45
+     },
+     "auto": {
+      "m": 4818,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4433566079",
+   "name": "Hotel Alber",
+   "typ": "Hotel",
+   "lat": 48.674235,
+   "lon": 9.167758,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-alber.de/",
+   "adresse": "Stettener Hauptstraße 25, 70771 Leinfelden-Echterdingen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2461,
+     "fuss": {
+      "m": 3311,
+      "min": 44
+     },
+     "auto": {
+      "m": 5250,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4906651577",
+   "name": "Ross Messe Hotel",
+   "typ": "Hotel",
+   "lat": 48.702921,
+   "lon": 9.220516,
+   "sterne": null,
+   "marke": null,
+   "website": "https://ross-messehotel.de/",
+   "adresse": "Dreifelderstraße",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2434,
+     "fuss": {
+      "m": 3384,
+      "min": 45
+     },
+     "auto": {
+      "m": 3553,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4433566077",
+   "name": "Airport Hotel Stetten",
+   "typ": "Hotel",
+   "lat": 48.671624,
+   "lon": 9.170087,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.airporthotel-le.de",
+   "adresse": "Untere Halde 12, 70771 Leinfelden-Echterdingen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2561,
+     "fuss": {
+      "m": 3547,
+      "min": 47
+     },
+     "auto": {
+      "m": 4923,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n37088134",
+   "name": "Hotel Schwanen",
+   "typ": "Hotel",
+   "lat": 48.679368,
+   "lon": 9.219313,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelschwanen.de",
+   "adresse": "Obere Bachstraße 1-5, 70794 Filderstadt",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": "leashed",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2286,
+     "fuss": {
+      "m": 3582,
+      "min": 48
+     },
+     "auto": {
+      "m": 3819,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n90656668",
+   "name": "ACHAT Comfort Airport & Messe Stuttgart",
+   "typ": "Hotel",
+   "lat": 48.708014,
+   "lon": 9.167921,
+   "sterne": null,
+   "marke": null,
+   "website": "https://achat-hotels.com/hotel/stuttgart-airport",
+   "adresse": "Vor dem Lauch 20, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2661,
+     "fuss": {
+      "m": 3585,
+      "min": 46
+     },
+     "auto": {
+      "m": 5611,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1482725940",
+   "name": "Christkönigshaus",
+   "typ": "Hotel",
+   "lat": 48.709375,
+   "lon": 9.205323,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.christkoenigshaus.de/meta/start.html",
+   "adresse": null,
+   "zimmer": "45",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2276,
+     "fuss": {
+      "m": 3632,
+      "min": 48
+     },
+     "auto": {
+      "m": 4542,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w702313190",
+   "name": "B&B HOTEL Stuttgart-Airport/Messe",
+   "typ": "Hotel",
+   "lat": 48.71006,
+   "lon": 9.16963,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": null,
+   "adresse": "Zettachring 3, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2761,
+     "fuss": {
+      "m": 3721,
+      "min": 48
+     },
+     "auto": {
+      "m": 5118,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w100624524",
+   "name": "the niu Mesh",
+   "typ": "Hotel",
+   "lat": 48.708481,
+   "lon": 9.167488,
+   "sterne": null,
+   "marke": "the niu",
+   "website": "https://the.niu.de/mesh",
+   "adresse": "Vor dem Lauch 16, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2721,
+     "fuss": {
+      "m": 3728,
+      "min": 48
+     },
+     "auto": {
+      "m": 5754,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n324576928",
+   "name": "Wirtshaus Garbe",
+   "typ": "Hotel",
+   "lat": 48.710786,
+   "lon": 9.203552,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.wirtshausgarbe.de",
+   "adresse": "Filderhauptstraße 136, 70599 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2377,
+     "fuss": {
+      "m": 3853,
+      "min": 51
+     },
+     "auto": {
+      "m": 4316,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r20219297",
+   "name": "Hampton by Hilton Stuttgart Airport",
+   "typ": "Hotel",
+   "lat": 48.68062,
+   "lon": 9.205069,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hilton.com/en/hotels/struthx-hampton-stuttgart-airport/?SEO_id=OTHR-EMEA-HX-STRUTHX",
+   "adresse": "Rita-Maiburg-Straße 10, 70794 Filderstadt",
+   "zimmer": "150",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1398,
+     "fuss": {
+      "m": 3928,
+      "min": 52
+     },
+     "auto": {
+      "m": 4261,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w135212804",
+   "name": "Schumacher",
+   "typ": "Hotel",
+   "lat": 48.677,
+   "lon": 9.21845,
+   "sterne": null,
+   "marke": "Garni",
+   "website": "https://www.garnihotelschumacher.de/",
+   "adresse": "Volmarstraße 19, 70794 Filderstadt",
+   "zimmer": "26",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2389,
+     "fuss": {
+      "m": 3952,
+      "min": 53
+     },
+     "auto": {
+      "m": 4204,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6672441860",
+   "name": "Hayta",
+   "typ": "Hotel",
+   "lat": 48.677031,
+   "lon": 9.216303,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hayta-hotel.de/",
+   "adresse": "Aicher Straße 20",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2267,
+     "fuss": {
+      "m": 4036,
+      "min": 54
+     },
+     "auto": {
+      "m": 6788,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1585256153",
+   "name": "Aristo Hotel & Speisetaverne",
+   "typ": "Hotel",
+   "lat": 48.676232,
+   "lon": 9.217216,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.aristo-hotel.de/",
+   "adresse": null,
+   "zimmer": "16",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2376,
+     "fuss": {
+      "m": 4102,
+      "min": 55
+     },
+     "auto": {
+      "m": 6713,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n247197948",
+   "name": "Mercure Hotel Stuttgart Airport Messe",
+   "typ": "Hotel",
+   "lat": 48.71224,
+   "lon": 9.16598,
+   "sterne": null,
+   "marke": null,
+   "website": "https://mercure.accorhotels.com/gb/geoloc/selectdisplayzone.jshtml",
+   "adresse": "Eichwiesenring 1/1, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3116,
+     "fuss": {
+      "m": 4103,
+      "min": 53
+     },
+     "auto": {
+      "m": 4754,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1585256160",
+   "name": "Hotel am Hirschgarten",
+   "typ": "Hotel",
+   "lat": 48.677875,
+   "lon": 9.213257,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-am-hirschgarten.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2039,
+     "fuss": {
+      "m": 4118,
+      "min": 55
+     },
+     "auto": {
+      "m": 5620,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n471718297",
+   "name": "Hotel Merlin",
+   "typ": "Hotel",
+   "lat": 48.675127,
+   "lon": 9.217365,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.hotel-merlin-fildern.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2468,
+     "fuss": {
+      "m": 4246,
+      "min": 57
+     },
+     "auto": {
+      "m": 6720,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1395569277",
+   "name": "Das Kaya",
+   "typ": "Hotel",
+   "lat": 48.675689,
+   "lon": 9.220514,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.kaya-hotel.de",
+   "adresse": "Johannesstraße 21, 70794 Filderstadt",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2599,
+     "fuss": {
+      "m": 4280,
+      "min": 57
+     },
+     "auto": {
+      "m": 6938,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n246793990",
+   "name": "Hotel Drei Morgen",
+   "typ": "Hotel",
+   "lat": 48.697738,
+   "lon": 9.141501,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-drei-morgen.de",
+   "adresse": "Bahnhofstraße 39, 70771 Leinfelden-Echterdingen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3784,
+     "fuss": {
+      "m": 4660,
+      "min": 62
+     },
+     "auto": {
+      "m": 4536,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n324577716",
+   "name": "Vau",
+   "typ": "Pension",
+   "lat": 48.715667,
+   "lon": 9.206667,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-bistro-restaurant-vau.de",
+   "adresse": "Welfenstraße 75, 70599 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2964,
+     "fuss": {
+      "m": 4623,
+      "min": 62
+     },
+     "auto": {
+      "m": 4997,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w403004841",
+   "name": "BoardingROOM Stuttgart",
+   "typ": "Pension",
+   "lat": 48.672941,
+   "lon": 9.227001,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.boardingroom.de/",
+   "adresse": "Seestraße 50, 70794 Filderstadt",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3162,
+     "fuss": {
+      "m": 4719,
+      "min": 63
+     },
+     "auto": {
+      "m": 8082,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n839868111",
+   "name": "Hotel am Park",
+   "typ": "Hotel",
+   "lat": 48.699052,
+   "lon": 9.140498,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelampark-leinfelden.de/",
+   "adresse": "Lessingstraße 4, 70771 Leinfelden-Echterdingen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3891,
+     "fuss": {
+      "m": 4908,
+      "min": 65
+     },
+     "auto": {
+      "m": 4781,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3394215020",
+   "name": "Meri Boarding Europaplatz",
+   "typ": "Hotel",
+   "lat": 48.713549,
+   "lon": 9.160036,
+   "sterne": null,
+   "marke": null,
+   "website": "https://meri-boarding.de/boarding-stuttgart-airport.html",
+   "adresse": "Europaplatz 20b, 70565 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3505,
+     "fuss": {
+      "m": 4783,
+      "min": 60
+     },
+     "auto": {
+      "m": 5365,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n549273571",
+   "name": "Hotel Alena",
+   "typ": "Hotel",
+   "lat": 48.680925,
+   "lon": 9.242352,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Bahnhofstraße 82, 70794 Filderstadt",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3765,
+     "fuss": {
+      "m": 5301,
+      "min": 72
+     },
+     "auto": {
+      "m": 5716,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n469111045",
+   "name": "Gästehaus Andrea",
+   "typ": "Hotel",
+   "lat": 48.722419,
+   "lon": 9.208483,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-birke.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3719,
+     "fuss": {
+      "m": 5408,
+      "min": 72
+     },
+     "auto": {
+      "m": 5787,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1585256159",
+   "name": "Hotel Zimmermann",
+   "typ": "Hotel",
+   "lat": 48.671724,
+   "lon": 9.237225,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-zimmermann.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3852,
+     "fuss": {
+      "m": 5426,
+      "min": 73
+     },
+     "auto": {
+      "m": 8232,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1585256158",
+   "name": "Hotel Sielminger Hof",
+   "typ": "Hotel",
+   "lat": 48.671643,
+   "lon": 9.237654,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-sielmingerhof.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3883,
+     "fuss": {
+      "m": 5428,
+      "min": 73
+     },
+     "auto": {
+      "m": 8268,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n469111046",
+   "name": "Sirrah",
+   "typ": "Hotel",
+   "lat": 48.723411,
+   "lon": 9.20723,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3798,
+     "fuss": {
+      "m": 5542,
+      "min": 74
+     },
+     "auto": {
+      "m": 5922,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n85555411",
+   "name": "DORMERO Hotel",
+   "typ": "Hotel",
+   "lat": 48.722364,
+   "lon": 9.16306,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.dormero-hotel-stuttgart.de",
+   "adresse": "Plieninger Straße 104, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4166,
+     "fuss": {
+      "m": 5636,
+      "min": 72
+     },
+     "auto": {
+      "m": 6725,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1516051177",
+   "name": "Airport-Messe-Hotel Stuttgart/Filderstadt",
+   "typ": "Hotel",
+   "lat": 48.680342,
+   "lon": 9.244989,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.airport-messe-hotel.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3969,
+     "fuss": {
+      "m": 5650,
+      "min": 76
+     },
+     "auto": {
+      "m": 6070,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9845828464",
+   "name": "ASD Hotel",
+   "typ": "Hotel",
+   "lat": 48.656237,
+   "lon": 9.204243,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://asd-hotel.de/",
+   "adresse": "Hofwiesenstraße 1, 70794 Filderstadt",
+   "zimmer": "23",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3826,
+     "fuss": {
+      "m": 5693,
+      "min": 76
+     },
+     "auto": {
+      "m": 6556,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w129368077",
+   "name": "Hotel am Brunnen",
+   "typ": "Hotel",
+   "lat": 48.718906,
+   "lon": 9.230459,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotelambrunnen.de/",
+   "adresse": "Heumadener Straße 19, 73760 Ostfildern",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4175,
+     "fuss": {
+      "m": 5790,
+      "min": 76
+     },
+     "auto": {
+      "m": 8739,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1354367735",
+   "name": "Maseven Suites",
+   "typ": "Hotel",
+   "lat": 48.723979,
+   "lon": 9.161914,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.si-suites.de/",
+   "adresse": "Plieninger Straße 101, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4363,
+     "fuss": {
+      "m": 5836,
+      "min": 75
+     },
+     "auto": {
+      "m": 5889,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2406482414",
+   "name": "Fairotel",
+   "typ": "Hotel",
+   "lat": 48.655197,
+   "lon": 9.202159,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.fairotel.de",
+   "adresse": "Heinrich-Hertz-Straße 12, 70794 Filderstadt",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3906,
+     "fuss": {
+      "m": 5990,
+      "min": 80
+     },
+     "auto": {
+      "m": 6792,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7072707419",
+   "name": "Gästehaus Ochsengängle",
+   "typ": "Pension",
+   "lat": 48.652726,
+   "lon": 9.198793,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4138,
+     "fuss": {
+      "m": 6077,
+      "min": 81
+     },
+     "auto": {
+      "m": 7734,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n269264819",
+   "name": "Hotel Krystall",
+   "typ": "Hotel",
+   "lat": 48.652388,
+   "lon": 9.197988,
+   "sterne": null,
+   "marke": null,
+   "website": "https://krystallhotel.de",
+   "adresse": "Uhlbergstraße 54, 70794 Filderstadt",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4168,
+     "fuss": {
+      "m": 6162,
+      "min": 82
+     },
+     "auto": {
+      "m": 7701,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8968749735",
+   "name": "Gasthaus zum Lamm",
+   "typ": "Pension",
+   "lat": 48.725021,
+   "lon": 9.146425,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5123,
+     "fuss": {
+      "m": 6297,
+      "min": 81
+     },
+     "auto": {
+      "m": 8809,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w105431212",
+   "name": "Hotel Gloria",
+   "typ": "Hotel",
+   "lat": 48.728392,
+   "lon": 9.151548,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://hotel-gloria.tramino.de/",
+   "adresse": "Sigmaringer Straße 59, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5192,
+     "fuss": {
+      "m": 6438,
+      "min": 84
+     },
+     "auto": {
+      "m": 8271,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n401859777",
+   "name": "Hotel-Gasthof Adler",
+   "typ": "Hotel",
+   "lat": 48.727386,
+   "lon": 9.146937,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.adler-stuttgart.de/",
+   "adresse": "Filderbahnstraße 25, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5303,
+     "fuss": {
+      "m": 6506,
+      "min": 85
+     },
+     "auto": {
+      "m": 8678,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w287240189",
+   "name": "Hotel NH Stuttgart Airport",
+   "typ": "Hotel",
+   "lat": 48.661517,
+   "lon": 9.223593,
+   "sterne": 4.0,
+   "marke": "NH Hotels & Resorts",
+   "website": "https://www.nh-hotels.com/",
+   "adresse": "Bonländer Hauptstraße 145, 70794 Filderstadt",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3903,
+     "fuss": {
+      "m": 6574,
+      "min": 87
+     },
+     "auto": {
+      "m": 7487,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w130701892",
+   "name": "Hotel Restaurant Lamm",
+   "typ": "Hotel",
+   "lat": 48.707054,
+   "lon": 9.261611,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelrestaurantlamm.de/",
+   "adresse": "Plieninger Straße 3/1, 73760 Ostfildern",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5348,
+     "fuss": {
+      "m": 6677,
+      "min": 87
+     },
+     "auto": {
+      "m": 6990,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n248598503",
+   "name": "ibis Styles",
+   "typ": "Hotel",
+   "lat": 48.656532,
+   "lon": 9.222473,
+   "sterne": null,
+   "marke": "Ibis Styles",
+   "website": "https://all.accor.com/hotel/A0Q6/index.en.shtml",
+   "adresse": "Rainäckerstraße 61, 70794 Filderstadt",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4316,
+     "fuss": {
+      "m": 6707,
+      "min": 88
+     },
+     "auto": {
+      "m": 8072,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w43037065",
+   "name": "Flora",
+   "typ": "Hotel",
+   "lat": 48.728535,
+   "lon": 9.145791,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.flora-hotel-stuttgart.de/",
+   "adresse": "Filderbahnstraße 43B, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5455,
+     "fuss": {
+      "m": 6720,
+      "min": 88
+     },
+     "auto": {
+      "m": 8672,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w42732926",
+   "name": "Möhringer Hof",
+   "typ": "Hotel",
+   "lat": 48.721361,
+   "lon": 9.144785,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-moehringerhof.de/",
+   "adresse": "Hechinger Straße 64, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4904,
+     "fuss": {
+      "m": 6839,
+      "min": 91
+     },
+     "auto": {
+      "m": 7046,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w130092878",
+   "name": "Hotel Altes Rathaus",
+   "typ": "Hotel",
+   "lat": 48.707698,
+   "lon": 9.263244,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rathausplatz 4, 73760 Ostfildern",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5485,
+     "fuss": {
+      "m": 6869,
+      "min": 90
+     },
+     "auto": {
+      "m": 6968,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w43036006",
+   "name": "Gasthof Anker",
+   "typ": "Hotel",
+   "lat": 48.727525,
+   "lon": 9.14178,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.anker-stuttgart.de",
+   "adresse": "Vaihinger Straße 76, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5556,
+     "fuss": {
+      "m": 6903,
+      "min": 89
+     },
+     "auto": {
+      "m": 8960,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9130025010",
+   "name": "Gasthof Riedsee",
+   "typ": "Hotel",
+   "lat": 48.734407,
+   "lon": 9.152851,
+   "sterne": null,
+   "marke": null,
+   "website": "https://gasthof-riedsee.de/hotel/",
+   "adresse": "Elfenstraße 120, 70567 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5699,
+     "fuss": {
+      "m": 7351,
+      "min": 96
+     },
+     "auto": {
+      "m": 9861,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w151790476",
+   "name": "Kemnater Hof",
+   "typ": "Hotel",
+   "lat": 48.731095,
+   "lon": 9.226016,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.kemnaterhof.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5113,
+     "fuss": {
+      "m": 7351,
+      "min": 100
+     },
+     "auto": {
+      "m": 10313,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10782679506",
+   "name": "Messe Hotel Wanner",
+   "typ": "Hotel",
+   "lat": 48.685492,
+   "lon": 9.267525,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-wanner-stuttgart.de/",
+   "adresse": "Mörikestraße 56",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5487,
+     "fuss": {
+      "m": 7433,
+      "min": 99
+     },
+     "auto": {
+      "m": 8541,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w121950621",
+   "name": "3 Lions Boarding House",
+   "typ": "Pension",
+   "lat": 48.729642,
+   "lon": 9.248572,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kemnater Straße 6/1, 73760 Ostfildern",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5952,
+     "fuss": {
+      "m": 7647,
+      "min": 102
+     },
+     "auto": {
+      "m": 9808,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w128240039",
+   "name": "Hirsch Hotel",
+   "typ": "Hotel",
+   "lat": 48.729422,
+   "lon": 9.249775,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.hirsch-hotel.com/",
+   "adresse": "Stuttgarter Straße 7, 73760 Ostfildern",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5995,
+     "fuss": {
+      "m": 7726,
+      "min": 103
+     },
+     "auto": {
+      "m": 9676,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w142837381",
+   "name": "Apartmenthotel Residenz",
+   "typ": "Hotel",
+   "lat": 48.665838,
+   "lon": 9.126549,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.residenz-hotel.de/",
+   "adresse": "Lerchenstraße 14, 71144 Steinenbronn",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5474,
+     "fuss": {
+      "m": 7789,
+      "min": 106
+     },
+     "auto": {
+      "m": 9277,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n934067943",
+   "name": "Gasthof Pension Lamm",
+   "typ": "Pension",
+   "lat": 48.68465,
+   "lon": 9.277352,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Bahnhofstraße 10, 73765 Neuhausen auf den Fildern",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6214,
+     "fuss": {
+      "m": 7799,
+      "min": 104
+     },
+     "auto": {
+      "m": 8999,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n934067961",
+   "name": "Pension Gaiser",
+   "typ": "Pension",
+   "lat": 48.68467,
+   "lon": 9.277717,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.pension-gaiser.de",
+   "adresse": "Bahnhofstraße 8, 73765 Neuhausen auf den Fildern",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6240,
+     "fuss": {
+      "m": 7825,
+      "min": 104
+     },
+     "auto": {
+      "m": 8973,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4050137518",
+   "name": "Gästehaus Strobel",
+   "typ": "Pension",
+   "lat": 48.664305,
+   "lon": 9.124854,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Gewerbestraße 12, 71144 Steinenbronn",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5667,
+     "fuss": {
+      "m": 7873,
+      "min": 107
+     },
+     "auto": {
+      "m": 8947,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4586476415",
+   "name": "Gästehaus Gaiser",
+   "typ": "Pension",
+   "lat": 48.683914,
+   "lon": 9.278236,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pension-gaiser.de/",
+   "adresse": "Seestraße 5, 73765 Neuhausen auf den Fildern",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6287,
+     "fuss": {
+      "m": 7908,
+      "min": 105
+     },
+     "auto": {
+      "m": 9102,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n775760559",
+   "name": "Hirsch",
+   "typ": "Hotel",
+   "lat": 48.685302,
+   "lon": 9.278658,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hirsch-neuhausen.de/",
+   "adresse": "Esslinger Straße 16, 73765 Neuhausen auf den Fildern",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6302,
+     "fuss": {
+      "m": 7951,
+      "min": 106
+     },
+     "auto": {
+      "m": 8833,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w49616495",
+   "name": "Harambe Afrika",
+   "typ": "Hostel",
+   "lat": 48.74075,
+   "lon": 9.153436,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rembrandtstraße 190, 70597 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6294,
+     "fuss": {
+      "m": 7961,
+      "min": 104
+     },
+     "auto": {
+      "m": 8974,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3384360981",
+   "name": "Pension 21",
+   "typ": "Hotel",
+   "lat": 48.730006,
+   "lon": 9.252901,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.pension21.de/unsere-objekte/ostfildern-ruit/",
+   "adresse": "Hedelfinger Straße 14, 73760 Ostfildern",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6202,
+     "fuss": {
+      "m": 7974,
+      "min": 106
+     },
+     "auto": {
+      "m": 9825,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n596323093",
+   "name": "Waldhorn",
+   "typ": "Hotel",
+   "lat": 48.745588,
+   "lon": 9.169459,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Epplestraße 41, 70597 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6364,
+     "fuss": {
+      "m": 8457,
+      "min": 113
+     },
+     "auto": {
+      "m": 8049,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n168385496",
+   "name": "Arthotel ANA Neotel",
+   "typ": "Hotel",
+   "lat": 48.727174,
+   "lon": 9.134536,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://ana-hotels.com/neotel-stuttgart/",
+   "adresse": null,
+   "zimmer": "88",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5893,
+     "fuss": {
+      "m": 8080,
+      "min": 108
+     },
+     "auto": {
+      "m": 9647,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w136080569",
+   "name": "Centro Parkhotel Stuttgart",
+   "typ": "Hotel",
+   "lat": 48.713734,
+   "lon": 9.276325,
+   "sterne": null,
+   "marke": "Centro Hotels",
+   "website": "https://www.centro-hotels.de/de/standorte/stuttgart/Centro-Park-Hotel-Stuttgart/park-hotel-stuttgart.html",
+   "adresse": "Kreuzbrunnenstraße 103, 73760 Ostfildern",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6625,
+     "fuss": {
+      "m": 8180,
+      "min": 107
+     },
+     "auto": {
+      "m": 8454,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n771772466",
+   "name": "Löwen",
+   "typ": "Hotel",
+   "lat": 48.660393,
+   "lon": 9.11939,
+   "sterne": null,
+   "marke": null,
+   "website": "https://weinholzner.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6234,
+     "fuss": {
+      "m": 8180,
+      "min": 112
+     },
+     "auto": {
+      "m": 9346,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w143329494",
+   "name": "Hotel und Restaurant Krone",
+   "typ": "Hotel",
+   "lat": 48.663805,
+   "lon": 9.120151,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Stuttgarter Straße 45-47, 71144 Steinenbronn",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5995,
+     "fuss": {
+      "m": 8265,
+      "min": 113
+     },
+     "auto": {
+      "m": 9558,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w343953167",
+   "name": "Hotel Landgasthof Maier",
+   "typ": "Hotel",
+   "lat": 48.658734,
+   "lon": 9.119158,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-maier-steinenbronn.de/",
+   "adresse": "Tübinger Straße 21, 71144 Steinenbronn",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6346,
+     "fuss": {
+      "m": 8345,
+      "min": 114
+     },
+     "auto": {
+      "m": 9679,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w107854608",
+   "name": "Hotel Vaihingen Garni",
+   "typ": "Hotel",
+   "lat": 48.722904,
+   "lon": 9.118187,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://hotel-stuttgart-vaihingen.de/",
+   "adresse": "Heßbrühlstraße 57, 70565 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6521,
+     "fuss": {
+      "m": 8509,
+      "min": 114
+     },
+     "auto": {
+      "m": 8348,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1354658841",
+   "name": "B&B-Hotel Stuttgart-Vaihingen",
+   "typ": "Hotel",
+   "lat": 48.726199,
+   "lon": 9.12224,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "http://www.hotelbb.de/de/stuttgart-vaihingen",
+   "adresse": "Schockenriedstraße 33, 70565 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6498,
+     "fuss": {
+      "m": 8759,
+      "min": 117
+     },
+     "auto": {
+      "m": 8404,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8281000817",
+   "name": "Sozialtherapeutische Jugendarbeit e.V. Gutenhalde",
+   "typ": "Pension",
+   "lat": 48.64038,
+   "lon": 9.220188,
+   "sterne": null,
+   "marke": null,
+   "website": "http://reha-gutenhalde.de",
+   "adresse": "Gutenhalde 30, 70794",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5862,
+     "fuss": {
+      "m": 8427,
+      "min": 113
+     },
+     "auto": {
+      "m": 10676,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w26083966",
+   "name": "IB-Hotel am Wallgraben",
+   "typ": "Hotel",
+   "lat": 48.724471,
+   "lon": 9.123141,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelamwallgraben.de/",
+   "adresse": "Am Wallgraben 119, 70565 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6328,
+     "fuss": {
+      "m": 8502,
+      "min": 113
+     },
+     "auto": {
+      "m": 8452,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1245616615",
+   "name": "Rioca Stuttgart Posto 6",
+   "typ": "Hotel",
+   "lat": 48.724807,
+   "lon": 9.126147,
+   "sterne": null,
+   "marke": "Rioca",
+   "website": "https://www.rioca.eu/location/apartment-hotel-stuttgart-rioca-stuttgart-posto-6/",
+   "adresse": "Schockenriedstraße 42",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6177,
+     "fuss": {
+      "m": 8970,
+      "min": 120
+     },
+     "auto": {
+      "m": 8566,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6217571533",
+   "name": "ibis Styles Stuttgart Vaihingen",
+   "typ": "Hotel",
+   "lat": 48.727442,
+   "lon": 9.117401,
+   "sterne": 3.0,
+   "marke": "Ibis Styles",
+   "website": null,
+   "adresse": null,
+   "zimmer": "193",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6863,
+     "fuss": {
+      "m": 9178,
+      "min": 123
+     },
+     "auto": {
+      "m": 8773,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1028186930",
+   "name": "the niu Kettle",
+   "typ": "Hotel",
+   "lat": 48.727902,
+   "lon": 9.118766,
+   "sterne": 3.0,
+   "marke": "the niu",
+   "website": "the.niu.de",
+   "adresse": "Kupferstraße 3, 70565 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6815,
+     "fuss": {
+      "m": 9203,
+      "min": 123
+     },
+     "auto": {
+      "m": 8810,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4441646390",
+   "name": "Gasthof Traube",
+   "typ": "Hotel",
+   "lat": 48.637639,
+   "lon": 9.130675,
+   "sterne": null,
+   "marke": null,
+   "website": "www.glasbrenner-gmbh.de",
+   "adresse": "Auf dem Graben 32, 71111 Waldenbuch",
+   "zimmer": "20",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7322,
+     "fuss": {
+      "m": 9074,
+      "min": 121
+     },
+     "auto": {
+      "m": 12918,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w197859856",
+   "name": "Landgasthof Rössle",
+   "typ": "Hotel",
+   "lat": 48.636654,
+   "lon": 9.128824,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.landgasthofroessle.de/#zimmerundpreise",
+   "adresse": "71111 Waldenbuch",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7492,
+     "fuss": {
+      "m": 9268,
+      "min": 124
+     },
+     "auto": {
+      "m": 12693,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w25937614",
+   "name": "Pullman Stuttgart Fontana",
+   "typ": "Hotel",
+   "lat": 48.726379,
+   "lon": 9.111363,
+   "sterne": null,
+   "marke": "Pullman",
+   "website": "https://www.accorhotels.com/de/hotel-5425-pullman-stuttgart-fontana/index.shtml",
+   "adresse": "Vollmoellerstraße 5, 70563 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7152,
+     "fuss": {
+      "m": 9323,
+      "min": 124
+     },
+     "auto": {
+      "m": 9728,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2497035758",
+   "name": "Pension Streng-Reinhardt",
+   "typ": "Pension",
+   "lat": 48.71513,
+   "lon": 9.291784,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Obere Wiesenstraße 22, 73760 Ostfildern",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7736,
+     "fuss": {
+      "m": 9375,
+      "min": 123
+     },
+     "auto": {
+      "m": 10631,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w94896607",
+   "name": "Hotel Mautner",
+   "typ": "Hotel",
+   "lat": 48.746211,
+   "lon": 9.234078,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-mautner.de/",
+   "adresse": "Fenchelstraße 11, 70619 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6879,
+     "fuss": {
+      "m": 9379,
+      "min": 125
+     },
+     "auto": {
+      "m": 10658,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w205201115",
+   "name": "Filderhotel",
+   "typ": "Hotel",
+   "lat": 48.716,
+   "lon": 9.293125,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.filderhotel.de",
+   "adresse": "In den Anlagen 1, 73760 Ostfildern",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7862,
+     "fuss": {
+      "m": 9437,
+      "min": 124
+     },
+     "auto": {
+      "m": 10670,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w94170433",
+   "name": "Waldhotel Stuttgart",
+   "typ": "Hotel",
+   "lat": 48.750578,
+   "lon": 9.191881,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.waldhotel-stuttgart.de/",
+   "adresse": "Guts-Muths-Weg 18, 70597 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6677,
+     "fuss": {
+      "m": 9473,
+      "min": 126
+     },
+     "auto": {
+      "m": 10817,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2497025076",
+   "name": "Pension Laas",
+   "typ": "Pension",
+   "lat": 48.711121,
+   "lon": 9.294107,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rinnenbachstraße 4, 73760 Ostfildern",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7753,
+     "fuss": {
+      "m": 9521,
+      "min": 125
+     },
+     "auto": {
+      "m": 9778,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2497024624",
+   "name": "Hotel Adler Garni",
+   "typ": "Hotel",
+   "lat": 48.711046,
+   "lon": 9.294343,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Wilhelmstraße 98, 73760 Ostfildern",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7767,
+     "fuss": {
+      "m": 9548,
+      "min": 125
+     },
+     "auto": {
+      "m": 9774,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7092927091",
+   "name": "H23 Boarding Hotel",
+   "typ": "Pension",
+   "lat": 48.729666,
+   "lon": 9.109951,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.h-23.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7448,
+     "fuss": {
+      "m": 9715,
+      "min": 128
+     },
+     "auto": {
+      "m": 9655,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n315008052",
+   "name": "Vienna House Easy Mo. Stuttgart",
+   "typ": "Hotel",
+   "lat": 48.730178,
+   "lon": 9.10798,
+   "sterne": null,
+   "marke": "Vienna House",
+   "website": "https://www.viennahouse.com/de/easy-mo-stuttgart/",
+   "adresse": "Hauptstraße 26, 70563 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7599,
+     "fuss": {
+      "m": 9911,
+      "min": 132
+     },
+     "auto": {
+      "m": 15251,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3662308812",
+   "name": "Elvira",
+   "typ": "Hotel",
+   "lat": 48.730108,
+   "lon": 9.103308,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7874,
+     "fuss": {
+      "m": 10333,
+      "min": 138
+     },
+     "auto": {
+      "m": 10110,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34868501",
+   "name": "Waldhotel Sulzbach",
+   "typ": "Hotel",
+   "lat": 48.666642,
+   "lon": 9.09188,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sulzbachtal.com/",
+   "adresse": "Im Sulzbachtal 2, 71101 Schönaich",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:07Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7770,
+     "fuss": {
+      "m": 10993,
+      "min": 154
+     },
+     "auto": {
+      "m": 12861,
+      "min": 20
+     }
+    }
+   ]
+  }
+ ]
+}

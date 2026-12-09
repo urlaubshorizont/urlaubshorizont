@@ -1,0 +1,5911 @@
+{
+ "anker": {
+  "id": "gran-canaria-playa-del-ingles",
+  "nische": "strand",
+  "name": "Playa del Inglés",
+  "ort": "Gran Canaria",
+  "ziel": "gran-canaria",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 27.757,
+   "lon": -15.571,
+   "gefunden": true,
+   "lat_osm": 27.755262,
+   "lon_osm": -15.567597,
+   "ziele": [
+    [
+     27.752456,
+     -15.569731
+    ],
+    [
+     27.753301,
+     -15.569145
+    ],
+    [
+     27.75712,
+     -15.56677
+    ],
+    [
+     27.757926,
+     -15.566234
+    ],
+    [
+     27.751354,
+     -15.569475
+    ],
+    [
+     27.758814,
+     -15.565438
+    ],
+    [
+     27.755262,
+     -15.567597
+    ],
+    [
+     27.759522,
+     -15.564718
+    ],
+    [
+     27.753978,
+     -15.568408
+    ],
+    [
+     27.760206,
+     -15.563992
+    ],
+    [
+     27.760286,
+     -15.563913
+    ],
+    [
+     27.762065,
+     -15.56176
+    ],
+    [
+     27.762106,
+     -15.561685
+    ],
+    [
+     27.76128,
+     -15.562708
+    ],
+    [
+     27.76123,
+     -15.562607
+    ],
+    [
+     27.756127,
+     -15.567039
+    ],
+    [
+     27.763698,
+     -15.558332
+    ],
+    [
+     27.763336,
+     -15.559299
+    ],
+    [
+     27.762791,
+     -15.560618
+    ],
+    [
+     27.74935,
+     -15.568777
+    ],
+    [
+     27.765884,
+     -15.553555
+    ],
+    [
+     27.743794,
+     -15.569565
+    ],
+    [
+     27.746272,
+     -15.568519
+    ],
+    [
+     27.758693,
+     -15.565092
+    ],
+    [
+     27.763516,
+     -15.558287
+    ],
+    [
+     27.760524,
+     -15.563478
+    ],
+    [
+     27.748292,
+     -15.568402
+    ],
+    [
+     27.762461,
+     -15.560837
+    ],
+    [
+     27.765186,
+     -15.554301
+    ],
+    [
+     27.76492,
+     -15.555324
+    ],
+    [
+     27.762908,
+     -15.559836
+    ],
+    [
+     27.750511,
+     -15.568914
+    ]
+   ],
+   "ziel_namen": [
+    "Playa del Inglés",
+    "Playa del Inglés",
+    "Playa del Inglés",
+    "Playa del Inglés",
+    "Playa del Inglés",
+    "Playa del Inglés",
+    "Playa del Inglés",
+    "Playa del Inglés",
+    "Playa del Inglés",
+    "Playa del Inglés",
+    "Playa de Cochino",
+    "Playa de Cochino",
+    "Playas del Veril",
+    "Playa de Cochino",
+    "Playa de Cochino",
+    "Playa del Inglés",
+    "Playas del Veril",
+    "Playas del Veril",
+    "Playas del Veril",
+    "Playa del Inglés",
+    "Playa de las Burras",
+    "Playa del Inglés",
+    "Playa del Inglés",
+    "Playa del Inglés",
+    "Playa de las Burras",
+    "Playa de Cochino",
+    "Playa del Inglés",
+    "Playas del Veril",
+    "Playa de las Burras",
+    "Playa de las Burras",
+    "Playas del Veril",
+    "Playa del Inglés"
+   ],
+   "strände": 6,
+   "osm_treffer": [
+    "Playa de Cochino",
+    "Playa de las Burras",
+    "Playa del Inglés",
+    "Playas del Veril"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:36Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w1293807368",
+   "name": "Relaxia Beverly Suites",
+   "typ": "Hotel",
+   "lat": 27.763851,
+   "lon": -15.558692,
+   "sterne": null,
+   "marke": "Relaxia Hotels & Resorts",
+   "website": "https://www.relaxia.net/relaxia-beverly-suites",
+   "adresse": "Calle Hamburgo 33, 35100 Playa del Inglés",
+   "zimmer": "8",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 39,
+     "fuss": {
+      "m": 71,
+      "min": 1,
+      "ziel": "Playa de las Burras"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2751641862",
+   "name": "Atlantic Beach Club",
+   "typ": "Hotel",
+   "lat": 27.757897,
+   "lon": -15.56672,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 48,
+     "fuss": {
+      "m": 102,
+      "min": 1,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w149713553",
+   "name": "Las Gargolas",
+   "typ": "Pension",
+   "lat": 27.758109,
+   "lon": -15.567366,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 113,
+     "fuss": {
+      "m": 149,
+      "min": 2,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w304951660",
+   "name": "Sahara Playa",
+   "typ": "Hotel",
+   "lat": 27.755778,
+   "lon": -15.56894,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida 8 de Marzo 1, 35100",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 144,
+     "fuss": {
+      "m": 170,
+      "min": 2,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w304531641",
+   "name": "Apartamentos Don Quijote",
+   "typ": "Hotel",
+   "lat": 27.762855,
+   "lon": -15.562311,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 103,
+     "fuss": {
+      "m": 201,
+      "min": 3,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w149713552",
+   "name": "Isabel",
+   "typ": "Pension",
+   "lat": 27.757512,
+   "lon": -15.567677,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 99,
+     "fuss": {
+      "m": 208,
+      "min": 3,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395865511",
+   "name": "Galapagos",
+   "typ": "Hotel",
+   "lat": 27.7591,
+   "lon": -15.566355,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 96,
+     "fuss": {
+      "m": 213,
+      "min": 3,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4701501665",
+   "name": "Los Nardos",
+   "typ": "Pension",
+   "lat": 27.75879,
+   "lon": -15.567131,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 130,
+     "fuss": {
+      "m": 213,
+      "min": 3,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n567342579",
+   "name": "Green Ocean",
+   "typ": "Hotel",
+   "lat": 27.766804,
+   "lon": -15.554916,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 169,
+     "fuss": {
+      "m": 230,
+      "min": 3,
+      "ziel": "Playa de las Burras"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w149714488",
+   "name": "Terrazas de Mar",
+   "typ": "Pension",
+   "lat": 27.757054,
+   "lon": -15.567828,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 104,
+     "fuss": {
+      "m": 234,
+      "min": 3,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4375886603",
+   "name": "Reina Dunas",
+   "typ": "Hotel",
+   "lat": 27.753979,
+   "lon": -15.570747,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 175,
+     "fuss": {
+      "m": 238,
+      "min": 3,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w304531652",
+   "name": "Apartamentos Tivoli",
+   "typ": "Hotel",
+   "lat": 27.762531,
+   "lon": -15.562658,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 102,
+     "fuss": {
+      "m": 248,
+      "min": 3,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w94596413",
+   "name": "Hotel Parque Tropical",
+   "typ": "Hotel",
+   "lat": 27.763966,
+   "lon": -15.560574,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotelparquetropical.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 131,
+     "fuss": {
+      "m": 248,
+      "min": 3,
+      "ziel": "Playa de las Burras"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10688868544",
+   "name": "Casas Pepe",
+   "typ": "Hotel",
+   "lat": 27.753528,
+   "lon": -15.571232,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://www.casaspepe.com/",
+   "adresse": "Avenida de Bonn 1, 35100 San Bartolomé de Tirajana",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 190,
+     "fuss": {
+      "m": 250,
+      "min": 3,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395865517",
+   "name": "Karina",
+   "typ": "Hotel",
+   "lat": 27.759321,
+   "lon": -15.566324,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 104,
+     "fuss": {
+      "m": 269,
+      "min": 4,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115260",
+   "name": "Relaxia Beverly Park",
+   "typ": "Hotel",
+   "lat": 27.764786,
+   "lon": -15.558456,
+   "sterne": 3.0,
+   "marke": "Relaxia Hotels & Resorts",
+   "website": "https://www.relaxia.net/relaxia-beverly-park",
+   "adresse": "Calle Hamburgo 10, 35100 Playa del Inglés",
+   "zimmer": "469",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 122,
+     "fuss": {
+      "m": 270,
+      "min": 4,
+      "ziel": "Playa de las Burras"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4375886318",
+   "name": "Apartamentos Dolores",
+   "typ": "Hotel",
+   "lat": 27.754251,
+   "lon": -15.570984,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 210,
+     "fuss": {
+      "m": 275,
+      "min": 4,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w149713550",
+   "name": "AIDA",
+   "typ": "Pension",
+   "lat": 27.757873,
+   "lon": -15.567672,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 122,
+     "fuss": {
+      "m": 277,
+      "min": 4,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w305041364",
+   "name": "Corallium Dunamar by Lopesan Hotels",
+   "typ": "Hotel",
+   "lat": 27.756832,
+   "lon": -15.568412,
+   "sterne": 4.0,
+   "marke": "Corallium By Lopesan",
+   "website": "https://www.lopesan.com/es/hoteles/espana/gran-canaria/playa-del-ingles/corallium-dunamar/",
+   "adresse": "Calle Helsinki 8, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 156,
+     "fuss": {
+      "m": 281,
+      "min": 4,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395865525",
+   "name": "Las Perlas",
+   "typ": "Hotel",
+   "lat": 27.759571,
+   "lon": -15.566282,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 118,
+     "fuss": {
+      "m": 283,
+      "min": 4,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w187093268",
+   "name": "Europalace",
+   "typ": "Hotel",
+   "lat": 27.763964,
+   "lon": -15.559471,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 286,
+      "min": 4,
+      "ziel": "Playa de las Burras"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4358905852",
+   "name": "Arco Iris 3",
+   "typ": "Hotel",
+   "lat": 27.752066,
+   "lon": -15.571494,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 179,
+     "fuss": {
+      "m": 306,
+      "min": 4,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4358905853",
+   "name": "Arco Iris 4",
+   "typ": "Hotel",
+   "lat": 27.752372,
+   "lon": -15.571338,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 158,
+     "fuss": {
+      "m": 310,
+      "min": 4,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w230058466",
+   "name": "El Paseo",
+   "typ": "Hotel",
+   "lat": 27.755002,
+   "lon": -15.569482,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.webpaseo.com/",
+   "adresse": "Calle la Luna 5",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 155,
+     "fuss": {
+      "m": 314,
+      "min": 4,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3946551557",
+   "name": "Apartamentos Miramar",
+   "typ": "Hotel",
+   "lat": 27.761928,
+   "lon": -15.562876,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 74,
+     "fuss": {
+      "m": 325,
+      "min": 4,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4202665071",
+   "name": "Apartamentos Marivista",
+   "typ": "Hotel",
+   "lat": 27.762,
+   "lon": -15.563479,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 110,
+     "fuss": {
+      "m": 328,
+      "min": 4,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4358905851",
+   "name": "Arco Iris 2",
+   "typ": "Hotel",
+   "lat": 27.751872,
+   "lon": -15.571673,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 202,
+     "fuss": {
+      "m": 330,
+      "min": 4,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203902",
+   "name": "Las Afortunadas",
+   "typ": "Hotel",
+   "lat": 27.754635,
+   "lon": -15.571294,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 258,
+     "fuss": {
+      "m": 330,
+      "min": 4,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115253",
+   "name": "Danubio",
+   "typ": "Hotel",
+   "lat": 27.764233,
+   "lon": -15.562245,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 227,
+     "fuss": {
+      "m": 337,
+      "min": 4,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2751641893",
+   "name": "Apartamentos Los Angeles",
+   "typ": "Hotel",
+   "lat": 27.761648,
+   "lon": -15.563276,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Madrid 13, Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 69,
+     "fuss": {
+      "m": 338,
+      "min": 4,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115240",
+   "name": "Las Arenas",
+   "typ": "Hotel",
+   "lat": 27.758927,
+   "lon": -15.568346,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 236,
+     "fuss": {
+      "m": 345,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395865532",
+   "name": "Montemar",
+   "typ": "Hotel",
+   "lat": 27.760246,
+   "lon": -15.565534,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 114,
+     "fuss": {
+      "m": 360,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1468779435",
+   "name": "Apartamentos Judoca Beach",
+   "typ": "Hotel",
+   "lat": 27.75256,
+   "lon": -15.571645,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 189,
+     "fuss": {
+      "m": 361,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4358905817",
+   "name": "Arco Iris 1",
+   "typ": "Hotel",
+   "lat": 27.751698,
+   "lon": -15.571896,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 229,
+     "fuss": {
+      "m": 364,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115259",
+   "name": "Corona Roja",
+   "typ": "Hotel",
+   "lat": 27.765084,
+   "lon": -15.56001,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "6",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 207,
+     "fuss": {
+      "m": 364,
+      "min": 5,
+      "ziel": "Playa de las Burras"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w187093267",
+   "name": "Hotel Lucana",
+   "typ": "Hotel",
+   "lat": 27.764512,
+   "lon": -15.559561,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 133,
+     "fuss": {
+      "m": 366,
+      "min": 5,
+      "ziel": "Playa de las Burras"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r6198537",
+   "name": "Suite Hotel Playa del Inglés",
+   "typ": "Hotel",
+   "lat": 27.759406,
+   "lon": -15.567404,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Italia 21, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 201,
+     "fuss": {
+      "m": 370,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2751641901",
+   "name": "Edificio Montemayor",
+   "typ": "Hotel",
+   "lat": 27.761629,
+   "lon": -15.56381,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Madrid 16, Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 115,
+     "fuss": {
+      "m": 378,
+      "min": 5,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4202665072",
+   "name": "Roca Verde",
+   "typ": "Hotel",
+   "lat": 27.760885,
+   "lon": -15.564772,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.rocaverdegc.com/",
+   "adresse": "Avenida de Madrid 24, 35100 Playa del Inglés",
+   "zimmer": "67",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 108,
+     "fuss": {
+      "m": 382,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3946510419",
+   "name": "Apartamentos Calma",
+   "typ": "Hotel",
+   "lat": 27.763304,
+   "lon": -15.562482,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 155,
+     "fuss": {
+      "m": 383,
+      "min": 5,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2269154455",
+   "name": "Copacabana",
+   "typ": "Hotel",
+   "lat": 27.75366,
+   "lon": -15.571919,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 254,
+     "fuss": {
+      "m": 391,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4358905854",
+   "name": "Arco Iris 5",
+   "typ": "Hotel",
+   "lat": 27.752876,
+   "lon": -15.571223,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 154,
+     "fuss": {
+      "m": 399,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203903",
+   "name": "Apartamentos Don Pedro",
+   "typ": "Hotel",
+   "lat": 27.755464,
+   "lon": -15.570273,
+   "sterne": null,
+   "marke": null,
+   "website": "https://apartamentos-don-pedro.negocio.site/",
+   "adresse": "Avenida Estados Unidos 5, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 247,
+     "fuss": {
+      "m": 401,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3701574657",
+   "name": "El Palmar",
+   "typ": "Hotel",
+   "lat": 27.755867,
+   "lon": -15.569817,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 229,
+     "fuss": {
+      "m": 401,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6580208715",
+   "name": "Playamar Bungalows",
+   "typ": "Hotel",
+   "lat": 27.755065,
+   "lon": -15.570566,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.playamar-grancanaria.com/",
+   "adresse": "Avenida Estados Unidos 3, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 241,
+     "fuss": {
+      "m": 404,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w304534595",
+   "name": "Apartamentos El Chaparral",
+   "typ": "Hotel",
+   "lat": 27.761078,
+   "lon": -15.564547,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Madrid 22, Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 108,
+     "fuss": {
+      "m": 412,
+      "min": 5,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115254",
+   "name": "Escorial",
+   "typ": "Hotel",
+   "lat": 27.763897,
+   "lon": -15.562924,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 234,
+     "fuss": {
+      "m": 420,
+      "min": 6,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n845030969",
+   "name": "Apartamentos Melusina",
+   "typ": "Hotel",
+   "lat": 27.752614,
+   "lon": -15.572535,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 276,
+     "fuss": {
+      "m": 425,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w387787104",
+   "name": "Las Brisas",
+   "typ": "Hotel",
+   "lat": 27.76001,
+   "lon": -15.566524,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Italia 19, 35100",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 171,
+     "fuss": {
+      "m": 429,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4375886319",
+   "name": "Ausonia",
+   "typ": "Hotel",
+   "lat": 27.754856,
+   "lon": -15.57171,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 306,
+     "fuss": {
+      "m": 430,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3946516524",
+   "name": "Apartamentos Alegranza II",
+   "typ": "Hotel",
+   "lat": 27.763023,
+   "lon": -15.562823,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 149,
+     "fuss": {
+      "m": 433,
+      "min": 6,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r6441663",
+   "name": "Seaside Sandy Beach",
+   "typ": "Hotel",
+   "lat": 27.757537,
+   "lon": -15.570457,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida Menceyes s/n, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 366,
+     "fuss": {
+      "m": 433,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203901",
+   "name": "Maba Playa",
+   "typ": "Hotel",
+   "lat": 27.755032,
+   "lon": -15.572195,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 357,
+     "fuss": {
+      "m": 436,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w304534562",
+   "name": "Apartamentos Africana",
+   "typ": "Hotel",
+   "lat": 27.761196,
+   "lon": -15.564325,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Madrid 20, Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 109,
+     "fuss": {
+      "m": 437,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4358905855",
+   "name": "Arco Iris 6",
+   "typ": "Hotel",
+   "lat": 27.753203,
+   "lon": -15.571217,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 168,
+     "fuss": {
+      "m": 442,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115249",
+   "name": "Caserio Azul",
+   "typ": "Hotel",
+   "lat": 27.762937,
+   "lon": -15.562924,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 150,
+     "fuss": {
+      "m": 447,
+      "min": 6,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203906",
+   "name": "Bohemia Suites & Spa",
+   "typ": "Hotel",
+   "lat": 27.756144,
+   "lon": -15.57021,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 275,
+     "fuss": {
+      "m": 448,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w290284046",
+   "name": "Maritim Playa",
+   "typ": "Hotel",
+   "lat": 27.760658,
+   "lon": -15.568713,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.maritimplaya.com",
+   "adresse": "Avenida de Tenerife 10, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 382,
+     "fuss": {
+      "m": 456,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w597641784",
+   "name": "Abora Continental by Lopesan Hotels",
+   "typ": "Hotel",
+   "lat": 27.764875,
+   "lon": -15.561161,
+   "sterne": 3.0,
+   "marke": "Abora by Lopesan Hotels",
+   "website": "https://www.lopesan.com/es/hoteles/espana/gran-canaria/playa-del-ingles/abora-continental/",
+   "adresse": "Avenida de Italia 2, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 238,
+     "fuss": {
+      "m": 463,
+      "min": 6,
+      "ziel": "Playa de las Burras"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4359023192",
+   "name": "Apartamentos Sandra",
+   "typ": "Hotel",
+   "lat": 27.753262,
+   "lon": -15.572195,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Roma 15, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 258,
+     "fuss": {
+      "m": 471,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w149762791",
+   "name": "Apartamentos Taboga",
+   "typ": "Hotel",
+   "lat": 27.751383,
+   "lon": -15.572424,
+   "sterne": null,
+   "marke": null,
+   "website": "www.taboga.info",
+   "adresse": "Calle Milan 19, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 290,
+     "fuss": {
+      "m": 471,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10688868548",
+   "name": "Atlantic Sun Beach",
+   "typ": "Hotel",
+   "lat": 27.753061,
+   "lon": -15.572112,
+   "sterne": null,
+   "marke": null,
+   "website": "https://mowhotels.com/",
+   "adresse": "Calle Roma 13, 35100 San Bartolomé de Tirajana",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 244,
+     "fuss": {
+      "m": 471,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w149762797",
+   "name": "Apartamentos Nogal",
+   "typ": "Hotel",
+   "lat": 27.751611,
+   "lon": -15.572839,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 320,
+     "fuss": {
+      "m": 473,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w149763638",
+   "name": "Santa Mónica Suites Hotel",
+   "typ": "Hotel",
+   "lat": 27.750888,
+   "lon": -15.572025,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.santamonicasuiteshotel.com/",
+   "adresse": "Paseo Costa Canaria 116",
+   "zimmer": "182",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 256,
+     "fuss": {
+      "m": 486,
+      "min": 6,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115245",
+   "name": "BLUESEA Marieta",
+   "typ": "Hotel",
+   "lat": 27.762095,
+   "lon": -15.564028,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Italia 11",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 158,
+     "fuss": {
+      "m": 490,
+      "min": 7,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395865527",
+   "name": "Los Cactus",
+   "typ": "Hotel",
+   "lat": 27.760459,
+   "lon": -15.565904,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 156,
+     "fuss": {
+      "m": 492,
+      "min": 7,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1685846467",
+   "name": "Bronze Playa",
+   "typ": "Hotel",
+   "lat": 27.761712,
+   "lon": -15.565608,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 230,
+     "fuss": {
+      "m": 493,
+      "min": 7,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w304534597",
+   "name": "Bronce Playa",
+   "typ": "Hotel",
+   "lat": 27.76136,
+   "lon": -15.565995,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 235,
+     "fuss": {
+      "m": 496,
+      "min": 7,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1443642444",
+   "name": "Hotel Riu Palace Palmeras",
+   "typ": "Hotel",
+   "lat": 27.755708,
+   "lon": -15.57123,
+   "sterne": 4.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/en/hotel/spain/gran-canaria/hotel-riu-palace-palmeras",
+   "adresse": "Avenida Estados Unidos 1, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 337,
+     "fuss": {
+      "m": 507,
+      "min": 7,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w220543187",
+   "name": "Servatur Playa Bonita",
+   "typ": "Hotel",
+   "lat": 27.763962,
+   "lon": -15.564168,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.servatur.com/playa-bonita/",
+   "adresse": "Avenida de Tenerife 2, 35100 San Bartolomé de Tirajana",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 317,
+     "fuss": {
+      "m": 514,
+      "min": 7,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672662777",
+   "name": "Green Sea",
+   "typ": "Hotel",
+   "lat": 27.768066,
+   "lon": -15.55606,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 346,
+     "fuss": {
+      "m": 515,
+      "min": 7,
+      "ziel": "Playa de las Burras"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203905",
+   "name": "Fayna",
+   "typ": "Hotel",
+   "lat": 27.756657,
+   "lon": -15.571024,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 371,
+     "fuss": {
+      "m": 528,
+      "min": 7,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n845030300",
+   "name": "Apartamentos Dunasol",
+   "typ": "Hotel",
+   "lat": 27.753134,
+   "lon": -15.573221,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 352,
+     "fuss": {
+      "m": 529,
+      "min": 7,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4375886320",
+   "name": "Principado",
+   "typ": "Hotel",
+   "lat": 27.755468,
+   "lon": -15.572644,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 420,
+     "fuss": {
+      "m": 538,
+      "min": 7,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395865521",
+   "name": "Las Orquídeas",
+   "typ": "Hotel",
+   "lat": 27.759829,
+   "lon": -15.566071,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 129,
+     "fuss": {
+      "m": 543,
+      "min": 7,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203900",
+   "name": "Las Rosas",
+   "typ": "Hotel",
+   "lat": 27.755342,
+   "lon": -15.572007,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 362,
+     "fuss": {
+      "m": 548,
+      "min": 7,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w222219593",
+   "name": "Las Olas",
+   "typ": "Hotel",
+   "lat": 27.761083,
+   "lon": -15.567145,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 295,
+     "fuss": {
+      "m": 554,
+      "min": 7,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w395865531",
+   "name": "Los Ficus",
+   "typ": "Hotel",
+   "lat": 27.760818,
+   "lon": -15.565497,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 163,
+     "fuss": {
+      "m": 555,
+      "min": 7,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2232163911",
+   "name": "Tamaragua",
+   "typ": "Hotel",
+   "lat": 27.75814,
+   "lon": -15.57116,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 447,
+     "fuss": {
+      "m": 590,
+      "min": 8,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7069001285",
+   "name": "Corona Blanca",
+   "typ": "Hotel",
+   "lat": 27.761153,
+   "lon": -15.568422,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.coronablanca.es/",
+   "adresse": "35290",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 392,
+     "fuss": {
+      "m": 592,
+      "min": 8,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w220684424",
+   "name": "Jardín del Atlántico",
+   "typ": "Hotel",
+   "lat": 27.762292,
+   "lon": -15.566477,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 337,
+     "fuss": {
+      "m": 609,
+      "min": 8,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115250",
+   "name": "Caserio",
+   "typ": "Hotel",
+   "lat": 27.763355,
+   "lon": -15.563365,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 213,
+     "fuss": {
+      "m": 611,
+      "min": 8,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115247",
+   "name": "Green Garden - Green Park",
+   "typ": "Hotel",
+   "lat": 27.763564,
+   "lon": -15.565163,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Tenerife 4",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 351,
+     "fuss": {
+      "m": 622,
+      "min": 8,
+      "ziel": "Playas del Veril"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9915129445",
+   "name": "Hotel THe Anamar Suites",
+   "typ": "Hotel",
+   "lat": 27.75722,
+   "lon": -15.572112,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.anamarsuites.com/",
+   "adresse": "Avenida Estados Unidos 38",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 495,
+     "fuss": {
+      "m": 644,
+      "min": 9,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w220684871",
+   "name": "Las Faluas",
+   "typ": "Hotel",
+   "lat": 27.761999,
+   "lon": -15.567615,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Tenerife 9, 35100",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 396,
+     "fuss": {
+      "m": 645,
+      "min": 9,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w372704473",
+   "name": "Bungalows Tenesoya",
+   "typ": "Hotel",
+   "lat": 27.761536,
+   "lon": -15.569025,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 465,
+     "fuss": {
+      "m": 666,
+      "min": 9,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w305041360",
+   "name": "Gold",
+   "typ": "Hotel",
+   "lat": 27.756659,
+   "lon": -15.572238,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.goldbymarina.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 481,
+     "fuss": {
+      "m": 666,
+      "min": 9,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1685843337",
+   "name": "Koka",
+   "typ": "Hotel",
+   "lat": 27.759761,
+   "lon": -15.571145,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 521,
+     "fuss": {
+      "m": 676,
+      "min": 9,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2749653884",
+   "name": "Green Field",
+   "typ": "Hotel",
+   "lat": 27.763556,
+   "lon": -15.565815,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotelgreenfield.com/es/",
+   "adresse": "Avenida de Tenerife 6",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 397,
+     "fuss": {
+      "m": 712,
+      "min": 9,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3910186828",
+   "name": "Bungalows Betancuria",
+   "typ": "Hotel",
+   "lat": 27.758796,
+   "lon": -15.572759,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 618,
+     "fuss": {
+      "m": 738,
+      "min": 10,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10693706445",
+   "name": "Starboysresort",
+   "typ": "Hotel",
+   "lat": 27.753295,
+   "lon": -15.574272,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 456,
+     "fuss": {
+      "m": 739,
+      "min": 10,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3910186829",
+   "name": "Las Tartanas",
+   "typ": "Hotel",
+   "lat": 27.759572,
+   "lon": -15.572196,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 599,
+     "fuss": {
+      "m": 742,
+      "min": 10,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115193",
+   "name": "Doña Rosa",
+   "typ": "Hotel",
+   "lat": 27.751016,
+   "lon": -15.57383,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.drosa.com/",
+   "adresse": "Avenida de Alemania 23, Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 430,
+     "fuss": {
+      "m": 745,
+      "min": 10,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w220543255",
+   "name": "Agaete Parque",
+   "typ": "Hotel",
+   "lat": 27.763804,
+   "lon": -15.566679,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 477,
+     "fuss": {
+      "m": 747,
+      "min": 10,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3762694202",
+   "name": "Tropical La Zona",
+   "typ": "Hotel",
+   "lat": 27.76191,
+   "lon": -15.570885,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 637,
+     "fuss": {
+      "m": 762,
+      "min": 10,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203896",
+   "name": "Los Valles",
+   "typ": "Hotel",
+   "lat": 27.755887,
+   "lon": -15.575826,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 711,
+     "fuss": {
+      "m": 788,
+      "min": 11,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2712249464",
+   "name": "Los Almendros",
+   "typ": "Hotel",
+   "lat": 27.751258,
+   "lon": -15.575454,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Francia, Playa del inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 579,
+     "fuss": {
+      "m": 791,
+      "min": 11,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203895",
+   "name": "Los Porches",
+   "typ": "Hotel",
+   "lat": 27.754738,
+   "lon": -15.575691,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 639,
+     "fuss": {
+      "m": 806,
+      "min": 11,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203915",
+   "name": "Parque Paraiso I",
+   "typ": "Hotel",
+   "lat": 27.760651,
+   "lon": -15.571408,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://paradishotels.com/parque-paraiso-i/",
+   "adresse": "Avenida de Tirma 16, 35100 Maspalomas",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 592,
+     "fuss": {
+      "m": 815,
+      "min": 11,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w613091291",
+   "name": "Bungalows Atindana",
+   "typ": "Hotel",
+   "lat": 27.760882,
+   "lon": -15.572694,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Tirma 13, 35100 Maspalomas",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 716,
+     "fuss": {
+      "m": 839,
+      "min": 11,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w218749038",
+   "name": "Parque Paraiso II",
+   "typ": "Hotel",
+   "lat": 27.762955,
+   "lon": -15.568947,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 565,
+     "fuss": {
+      "m": 844,
+      "min": 11,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w407903276",
+   "name": "Abora Buenaventura",
+   "typ": "Hotel",
+   "lat": 27.7637,
+   "lon": -15.568325,
+   "sterne": 3.0,
+   "marke": "Lopesan",
+   "website": "https://www.lopesan.com/es/hoteles/espana/gran-canaria/playa-del-ingles/ifa-buenaventura/",
+   "adresse": "Calle Ganigo 6, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 577,
+     "fuss": {
+      "m": 852,
+      "min": 11,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203899",
+   "name": "Biarritz",
+   "typ": "Hotel",
+   "lat": 27.756743,
+   "lon": -15.574412,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 644,
+     "fuss": {
+      "m": 857,
+      "min": 11,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203898",
+   "name": "Dragon Club",
+   "typ": "Hotel",
+   "lat": 27.756572,
+   "lon": -15.575691,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 740,
+     "fuss": {
+      "m": 865,
+      "min": 12,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203908",
+   "name": "Sunny Village",
+   "typ": "Hotel",
+   "lat": 27.757306,
+   "lon": -15.574526,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de EE. UU., Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 692,
+     "fuss": {
+      "m": 875,
+      "min": 12,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115190",
+   "name": "Laila",
+   "typ": "Hotel",
+   "lat": 27.749721,
+   "lon": -15.573218,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 411,
+     "fuss": {
+      "m": 889,
+      "min": 12,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n866645047",
+   "name": "Gran Canaria Princess",
+   "typ": "Hotel",
+   "lat": 27.76345,
+   "lon": -15.57045,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.princess-hotels.com/Hotels-Gran-Canaria-hotel-Gran-Canaria-Princess-4-stars.htm",
+   "adresse": "Avenida de Gran Canaria 18",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 713,
+     "fuss": {
+      "m": 936,
+      "min": 12,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203893",
+   "name": "Tinache",
+   "typ": "Hotel",
+   "lat": 27.755345,
+   "lon": -15.577438,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 824,
+     "fuss": {
+      "m": 958,
+      "min": 13,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1785852949",
+   "name": "Islas Paraiso",
+   "typ": "Hotel",
+   "lat": 27.750675,
+   "lon": -15.575466,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 594,
+     "fuss": {
+      "m": 968,
+      "min": 13,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1705503355",
+   "name": "Rey Carlos",
+   "typ": "Hotel",
+   "lat": 27.751987,
+   "lon": -15.576983,
+   "sterne": 4.0,
+   "marke": "Bluesea",
+   "website": "https://www.blueseahotels.com/hoteles/gran-canaria/playa-del-ingles/bluesea-rey-carlos/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 716,
+     "fuss": {
+      "m": 1007,
+      "min": 13,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1545781516",
+   "name": "Los Tilos",
+   "typ": "Hotel",
+   "lat": 27.758364,
+   "lon": -15.574697,
+   "sterne": 2.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 779,
+     "fuss": {
+      "m": 1037,
+      "min": 14,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4885561261",
+   "name": "Las Gacelas",
+   "typ": "Hotel",
+   "lat": 27.759643,
+   "lon": -15.574852,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 843,
+     "fuss": {
+      "m": 1045,
+      "min": 14,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115189",
+   "name": "MUR Bungalows Parque Romántico",
+   "typ": "Hotel",
+   "lat": 27.7497,
+   "lon": -15.575151,
+   "sterne": 2.0,
+   "marke": "MUR Hotels",
+   "website": "https://www.murhotels.com/en/hotel-mur-bungalows-parque-romantico-in-gran-canaria/",
+   "adresse": "Avenida de Dinamarca 4, 35100 Playa del Inglés",
+   "zimmer": "80",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 588,
+     "fuss": {
+      "m": 1051,
+      "min": 14,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n498747665",
+   "name": "Servatur Waikiki",
+   "typ": "Hotel",
+   "lat": 27.763888,
+   "lon": -15.571553,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.servaturhotels.com/de/daten-hotel/hotel-servatur-waikiki",
+   "adresse": "Avenida de Gran Canaria 20, 35100 Playa del Inglés – S. Bartolomé de Tirajana",
+   "zimmer": "505",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 825,
+     "fuss": {
+      "m": 1051,
+      "min": 14,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w907124306",
+   "name": "Hotel Riu Papayas",
+   "typ": "Hotel",
+   "lat": 27.76403,
+   "lon": -15.572251,
+   "sterne": 4.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/en/hotel/spain/gran-canaria/hotel-riu-papayas",
+   "adresse": "Avenida de Gran Canaria 22, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 886,
+     "fuss": {
+      "m": 1064,
+      "min": 14,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203894",
+   "name": "Playa Golf",
+   "typ": "Hotel",
+   "lat": 27.756634,
+   "lon": -15.576943,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 848,
+     "fuss": {
+      "m": 1086,
+      "min": 14,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2712291618",
+   "name": "Basement Studios",
+   "typ": "Hotel",
+   "lat": 27.75743,
+   "lon": -15.576712,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.basementstudios.eu/",
+   "adresse": "Avenida de EE. UU. 37, Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 875,
+     "fuss": {
+      "m": 1097,
+      "min": 15,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203873",
+   "name": "Teneguia",
+   "typ": "Hotel",
+   "lat": 27.755249,
+   "lon": -15.578878,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 952,
+     "fuss": {
+      "m": 1099,
+      "min": 15,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203912",
+   "name": "Romandie",
+   "typ": "Hotel",
+   "lat": 27.760259,
+   "lon": -15.574514,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 838,
+     "fuss": {
+      "m": 1102,
+      "min": 15,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203871",
+   "name": "Apartamentos Aloe",
+   "typ": "Hotel",
+   "lat": 27.751375,
+   "lon": -15.577343,
+   "sterne": null,
+   "marke": null,
+   "website": "https://apartamentosaloe.top/",
+   "adresse": "Avenida de Tirajana 3, 35100 San Bartolomé de Tirajana",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 759,
+     "fuss": {
+      "m": 1120,
+      "min": 15,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115184",
+   "name": "Club Primavera",
+   "typ": "Hotel",
+   "lat": 27.747856,
+   "lon": -15.574699,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Alemania 45, Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 606,
+     "fuss": {
+      "m": 1129,
+      "min": 15,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115187",
+   "name": "Club Excelsior",
+   "typ": "Hotel",
+   "lat": 27.749646,
+   "lon": -15.576411,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 708,
+     "fuss": {
+      "m": 1141,
+      "min": 15,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w597407410",
+   "name": "Abora Catarina by Lopesan Hotels",
+   "typ": "Hotel",
+   "lat": 27.749268,
+   "lon": -15.577229,
+   "sterne": 4.0,
+   "marke": "Abora By Lopesan",
+   "website": "https://www.lopesan.com/es/hoteles/espana/gran-canaria/playa-del-ingles/abora-catarina/",
+   "adresse": "Avenida de Tirajana 1, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 798,
+     "fuss": {
+      "m": 1148,
+      "min": 15,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2581642734",
+   "name": "Apartamentos Las Camelias",
+   "typ": "Hotel",
+   "lat": 27.756305,
+   "lon": -15.57905,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1012,
+     "fuss": {
+      "m": 1148,
+      "min": 15,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203892",
+   "name": "Tamaran",
+   "typ": "Hotel",
+   "lat": 27.753193,
+   "lon": -15.577314,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 751,
+     "fuss": {
+      "m": 1158,
+      "min": 15,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w304938427",
+   "name": "MUR Apartamentos Buenos Aires",
+   "typ": "Hotel",
+   "lat": 27.759099,
+   "lon": -15.575348,
+   "sterne": 3.0,
+   "marke": "MUR Hotels",
+   "website": "https://www.murhotels.com/en/hotel-mur-aparthotel-buenos-aires-in-gran-canaria/",
+   "adresse": "Avenida 8 de Marzo 27, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 872,
+     "fuss": {
+      "m": 1159,
+      "min": 15,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3762556455",
+   "name": "Hotel Nayra",
+   "typ": "Hotel",
+   "lat": 27.756874,
+   "lon": -15.576763,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 848,
+     "fuss": {
+      "m": 1164,
+      "min": 16,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1705503303",
+   "name": "MUR Hotel Neptuno",
+   "typ": "Hotel",
+   "lat": 27.759413,
+   "lon": -15.576326,
+   "sterne": 4.0,
+   "marke": "MUR Hotels",
+   "website": "https://www.murhotels.com/en/hotel-mur-neptuno-in-gran-canaria/",
+   "adresse": "Avenida 8 de Marzo 29, 35100 Maspalomas, Las Palmas",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 974,
+     "fuss": {
+      "m": 1166,
+      "min": 16,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14284647401",
+   "name": "Sholeo Lodges",
+   "typ": "Hotel",
+   "lat": 27.763803,
+   "lon": -15.573562,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 973,
+     "fuss": {
+      "m": 1190,
+      "min": 16,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4743372780",
+   "name": "Jardín del Sol",
+   "typ": "Hotel",
+   "lat": 27.763898,
+   "lon": -15.573239,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 953,
+     "fuss": {
+      "m": 1191,
+      "min": 16,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w372704472",
+   "name": "Birdcage Resort",
+   "typ": "Hotel",
+   "lat": 27.761456,
+   "lon": -15.574438,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 895,
+     "fuss": {
+      "m": 1194,
+      "min": 16,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2265980744",
+   "name": "Lenamar",
+   "typ": "Hotel",
+   "lat": 27.753948,
+   "lon": -15.577589,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 791,
+     "fuss": {
+      "m": 1199,
+      "min": 16,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2265981945",
+   "name": "Tenesor",
+   "typ": "Hotel",
+   "lat": 27.753865,
+   "lon": -15.578098,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 838,
+     "fuss": {
+      "m": 1210,
+      "min": 16,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2581643457",
+   "name": "Apartamentos Barbados",
+   "typ": "Hotel",
+   "lat": 27.756966,
+   "lon": -15.579177,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1056,
+     "fuss": {
+      "m": 1221,
+      "min": 16,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115183",
+   "name": "Sahara Beach Club",
+   "typ": "Hotel",
+   "lat": 27.747229,
+   "lon": -15.575195,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 666,
+     "fuss": {
+      "m": 1243,
+      "min": 17,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203911",
+   "name": "Rebbeca Park",
+   "typ": "Hotel",
+   "lat": 27.76211,
+   "lon": -15.576367,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1095,
+     "fuss": {
+      "m": 1269,
+      "min": 17,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203909",
+   "name": "San Valentin",
+   "typ": "Hotel",
+   "lat": 27.760486,
+   "lon": -15.576949,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1069,
+     "fuss": {
+      "m": 1276,
+      "min": 17,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203914",
+   "name": "Santa Clara",
+   "typ": "Hotel",
+   "lat": 27.762437,
+   "lon": -15.574818,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 982,
+     "fuss": {
+      "m": 1281,
+      "min": 17,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4202765958",
+   "name": "Apartamentos Parque Mar",
+   "typ": "Hotel",
+   "lat": 27.763366,
+   "lon": -15.575304,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.bungalowsparquemar.com/",
+   "adresse": "Avenida de Gran Canaria 28, 35100",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1078,
+     "fuss": {
+      "m": 1296,
+      "min": 17,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4885884190",
+   "name": "Hotel Ritual Maspalomas",
+   "typ": "Hotel",
+   "lat": 27.759526,
+   "lon": -15.57799,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelritualmaspalomas.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1112,
+     "fuss": {
+      "m": 1319,
+      "min": 18,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r5555775",
+   "name": "Hotel Riu Palace Maspalomas",
+   "typ": "Hotel",
+   "lat": 27.746585,
+   "lon": -15.576641,
+   "sterne": 4.0,
+   "marke": "RIU",
+   "website": null,
+   "adresse": "Avenida de Tirajana, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 762,
+     "fuss": {
+      "m": 1334,
+      "min": 18,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w238422614",
+   "name": "Vital Suites - Residencia, Salud & Spa",
+   "typ": "Hotel",
+   "lat": 27.754908,
+   "lon": -15.581104,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.vitalsuites.com/",
+   "adresse": "Avenida de Gran Canaria 80, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1152,
+     "fuss": {
+      "m": 1338,
+      "min": 18,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2712249463",
+   "name": "Bungalows Artemisa",
+   "typ": "Hotel",
+   "lat": 27.760495,
+   "lon": -15.577652,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Timble 5, Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1135,
+     "fuss": {
+      "m": 1348,
+      "min": 18,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115185",
+   "name": "Sahara Mar",
+   "typ": "Hotel",
+   "lat": 27.748295,
+   "lon": -15.574852,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 609,
+     "fuss": {
+      "m": 1348,
+      "min": 18,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4706714720",
+   "name": "Bull Eugenia Victoria & Spa",
+   "typ": "Hotel",
+   "lat": 27.764312,
+   "lon": -15.574204,
+   "sterne": 3.0,
+   "marke": "Bull Hotel",
+   "website": "https://www.bullhotels.com",
+   "adresse": "Avenida de Gran Canaria 26, 35100 Playa del Inglés – S. Bartolomé de Tirajana",
+   "zimmer": "400",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1057,
+     "fuss": {
+      "m": 1367,
+      "min": 18,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w192074467",
+   "name": "Hotel Servatur Don Miguel",
+   "typ": "Hotel",
+   "lat": 27.760228,
+   "lon": -15.578,
+   "sterne": 3.0,
+   "marke": "Servatur Hotels & Resorts",
+   "website": "https://www.servatur.com/en/don-miguel/",
+   "adresse": "Avenida de Tirajana 30, 35100 Playa del Inglés",
+   "zimmer": "286",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1158,
+     "fuss": {
+      "m": 1372,
+      "min": 18,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203872",
+   "name": "Sun Club",
+   "typ": "Hotel",
+   "lat": 27.754317,
+   "lon": -15.58004,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1035,
+     "fuss": {
+      "m": 1373,
+      "min": 18,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w367489197",
+   "name": "Bungalows Santa Barbara",
+   "typ": "Hotel",
+   "lat": 27.756312,
+   "lon": -15.580566,
+   "sterne": null,
+   "marke": null,
+   "website": "https://bungalowssantabarbara.top/",
+   "adresse": "Calle Barcelona 1, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1149,
+     "fuss": {
+      "m": 1378,
+      "min": 18,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1448218594",
+   "name": "Playa Del Sol",
+   "typ": "Hotel",
+   "lat": 27.758691,
+   "lon": -15.578766,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1120,
+     "fuss": {
+      "m": 1381,
+      "min": 18,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w310440091",
+   "name": "Apartamentos Taidia",
+   "typ": "Hotel",
+   "lat": 27.754293,
+   "lon": -15.578511,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 888,
+     "fuss": {
+      "m": 1458,
+      "min": 19,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203877",
+   "name": "Tanife",
+   "typ": "Hotel",
+   "lat": 27.759554,
+   "lon": -15.579478,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1232,
+     "fuss": {
+      "m": 1482,
+      "min": 20,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203910",
+   "name": "Miraflor Park",
+   "typ": "Hotel",
+   "lat": 27.761706,
+   "lon": -15.577806,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1200,
+     "fuss": {
+      "m": 1524,
+      "min": 20,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203880",
+   "name": "Barbacan",
+   "typ": "Hotel",
+   "lat": 27.760348,
+   "lon": -15.579307,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1270,
+     "fuss": {
+      "m": 1556,
+      "min": 21,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203882",
+   "name": "Avenida",
+   "typ": "Hotel",
+   "lat": 27.761133,
+   "lon": -15.579428,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1323,
+     "fuss": {
+      "m": 1564,
+      "min": 21,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w498064492",
+   "name": "Aparthotel il Rondo",
+   "typ": "Hotel",
+   "lat": 27.76192,
+   "lon": -15.578527,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1274,
+     "fuss": {
+      "m": 1569,
+      "min": 21,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w71743440",
+   "name": "Hotel Axel Beach Maspalomas",
+   "typ": "Hotel",
+   "lat": 27.76111,
+   "lon": -15.578631,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Tirajana 32, 35100 Playa del Inglés",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1249,
+     "fuss": {
+      "m": 1602,
+      "min": 21,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203876",
+   "name": "Los Arcos",
+   "typ": "Hotel",
+   "lat": 27.758958,
+   "lon": -15.582079,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1414,
+     "fuss": {
+      "m": 1721,
+      "min": 23,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203879",
+   "name": "Holycan",
+   "typ": "Hotel",
+   "lat": 27.759715,
+   "lon": -15.582438,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1488,
+     "fuss": {
+      "m": 1786,
+      "min": 24,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6033786976",
+   "name": "Occidental Margaritas",
+   "typ": "Hotel",
+   "lat": 27.763154,
+   "lon": -15.580224,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Gran Canaria 40",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1484,
+     "fuss": {
+      "m": 1823,
+      "min": 24,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4585927992",
+   "name": "Cristobald",
+   "typ": "Hotel",
+   "lat": 27.761571,
+   "lon": -15.581218,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1502,
+     "fuss": {
+      "m": 1869,
+      "min": 25,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1854328048",
+   "name": "Hostal Casa de Huéspedes San Fernando",
+   "typ": "Hostel",
+   "lat": 27.765272,
+   "lon": -15.578293,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1441,
+     "fuss": {
+      "m": 1872,
+      "min": 25,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1968086833",
+   "name": "HD Parque Cristobal",
+   "typ": "Hotel",
+   "lat": 27.761399,
+   "lon": -15.582043,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Holanda, 35100 Maspalomas",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1556,
+     "fuss": {
+      "m": 1897,
+      "min": 25,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14390330194",
+   "name": "Casa Ohana",
+   "typ": "Pension",
+   "lat": 27.76727,
+   "lon": -15.578513,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.casaohana.net",
+   "adresse": "Calle Frederico Gerona de la Figuera 42, 35100 Maspalomas",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1593,
+     "fuss": {
+      "m": 1946,
+      "min": 26,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203888",
+   "name": "Las Margaritas",
+   "typ": "Hotel",
+   "lat": 27.763552,
+   "lon": -15.581525,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1618,
+     "fuss": {
+      "m": 1973,
+      "min": 26,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203884",
+   "name": "Sunprime Atlantic View",
+   "typ": "Hotel",
+   "lat": 27.762957,
+   "lon": -15.58402,
+   "sterne": null,
+   "marke": null,
+   "website": "https://atlanticview.sunprime.net/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1815,
+     "fuss": {
+      "m": 2138,
+      "min": 29,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203875",
+   "name": "Club Primavera",
+   "typ": "Hotel",
+   "lat": 27.761228,
+   "lon": -15.585075,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1798,
+     "fuss": {
+      "m": 2141,
+      "min": 29,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203885",
+   "name": "Paraiso Maspalomas",
+   "typ": "Hotel",
+   "lat": 27.763768,
+   "lon": -15.58403,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1852,
+     "fuss": {
+      "m": 2212,
+      "min": 29,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w157418573",
+   "name": "Playmar",
+   "typ": "Hotel",
+   "lat": 27.758366,
+   "lon": -15.586059,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Touroperator Neckermann 3, Maspalomas",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1736,
+     "fuss": {
+      "m": 2234,
+      "min": 30,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203889",
+   "name": "Parque las Palmas",
+   "typ": "Hotel",
+   "lat": 27.763883,
+   "lon": -15.582574,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1727,
+     "fuss": {
+      "m": 2251,
+      "min": 30,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w157559997",
+   "name": "Vistaflor",
+   "typ": "Hotel",
+   "lat": 27.758468,
+   "lon": -15.584622,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.bungalowsvistaflor.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1611,
+     "fuss": {
+      "m": 2281,
+      "min": 30,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w157418560",
+   "name": "Bungalows Duna Flor",
+   "typ": "Hotel",
+   "lat": 27.757437,
+   "lon": -15.58664,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1754,
+     "fuss": {
+      "m": 2454,
+      "min": 33,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203883",
+   "name": "Marbella Golf",
+   "typ": "Hotel",
+   "lat": 27.763261,
+   "lon": -15.586173,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2008,
+     "fuss": {
+      "m": 2487,
+      "min": 33,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2712273685",
+   "name": "Rainbow Golf Bungalows",
+   "typ": "Hotel",
+   "lat": 27.757957,
+   "lon": -15.588463,
+   "sterne": null,
+   "marke": null,
+   "website": "https://rainbowgolfbungalows.com/",
+   "adresse": "Avenida de Touroperator Finnamakat 5, 35100",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1942,
+     "fuss": {
+      "m": 2545,
+      "min": 34,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w157418570",
+   "name": "eó Maspalomas Resort",
+   "typ": "Hotel",
+   "lat": 27.756557,
+   "lon": -15.587567,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1813,
+     "fuss": {
+      "m": 2555,
+      "min": 34,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5155907915",
+   "name": "Club Torso",
+   "typ": "Hotel",
+   "lat": 27.75698,
+   "lon": -15.587959,
+   "sterne": null,
+   "marke": null,
+   "website": "https://clubtorso.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1863,
+     "fuss": {
+      "m": 2572,
+      "min": 34,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672203874",
+   "name": "Monte Golf",
+   "typ": "Hotel",
+   "lat": 27.762438,
+   "lon": -15.585476,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1901,
+     "fuss": {
+      "m": 2599,
+      "min": 35,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w218742350",
+   "name": "Farotel Las Palomas",
+   "typ": "Hotel",
+   "lat": 27.761561,
+   "lon": -15.589912,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2229,
+     "fuss": {
+      "m": 2618,
+      "min": 35,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w161324149",
+   "name": "Kiwi",
+   "typ": "Hotel",
+   "lat": 27.758271,
+   "lon": -15.589821,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Touroperator Finnamakat 8",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2080,
+     "fuss": {
+      "m": 2664,
+      "min": 36,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w218736360",
+   "name": "Maspalomas Lago",
+   "typ": "Hotel",
+   "lat": 27.759638,
+   "lon": -15.589607,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2113,
+     "fuss": {
+      "m": 2667,
+      "min": 36,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115213",
+   "name": "Los Grotos",
+   "typ": "Hotel",
+   "lat": 27.756842,
+   "lon": -15.588888,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1947,
+     "fuss": {
+      "m": 2683,
+      "min": 36,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w161324150",
+   "name": "Los Melocotones",
+   "typ": "Hotel",
+   "lat": 27.75947,
+   "lon": -15.58791,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1951,
+     "fuss": {
+      "m": 2712,
+      "min": 36,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115214",
+   "name": "Vere Mar",
+   "typ": "Hotel",
+   "lat": 27.756551,
+   "lon": -15.589197,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1969,
+     "fuss": {
+      "m": 2763,
+      "min": 37,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w161324151",
+   "name": "Sonora Golf",
+   "typ": "Hotel",
+   "lat": 27.759244,
+   "lon": -15.591343,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2257,
+     "fuss": {
+      "m": 2805,
+      "min": 37,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w161324152",
+   "name": "Tinguaro",
+   "typ": "Hotel",
+   "lat": 27.758037,
+   "lon": -15.590621,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2147,
+     "fuss": {
+      "m": 2814,
+      "min": 38,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w323707261",
+   "name": "Bungalows Las Almenas",
+   "typ": "Hotel",
+   "lat": 27.756282,
+   "lon": -15.589864,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2026,
+     "fuss": {
+      "m": 2836,
+      "min": 38,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w157418565",
+   "name": "Bungalows Las Vegas Golf",
+   "typ": "Hotel",
+   "lat": 27.755299,
+   "lon": -15.58738,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1765,
+     "fuss": {
+      "m": 2998,
+      "min": 41,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115212",
+   "name": "Las Vegas Golf",
+   "typ": "Hotel",
+   "lat": 27.755279,
+   "lon": -15.58736,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1763,
+     "fuss": {
+      "m": 2998,
+      "min": 41,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w161323476",
+   "name": "El Palmeral",
+   "typ": "Hotel",
+   "lat": 27.755052,
+   "lon": -15.591446,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2156,
+     "fuss": {
+      "m": 3109,
+      "min": 41,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w129818181",
+   "name": "Jardine Dorado",
+   "typ": "Hotel",
+   "lat": 27.754878,
+   "lon": -15.584976,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1524,
+     "fuss": {
+      "m": 3130,
+      "min": 43,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2712273680",
+   "name": "Villas Blancas",
+   "typ": "Hotel",
+   "lat": 27.756326,
+   "lon": -15.585831,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.villasblancas.com/",
+   "adresse": "Avenida de Touroperator Tjaereborg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1642,
+     "fuss": {
+      "m": 3176,
+      "min": 44,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3303176766",
+   "name": "Seven",
+   "typ": "Hotel",
+   "lat": 27.752162,
+   "lon": -15.58863,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Touroperador Matkatala 2",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1860,
+     "fuss": {
+      "m": 3198,
+      "min": 43,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4600403104",
+   "name": "Bungalows Tisaya Golf",
+   "typ": "Hotel",
+   "lat": 27.756255,
+   "lon": -15.585489,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenida de Touroperador Tjaereborg 6, 35100 Maspalomas",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1607,
+     "fuss": {
+      "m": 3200,
+      "min": 44,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2617909139",
+   "name": "Villas Las Almenas",
+   "typ": "Hotel",
+   "lat": 27.757025,
+   "lon": -15.584598,
+   "sterne": null,
+   "marke": null,
+   "website": "https://booking.com/",
+   "adresse": "Avenida de Touroperator Tjaereborg, Maspalomas",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1549,
+     "fuss": {
+      "m": 3322,
+      "min": 46,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3653846909",
+   "name": "Parque Golf",
+   "typ": "Hotel",
+   "lat": 27.752349,
+   "lon": -15.583687,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1373,
+     "fuss": {
+      "m": 3353,
+      "min": 46,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115218",
+   "name": "Palmera Golf",
+   "typ": "Hotel",
+   "lat": 27.757558,
+   "lon": -15.585501,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1652,
+     "fuss": {
+      "m": 3354,
+      "min": 46,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3653846908",
+   "name": "Duna Golf",
+   "typ": "Hotel",
+   "lat": 27.751697,
+   "lon": -15.584444,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1450,
+     "fuss": {
+      "m": 3380,
+      "min": 46,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115224",
+   "name": "Albatros",
+   "typ": "Hotel",
+   "lat": 27.757708,
+   "lon": -15.583794,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1502,
+     "fuss": {
+      "m": 3439,
+      "min": 47,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3653846907",
+   "name": "Duna Beach",
+   "typ": "Hotel",
+   "lat": 27.751665,
+   "lon": -15.58327,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1335,
+     "fuss": {
+      "m": 3444,
+      "min": 47,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n672115233",
+   "name": "Capri",
+   "typ": "Hotel",
+   "lat": 27.763029,
+   "lon": -15.589527,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2275,
+     "fuss": {
+      "m": 3592,
+      "min": 48,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w314012786",
+   "name": "Parque Nogal",
+   "typ": "Hotel",
+   "lat": 27.764076,
+   "lon": -15.589807,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Leo 2, 35100 Maspalomas",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2360,
+     "fuss": {
+      "m": 3620,
+      "min": 48,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w368455411",
+   "name": "Parque Luz",
+   "typ": "Hotel",
+   "lat": 27.763851,
+   "lon": -15.589274,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2302,
+     "fuss": {
+      "m": 3678,
+      "min": 49,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w368455407",
+   "name": "Residencia Grimanesa",
+   "typ": "Hotel",
+   "lat": 27.765114,
+   "lon": -15.589388,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2386,
+     "fuss": {
+      "m": 3720,
+      "min": 50,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w368455408",
+   "name": "Club Vista Serena",
+   "typ": "Hotel",
+   "lat": 27.764468,
+   "lon": -15.588856,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Capricorn 2",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2303,
+     "fuss": {
+      "m": 3722,
+      "min": 50,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w368455414",
+   "name": "Tislaya Park",
+   "typ": "Hotel",
+   "lat": 27.763658,
+   "lon": -15.588501,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:36Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2226,
+     "fuss": {
+      "m": 3763,
+      "min": 50,
+      "ziel": "Playa del Inglés"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

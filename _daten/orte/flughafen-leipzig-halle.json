@@ -1,0 +1,606 @@
+{
+ "anker": {
+  "id": "leipzig-halle",
+  "nische": "flughafen",
+  "name": "Flughafen Leipzig/Halle",
+  "ort": "Leipzig",
+  "code": "LEJ"
+ },
+ "punkte": [
+  {
+   "name": "Terminals",
+   "osm": "nwr[\"aeroway\"=\"terminal\"]",
+   "lat": 51.424,
+   "lon": 12.236,
+   "gefunden": true,
+   "lat_osm": 51.419841,
+   "lon_osm": 12.22118,
+   "ziele": [
+    [
+     51.420021,
+     12.220292
+    ],
+    [
+     51.419718,
+     12.222093
+    ]
+   ],
+   "osm_treffer": [
+    "Terminal B"
+   ]
+  }
+ ],
+ "radius_m": 8000,
+ "verkehr": "auto",
+ "abruf": "2026-12-09T15:17Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w607814873",
+   "name": "Campanile Hotel",
+   "typ": "Hotel",
+   "lat": 51.421037,
+   "lon": 12.223314,
+   "sterne": null,
+   "marke": "Campanile",
+   "website": null,
+   "adresse": "Terminalring 8, 04435 Schkeuditz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 169,
+     "fuss": {
+      "m": 251,
+      "min": 3
+     },
+     "auto": {
+      "m": 459,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9912979452",
+   "name": "Aparthotel Flughafen Leipzig",
+   "typ": "Hotel",
+   "lat": 51.421958,
+   "lon": 12.267033,
+   "sterne": null,
+   "marke": null,
+   "website": "https://aparthotel-flughafen-leipzig.de/",
+   "adresse": "Hauptstraße 47a",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3126,
+     "fuss": {
+      "m": 3879,
+      "min": 52
+     },
+     "auto": {
+      "m": 4168,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w49843942",
+   "name": "Globana Airport Hotel",
+   "typ": "Hotel",
+   "lat": 51.398745,
+   "lon": 12.196472,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.globana-airport-hotel.com/",
+   "adresse": "Frankfurter Straße 4, 04435 Schkeuditz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2886,
+     "fuss": {
+      "m": 5238,
+      "min": 70
+     },
+     "auto": {
+      "m": 6619,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10746631541",
+   "name": "Das Lehmhaus am Anger",
+   "typ": "Pension",
+   "lat": 51.423345,
+   "lon": 12.294992,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lehmhaus-am-anger.de/",
+   "adresse": "Am Oberen Anger 9, 04435 Schkeuditz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5071,
+     "fuss": {
+      "m": 6036,
+      "min": 80
+     },
+     "auto": {
+      "m": 6690,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n859052626",
+   "name": "Gasthof Wehlitz",
+   "typ": "Pension",
+   "lat": 51.390991,
+   "lon": 12.191805,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Merseburger Straße 153, 04435 Schkeuditz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3785,
+     "fuss": {
+      "m": 6211,
+      "min": 83
+     },
+     "auto": {
+      "m": 7310,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r10507960",
+   "name": "Ibis Styles",
+   "typ": "Hotel",
+   "lat": 51.423716,
+   "lon": 12.300735,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Am Unteren Anger 18, 04435 Schkeuditz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5471,
+     "fuss": {
+      "m": 6485,
+      "min": 86
+     },
+     "auto": {
+      "m": 7037,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w243528195",
+   "name": "ibis Styles Leipzig",
+   "typ": "Hotel",
+   "lat": 51.423342,
+   "lon": 12.300225,
+   "sterne": null,
+   "marke": "Ibis Styles",
+   "website": "https://all.accor.com/hotel/8392/index.de.shtml?utm_campaign=seo+maps&utm_medium=seo+maps&utm_source=google+Maps",
+   "adresse": "Haynaer Weg 15, 04435 Schkeuditz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5433,
+     "fuss": {
+      "m": 6506,
+      "min": 86
+     },
+     "auto": {
+      "m": 7058,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n663647177",
+   "name": "Pension Hayna",
+   "typ": "Hotel",
+   "lat": 51.430208,
+   "lon": 12.310669,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.pension-hayna.de",
+   "adresse": "Mittelstraße 28, 04435 Schkeuditz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6251,
+     "fuss": {
+      "m": 7274,
+      "min": 97
+     },
+     "auto": {
+      "m": 7746,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2138732713",
+   "name": "Blue Cottage",
+   "typ": "Hotel",
+   "lat": 51.389832,
+   "lon": 12.22144,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.bluecottage.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3323,
+     "fuss": {
+      "m": 7548,
+      "min": 101
+     },
+     "auto": {
+      "m": 9012,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n278327750",
+   "name": "Pension Jürgen Stoye",
+   "typ": "Pension",
+   "lat": 51.417269,
+   "lon": 12.145194,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.pension-stoye.de",
+   "adresse": "Dorfstraße 7, 06184 Kabelsketal",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5217,
+     "fuss": {
+      "m": 9181,
+      "min": 123
+     },
+     "auto": {
+      "m": 10295,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1718439206",
+   "name": "Pension Oberthau",
+   "typ": "Pension",
+   "lat": 51.387437,
+   "lon": 12.144692,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pension-oberthau.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6374,
+     "fuss": {
+      "m": 9632,
+      "min": 128
+     },
+     "auto": {
+      "m": 10618,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w96241947",
+   "name": "Leipziger Hotel",
+   "typ": "Hotel",
+   "lat": 51.385319,
+   "lon": 12.271095,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.leipziger-hotel.com/",
+   "adresse": "Hallesche Straße 190, 04159 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5117,
+     "fuss": {
+      "m": 10999,
+      "min": 144
+     },
+     "auto": {
+      "m": 11880,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w659164866",
+   "name": "Zum Gutshof",
+   "typ": "Hotel",
+   "lat": 51.464445,
+   "lon": 12.267881,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5900,
+     "fuss": {
+      "m": 11010,
+      "min": 152
+     },
+     "auto": {
+      "m": 11674,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1443710484",
+   "name": "RegioHotel Halle / Leipzig Airport",
+   "typ": "Hotel",
+   "lat": 51.445909,
+   "lon": 12.232042,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.regiohotel.de/",
+   "adresse": "Siebelstraße 24, 04435 Schkeuditz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2992,
+     "fuss": {
+      "m": 11105,
+      "min": 152
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12086739787",
+   "name": "Zum Waldmeister",
+   "typ": "Pension",
+   "lat": 51.370322,
+   "lon": 12.201601,
+   "sterne": null,
+   "marke": null,
+   "website": "https://zum-waldmeister.bestleipzighotels.com/da/?from=2024-08-02&to=2024-08-03&adults=2&children=0&_1722498894318&clirder=1https://zum-waldmeister.bestleipzighotels.com",
+   "adresse": null,
+   "zimmer": "1",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5674,
+     "fuss": {
+      "m": 11124,
+      "min": 150
+     },
+     "auto": {
+      "m": 12947,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w108246974",
+   "name": "Primotel Leipzig",
+   "typ": "Hotel",
+   "lat": 51.349383,
+   "lon": 12.201059,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.primotel.de/",
+   "adresse": "Westringstraße 205, 04435 Schkeuditz",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7956,
+     "fuss": {
+      "m": 12862,
+      "min": 172
+     },
+     "auto": {
+      "m": 15454,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w417214794",
+   "name": "Grünes Hotel",
+   "typ": "Hotel",
+   "lat": 51.46693,
+   "lon": 12.207579,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.gruenes-hotel.de",
+   "adresse": "Zeppelinstraße 16, 04509 Wiedemar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5290,
+     "fuss": {
+      "m": 13288,
+      "min": 183
+     },
+     "auto": {
+      "m": 12910,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w176239249",
+   "name": "Belmondo",
+   "typ": "Hotel",
+   "lat": 51.472038,
+   "lon": 12.210003,
+   "sterne": null,
+   "marke": null,
+   "website": "www.hotel-belmondo.com",
+   "adresse": "Junkersstraße 1, 04509 Wiedemar",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5828,
+     "fuss": {
+      "m": 14034,
+      "min": 193
+     },
+     "auto": {
+      "m": 13310,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2683576326",
+   "name": "Gästezimmer",
+   "typ": "Pension",
+   "lat": 51.356953,
+   "lon": 12.256765,
+   "sterne": null,
+   "marke": null,
+   "website": "http://rudern-in-leipzig.de",
+   "adresse": "Richard-Leisebein-Straße 22, 04178 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:17Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7382,
+     "fuss": {
+      "m": 13798,
+      "min": 190
+     },
+     "auto": {
+      "m": 20034,
+      "min": 21
+     }
+    }
+   ]
+  }
+ ]
+}

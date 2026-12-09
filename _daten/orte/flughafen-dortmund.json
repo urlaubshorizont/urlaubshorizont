@@ -1,0 +1,821 @@
+{
+ "anker": {
+  "id": "dortmund",
+  "nische": "flughafen",
+  "name": "Flughafen Dortmund",
+  "ort": "Dortmund",
+  "code": "DTM"
+ },
+ "punkte": [
+  {
+   "name": "Terminals",
+   "osm": "nwr[\"aeroway\"=\"terminal\"]",
+   "lat": 51.518,
+   "lon": 7.612,
+   "gefunden": true,
+   "lat_osm": 51.51483,
+   "lon_osm": 7.612142,
+   "ziele": [
+    [
+     51.51501,
+     7.613226
+    ],
+    [
+     51.514965,
+     7.61289
+    ]
+   ],
+   "osm_treffer": [
+    "",
+    "",
+    ""
+   ]
+  }
+ ],
+ "radius_m": 8000,
+ "verkehr": "auto",
+ "abruf": "2026-12-09T15:18Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n850664986",
+   "name": "B&B HOTEL Dortmund-Airport",
+   "typ": "Hotel",
+   "lat": 51.515163,
+   "lon": 7.623805,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/dortmund-airport",
+   "adresse": "Wilhelmstraße 18, 59439 Holzwickede",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 732,
+     "fuss": {
+      "m": 943,
+      "min": 13
+     },
+     "auto": {
+      "m": 1161,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n847831520",
+   "name": "TM Hotel Dortmund Airport",
+   "typ": "Hotel",
+   "lat": 51.501545,
+   "lon": 7.616405,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-lohenstein.de",
+   "adresse": "Hauptstraße 21, 59439 Holzwickede",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1512,
+     "fuss": {
+      "m": 1750,
+      "min": 17
+     },
+     "auto": {
+      "m": 2044,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n847824937",
+   "name": "Hotel Heidehof",
+   "typ": "Hotel",
+   "lat": 51.508619,
+   "lon": 7.643971,
+   "sterne": null,
+   "marke": null,
+   "website": "http://heidehof-schwill.blogspot.com/",
+   "adresse": "Massener Heide 22, 59427 Unna",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2243,
+     "fuss": {
+      "m": 3414,
+      "min": 46
+     },
+     "auto": {
+      "m": 4769,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8397299055",
+   "name": "Pension L&N",
+   "typ": "Pension",
+   "lat": 51.491984,
+   "lon": 7.586976,
+   "sterne": null,
+   "marke": null,
+   "website": "https://ln-pension.de",
+   "adresse": "Sölder Straße 153, 44289 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3122,
+     "fuss": {
+      "m": 4192,
+      "min": 56
+     },
+     "auto": {
+      "m": 4536,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n441203453",
+   "name": "Haus Becker",
+   "typ": "Pension",
+   "lat": 51.487078,
+   "lon": 7.643548,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3749,
+     "fuss": {
+      "m": 4494,
+      "min": 54
+     },
+     "auto": {
+      "m": 4924,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w54250966",
+   "name": "Hotel-Restaurant Kroatia",
+   "typ": "Hotel",
+   "lat": 51.496502,
+   "lon": 7.554556,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.kroatia.de/",
+   "adresse": "Marsbruchstraße 48, 44287 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4529,
+     "fuss": {
+      "m": 5148,
+      "min": 69
+     },
+     "auto": {
+      "m": 5601,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w54045445",
+   "name": "Hotel Postkutsche",
+   "typ": "Hotel",
+   "lat": 51.491779,
+   "lon": 7.553508,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Postkutschenstraße 20, 44287 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4852,
+     "fuss": {
+      "m": 5331,
+      "min": 71
+     },
+     "auto": {
+      "m": 6119,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2781868868",
+   "name": "Lindenhof",
+   "typ": "Hotel",
+   "lat": 51.530484,
+   "lon": 7.602375,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lindenhof-dortmund.de/",
+   "adresse": "Wickeder Hellweg 22, 44319 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1873,
+     "fuss": {
+      "m": 5399,
+      "min": 72
+     },
+     "auto": {
+      "m": 5749,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w397837805",
+   "name": "Maringer Rooms",
+   "typ": "Pension",
+   "lat": 51.528231,
+   "lon": 7.695318,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Lönsstraße 1a, 59423 Unna",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5867,
+     "fuss": {
+      "m": 7631,
+      "min": 101
+     },
+     "auto": {
+      "m": 6433,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w27617193",
+   "name": "Hotel Katharinenhof",
+   "typ": "Hotel",
+   "lat": 51.538375,
+   "lon": 7.692688,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.riepe.com/de/hotels/unna",
+   "adresse": "Bahnhofstraße 49, 59423 Unna",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6080,
+     "fuss": {
+      "m": 7799,
+      "min": 103
+     },
+     "auto": {
+      "m": 7023,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3671857439",
+   "name": "Hotel Nachtwächter",
+   "typ": "Hotel",
+   "lat": 51.535195,
+   "lon": 7.688815,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-nachtwaechter.de/",
+   "adresse": "Schulstraße 1, 59423 Unna",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5691,
+     "fuss": {
+      "m": 7676,
+      "min": 101
+     },
+     "auto": {
+      "m": 7095,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w53104412",
+   "name": "Express by Holiday Inn",
+   "typ": "Hotel",
+   "lat": 51.505383,
+   "lon": 7.533203,
+   "sterne": null,
+   "marke": "Holiday Inn",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/de/de/dortmund/dorwr/hoteldetail",
+   "adresse": "Moskauer Straße 1, 44269 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5617,
+     "fuss": {
+      "m": 7672,
+      "min": 102
+     },
+     "auto": {
+      "m": 7166,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n278890622",
+   "name": "hotel ambiente",
+   "typ": "Hotel",
+   "lat": 51.512599,
+   "lon": 7.533069,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5530,
+     "fuss": {
+      "m": 7462,
+      "min": 99
+     },
+     "auto": {
+      "m": 7590,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1679661111",
+   "name": "Rennbahn",
+   "typ": "Hotel",
+   "lat": 51.512768,
+   "lon": 7.526957,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5952,
+     "fuss": {
+      "m": 7870,
+      "min": 105
+     },
+     "auto": {
+      "m": 8231,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1335440223",
+   "name": "Gutshof \"Wellenbad\"",
+   "typ": "Hotel",
+   "lat": 51.451907,
+   "lon": 7.628433,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gutshof-wellenbad.de",
+   "adresse": "Zum Wellenbad 7, 58239 Schwerte",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7094,
+     "fuss": {
+      "m": 8262,
+      "min": 104
+     },
+     "auto": {
+      "m": 8511,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n850615540",
+   "name": "Gut Höing",
+   "typ": "Hotel",
+   "lat": 51.547995,
+   "lon": 7.701207,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-gut-hoeing.de",
+   "adresse": "Ligusterweg 1, 59425 Unna",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7106,
+     "fuss": {
+      "m": 8966,
+      "min": 119
+     },
+     "auto": {
+      "m": 8404,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w479607771",
+   "name": "Hotel Frieling",
+   "typ": "Hotel",
+   "lat": 51.518767,
+   "lon": 7.51679,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelfrieling.de/",
+   "adresse": "Breierspfad 42-44, 44143 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6663,
+     "fuss": {
+      "m": 8465,
+      "min": 113
+     },
+     "auto": {
+      "m": 9650,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w398337036",
+   "name": "Gästehaus Brüggemann",
+   "typ": "Hotel",
+   "lat": 51.556871,
+   "lon": 7.682907,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kamener Straße 32, 59425 Unna",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6700,
+     "fuss": {
+      "m": 8624,
+      "min": 114
+     },
+     "auto": {
+      "m": 12624,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w995969762",
+   "name": "Moods Hotel",
+   "typ": "Hotel",
+   "lat": 51.504483,
+   "lon": 7.51523,
+   "sterne": null,
+   "marke": null,
+   "website": "https://moods-hotel.de",
+   "adresse": "Westfalendamm 290, 44141 Dortmund",
+   "zimmer": "99",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6858,
+     "fuss": {
+      "m": 9007,
+      "min": 118
+     },
+     "auto": {
+      "m": 9531,
+      "min": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n278890535",
+   "name": "Parkhotel Wittekindshof",
+   "typ": "Hotel",
+   "lat": 51.504297,
+   "lon": 7.509067,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.parkhotel-wittekindshof.de/",
+   "adresse": "Westfalendamm 270, 44141 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7282,
+     "fuss": {
+      "m": 9340,
+      "min": 122
+     },
+     "auto": {
+      "m": 9074,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n850647541",
+   "name": "Gut Rheinen",
+   "typ": "Hotel",
+   "lat": 51.444211,
+   "lon": 7.628368,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.gut-rheinen.de",
+   "adresse": "Dorfstraße 2, 58640 Iserlohn",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7940,
+     "fuss": {
+      "m": 9264,
+      "min": 118
+     },
+     "auto": {
+      "m": 10159,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w607748209",
+   "name": "Hampton by Hilton Dortmund Phoenix See",
+   "typ": "Hotel",
+   "lat": 51.490463,
+   "lon": 7.503522,
+   "sterne": 3.0,
+   "marke": "Hampton",
+   "website": "https://www.hilton.com/en/hotels/dtmdhhx-hampton-dortmund-phoenix-see/",
+   "adresse": "Faßstraße 3, 44263 Dortmund",
+   "zimmer": "130",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 8045,
+     "fuss": {
+      "m": 9438,
+      "min": 125
+     },
+     "auto": {
+      "m": 12425,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w310358752",
+   "name": "PLAZA INN stays design Dortmund",
+   "typ": "Hotel",
+   "lat": 51.514679,
+   "lon": 7.504831,
+   "sterne": null,
+   "marke": "PLAZA INN",
+   "website": "https://plazahotels.de/de/hotels/hotel-dortmund",
+   "adresse": "Paderborner Straße 79, 44143 Dortmund",
+   "zimmer": "138",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7478,
+     "fuss": {
+      "m": 9556,
+      "min": 127
+     },
+     "auto": {
+      "m": 10352,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n305217006",
+   "name": "Körner Hof",
+   "typ": "Hotel",
+   "lat": 51.51691,
+   "lon": 7.50163,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-koerner-hof.de/",
+   "adresse": "Hallesche Straße 102, 44143 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7702,
+     "fuss": {
+      "m": 9971,
+      "min": 133
+     },
+     "auto": {
+      "m": 10551,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w97252546",
+   "name": "Mercure Hotel Kamen Unna",
+   "typ": "Hotel",
+   "lat": 51.572059,
+   "lon": 7.670876,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mercure-hotel-kamen.de/",
+   "adresse": "Kamen Karree 2, 59174 Kamen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7492,
+     "fuss": {
+      "m": 10157,
+      "min": 132
+     },
+     "auto": {
+      "m": 11712,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w94264015",
+   "name": "Sportschule",
+   "typ": "Hotel",
+   "lat": 51.572601,
+   "lon": 7.612903,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Jakob-Koenen-Straße 2, 59174 Kamen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:18Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6404,
+     "fuss": {
+      "m": 10468,
+      "min": 139
+     },
+     "auto": {
+      "m": 10256,
+      "min": 17
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2060 @@
+{
+ "anker": {
+  "id": "marokko-agadir",
+  "nische": "strand",
+  "name": "Agadir",
+  "ort": "Marokko (Agadir)",
+  "ziel": "marokko",
+  "land": "Marokko"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 30.415,
+   "lon": -9.605,
+   "gefunden": true,
+   "lat_osm": 30.414958,
+   "lon_osm": -9.60484,
+   "ziele": [
+    [
+     30.416811,
+     -9.605532
+    ],
+    [
+     30.417531,
+     -9.606166
+    ],
+    [
+     30.415834,
+     -9.605284
+    ],
+    [
+     30.414958,
+     -9.60484
+    ],
+    [
+     30.409746,
+     -9.6025
+    ],
+    [
+     30.412367,
+     -9.603682
+    ],
+    [
+     30.414145,
+     -9.604382
+    ],
+    [
+     30.413276,
+     -9.604005
+    ],
+    [
+     30.408863,
+     -9.602251
+    ],
+    [
+     30.41061,
+     -9.602973
+    ],
+    [
+     30.419333,
+     -9.607539
+    ],
+    [
+     30.41998,
+     -9.608357
+    ],
+    [
+     30.421298,
+     -9.60985
+    ],
+    [
+     30.423139,
+     -9.616025
+    ],
+    [
+     30.403181,
+     -9.600981
+    ],
+    [
+     30.407979,
+     -9.601996
+    ],
+    [
+     30.407072,
+     -9.601885
+    ],
+    [
+     30.402253,
+     -9.600693
+    ],
+    [
+     30.420652,
+     -9.609102
+    ],
+    [
+     30.423855,
+     -9.615301
+    ],
+    [
+     30.400244,
+     -9.600133
+    ],
+    [
+     30.401344,
+     -9.600289
+    ],
+    [
+     30.418509,
+     -9.607016
+    ],
+    [
+     30.399276,
+     -9.599937
+    ],
+    [
+     30.411442,
+     -9.603488
+    ],
+    [
+     30.405052,
+     -9.601493
+    ],
+    [
+     30.421977,
+     -9.610636
+    ],
+    [
+     30.404099,
+     -9.601281
+    ],
+    [
+     30.422684,
+     -9.615063
+    ],
+    [
+     30.398377,
+     -9.600025
+    ],
+    [
+     30.404906,
+     -9.601726
+    ],
+    [
+     30.406037,
+     -9.601703
+    ]
+   ],
+   "ziel_namen": [
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير",
+    "Plage d'Agadir شاطئ أكادير"
+   ],
+   "strände": 1,
+   "osm_treffer": [
+    "Plage d'Agadir شاطئ أكادير"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-09T15:23Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n13181266298",
+   "name": "Labranda Amadil Beach",
+   "typ": "Hotel",
+   "lat": 30.403361,
+   "lon": -9.600183,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.labranda.com/en/hotel/labranda-amadil-beach.html",
+   "adresse": "Chemin De Dûnes 320, Agadir",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 79,
+     "fuss": {
+      "m": 49,
+      "min": 1,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13340095663",
+   "name": "Hotel Riu Palace Tikida Agadir",
+   "typ": "Hotel",
+   "lat": 30.407955,
+   "lon": -9.600393,
+   "sterne": 5.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/en/hotel/morocco/agadir/hotel-riu-palace-tikida-agadir",
+   "adresse": "Chemin des Dunes, 80000",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 154,
+     "fuss": {
+      "m": 184,
+      "min": 2,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13342717475",
+   "name": "Hotel Riu Tikida Dunas",
+   "typ": "Hotel",
+   "lat": 30.398953,
+   "lon": -9.598629,
+   "sterne": 4.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/en/hotel/morocco/agadir/hotel-riu-tikida-dunas",
+   "adresse": "Chemin des Dunes BP N° 901, 80000",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 130,
+     "fuss": {
+      "m": 199,
+      "min": 3,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13181284904",
+   "name": "Royal Decameron Tafoukt Beach Resort",
+   "typ": "Hotel",
+   "lat": 30.416631,
+   "lon": -9.604271,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 123,
+     "fuss": {
+      "m": 206,
+      "min": 3,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13787470701",
+   "name": "Amanar Marina By Vacaloc",
+   "typ": "Hotel",
+   "lat": 30.423973,
+   "lon": -9.618311,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 238,
+     "fuss": null,
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13787461504",
+   "name": "Marina Agadir Morocco",
+   "typ": "Hotel",
+   "lat": 30.424008,
+   "lon": -9.618312,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 240,
+     "fuss": null,
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13787461502",
+   "name": "Atlas Marina Beach",
+   "typ": "Hotel",
+   "lat": 30.422386,
+   "lon": -9.618799,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 279,
+     "fuss": null,
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13181266299",
+   "name": "Les Dunes d'Or",
+   "typ": "Hotel",
+   "lat": 30.405216,
+   "lon": -9.599917,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 152,
+     "fuss": {
+      "m": 315,
+      "min": 4,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13181284901",
+   "name": "Residence Rihab",
+   "typ": "Hotel",
+   "lat": 30.409818,
+   "lon": -9.601392,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 107,
+     "fuss": {
+      "m": 336,
+      "min": 4,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13181284903",
+   "name": "The View Agadir",
+   "typ": "Hotel",
+   "lat": 30.415524,
+   "lon": -9.603529,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://theviewhotels.com/",
+   "adresse": "Boulevard du 20 Août, 80010 Agadir",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 141,
+     "fuss": {
+      "m": 375,
+      "min": 5,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6121144874",
+   "name": "Kenzi Europa",
+   "typ": "Hotel",
+   "lat": 30.417156,
+   "lon": -9.602838,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 261,
+     "fuss": {
+      "m": 388,
+      "min": 5,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13181284902",
+   "name": "Club Med Agadir",
+   "typ": "Hotel",
+   "lat": 30.4133,
+   "lon": -9.60272,
+   "sterne": null,
+   "marke": "Club Med",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 123,
+     "fuss": {
+      "m": 396,
+      "min": 5,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4005984366",
+   "name": "Oasis",
+   "typ": "Hotel",
+   "lat": 30.422861,
+   "lon": -9.606911,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 323,
+     "fuss": {
+      "m": 423,
+      "min": 6,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3050243988",
+   "name": "El Pueblo Tamlelt",
+   "typ": "Hotel",
+   "lat": 30.407797,
+   "lon": -9.598213,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Bd du 20 Août, Agadir",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 361,
+     "fuss": {
+      "m": 424,
+      "min": 6,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1834313829",
+   "name": "Boutique Hotel Tagadirt",
+   "typ": "Hotel",
+   "lat": 30.415019,
+   "lon": -9.600962,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 342,
+     "fuss": {
+      "m": 430,
+      "min": 6,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w709305317",
+   "name": "Boutique Khalij",
+   "typ": "Hotel",
+   "lat": 30.403258,
+   "lon": -9.597624,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 315,
+     "fuss": {
+      "m": 430,
+      "min": 6,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1834292585",
+   "name": "Golden Beach Apart",
+   "typ": "Hotel",
+   "lat": 30.400602,
+   "lon": -9.597101,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 294,
+     "fuss": {
+      "m": 439,
+      "min": 6,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6184608020",
+   "name": "Marmara Les Jardins",
+   "typ": "Hotel",
+   "lat": 30.405939,
+   "lon": -9.597484,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 397,
+     "fuss": {
+      "m": 465,
+      "min": 6,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w356644902",
+   "name": "Hotel Marhaba",
+   "typ": "Hotel",
+   "lat": 30.422239,
+   "lon": -9.605984,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Rue Granada, 80000 Agadir أݣادير",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 339,
+     "fuss": {
+      "m": 486,
+      "min": 6,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w257016091",
+   "name": "Tildi Hotel & Spa",
+   "typ": "Hotel",
+   "lat": 30.423397,
+   "lon": -9.606532,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hoteltildi.com/",
+   "adresse": "Rue Hubert Giraud, 80000 Agadir أݣادير",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 392,
+     "fuss": {
+      "m": 491,
+      "min": 7,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1108875395",
+   "name": "Odyssee",
+   "typ": "Hotel",
+   "lat": 30.418802,
+   "lon": -9.60211,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 396,
+     "fuss": {
+      "m": 509,
+      "min": 7,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w93902044",
+   "name": "Al Moggar",
+   "typ": "Hotel",
+   "lat": 30.422442,
+   "lon": -9.609366,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 132,
+     "fuss": {
+      "m": 537,
+      "min": 7,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w150787694",
+   "name": "Atlantic Palace Casino & Resort",
+   "typ": "Hotel",
+   "lat": 30.405006,
+   "lon": -9.595821,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 533,
+     "fuss": {
+      "m": 543,
+      "min": 7,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13181266297",
+   "name": "Hotel Riu Tikida Beach",
+   "typ": "Hotel",
+   "lat": 30.402494,
+   "lon": -9.599429,
+   "sterne": 4.0,
+   "marke": "RIU",
+   "website": "https://www.riu.com/en/hotel/morocco/agadir/hotel-riu-tikida-beach/",
+   "adresse": "Rte de L'Oued Sous, 80000 Agadir",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 124,
+     "fuss": {
+      "m": 551,
+      "min": 7,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-r17510587",
+   "name": "Residence Intouriste",
+   "typ": "Hotel",
+   "lat": 30.412909,
+   "lon": -9.600594,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 302,
+     "fuss": {
+      "m": 568,
+      "min": 8,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11064062033",
+   "name": "Caribbean Village Agador",
+   "typ": "Hotel",
+   "lat": 30.410153,
+   "lon": -9.597629,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.caribbean-village-agador.com/",
+   "adresse": "Boulevard du 20 Août",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 466,
+     "fuss": {
+      "m": 576,
+      "min": 8,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w487162101",
+   "name": "Blue Sea Le Tivoli",
+   "typ": "Hotel",
+   "lat": 30.408117,
+   "lon": -9.596304,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 546,
+     "fuss": {
+      "m": 596,
+      "min": 8,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10114976010",
+   "name": "Suite Hotel Tilila",
+   "typ": "Hotel",
+   "lat": 30.422126,
+   "lon": -9.605306,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 377,
+     "fuss": {
+      "m": 601,
+      "min": 8,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2015683006",
+   "name": "Beach Albatros",
+   "typ": "Hotel",
+   "lat": 30.419537,
+   "lon": -9.603682,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 326,
+     "fuss": {
+      "m": 634,
+      "min": 8,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1834313771",
+   "name": "Hotel Mabrouk",
+   "typ": "Hotel",
+   "lat": 30.412984,
+   "lon": -9.598788,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 474,
+     "fuss": {
+      "m": 650,
+      "min": 9,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w405220138",
+   "name": "Hotel Anezi",
+   "typ": "Hotel",
+   "lat": 30.416745,
+   "lon": -9.601186,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenue Mohamed V, 80000 Agadir ⴰⴳⴰⴷⵉⵔ أگادير",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 403,
+     "fuss": {
+      "m": 688,
+      "min": 9,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1834313770",
+   "name": "Hotel Coralia Club Agadir La Kasbah",
+   "typ": "Hotel",
+   "lat": 30.411623,
+   "lon": -9.598106,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 470,
+     "fuss": {
+      "m": 689,
+      "min": 9,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6705366706",
+   "name": "Hotel Transatlantique",
+   "typ": "Hotel",
+   "lat": 30.414471,
+   "lon": -9.599006,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 497,
+     "fuss": {
+      "m": 742,
+      "min": 10,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w710531640",
+   "name": "Hotel les palmiers",
+   "typ": "Hotel",
+   "lat": 30.419012,
+   "lon": -9.599811,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 601,
+     "fuss": {
+      "m": 767,
+      "min": 10,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4715845629",
+   "name": "Hotel Petite Suede",
+   "typ": "Hotel",
+   "lat": 30.423181,
+   "lon": -9.603668,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 566,
+     "fuss": {
+      "m": 770,
+      "min": 10,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w710531639",
+   "name": "Hotel Résidence Louban",
+   "typ": "Hotel",
+   "lat": 30.419225,
+   "lon": -9.599596,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 629,
+     "fuss": {
+      "m": 794,
+      "min": 11,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n14319475507",
+   "name": "Hotel Sud Bahia",
+   "typ": "Hotel",
+   "lat": 30.422453,
+   "lon": -9.602739,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 576,
+     "fuss": {
+      "m": 837,
+      "min": 11,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5321934477",
+   "name": "Anezi Tower",
+   "typ": "Hotel",
+   "lat": 30.416926,
+   "lon": -9.600162,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 499,
+     "fuss": {
+      "m": 871,
+      "min": 12,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w419823715",
+   "name": "Résidence sacha",
+   "typ": "Hotel",
+   "lat": 30.41881,
+   "lon": -9.598883,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Place de la Jeunesse, 80000 Agadir ⴰⴳⴰⴷⵉⵔ أگادير",
+   "zimmer": "43",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 675,
+     "fuss": {
+      "m": 897,
+      "min": 12,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2080858900",
+   "name": "Hôtel Argana",
+   "typ": "Hotel",
+   "lat": 30.413432,
+   "lon": -9.598213,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 538,
+     "fuss": {
+      "m": 899,
+      "min": 12,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6432226323",
+   "name": "Residence Yasmina",
+   "typ": "Hotel",
+   "lat": 30.418691,
+   "lon": -9.598269,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 727,
+     "fuss": {
+      "m": 944,
+      "min": 13,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12444500804",
+   "name": "Kamal city center",
+   "typ": "Hotel",
+   "lat": 30.419613,
+   "lon": -9.598777,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 719,
+     "fuss": {
+      "m": 953,
+      "min": 13,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1834313769",
+   "name": "Hotel Adrar Sahara Agadir",
+   "typ": "Hotel",
+   "lat": 30.412555,
+   "lon": -9.597523,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 566,
+     "fuss": {
+      "m": 996,
+      "min": 13,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5337604422",
+   "name": "Assaka",
+   "typ": "Hotel",
+   "lat": 30.419157,
+   "lon": -9.598284,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 742,
+     "fuss": {
+      "m": 1022,
+      "min": 14,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13258284501",
+   "name": "Hotel Aferni",
+   "typ": "Hotel",
+   "lat": 30.424543,
+   "lon": -9.601552,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenue du Général Kettani",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 816,
+     "fuss": {
+      "m": 1044,
+      "min": 14,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w98436639",
+   "name": "Atlantic",
+   "typ": "Hotel",
+   "lat": 30.419352,
+   "lon": -9.597617,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.atlantichotelagadir.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 810,
+     "fuss": {
+      "m": 1056,
+      "min": 14,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w710678896",
+   "name": "Atlantic Palm Beach",
+   "typ": "Hotel",
+   "lat": 30.401634,
+   "lon": -9.591259,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 865,
+     "fuss": {
+      "m": 1063,
+      "min": 14,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1834313772",
+   "name": "Hotel Royal",
+   "typ": "Hotel",
+   "lat": 30.411986,
+   "lon": -9.596934,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 589,
+     "fuss": {
+      "m": 1143,
+      "min": 15,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6705366708",
+   "name": "Sahara Hotel",
+   "typ": "Hotel",
+   "lat": 30.411682,
+   "lon": -9.596233,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Avenue Mohamed V, 80000 Agadir",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 638,
+     "fuss": {
+      "m": 1189,
+      "min": 16,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w712628820",
+   "name": "Studiotel Afoud",
+   "typ": "Hotel",
+   "lat": 30.417683,
+   "lon": -9.595996,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 895,
+     "fuss": {
+      "m": 1230,
+      "min": 16,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w712279932",
+   "name": "Hotel Solman",
+   "typ": "Hotel",
+   "lat": 30.411706,
+   "lon": -9.591562,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1071,
+     "fuss": {
+      "m": 1271,
+      "min": 17,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1398485812",
+   "name": "New Farah Hotel",
+   "typ": "Hotel",
+   "lat": 30.417997,
+   "lon": -9.594811,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rue de la Foire, 80000 Agadir",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1013,
+     "fuss": {
+      "m": 1299,
+      "min": 17,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6442168991",
+   "name": "Appart Hotel Fleurie",
+   "typ": "Hotel",
+   "lat": 30.418312,
+   "lon": -9.594531,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1052,
+     "fuss": {
+      "m": 1343,
+      "min": 18,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1910170290",
+   "name": "Hotel Itrane",
+   "typ": "Hotel",
+   "lat": 30.422046,
+   "lon": -9.595888,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1093,
+     "fuss": {
+      "m": 1374,
+      "min": 18,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1596709463",
+   "name": "Residence Isni",
+   "typ": "Hotel",
+   "lat": 30.41828,
+   "lon": -9.594173,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1082,
+     "fuss": {
+      "m": 1409,
+      "min": 19,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1398492630",
+   "name": "Hotel Atlas",
+   "typ": "Hotel",
+   "lat": 30.421468,
+   "lon": -9.595184,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Agadir أكادير",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1119,
+     "fuss": {
+      "m": 1441,
+      "min": 19,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5331097221",
+   "name": "Hotel Tamri",
+   "typ": "Hotel",
+   "lat": 30.423446,
+   "lon": -9.595754,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1193,
+     "fuss": {
+      "m": 1460,
+      "min": 19,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4348299790",
+   "name": "Hotel Tiznine",
+   "typ": "Hotel",
+   "lat": 30.421633,
+   "lon": -9.595058,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1138,
+     "fuss": {
+      "m": 1463,
+      "min": 20,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5599243921",
+   "name": "Hotel Diaf",
+   "typ": "Hotel",
+   "lat": 30.423311,
+   "lon": -9.594079,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1315,
+     "fuss": {
+      "m": 1595,
+      "min": 21,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11653099008",
+   "name": "Hotel el Bahia",
+   "typ": "Hotel",
+   "lat": 30.423665,
+   "lon": -9.59314,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1412,
+     "fuss": {
+      "m": 1772,
+      "min": 24,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4494189493",
+   "name": "Hotel Sindibad",
+   "typ": "Hotel",
+   "lat": 30.424696,
+   "lon": -9.592979,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "http://hotel-Sindibad.hotels-Agadir.com",
+   "adresse": "Place Lahcen Oubrahim, Tamri, Talbojt 0, 80000",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1489,
+     "fuss": {
+      "m": 1784,
+      "min": 24,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4172654092",
+   "name": "Hotel Massa",
+   "typ": "Hotel",
+   "lat": 30.424663,
+   "lon": -9.592727,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1507,
+     "fuss": {
+      "m": 1797,
+      "min": 24,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2398447625",
+   "name": "Hotel Ait Laayoune",
+   "typ": "Hotel",
+   "lat": 30.425148,
+   "lon": -9.592822,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1531,
+     "fuss": {
+      "m": 1870,
+      "min": 25,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2398447626",
+   "name": "Hotel Excelsior",
+   "typ": "Hotel",
+   "lat": 30.425314,
+   "lon": -9.593087,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1522,
+     "fuss": {
+      "m": 1875,
+      "min": 25,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11653099015",
+   "name": "Hotel Canaria",
+   "typ": "Hotel",
+   "lat": 30.424427,
+   "lon": -9.592456,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1513,
+     "fuss": {
+      "m": 1949,
+      "min": 26,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2179659617",
+   "name": "Riad Les Chtis d'Agadir",
+   "typ": "Hotel",
+   "lat": 30.417117,
+   "lon": -9.588974,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.riadleschtisdagadir.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1503,
+     "fuss": {
+      "m": 1958,
+      "min": 26,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7021246785",
+   "name": "Agadirinou House",
+   "typ": "Hotel",
+   "lat": 30.422266,
+   "lon": -9.589995,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rue Tamagroute 23",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1609,
+     "fuss": {
+      "m": 2031,
+      "min": 27,
+      "ziel": "Plage d'Agadir شاطئ أكادير"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

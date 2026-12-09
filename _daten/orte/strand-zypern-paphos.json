@@ -1,0 +1,1500 @@
+{
+ "anker": {
+  "id": "zypern-paphos",
+  "nische": "strand",
+  "name": "Paphos",
+  "ort": "Zypern",
+  "ziel": "zypern",
+  "land": "Zypern"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 34.755,
+   "lon": 32.415,
+   "gefunden": true,
+   "lat_osm": 34.752338,
+   "lon_osm": 32.419637,
+   "ziele": [
+    [
+     34.752338,
+     32.419637
+    ],
+    [
+     34.752338,
+     32.419637
+    ],
+    [
+     34.747217,
+     32.423175
+    ],
+    [
+     34.770461,
+     32.408131
+    ],
+    [
+     34.765487,
+     32.407185
+    ],
+    [
+     34.748173,
+     32.423008
+    ],
+    [
+     34.741931,
+     32.429593
+    ],
+    [
+     34.750125,
+     32.421676
+    ],
+    [
+     34.75086,
+     32.420852
+    ],
+    [
+     34.768329,
+     32.405599
+    ],
+    [
+     34.746586,
+     32.423177
+    ],
+    [
+     34.76454,
+     32.407041
+    ],
+    [
+     34.741835,
+     32.429461
+    ],
+    [
+     34.771644,
+     32.40454
+    ],
+    [
+     34.747217,
+     32.423175
+    ],
+    [
+     34.769108,
+     32.404865
+    ],
+    [
+     34.76959,
+     32.404685
+    ],
+    [
+     34.741282,
+     32.430514
+    ],
+    [
+     34.76333,
+     32.406434
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "Faros Beach",
+    "Lighthouse Beach",
+    "",
+    "",
+    "SODAP Beach",
+    "SODAP Beach",
+    "Kefalos Beach",
+    "",
+    "Lighthouse Beach",
+    "",
+    "Elysium Beach",
+    "",
+    "Kefalos Beach",
+    "Kefalos Beach",
+    "",
+    "Lighthouse Beach"
+   ],
+   "strände": 11,
+   "osm_treffer": [
+    "Elysium Beach",
+    "Faros Beach",
+    "Kefalos Beach",
+    "Lighthouse Beach",
+    "SODAP Beach"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T14:01Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w1393266180",
+   "name": "Alexander the Great",
+   "typ": "Hotel",
+   "lat": 34.752232,
+   "lon": 32.420348,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 66,
+     "fuss": {
+      "m": 48,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1393266179",
+   "name": "Amavi Hotel",
+   "typ": "Hotel",
+   "lat": 34.750935,
+   "lon": 32.421817,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 89,
+     "fuss": {
+      "m": 57,
+      "min": 1,
+      "ziel": "SODAP Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1104083122",
+   "name": "Louis Ledra Beach Hotel",
+   "typ": "Hotel",
+   "lat": 34.742123,
+   "lon": 32.430709,
+   "sterne": 4.0,
+   "marke": "Louis Hotels",
+   "website": "https://louisledrabeach.com/",
+   "adresse": "Poseidonos Avenue, 8210 Geroskipou",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 95,
+     "fuss": {
+      "m": 67,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1393812589",
+   "name": "Amphora Resort",
+   "typ": "Hotel",
+   "lat": 34.747745,
+   "lon": 32.423932,
+   "sterne": null,
+   "marke": null,
+   "website": "https://theamphoraresort.com/",
+   "adresse": "Λεωφόρος Ποσειδώνος, 8042 Paphos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 91,
+     "fuss": {
+      "m": 97,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w581372492",
+   "name": "Amphora Hotel and Suites",
+   "typ": "Hotel",
+   "lat": 34.748447,
+   "lon": 32.424542,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Λεωφόρος Ποσειδώνος, 8042 Paphos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 143,
+     "fuss": {
+      "m": 159,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1104083125",
+   "name": "Athena Beach Hotel",
+   "typ": "Hotel",
+   "lat": 34.743324,
+   "lon": 32.429507,
+   "sterne": 4.0,
+   "marke": "Constantinou Bros Hotels",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 155,
+     "fuss": {
+      "m": 162,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w291656002",
+   "name": "Kefalos Beach Village",
+   "typ": "Hotel",
+   "lat": 34.769572,
+   "lon": 32.406263,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 138,
+     "fuss": {
+      "m": 184,
+      "min": 2,
+      "ziel": "Faros Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1334307901",
+   "name": "Elysium",
+   "typ": "Hotel",
+   "lat": 34.772135,
+   "lon": 32.40601,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.elysium-hotel.com/",
+   "adresse": "Vasilissis Verinikis 6, 8045",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 145,
+     "fuss": {
+      "m": 196,
+      "min": 3,
+      "ziel": "Elysium Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w13711509",
+   "name": "Aloe Hotel",
+   "typ": "Hotel",
+   "lat": 34.751375,
+   "lon": 32.423193,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 196,
+     "fuss": {
+      "m": 204,
+      "min": 3,
+      "ziel": "SODAP Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1212236404",
+   "name": "Kissos Hotel",
+   "typ": "Hotel",
+   "lat": 34.771204,
+   "lon": 32.408737,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 99,
+     "fuss": {
+      "m": 206,
+      "min": 3,
+      "ziel": "Faros Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1049729831",
+   "name": "Olympic Lagoon",
+   "typ": "Hotel",
+   "lat": 34.746636,
+   "lon": 32.425224,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Λεωφόρος Ποσειδώνος 8042",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 187,
+     "fuss": {
+      "m": 233,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1104083126",
+   "name": "Athena Royal Beach Hotel",
+   "typ": "Hotel",
+   "lat": 34.744145,
+   "lon": 32.427642,
+   "sterne": 4.0,
+   "marke": "Constantinou Bros Hotels",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 304,
+     "fuss": {
+      "m": 369,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1094967805",
+   "name": "Almyra",
+   "typ": "Hotel",
+   "lat": 34.754193,
+   "lon": 32.419006,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.almyra.com",
+   "adresse": "Λεωφόρος Ποσειδώνος 12, 8042 Paphos",
+   "zimmer": "187",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 214,
+     "fuss": {
+      "m": 381,
+      "min": 5
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w479290256",
+   "name": "King's Hotel",
+   "typ": "Hotel",
+   "lat": 34.769132,
+   "lon": 32.410857,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 290,
+     "fuss": {
+      "m": 401,
+      "min": 5,
+      "ziel": "Faros Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w479290280",
+   "name": "Tasmaria",
+   "typ": "Hotel",
+   "lat": 34.770729,
+   "lon": 32.411074,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 270,
+     "fuss": {
+      "m": 436,
+      "min": 6,
+      "ziel": "Faros Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n60210168",
+   "name": "Louis Imperial Beach",
+   "typ": "Hotel",
+   "lat": 34.744763,
+   "lon": 32.42684,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 391,
+     "fuss": {
+      "m": 518,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1393266181",
+   "name": "Annabelle",
+   "typ": "Hotel",
+   "lat": 34.755291,
+   "lon": 32.417496,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.annabelle.com.cy",
+   "adresse": "Λεωφόρος Ποσειδώνος 10, Paphos",
+   "zimmer": "244",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 382,
+     "fuss": {
+      "m": 542,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1161734424",
+   "name": "Anemi",
+   "typ": "Hotel",
+   "lat": 34.755948,
+   "lon": 32.419996,
+   "sterne": null,
+   "marke": null,
+   "website": "https://anemihotel.com",
+   "adresse": "Iasonos 1, 8041 Paphos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 403,
+     "fuss": {
+      "m": 553,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n60210241",
+   "name": "Roman",
+   "typ": "Hotel",
+   "lat": 34.764331,
+   "lon": 32.41173,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 429,
+     "fuss": {
+      "m": 577,
+      "min": 8,
+      "ziel": "Lighthouse Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w960093202",
+   "name": "Paphos Gardens",
+   "typ": "Hotel",
+   "lat": 34.753222,
+   "lon": 32.424637,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 434,
+     "fuss": {
+      "m": 582,
+      "min": 8,
+      "ziel": "SODAP Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12981847001",
+   "name": "Pandream Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 34.746102,
+   "lon": 32.428116,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.pandream.com/",
+   "adresse": "Poseidonos Avenue 56, CY 8041",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 454,
+     "fuss": {
+      "m": 612,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w631261403",
+   "name": "Dionysos",
+   "typ": "Hotel",
+   "lat": 34.756766,
+   "lon": 32.416813,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 556,
+     "fuss": {
+      "m": 632,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n60210190",
+   "name": "Avanti Hotel",
+   "typ": "Hotel",
+   "lat": 34.748233,
+   "lon": 32.427618,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 421,
+     "fuss": {
+      "m": 636,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n60210279",
+   "name": "Roman 2",
+   "typ": "Hotel",
+   "lat": 34.763733,
+   "lon": 32.412004,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 462,
+     "fuss": {
+      "m": 656,
+      "min": 9,
+      "ziel": "Lighthouse Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11250760637",
+   "name": "Valentina Appartments",
+   "typ": "Hotel",
+   "lat": 34.771712,
+   "lon": 32.413617,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Konstantinou Kavafi 12, 8046",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 520,
+     "fuss": {
+      "m": 659,
+      "min": 9,
+      "ziel": "Faros Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5562858835",
+   "name": "Kato Paphos Apartment",
+   "typ": "Hotel",
+   "lat": 34.75425,
+   "lon": 32.423893,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 443,
+     "fuss": {
+      "m": 702,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1428937377",
+   "name": "Kefalos Damon Hotel Apts",
+   "typ": "Hotel",
+   "lat": 34.768468,
+   "lon": 32.411365,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.damon.com.cy/",
+   "adresse": "Λεωφόρος Τάφων των Βασιλέων, 8061 Paphos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 369,
+     "fuss": {
+      "m": 706,
+      "min": 10,
+      "ziel": "Lighthouse Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n313516545",
+   "name": "Veronica",
+   "typ": "Hotel",
+   "lat": 34.749398,
+   "lon": 32.428277,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 500,
+     "fuss": {
+      "m": 716,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13649945067",
+   "name": "M Boutique Hotel Designed for Adults",
+   "typ": "Hotel",
+   "lat": 34.756497,
+   "lon": 32.414503,
+   "sterne": null,
+   "marke": null,
+   "website": "https://m-boutiquehotel.com",
+   "adresse": "Alkminis 3",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 659,
+     "fuss": {
+      "m": 749,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1305719150",
+   "name": "Apollonia Holiday Apartments",
+   "typ": "Hotel",
+   "lat": 34.757708,
+   "lon": 32.421851,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 630,
+     "fuss": {
+      "m": 783,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4786746121",
+   "name": "Daphne Hotel Pahos",
+   "typ": "Hotel",
+   "lat": 34.755528,
+   "lon": 32.413247,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 683,
+     "fuss": {
+      "m": 880,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3377051224",
+   "name": "Pyramos",
+   "typ": "Hotel",
+   "lat": 34.758115,
+   "lon": 32.415185,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://pyramos-hotel.com/",
+   "adresse": "Agias Anastasias 4, 8041 Paphos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 760,
+     "fuss": {
+      "m": 896,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6552864187",
+   "name": "Pafhos inn",
+   "typ": "Hostel",
+   "lat": 34.758682,
+   "lon": 32.417035,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 744,
+     "fuss": {
+      "m": 923,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n60209754",
+   "name": "Porto Paphos",
+   "typ": "Hotel",
+   "lat": 34.756518,
+   "lon": 32.412781,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 780,
+     "fuss": {
+      "m": 928,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w519389076",
+   "name": "Past or Trail Paphos",
+   "typ": "Hostel",
+   "lat": 34.758609,
+   "lon": 32.417336,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Tefkrou 3, Πάφος",
+   "zimmer": "20",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 728,
+     "fuss": {
+      "m": 929,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5090174921",
+   "name": "Trip Yardl Paphos",
+   "typ": "Hostel",
+   "lat": 34.758675,
+   "lon": 32.417368,
+   "sterne": null,
+   "marke": null,
+   "website": "http://tripyardhostel.com",
+   "adresse": "Tefkrou 3, Paphos",
+   "zimmer": "20",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 734,
+     "fuss": {
+      "m": 929,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1529186191",
+   "name": "Avanti Village",
+   "typ": "Hotel",
+   "lat": 34.748678,
+   "lon": 32.430458,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 683,
+     "fuss": {
+      "m": 961,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w146170250",
+   "name": "Nereus",
+   "typ": "Hotel",
+   "lat": 34.759185,
+   "lon": 32.41734,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 790,
+     "fuss": {
+      "m": 979,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w27859147",
+   "name": "Pafias Afroditis House",
+   "typ": "Pension",
+   "lat": 34.758737,
+   "lon": 32.414057,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Pafias Afroditis 16",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 864,
+     "fuss": {
+      "m": 1052,
+      "min": 14
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4200385202",
+   "name": "Sofianna Resort & Spa",
+   "typ": "Hotel",
+   "lat": 34.75939,
+   "lon": 32.41589,
+   "sterne": 4.0,
+   "marke": "Louis Hotels",
+   "website": "https://sofianna.com/",
+   "adresse": "Agamemnonos 9, 8041 Kato Paphos",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 856,
+     "fuss": {
+      "m": 1127,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w631231843",
+   "name": "Pagona Apartments",
+   "typ": "Hotel",
+   "lat": 34.759919,
+   "lon": 32.420401,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 846,
+     "fuss": {
+      "m": 1142,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4294614491",
+   "name": "Paphesia",
+   "typ": "Hotel",
+   "lat": 34.761147,
+   "lon": 32.420936,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 987,
+     "fuss": {
+      "m": 1254,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1252600205",
+   "name": "Mayfair Gardens Hotel",
+   "typ": "Hotel",
+   "lat": 34.765923,
+   "lon": 32.417613,
+   "sterne": null,
+   "marke": null,
+   "website": "https://mayfairhotel.com.cy/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 954,
+     "fuss": {
+      "m": 1300,
+      "min": 17,
+      "ziel": "Lighthouse Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1257613126",
+   "name": "King Jason Paphos",
+   "typ": "Hotel",
+   "lat": 34.762018,
+   "lon": 32.420154,
+   "sterne": 4.0,
+   "marke": "Louis Hotels",
+   "website": "https://kingjasonpaphos.com",
+   "adresse": "A. Pentadaktylou, 8103 Paphos",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1077,
+     "fuss": {
+      "m": 1504,
+      "min": 20,
+      "ziel": "Lighthouse Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10060883617",
+   "name": "Paphos4UClub",
+   "typ": "Pension",
+   "lat": 34.769418,
+   "lon": 32.420649,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Anapauseos A102, 0000",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1149,
+     "fuss": {
+      "m": 1669,
+      "min": 22,
+      "ziel": "Faros Beach"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5006082621",
+   "name": "Aristo Universe 2",
+   "typ": "Pension",
+   "lat": 34.76475,
+   "lon": 32.42784,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1570,
+     "fuss": {
+      "m": 1811,
+      "min": 24
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11690176284",
+   "name": "Elysia Park Sea View Deluxe",
+   "typ": "Pension",
+   "lat": 34.76278,
+   "lon": 32.427784,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Sotiraki Markidi 11, 8036 Paphos",
+   "zimmer": "1",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1379,
+     "fuss": {
+      "m": 1820,
+      "min": 24
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13307667970",
+   "name": "Elysia Park Reception",
+   "typ": "Hotel",
+   "lat": 34.762707,
+   "lon": 32.428999,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1436,
+     "fuss": {
+      "m": 1957,
+      "min": 26
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13584327745",
+   "name": "Aphrodite Gardens",
+   "typ": "Hotel",
+   "lat": 34.759436,
+   "lon": 32.430833,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.leptosestates.com/project/aphrodite-gardens/",
+   "adresse": "Agiou Panaretou Street",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1292,
+     "fuss": {
+      "m": 2040,
+      "min": 27
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4837358321",
+   "name": "Iris Sea View",
+   "typ": "Motel",
+   "lat": 34.764152,
+   "lon": 32.430732,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Solomou Solomou 7",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:01Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1659,
+     "fuss": {
+      "m": 2176,
+      "min": 29
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

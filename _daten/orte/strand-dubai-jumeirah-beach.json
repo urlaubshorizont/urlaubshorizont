@@ -1,0 +1,1430 @@
+{
+ "anker": {
+  "id": "dubai-jumeirah-beach",
+  "nische": "strand",
+  "name": "Jumeirah Beach Residence",
+  "ort": "Dubai",
+  "ziel": "dubai",
+  "land": "Vereinigte Arabische Emirate"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 25.078,
+   "lon": 55.133,
+   "gefunden": true,
+   "lat_osm": 25.078295,
+   "lon_osm": 55.132269,
+   "ziele": [
+    [
+     25.084363,
+     55.13806
+    ],
+    [
+     25.080682,
+     55.134391
+    ],
+    [
+     25.081617,
+     55.134686
+    ],
+    [
+     25.074495,
+     55.128361
+    ],
+    [
+     25.083664,
+     55.136239
+    ],
+    [
+     25.073713,
+     55.127588
+    ],
+    [
+     25.087129,
+     55.138641
+    ],
+    [
+     25.075213,
+     55.129078
+    ],
+    [
+     25.082342,
+     55.135425
+    ],
+    [
+     25.077489,
+     55.131722
+    ],
+    [
+     25.075918,
+     55.130046
+    ],
+    [
+     25.092259,
+     55.145608
+    ],
+    [
+     25.073038,
+     55.126915
+    ],
+    [
+     25.076829,
+     55.130668
+    ],
+    [
+     25.093003,
+     55.146239
+    ],
+    [
+     25.078295,
+     55.132269
+    ],
+    [
+     25.079155,
+     55.132764
+    ],
+    [
+     25.08558,
+     55.137459
+    ],
+    [
+     25.070777,
+     55.124071
+    ],
+    [
+     25.083606,
+     55.121061
+    ],
+    [
+     25.083606,
+     55.121061
+    ],
+    [
+     25.092788,
+     55.144783
+    ],
+    [
+     25.086474,
+     55.137853
+    ]
+   ],
+   "ziel_namen": [
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "Marina Beach Dubai",
+    "",
+    "",
+    "",
+    "",
+    "Marina Beach Dubai"
+   ],
+   "strände": 13,
+   "osm_treffer": [
+    "Marina Beach Dubai",
+    "Yacht Rental Dubai Marina"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-09T15:20Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w532574148",
+   "name": "DoubleTree by Hilton Hotel Dubai - Jumeirah Beach",
+   "typ": "Hotel",
+   "lat": 25.072504,
+   "lon": 55.127965,
+   "sterne": 4.0,
+   "marke": "DoubleTree",
+   "website": "https://www.hilton.com/en/hotels/dxbthdi-doubletree-dubai-jumeirah-beach/",
+   "adresse": "شارع الممشى, Jumeirah Beach, Dubai",
+   "zimmer": "109",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 121,
+     "fuss": {
+      "m": 132,
+      "min": 2,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5602910622",
+   "name": "Rixos Premium Dubai",
+   "typ": "Hotel",
+   "lat": 25.080085,
+   "lon": 55.135893,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://allinclusive-collection.com/en/hotel/rixos-premium-dubai-jbr",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 165,
+     "fuss": {
+      "m": 223,
+      "min": 3,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w141041881",
+   "name": "Hotel The Ritz-Carlton",
+   "typ": "Hotel",
+   "lat": 25.08288,
+   "lon": 55.13798,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Dubai Marina Mall exit, Jumeirah Beach, Dubai",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 165,
+     "fuss": {
+      "m": 232,
+      "min": 3,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w196657176",
+   "name": "Blue Beach Tower",
+   "typ": "Hotel",
+   "lat": 25.079616,
+   "lon": 55.136643,
+   "sterne": null,
+   "marke": "AZCO Holiday Homes",
+   "website": "https://www.bluebeachtower.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 256,
+     "fuss": {
+      "m": 283,
+      "min": 4,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4562434890",
+   "name": "Amwaj Rotana",
+   "typ": "Hotel",
+   "lat": 25.073745,
+   "lon": 55.13062,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 225,
+     "fuss": {
+      "m": 294,
+      "min": 4,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12480115864",
+   "name": "Hotel Le Royal Méridien Beach Resort & Spa",
+   "typ": "Hotel",
+   "lat": 25.084287,
+   "lon": 55.140432,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": "دبي",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 239,
+     "fuss": {
+      "m": 316,
+      "min": 4,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1155036334",
+   "name": "Mövenpick Hotel Jumeirah Beach",
+   "typ": "Hotel",
+   "lat": 25.08039,
+   "lon": 55.136785,
+   "sterne": 4.5,
+   "marke": "Mövenpick",
+   "website": "http://www.moevenpick-hotels.com/en/pub/hotels_resorts/worldmap/jumeirah_beach/welcome.cfm",
+   "adresse": "دبي",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 243,
+     "fuss": {
+      "m": 318,
+      "min": 4,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12483747948",
+   "name": "Hotel Rotana Amwaj Jumeirah Beach",
+   "typ": "Hotel",
+   "lat": 25.073446,
+   "lon": 55.130651,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "King Salman bin Abdulaziz Al Saud Street",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 252,
+     "fuss": {
+      "m": 319,
+      "min": 4,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w47499184",
+   "name": "Sheraton Jumeirah Beach Resort",
+   "typ": "Hotel",
+   "lat": 25.073231,
+   "lon": 55.128867,
+   "sterne": null,
+   "marke": "Sheraton",
+   "website": null,
+   "adresse": "Al Mamsha Street, Jumeirah Beach, Dubai",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 140,
+     "fuss": {
+      "m": 327,
+      "min": 4,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w196177272",
+   "name": "JA Ocean View",
+   "typ": "Hotel",
+   "lat": 25.073097,
+   "lon": 55.130298,
+   "sterne": null,
+   "marke": "JA hotels",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 249,
+     "fuss": {
+      "m": 334,
+      "min": 4,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w532586678",
+   "name": "Al Fattan Crystal Tower B",
+   "typ": "Hotel",
+   "lat": 25.080549,
+   "lon": 55.135576,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 120,
+     "fuss": {
+      "m": 342,
+      "min": 5,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11964735372",
+   "name": "jbrrrrr",
+   "typ": "Hotel",
+   "lat": 25.076306,
+   "lon": 55.132077,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 136,
+     "fuss": {
+      "m": 343,
+      "min": 5,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w196657163",
+   "name": "Hilton Dubai The Walk",
+   "typ": "Hotel",
+   "lat": 25.078115,
+   "lon": 55.134997,
+   "sterne": null,
+   "marke": "Hilton",
+   "website": "https://www.hilton.com/en/hotels/dxbbrhi-hilton-dubai-the-walk/",
+   "adresse": "Tower B, The Walk, Jumeirah Beach Residence, دبي",
+   "zimmer": "362",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 253,
+     "fuss": {
+      "m": 352,
+      "min": 5,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12480523566",
+   "name": "Five Luxe",
+   "typ": "Hotel",
+   "lat": 25.08089,
+   "lon": 55.136774,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://luxejbr.fivehotelsandresorts.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 211,
+     "fuss": {
+      "m": 359,
+      "min": 5,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10312804709",
+   "name": "York Bck packers",
+   "typ": "Hostel",
+   "lat": 25.076113,
+   "lon": 55.132802,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.booking.com/Share-35HO2F",
+   "adresse": "Jumeirah Beach Residence",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 402,
+      "min": 5,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w47808238",
+   "name": "Sofitel Dubai Jumeirah Beach",
+   "typ": "Hotel",
+   "lat": 25.075294,
+   "lon": 55.132219,
+   "sterne": null,
+   "marke": "Sofitel",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 230,
+     "fuss": {
+      "m": 435,
+      "min": 6,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w196657219",
+   "name": "Sheraton The Walk, Dubai",
+   "typ": "Hotel",
+   "lat": 25.077654,
+   "lon": 55.135887,
+   "sterne": 4.0,
+   "marke": "Sheraton",
+   "website": "https://www.marriott.com/en-us/hotels/dxbsj-sheraton-the-walk-dubai/",
+   "adresse": "شارع الملك سلمان بن عبدالعزيز آل سعود",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 356,
+     "fuss": {
+      "m": 457,
+      "min": 6,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7139516573",
+   "name": "Caesars Resort Bluewaters Dubai",
+   "typ": "Hotel",
+   "lat": 25.082089,
+   "lon": 55.12162,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.caesars.com/dubai/caesars-resort",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 178,
+     "fuss": {
+      "m": 462,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11599910670",
+   "name": "Berloga Capsule Hostel",
+   "typ": "Hostel",
+   "lat": 25.080495,
+   "lon": 55.137199,
+   "sterne": null,
+   "marke": null,
+   "website": "https://berlogadubai.com/",
+   "adresse": "شارع JBR 4",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 272,
+     "fuss": {
+      "m": 468,
+      "min": 6,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4424334496",
+   "name": "Park Island Apartments",
+   "typ": "Pension",
+   "lat": 25.082077,
+   "lon": 55.141938,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.emaar.com/en/what-we-do/communities/uae/dubai-marina/park-island.aspx",
+   "adresse": "JBR Rd",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 466,
+     "fuss": {
+      "m": 478,
+      "min": 6,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w532610109",
+   "name": "Rove Dubai Marina",
+   "typ": "Hotel",
+   "lat": 25.069315,
+   "lon": 55.128014,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 429,
+     "fuss": {
+      "m": 541,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12480115865",
+   "name": "Hotel Habtoor Grand Resort & Spa",
+   "typ": "Hotel",
+   "lat": 25.08591,
+   "lon": 55.141294,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "http://grandjumeirah.habtoorhotels.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 300,
+     "fuss": {
+      "m": 552,
+      "min": 7,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w532610110",
+   "name": "The First Collection Marina, Dubai, a Tribute Portfolio Hotel",
+   "typ": "Hotel",
+   "lat": 25.068926,
+   "lon": 55.128456,
+   "sterne": 4.0,
+   "marke": "Tribute Portfolio",
+   "website": "https://www.marriott.com/en-us/hotels/dxbmt-the-first-collection-marina-dubai-a-tribute-portfolio-hotel/overview/",
+   "adresse": "Al Seba Street 394, 215373 Dubai",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 483,
+     "fuss": {
+      "m": 569,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w110407479",
+   "name": "Dubai Marriott Harbour Hotel & Suites",
+   "typ": "Hotel",
+   "lat": 25.087929,
+   "lon": 55.145994,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Al Sufouh Road, دبي",
+   "zimmer": "232",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 483,
+     "fuss": {
+      "m": 587,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6216091785",
+   "name": "At The Top Hostel",
+   "typ": "Hostel",
+   "lat": 25.089631,
+   "lon": 55.147782,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Elite Residence Tower",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 365,
+     "fuss": {
+      "m": 594,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7011003685",
+   "name": "Ramada Hotel & Suites by Wyndham JBR",
+   "typ": "Hotel",
+   "lat": 25.072197,
+   "lon": 55.129618,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 265,
+     "fuss": {
+      "m": 608,
+      "min": 8,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11599910669",
+   "name": "Hawana hostel",
+   "typ": "Hostel",
+   "lat": 25.088717,
+   "lon": 55.148101,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Marina Walk",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 467,
+     "fuss": {
+      "m": 670,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w279159302",
+   "name": "Intercontinental Tower",
+   "typ": "Hotel",
+   "lat": 25.079103,
+   "lon": 55.138067,
+   "sterne": null,
+   "marke": "InterContinental",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 410,
+     "fuss": {
+      "m": 703,
+      "min": 9,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n718402785",
+   "name": "Dusit",
+   "typ": "Hotel",
+   "lat": 25.082986,
+   "lon": 55.144389,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 656,
+     "fuss": {
+      "m": 818,
+      "min": 11,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w100959727",
+   "name": "Radisson BLU Residence",
+   "typ": "Hotel",
+   "lat": 25.078412,
+   "lon": 55.143132,
+   "sterne": null,
+   "marke": "Radisson Blu",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 836,
+     "fuss": {
+      "m": 867,
+      "min": 12,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n659838912",
+   "name": "Grosvenor House Hotel",
+   "typ": "Hotel",
+   "lat": 25.085225,
+   "lon": 55.143718,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.grosvenorhouse-dubai.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 553,
+     "fuss": {
+      "m": 869,
+      "min": 12,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w196657171",
+   "name": "City Premiere Marina Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 25.079548,
+   "lon": 55.143019,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 732,
+     "fuss": {
+      "m": 926,
+      "min": 12,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w532610129",
+   "name": "Crowne Plaza Dubai Marina",
+   "typ": "Hotel",
+   "lat": 25.075374,
+   "lon": 55.138992,
+   "sterne": null,
+   "marke": "Crowne Plaza",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 750,
+     "fuss": {
+      "m": 937,
+      "min": 12,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6202148485",
+   "name": "Marina Dream",
+   "typ": "Hostel",
+   "lat": 25.070507,
+   "lon": 55.135801,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "al Maya / Marsa street, 9th floor 904",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 835,
+     "fuss": {
+      "m": 1009,
+      "min": 13,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w532610117",
+   "name": "Stella Di Mare Dubai Marina",
+   "typ": "Hotel",
+   "lat": 25.068742,
+   "lon": 55.133964,
+   "sterne": null,
+   "marke": "Stella Di Mare",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 847,
+     "fuss": {
+      "m": 1023,
+      "min": 14,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8491501243",
+   "name": "Orra Harbour Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 25.079056,
+   "lon": 55.141215,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 670,
+     "fuss": {
+      "m": 1030,
+      "min": 14,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w759851021",
+   "name": "Marina View Hotel Apartments",
+   "typ": "Hotel",
+   "lat": 25.079382,
+   "lon": 55.144177,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.marinaviewhotel.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 828,
+     "fuss": {
+      "m": 1053,
+      "min": 14,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w196657158",
+   "name": "La Verda Suites and Villas Dubai Marina",
+   "typ": "Hotel",
+   "lat": 25.080128,
+   "lon": 55.143147,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 696,
+     "fuss": {
+      "m": 1065,
+      "min": 14,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w532610125",
+   "name": "Millennium Place Marina",
+   "typ": "Hotel",
+   "lat": 25.070922,
+   "lon": 55.136316,
+   "sterne": null,
+   "marke": "Millennium",
+   "website": null,
+   "adresse": "Al Hubob Street 13",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 841,
+     "fuss": {
+      "m": 1093,
+      "min": 15,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w532610131",
+   "name": "JW Marriott Hotel Marina",
+   "typ": "Hotel",
+   "lat": 25.077442,
+   "lon": 55.140156,
+   "sterne": 5.0,
+   "marke": "JW Marriott",
+   "website": "https://www.marriott.com/en-us/hotels/dxbjm-jw-marriott-hotel-marina/",
+   "adresse": "Dubai",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 683,
+     "fuss": {
+      "m": 1141,
+      "min": 15,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12853671601",
+   "name": "Vida Marina",
+   "typ": "Hotel",
+   "lat": 25.072418,
+   "lon": 55.136047,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 713,
+     "fuss": {
+      "m": 1215,
+      "min": 16,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w320161106",
+   "name": "Marina Hotel Appartments",
+   "typ": "Hotel",
+   "lat": 25.081986,
+   "lon": 55.145618,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 806,
+     "fuss": {
+      "m": 1227,
+      "min": 16,
+      "ziel": "Marina Beach Dubai"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1982736076",
+   "name": "Oaks Liwa Heights",
+   "typ": "Hotel",
+   "lat": 25.077214,
+   "lon": 55.150467,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1481,
+     "fuss": {
+      "m": 4561,
+      "min": 61
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w243996075",
+   "name": "Pullman Jumeirah Lake Towers",
+   "typ": "Hotel",
+   "lat": 25.079836,
+   "lon": 55.149931,
+   "sterne": 5.0,
+   "marke": "Pullman",
+   "website": null,
+   "adresse": null,
+   "zimmer": "354",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1297,
+     "fuss": {
+      "m": 4899,
+      "min": 65
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6624684703",
+   "name": "Armada Bluebay Hotel",
+   "typ": "Hotel",
+   "lat": 25.074925,
+   "lon": 55.145447,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1284,
+     "fuss": {
+      "m": 5496,
+      "min": 73
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2057599651",
+   "name": "Mövenpick Hotel Jumeirah Lakes Towers",
+   "typ": "Hotel",
+   "lat": 25.065883,
+   "lon": 55.138132,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1373,
+     "fuss": {
+      "m": 6938,
+      "min": 92
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

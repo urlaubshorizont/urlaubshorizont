@@ -443,33 +443,6 @@
    ]
   },
   {
-   "id": "osm-w703255234",
-   "name": "Хотел Ривиера Бийч II",
-   "typ": "Hotel",
-   "lat": 43.270677,
-   "lon": 28.038786,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-08T15:42Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 45,
-     "fuss": {
-      "m": 48,
-      "min": 1
-     },
-     "auto": null
-    }
-   ]
-  },
-  {
    "id": "osm-w262020659",
    "name": "Bonita",
    "typ": "Hotel",
@@ -490,33 +463,6 @@
      "luftlinie_m": 67,
      "fuss": {
       "m": 58,
-      "min": 1
-     },
-     "auto": null
-    }
-   ]
-  },
-  {
-   "id": "osm-w703255235",
-   "name": "Хотел Ривиера Бийч I",
-   "typ": "Hotel",
-   "lat": 43.272109,
-   "lon": 28.039236,
-   "sterne": null,
-   "marke": null,
-   "website": null,
-   "adresse": null,
-   "zimmer": null,
-   "rollstuhl": null,
-   "hunde": null,
-   "quelle": "OpenStreetMap",
-   "abruf": "2026-12-08T15:42Z",
-   "programme": [],
-   "wege": [
-    {
-     "luftlinie_m": 60,
-     "fuss": {
-      "m": 59,
       "min": 1
      },
      "auto": null

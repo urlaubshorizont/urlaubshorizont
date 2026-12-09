@@ -186,13 +186,43 @@ def hotels_holen(punkte, radius):
 LATEIN = re.compile(r"[A-Za-zÀ-ɏ]")
 
 
+FREMD = re.compile(r"[Ͱ-ϿЀ-ӿ֐-ۿݐ-ݿࢠ-ࣿﭐ-﻿]+")
+
+
+# Griechische und kyrillische Buchstaben, die in lateinischen Namen als Ersatz auftauchen („Eλia“, „Mahmоud“)
+GLEICH = str.maketrans("ΑΒΕΖΗΙΚΜΝΟΡΤΥΧαεικνορτυχλАВЕКМНОРСТХаеорсухіј", "ABEZHIKMNOPTYXaeikvoptuxlABEKMHOPCTXaeopcyxij")
+
+
+def nur_latein(v):
+    """Gemischte Namen: einzelne Ersatzbuchstaben in lateinischen Wörtern angleichen, Wörter ganz in fremder
+    Schrift entfernen. Bleibt kein lesbares Wort übrig, leer zurückgeben (dann greift die nächste Namensvariante)."""
+    if not FREMD.search(v):
+        return v
+    woerter = []
+    for w in v.split():
+        if LATEIN.search(w):
+            w = w.translate(GLEICH)
+            if FREMD.search(w):
+                w = FREMD.sub("", w)
+        else:
+            w = FREMD.sub("", w)
+        if w:
+            woerter.append(w)
+    v = " ".join(woerter)
+    v = re.sub(r"\(\s*\)", "", v)
+    if re.fullmatch(r"\(([^()]*)\)(.*)", v):          # „(Chaika Beach) / Metropol“
+        v = re.sub(r"^\(([^()]*)\)", lambda t: t.group(1), v)
+    v = re.sub(r"\s{2,}", " ", v).strip(" -/|,")
+    return v if re.search(r"[A-Za-zÀ-ɏ]{3,}", v) else ""
+
+
 def lesbarer_name(t):
     """Name in lateinischer Schrift: arabische, kyrillische oder griechische Namen sind für Leser
     der Seite nicht nutzbar. Dann deutsche, englische oder internationale Variante nehmen."""
     for k in ("name", "name:de", "name:en", "int_name", "name:latin", "name:fr", "name:it", "name:es"):
         v = (t.get(k) or "").strip()
-        if v and LATEIN.search(v):
-            return v
+        if v and LATEIN.search(v) and len(LATEIN.findall(nur_latein(v))) >= 3:   # „M“, „Kr“: kein nutzbarer Name
+            return nur_latein(v)
     return ""
 
 

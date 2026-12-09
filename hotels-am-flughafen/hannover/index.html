@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="de">
+<head>
+<script>(function(){var ID="GTM-WSHGZLHQ",K="uh_einwilligung";
+function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+function set(v){try{localStorage.setItem(K,v)}catch(e){}}
+function laden(){if(window.__uhGtm)return;window.__uhGtm=1;window.dataLayer=window.dataLayer||[];
+window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());
+var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id="+ID;document.head.appendChild(s);}
+function loeschen(){document.cookie.split(";").forEach(function(c){var n=c.split("=")[0].trim();
+if(/^(_ga|_gid|_gat|_gcl)/.test(n)){var h=location.hostname.replace(/^www\./,"");
+["","; domain="+h,"; domain=."+h].forEach(function(d){document.cookie=n+"=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/"+d;});}});}
+if(get()==="ja")laden();
+document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("consent");if(!b)return;
+var v=get();if(v!=="ja"&&v!=="nein")b.hidden=false;
+b.querySelector(".ja").addEventListener("click",function(){set("ja");b.hidden=true;laden();});
+b.querySelector(".nein").addEventListener("click",function(){var vorher=get();set("nein");b.hidden=true;
+if(vorher==="ja"){loeschen();location.reload();}});
+document.querySelectorAll("[data-einwilligung]").forEach(function(x){x.addEventListener("click",function(){b.hidden=false;b.querySelector(".ja").focus();});});
+});})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotels am Flughafen Hannover: Entfernung, Shuttle und Parken | Urlaubsweiser</title>
+<meta name="description" content="44 Unterkünfte nahe Flughafen Hannover im Vergleich: berechnete Geh- und Fahrzeit, Lage auf der Karte, nächstes Hotel: Maritim Airport Hotel Hannover.">
+
+<link rel="canonical" href="https://urlaubsweiser.de/hotels-am-flughafen/hannover/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Urlaubsweiser">
+<meta property="og:title" content="Hotels am Flughafen Hannover: Entfernung, Shuttle und Parken | Urlaubsweiser">
+<meta property="og:description" content="44 Unterkünfte nahe Flughafen Hannover im Vergleich: berechnete Geh- und Fahrzeit, Lage auf der Karte, nächstes Hotel: Maritim Airport Hotel Hannover.">
+<meta property="og:url" content="https://urlaubsweiser.de/hotels-am-flughafen/hannover/">
+<meta property="og:locale" content="de_DE">
+
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="theme-color" content="#0F2D3F">
+<style>
+/* Urlaubsweiser: Systemschrift, blauer Kopf, Boxen mit Icon je Anlass, Linien in Tabellen.
+   Farben aus dem Logo: Tiefsee-Tinte, Seegras, Leuchtfeuer-Magenta (nur für Buchungslinks). */
+:root {
+  --bg: #fff;
+  --ink: #1d2730;
+  --muted: #5b6770;
+  --line: #d9dfe3;
+  --soft: #f2f4f5;
+  --head: #0F2D3F;
+  --link: #1a5e8a;
+  --sea: #2C6966;
+  --book: #A8235F;
+  --sun: #E0679B;
+  --akzent: var(--sea);
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --wrap: 68rem;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.55 var(--font); }
+/* Links ohne Unterstreichung: im Fließtext blau und halbfett, beim Zeigen hell hinterlegt */
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--head); }
+main :is(p, li, dd, td, figcaption) a { font-weight: 600; }
+.crumbs a { font-weight: 400; }
+main a:not(.btn, .btn-2, .buchen):hover { background: #e3eef5; box-shadow: 0 0 0 .15em #e3eef5; border-radius: 2px; }
+.band.mit-bild a:hover, .band.hero a:hover { background: none; box-shadow: none; color: #fff; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff; padding: .5rem 1rem; z-index: 10; }
+.skip:focus { left: 1rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+body.n-flughafen, .n-flughafen { --akzent: #2F6FA3; }
+body.n-kreuzfahrt, .n-kreuzfahrt { --akzent: #2C6966; }
+body.n-event, .n-event { --akzent: #B5485F; }
+
+h1, h2, h3 { line-height: 1.2; margin: 0 0 .5em; font-weight: 700; letter-spacing: -.01em; }
+h1 { font-size: 2rem; letter-spacing: -.02em; }
+h2 { font-size: 1.35rem; }
+h3 { font-size: 1.1rem; }
+p { margin: 0 0 1em; }
+.lead { font-size: 1.125rem; max-width: 60ch; }
+.note { color: var(--muted); font-size: .9rem; max-width: 70ch; }
+.mono { font-variant-numeric: tabular-nums; }
+
+header.site, footer.site .innen, main > section:not(.band), .band > .innen { width: min(100% - 2rem, var(--wrap)); margin-inline: auto; }
+
+/* Kopf */
+.kopfleiste { background: var(--head); }
+header.site { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .8rem 0; }
+.brand { display: block; line-height: 0; }
+.brand img { height: 4.5rem; width: auto; }
+@media (max-width: 40rem) { .brand img { height: 3.4rem; } }
+header.site nav { display: flex; gap: 1.4rem; flex-wrap: wrap; font-size: .95rem; }
+header.site nav a { color: #dfe8ed; text-decoration: none; padding: .25rem 0; }
+header.site nav a:hover { color: #fff; }
+header.site nav a[aria-current] { color: #fff; box-shadow: inset 0 -2px 0 var(--sun); }
+
+main > section { margin-top: 2.5rem; }
+main > section:first-child { margin-top: 1.5rem; }
+main > section.band:first-child { margin-top: 0; }
+
+/* Farbige Bänder */
+.band.hero { background: var(--head); color: #fff; padding: 2.75rem 0 5.5rem; }
+.hero h1 { font-size: clamp(1.9rem, 4.2vw, 2.9rem); max-width: 24ch; line-height: 1.12; }
+.hero .lead { color: #c5d3db; max-width: 56ch; margin-bottom: 0; }
+.band.kopf { background: color-mix(in srgb, var(--akzent) 10%, #fff); border-bottom: 1px solid color-mix(in srgb, var(--akzent) 25%, #fff); padding: 1.25rem 0 1.1rem; }
+.kopf .titel { display: flex; align-items: center; gap: .8rem; }
+.kopf h1 { margin: 0; }
+.kopf .stand, .kopf .lead { margin: .6rem 0 0; }
+.symbol { width: 2.6rem; height: 2.6rem; padding: .5rem; flex: none; border-radius: 50%; background: var(--akzent); color: #fff; }
+.section-head { display: flex; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; flex-wrap: wrap; }
+.section-head h2 { margin: 0 0 .4rem; }
+.section-head .note { margin: 0 0 .4rem; }
+
+/* Startseite: Anlass-Boxen, ragen in den blauen Kopf hinein */
+main > section.start { margin-top: -3.5rem; position: relative; z-index: 5; }
+main > section.start.nah { margin-top: 1.75rem; }
+.zweispaltig { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 0 2.5rem; }
+.zweispaltig h2 { margin-top: 0; }
+.anlaesse { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 1.25rem; }
+.anlass { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1.25rem 1.35rem 1.1rem; box-shadow: 0 1px 2px rgba(15,45,63,.06), 0 4px 14px rgba(15,45,63,.07); }
+.anlass-kopf { display: flex; align-items: center; gap: .75rem; margin-bottom: .6rem; }
+.anlass h2 { font-size: 1.2rem; margin: 0; }
+.anlass h2 a { color: var(--ink); text-decoration: none; }
+.anlass h2 a:hover { color: var(--akzent); background: none; box-shadow: none; }
+.anlass > p { color: var(--muted); font-size: .95rem; margin-bottom: .9rem; }
+.anlass .orte { margin-top: auto; }
+.anlass .orte li:last-child { border-bottom: 0; }
+.anlass .alle { margin-top: .6rem; font-weight: 600; font-size: .95rem; color: var(--akzent); }
+.anlass.leise { background: var(--soft); box-shadow: none; }
+.anlass.leise .symbol { background: #9aa6ae; }
+.anlass .bald { margin: auto 0 0; color: var(--muted); font-size: .9rem; font-style: italic; }
+body.n-wellness, .n-wellness { --akzent: #7A5C99; }
+body.n-hund, .n-hund { --akzent: #9A6B2F; }
+body.n-strand, .n-strand { --akzent: #1F7FA0; }
+body.n-reisezeit, .n-reisezeit { --akzent: #C0612B; }
+.tabelle { overflow-x: auto; }
+table.klima td { white-space: nowrap; }
+table.klima th small { display: block; color: var(--muted); font-weight: 400; font-size: .85rem; }
+.monate { display: flex; flex-wrap: wrap; gap: .3rem .8rem; }
+.monate a[aria-current] { font-weight: 700; text-decoration: none; color: var(--ink, inherit); }
+
+/* Ortsliste (Start und Übersicht) */
+.orte { list-style: none; margin: .5rem 0 0; padding: 0; border-top: 1px solid var(--line); }
+.orte li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 1rem; padding: .6rem 0; border-bottom: 1px solid var(--line); }
+.orte a { font-weight: 600; }
+.orte small { display: block; color: var(--muted); font-size: .875rem; }
+.orte .mono { align-self: center; color: var(--muted); font-size: .9rem; white-space: nowrap; }
+
+/* Finder-Seite */
+.crumbs { font-size: .875rem; color: var(--muted); margin: 0 0 .6rem; }
+.crumbs a { color: var(--muted); }
+.crumbs a:hover { color: var(--link); }
+.stand { color: var(--muted); font-size: .9rem; }
+.finder-kopf .prose { margin-top: 1rem; }
+.finder-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2rem; align-items: start; margin-top: 1.5rem; }
+.kurz { margin: 0; border-top: 2px solid var(--akzent); }
+.kurz div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: .75rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.kurz dt { color: var(--muted); font-size: .9rem; }
+.kurz dd { margin: 0; }
+.kurz dd span { display: block; color: var(--muted); font-size: .9rem; }
+.karte { margin: 0; border: 1px solid var(--line); }
+.karte svg { display: block; width: 100%; height: auto; }
+.karte figcaption { font-size: .8rem; color: var(--muted); padding: .35rem .6rem; border-top: 1px solid var(--line); background: var(--soft); }
+
+.table-wrap { overflow-x: auto; margin: .25rem 0 1rem; }
+table.vergleich { border-collapse: collapse; width: 100%; min-width: 36rem; font-size: .9375rem; font-variant-numeric: tabular-nums; }
+.vergleich th, .vergleich td { padding: .5rem .6rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.vergleich thead th { background: var(--soft); border-top: 2px solid var(--akzent); border-bottom-color: #c3ccd2; font-size: .85rem; white-space: nowrap; }
+.vergleich tbody tr:nth-child(even) { background: #fafbfb; }
+.vergleich tbody tr:hover { background: #eef3f6; }
+.vergleich .nr { color: var(--akzent); font-weight: 700; width: 2rem; text-align: right; }
+.vergleich .hotel { font-weight: 600; }
+.vergleich .hotel small { display: block; font-weight: 400; color: var(--muted); font-size: .85rem; }
+.vergleich .weg { white-space: nowrap; }
+.vergleich .weg small { display: block; color: var(--muted); font-size: .85rem; }
+.vergleich .links a { white-space: nowrap; display: inline-block; margin: 0 .6rem .2rem 0; }
+.vergleich .links a.buchen { background: var(--book); color: #fff; text-decoration: none; padding: .2rem .55rem; border-radius: 3px; font-weight: 600; font-size: .875rem; }
+.vergleich .links a.buchen:hover { background: var(--ink); }
+
+.box { margin: 1.5rem 0 0; }
+.box h2, .box h3 { font-size: 1.05rem; margin-bottom: .35rem; }
+.box ul { margin: 0; padding-left: 1.2rem; }
+.box p:last-child { margin-bottom: 0; }
+.faq dt { font-weight: 700; margin-top: 1rem; }
+.faq dd { margin: .2rem 0 0; }
+.verwandt { columns: 2 16rem; column-gap: 2rem; padding-left: 1.2rem; margin: .5rem 0 0; }
+.verwandt li { margin-bottom: .3rem; break-inside: avoid; }
+
+/* Textseiten */
+.prose { max-width: 68ch; }
+.plain h1 { font-size: 1.9rem; }
+.plain.prose h2 { font-size: 1.2rem; margin-top: 1.75rem; }
+
+/* Buttons (Einwilligung) */
+.btn, .btn-2 { display: inline-block; padding: .5rem 1rem; border-radius: 3px; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.btn { background: var(--head); color: #fff; border: 1px solid var(--head); }
+.btn-2 { background: #fff; color: var(--ink); border: 1px solid #9aa6ae; }
+
+/* Fuß */
+footer.site { margin-top: 4.5rem; padding: 2.5rem 0 2.5rem; background: var(--head); color: #a9bcc7; font-size: .9rem; }
+footer.site .note { color: #a9bcc7; }
+.foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
+.foot-grid nav { display: flex; flex-direction: column; gap: .3rem; align-items: flex-start; }
+.foot-grid a, .linkbtn, footer.site a { color: #dfe8ed; }
+.linkbtn { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+.foot-grid a:hover, .linkbtn:hover, footer.site a:hover { color: #fff; }
+.foot-brand { margin: 0 0 .75rem; line-height: 0; }
+.foot-brand img { height: 2.5rem; width: auto; }
+.disclosure { margin-top: 1.5rem; }
+.copy { margin: 0; }
+
+/* Einwilligungs-Banner (Google-Tag lädt erst nach „Akzeptieren“) */
+.consent { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: #fff; border-top: 1px solid #9aa6ae; box-shadow: 0 -2px 10px rgba(0,0,0,.08); padding: 1rem; font-size: .9rem; }
+.consent > * { max-width: var(--wrap); margin-inline: auto; }
+.consent[hidden] { display: none; }
+.consent p { margin: 0 auto .75rem; }
+.consent .knoepfe { display: flex; flex-wrap: wrap; gap: .5rem; }
+.consent button { font: inherit; font-weight: 600; padding: .45rem 1rem; border-radius: 3px; cursor: pointer; border: 1px solid #9aa6ae; background: #fff; color: var(--ink); }
+.consent button.ja { background: var(--head); border-color: var(--head); color: #fff; }
+
+@media (max-width: 56rem) {
+  .finder-grid, .foot-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 34rem) {
+  h1, .plain h1 { font-size: 1.55rem; }
+  .symbol { width: 2.2rem; height: 2.2rem; padding: .4rem; }
+  header.site { flex-direction: column; align-items: flex-start; gap: .3rem; }
+  header.site nav { gap: .2rem .9rem; }
+  .kurz div { grid-template-columns: 1fr; gap: 0; }
+}
+.start > .note { margin-top: 1.75rem; }
+
+/* Kopfbild: Foto als abgedunkelter Hintergrund des Bandes */
+.band.mit-bild { position: relative; overflow: hidden; isolation: isolate; background: var(--head); color: #fff; border-bottom: 0; }
+.band.mit-bild .kopfbild { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.band.mit-bild::before { content: ""; position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(90deg, rgba(15,45,63,.86) 0%, rgba(15,45,63,.62) 50%, rgba(15,45,63,.2) 100%); }
+.band.mit-bild > .innen { position: relative; z-index: 2; }
+.band.kopf.mit-bild { padding: clamp(5rem, 13vw, 9.5rem) 0 1.6rem; }
+.band.mit-bild .crumbs, .band.mit-bild .crumbs a, .band.mit-bild .stand, .band.mit-bild .lead { color: #dfe8ed; }
+.band.mit-bild .symbol { box-shadow: 0 0 0 2px rgba(255,255,255,.85); }
+.band.hero.mit-bild { padding-bottom: 6rem; }
+.band.mit-bild.text-rechts::before { background: linear-gradient(270deg, rgba(15,45,63,.88) 0%, rgba(15,45,63,.66) 50%, rgba(15,45,63,.12) 100%); }
+.band.mit-bild.text-rechts > .innen > * { max-width: 32rem; margin-left: auto; }
+@media (max-width: 34rem) {
+  .band.mit-bild::before, .band.mit-bild.text-rechts::before { background: rgba(15,45,63,.72); }
+  .band.kopf.mit-bild { padding-top: 3.5rem; }
+}
+
+/* Reiseziele-Übersicht: je Region ein Abschnitt, Ziele als Kacheln */
+.regionen { width: min(100% - 2rem, var(--wrap)); margin: 2.25rem auto 0; display: grid; gap: 2.5rem; }
+.region-kopf { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-bottom: .6rem; margin-bottom: 1rem; border-bottom: 2px solid var(--line); }
+.region-kopf h2 { margin: 0; }
+.region-kopf .anzahl { color: var(--muted); font-size: .9rem; }
+.ziele { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1rem; }
+.ziele li { display: flex; }
+main a.ziel { flex: 1; display: flex; flex-direction: column; gap: .35rem; padding: 1rem 1.1rem .9rem; background: #fff; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); font-weight: 400; box-shadow: 0 1px 2px rgba(15,45,63,.05); transition: border-color .15s, box-shadow .15s; }
+main a.ziel:hover { background: #fff; color: var(--ink); border-color: #9fb6c4; box-shadow: 0 2px 4px rgba(15,45,63,.08), 0 6px 18px rgba(15,45,63,.08); }
+.ziel-kopf { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; }
+.ziel-kopf strong { color: var(--link); font-size: 1.08rem; }
+.ziel:hover .ziel-kopf strong { color: var(--head); }
+.ziel-land { color: var(--muted); font-size: .85rem; white-space: nowrap; }
+.ziel-inhalt { color: var(--muted); font-size: .9rem; line-height: 1.45; }
+.ziel-zeichen { display: flex; gap: .35rem; margin-top: auto; padding-top: .4rem; }
+.mini { width: 1.6rem; height: 1.6rem; padding: .3rem; border-radius: 50%; background: var(--akzent); color: #fff; display: block; }
+
+
+/* Bilder in Kacheln und Hotelzeilen (Platzhalter, bis Bilder eingetragen sind) */
+.anlass, main a.ziel { overflow: hidden; }
+.bildfeld { display: block; width: calc(100% + 2.7rem); max-width: none; aspect-ratio: 16 / 9; margin: -1.25rem -1.35rem 1rem; object-fit: cover; }
+main a.ziel .bildfeld { width: calc(100% + 2.2rem); margin: -1rem -1.1rem .5rem; }
+.platzhalter { display: grid; place-items: center; background: linear-gradient(135deg, color-mix(in srgb, var(--akzent) 12%, #fff), color-mix(in srgb, var(--akzent) 26%, #fff)); color: color-mix(in srgb, var(--akzent) 60%, #fff); }
+.anlass.leise .platzhalter { filter: grayscale(1); opacity: .7; }
+.platz-symbol { width: 2.4rem; height: 2.4rem; }
+.hotel-zeile { display: flex; align-items: flex-start; gap: .75rem; }
+.hotelbild { display: grid; flex: none; width: 4.5rem; height: 3.4rem; border-radius: 4px; object-fit: cover; }
+.hotelbild .platz-symbol { width: 1.4rem; height: 1.4rem; }
+@media (max-width: 40rem) { .hotelbild { width: 2.8rem; height: 2.2rem; } .hotel-zeile { gap: .5rem; } }
+/* Startseite: Reiseziele kompakt, Ratgeber darunter */
+.start-ziele .region-kopf h2 { margin: 0; }
+.start-ziele .region-kopf a { font-weight: 600; }
+.ziele.kompakt { grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); gap: .9rem; }
+.ziele.kompakt main a.ziel, main .ziele.kompakt a.ziel { padding: .8rem .9rem .75rem; gap: .25rem; }
+main .ziele.kompakt a.ziel .bildfeld { width: calc(100% + 1.8rem); margin: -.8rem -.9rem .45rem; aspect-ratio: 2 / 1; }
+.ziele.kompakt .ziel-inhalt { font-size: .88rem; }
+.start-ratgeber h2 { margin-top: 0; }
+@media (min-width: 40rem) { .anlaesse.zwei { grid-template-columns: repeat(2, 1fr); } }
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://urlaubsweiser.de/"}, {"@type": "ListItem", "position": 2, "name": "Hotels am Flughafen", "item": "https://urlaubsweiser.de/hotels-am-flughafen/"}, {"@type": "ListItem", "position": 3, "name": "Flughafen Hannover", "item": "https://urlaubsweiser.de/hotels-am-flughafen/hannover/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Welches Hotel liegt am nächsten am Flughafen Hannover?", "acceptedAnswer": {"@type": "Answer", "text": "Maritim Airport Hotel Hannover, 1 Min. zu Fuß entfernt (berechnet)."}}, {"@type": "Question", "name": "Wie viele Hotels gibt es in der Nähe?", "acceptedAnswer": {"@type": "Answer", "text": "Im Umkreis von 8 km liegen 44 Unterkünfte mit Namen in den Kartendaten, davon 31 in höchstens 15 Minuten zu Fuß oder mit dem Auto."}}, {"@type": "Question", "name": "Gibt es Hotels direkt am Terminal?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, 2 Unterkünfte liegen weniger als 1 km Luftlinie von den Terminals entfernt, zum Beispiel Maritim Airport Hotel Hannover."}}, {"@type": "Question", "name": "Kann das Auto während des Urlaubs am Hotel parken?", "acceptedAnswer": {"@type": "Answer", "text": "Viele Flughafenhotels bieten Pakete aus Übernachtung, Parken für die Reisedauer und Shuttle an („Park, Sleep & Fly“). Ob und zu welchen Bedingungen, ist je Hotel verschieden und steht beim jeweiligen Angebot."}}, {"@type": "Question", "name": "Wie aktuell sind die Angaben?", "acceptedAnswer": {"@type": "Answer", "text": "Die Kartendaten stammen vom 9. Dezember 2026. Preise und freie Zimmer siehst du beim Buchungsportal."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Hotels am Flughafen Hannover", "numberOfItems": 25, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Hotel", "name": "Maritim Airport Hotel Hannover", "address": "Maritimstraße 1, 30855 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.459845, "longitude": 9.698525}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Hotel", "name": "Leonardo Hotel", "address": "Petzelstraße 60, 30855 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.460124, "longitude": 9.704074}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Hotel", "name": "Hotel Hannover Airport", "address": "Walsroder Straße 151, 30853 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.450339, "longitude": 9.742792}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Hotel", "name": "Hotel & Restaurant Jägerhof", "address": "Walsroder Straße 251, 30855 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.464503, "longitude": 9.738201}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Hotel", "name": "Hotel Frick", "address": "Alt-Godshorn 45, 30855 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.438843, "longitude": 9.712869}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Hotel", "name": "Tulip Inn Hotel Ambient", "address": "Walsroder Straße 70, 30853 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.4396, "longitude": 9.734772}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Hotel", "name": "Aalto Hotel Garni", "address": "Hans-Böckler-Straße 12, 30851 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.434269, "longitude": 9.721917}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Hotel", "name": "Hotel Wegner", "address": "Walsroder Straße 39-41, 30851 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.431779, "longitude": 9.731864}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Hotel", "name": "Dormero", "address": "Walsroder Straße 105, 30853 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.440996, "longitude": 9.736523}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Hotel", "name": "Avento Hotel Hannover", "address": "Vahrenwalder Straße 327, 30851 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.424284, "longitude": 9.732159}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Hotel", "name": "Sportpark Hotel", "address": "3a", "geo": {"@type": "GeoCoordinates", "latitude": 52.449685, "longitude": 9.78264}}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Hotel", "name": "Hotel Stern", "geo": {"@type": "GeoCoordinates", "latitude": 52.420523, "longitude": 9.744977}}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Hotel", "name": "Apart Hotel Vinnhorst", "geo": {"@type": "GeoCoordinates", "latitude": 52.420002, "longitude": 9.69525}}}, {"@type": "ListItem", "position": 14, "item": {"@type": "LodgingBusiness", "name": "Pension Berliner Allee", "address": "Berliner Allee 8, 30855 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.433508, "longitude": 9.682132}}}, {"@type": "ListItem", "position": 15, "item": {"@type": "Hotel", "name": "Fora Hotel Hannover", "geo": {"@type": "GeoCoordinates", "latitude": 52.406994, "longitude": 9.737868}}}, {"@type": "ListItem", "position": 16, "item": {"@type": "Hotel", "name": "Hotel Aden", "address": "Büttnerstraße 19, 30165 Hannover", "geo": {"@type": "GeoCoordinates", "latitude": 52.40546, "longitude": 9.730422}}}, {"@type": "ListItem", "position": 17, "item": {"@type": "Hotel", "name": "loftstyle Hotel Hannover", "address": "Gradestraße 22, 30163 Hannover", "geo": {"@type": "GeoCoordinates", "latitude": 52.406414, "longitude": 9.740389}}}, {"@type": "ListItem", "position": 18, "item": {"@type": "Hotel", "name": "Plaza Inn", "geo": {"@type": "GeoCoordinates", "latitude": 52.402634, "longitude": 9.735182}}}, {"@type": "ListItem", "position": 19, "item": {"@type": "Hotel", "name": "ibis Hannover City", "address": "Vahrenwalder Straße 113, 30165 Hannover", "geo": {"@type": "GeoCoordinates", "latitude": 52.395952, "longitude": 9.735243}}}, {"@type": "ListItem", "position": 20, "item": {"@type": "Hotel", "name": "Hotel Auszeit", "address": "Burgwedeler Straße 151, 30916 Isernhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.478484, "longitude": 9.798301}}}, {"@type": "ListItem", "position": 21, "item": {"@type": "Hotel", "name": "Hotel Mecklenheide", "geo": {"@type": "GeoCoordinates", "latitude": 52.419911, "longitude": 9.694948}}}, {"@type": "ListItem", "position": 22, "item": {"@type": "Hotel", "name": "Gasthof Tegtmeyer Zum alten Krug", "address": "Resser Straße 1, 30855 Langenhagen", "geo": {"@type": "GeoCoordinates", "latitude": 52.448023, "longitude": 9.653813}}}, {"@type": "ListItem", "position": 23, "item": {"@type": "Hotel", "name": "Stelinger Hof", "address": "Engelbosteler Straße 51, 30827 Garbsen", "geo": {"@type": "GeoCoordinates", "latitude": 52.446861, "longitude": 9.635193}}}, {"@type": "ListItem", "position": 24, "item": {"@type": "Hotel", "name": "Hotel Am Schloss", "address": "Alte Herrenhäuser Straße 36, 30419 Hannover", "geo": {"@type": "GeoCoordinates", "latitude": 52.391905, "longitude": 9.689195}}}, {"@type": "ListItem", "position": 25, "item": {"@type": "Hotel", "name": "Werkhof Hotel", "address": "Kniestraße 33, 30167 Hannover", "geo": {"@type": "GeoCoordinates", "latitude": 52.388861, "longitude": 9.719072}}}]}</script>
+</head>
+<body class="n-flughafen">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="kopfleiste"><header class="site">
+  <a class="brand" href="../../"><img src="../../logo/logo-hell.svg" alt="Urlaubsweiser" width="211" height="48"></a>
+  <nav aria-label="Hauptnavigation"><a href="../../reiseziele/">Reiseziele</a><a href="../../hotels-nach-anlass/" aria-current="page">Hotels nach Anlass</a><a href="../../ratgeber/">Ratgeber</a><a href="../../ueber-mich/">Über mich</a></nav>
+</header></div>
+<main id="inhalt">
+
+<section class="band kopf"><div class="innen">
+  <p class="crumbs"><a href="../../">Start</a> / <a href="../">Hotels am Flughafen</a></p>
+  <div class="titel"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12c0-1-.8-1.6-1.8-1.6h-4.7L9.6 3H7.7l2.6 7.4H5.6L4 8.2H2.6l1 3.8-1 3.8H4l1.6-2.2h4.7L7.7 21h1.9l4.9-7.4h4.7c1 0 1.8-.6 1.8-1.6z"/></svg><h1>Hotels am Flughafen Hannover</h1></div>
+  <p class="stand">44 Unterkünfte im Umkreis von 8 km, Datenstand 9. Dezember 2026</p>
+</div></section>
+<section class="finder-kopf">
+  <div class="prose"><p>Im Umkreis von 8 km um den Flughafen Hannover gibt es 44 Hotels und Pensionen. Am nächsten liegt Maritim Airport Hotel Hannover (1 Min. zu Fuß). 31 Unterkünfte sind in höchstens 15 Minuten zu Fuß oder mit dem Auto erreichbar.</p><p>Liegt ein Hotel in Laufweite, steht der Fußweg vorn, sonst die Fahrzeit zum Terminal. Für frühe Flüge zählt vor allem der kurze Weg; ob ein Hotel Parken für die Urlaubsdauer oder einen Shuttle anbietet, steht beim jeweiligen Angebot.</p></div>
+  <div class="finder-grid">
+    <figure class="karte"><svg viewBox="0 0 640 440" role="img" aria-label="Karte: Flughafen Hannover und die 25 nächsten Unterkünfte"><rect width="640" height="440" fill="#F3F6F7"/><image href="karte.svg?v=202612091540" x="0" y="0" width="640" height="440"/><circle cx="271.5" cy="117.1" r="109.0" fill="none" stroke="#4F7F99" stroke-opacity=".75" stroke-width="1.5" stroke-dasharray="5 4"/><text x="352.6" y="36.0" font-size="11" font-weight="600" fill="#33505F" font-family="system-ui, sans-serif" paint-order="stroke" stroke="#fff" stroke-width="3" stroke-linejoin="round">3 km</text><circle cx="271.5" cy="117.1" r="181.7" fill="none" stroke="#4F7F99" stroke-opacity=".75" stroke-width="1.5" stroke-dasharray="5 4"/><text x="404.0" y="-15.3" font-size="11" font-weight="600" fill="#33505F" font-family="system-ui, sans-serif" paint-order="stroke" stroke="#fff" stroke-width="3" stroke-linejoin="round">5 km</text><circle cx="271.5" cy="117.1" r="290.7" fill="none" stroke="#4F7F99" stroke-opacity=".75" stroke-width="1.5" stroke-dasharray="5 4"/><text x="481.0" y="-92.4" font-size="11" font-weight="600" fill="#33505F" font-family="system-ui, sans-serif" paint-order="stroke" stroke="#fff" stroke-width="3" stroke-linejoin="round">8 km</text><g><circle cx="275.1" cy="114.9" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="275.1" y="118.4" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">1</text><title>1. Maritim Airport Hotel Hannover</title></g><g><circle cx="288.8" cy="113.7" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="288.8" y="117.2" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">2</text><title>2. Leonardo Hotel</title></g><g><circle cx="384.2" cy="153.1" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="384.2" y="156.6" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">3</text><title>3. Hotel Hannover Airport</title></g><g><circle cx="372.9" cy="96.2" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="372.9" y="99.7" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">4</text><title>4. Hotel &amp; Restaurant Jägerhof</title></g><g><circle cx="310.4" cy="199.2" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="310.4" y="202.7" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">5</text><title>5. Hotel Frick</title></g><g><circle cx="364.4" cy="196.2" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="364.4" y="199.7" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">6</text><title>6. Tulip Inn Hotel Ambient</title></g><g><circle cx="332.7" cy="217.6" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="332.7" y="221.1" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">7</text><title>7. Aalto Hotel Garni</title></g><g><circle cx="357.3" cy="227.6" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="357.3" y="231.1" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">8</text><title>8. Hotel Wegner</title></g><g><circle cx="368.7" cy="190.6" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="368.7" y="194.1" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">9</text><title>9. Dormero</title></g><g><circle cx="358.0" cy="257.7" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="358.0" y="261.2" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">10</text><title>10. Avento Hotel Hannover</title></g><g><circle cx="482.4" cy="155.7" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="482.4" y="159.2" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">11</text><title>11. Sportpark Hotel</title></g><g><circle cx="389.6" cy="272.8" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="389.6" y="276.3" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">12</text><title>12. Hotel Stern</title></g><g><circle cx="267.0" cy="274.9" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="267.0" y="278.4" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">13</text><title>13. Apart Hotel Vinnhorst</title></g><g><circle cx="234.7" cy="220.7" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="234.7" y="224.2" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">14</text><title>14. Pension Berliner Allee</title></g><g><circle cx="372.1" cy="327.2" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="372.1" y="330.7" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">15</text><title>15. Fora Hotel Hannover</title></g><g><circle cx="353.7" cy="333.3" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="353.7" y="336.8" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">16</text><title>16. Hotel Aden</title></g><g><circle cx="378.3" cy="329.5" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="378.3" y="333.0" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">17</text><title>17. loftstyle Hotel Hannover</title></g><g><circle cx="365.4" cy="344.7" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="365.4" y="348.2" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">18</text><title>18. Plaza Inn</title></g><g><circle cx="365.6" cy="371.5" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="365.6" y="375.0" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">19</text><title>19. ibis Hannover City</title></g><g><circle cx="521.0" cy="40.0" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="521.0" y="43.5" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">20</text><title>20. Hotel Auszeit</title></g><g><circle cx="266.3" cy="275.3" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="266.3" y="278.8" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">21</text><title>21. Hotel Mecklenheide</title></g><g><circle cx="164.9" cy="162.4" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="164.9" y="165.9" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">22</text><title>22. Gasthof Tegtmeyer Zum alten Krug</title></g><g><circle cx="119.0" cy="167.0" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="119.0" y="170.5" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">23</text><title>23. Stelinger Hof</title></g><g><circle cx="252.1" cy="387.8" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="252.1" y="391.3" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">24</text><title>24. Hotel Am Schloss</title></g><g><circle cx="325.7" cy="400.0" r="9" fill="#2F6FA3" stroke="#fff" stroke-width="1.5"/><text x="325.7" y="403.5" font-size="10" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="700">25</text><title>25. Werkhof Hotel</title></g><rect x="264.5" y="110.1" width="14" height="14" fill="#0F2D3F" transform="rotate(45 271.5 117.1)"/><text x="283.5" y="121.1" font-size="12" font-weight="700" fill="#0F2D3F" font-family="system-ui, sans-serif" paint-order="stroke" stroke="#F3F6F7" stroke-width="3">Terminals</text></svg><figcaption>Ringe: Luftlinie. Kartendaten © OpenStreetMap-Mitwirkende (ODbL).</figcaption></figure>
+    <div><h2 class="sr">Auf einen Blick</h2><dl class="kurz"><div><dt>Kürzester Weg</dt><dd>Maritim Airport Hotel Hannover<span>1 Min. zu Fuß</span></dd></div><div><dt>Nächstes Hotel mit 4+ Sternen</dt><dd>Hotel &amp; Restaurant Jägerhof<span>7 Min. mit dem Auto</span></dd></div><div><dt>Nächstes Markenhotel</dt><dd>Tulip Inn Hotel Ambient<span>7 Min. mit dem Auto, Best Western</span></dd></div></dl></div>
+  </div>
+</section>
+
+<section aria-labelledby="h-vergleich">
+  <div class="section-head"><h2 id="h-vergleich">Alle Unterkünfte im Vergleich</h2>
+  <p class="note">Sortiert nach Weglänge, Fußweg zuerst, wenn er kürzer ist als die Autofahrt, die 25 nächsten von 44. Nummern wie auf der Karte.</p></div>
+  <div class="table-wrap"><table class="vergleich">
+    <thead><tr><th scope="col">Nr.</th><th scope="col">Unterkunft</th><th scope="col">Weg</th><th scope="col">Ansehen</th></tr></thead>
+    <tbody><tr><td class="nr">1</td><td class="hotel"><div class="hotel-zeile"><div>Maritim Airport Hotel Hannover<small>Hotel</small><small>Maritimstraße 1, 30855 Langenhagen</small></div></div></td><td class="weg">1 Min.<small>90 m zu Fuß</small><small>Auto: 1 Min.</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Maritim%20Airport%20Hotel%20Hannover%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">2</td><td class="hotel"><div class="hotel-zeile"><div>Leonardo Hotel<small>Hotel</small><small>Petzelstraße 60, 30855 Langenhagen</small></div></div></td><td class="weg">1 Min.<small>360 m mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Leonardo%20Hotel%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">3</td><td class="hotel"><div class="hotel-zeile"><div>Hotel Hannover Airport<small>Hotel</small><small>Walsroder Straße 151, 30853 Langenhagen</small></div></div></td><td class="weg">7 Min.<small>3,9 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hotel%20Hannover%20Airport%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">4</td><td class="hotel"><div class="hotel-zeile"><div>Hotel &amp; Restaurant Jägerhof<small>Hotel, ★★★★</small><small>Walsroder Straße 251, 30855 Langenhagen</small></div></div></td><td class="weg">7 Min.<small>4,0 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hotel%20%26%20Restaurant%20J%C3%A4gerhof%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">5</td><td class="hotel"><div class="hotel-zeile"><div>Hotel Frick<small>Hotel</small><small>Alt-Godshorn 45, 30855 Langenhagen</small></div></div></td><td class="weg">7 Min.<small>4,3 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hotel%20Frick%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">6</td><td class="hotel"><div class="hotel-zeile"><div>Tulip Inn Hotel Ambient<small>Hotel, Best Western</small><small>Walsroder Straße 70, 30853 Langenhagen</small></div></div></td><td class="weg">7 Min.<small>4,7 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Tulip%20Inn%20Hotel%20Ambient%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">7</td><td class="hotel"><div class="hotel-zeile"><div>Aalto Hotel Garni<small>Hotel</small><small>Hans-Böckler-Straße 12, 30851 Langenhagen</small></div></div></td><td class="weg">8 Min.<small>5,3 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Aalto%20Hotel%20Garni%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">8</td><td class="hotel"><div class="hotel-zeile"><div>Hotel Wegner<small>Hotel</small><small>Walsroder Straße 39-41, 30851 Langenhagen</small></div></div></td><td class="weg">9 Min.<small>5,3 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hotel%20Wegner%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">9</td><td class="hotel"><div class="hotel-zeile"><div>Dormero<small>Hotel</small><small>Walsroder Straße 105, 30853 Langenhagen</small></div></div></td><td class="weg">9 Min.<small>5,5 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Dormero%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">10</td><td class="hotel"><div class="hotel-zeile"><div>Avento Hotel Hannover<small>Hotel</small><small>Vahrenwalder Straße 327, 30851 Langenhagen</small></div></div></td><td class="weg">8 Min.<small>6,1 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Avento%20Hotel%20Hannover%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">11</td><td class="hotel"><div class="hotel-zeile"><div>Sportpark Hotel<small>Hotel</small><small>3a</small></div></div></td><td class="weg">12 Min.<small>7,1 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Sportpark%20Hotel%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">12</td><td class="hotel"><div class="hotel-zeile"><div>Hotel Stern<small>Hotel</small></div></div></td><td class="weg">10 Min.<small>7,2 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hotel%20Stern%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">13</td><td class="hotel"><div class="hotel-zeile"><div>Apart Hotel Vinnhorst<small>Hotel</small></div></div></td><td class="weg">11 Min.<small>7,2 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Apart%20Hotel%20Vinnhorst%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">14</td><td class="hotel"><div class="hotel-zeile"><div>Pension Berliner Allee<small>Pension</small><small>Berliner Allee 8, 30855 Langenhagen</small></div></div></td><td class="weg">8 Min.<small>7,7 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Pension%20Berliner%20Allee%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">15</td><td class="hotel"><div class="hotel-zeile"><div>Fora Hotel Hannover<small>Hotel</small></div></div></td><td class="weg">12 Min.<small>8,4 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Fora%20Hotel%20Hannover%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">16</td><td class="hotel"><div class="hotel-zeile"><div>Hotel Aden<small>Hotel</small><small>Büttnerstraße 19, 30165 Hannover</small></div></div></td><td class="weg">12 Min.<small>8,5 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hotel%20Aden%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">17</td><td class="hotel"><div class="hotel-zeile"><div>loftstyle Hotel Hannover<small>Hotel</small><small>Gradestraße 22, 30163 Hannover</small></div></div></td><td class="weg">13 Min.<small>8,8 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=loftstyle%20Hotel%20Hannover%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">18</td><td class="hotel"><div class="hotel-zeile"><div>Plaza Inn<small>Hotel</small></div></div></td><td class="weg">13 Min.<small>9,0 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Plaza%20Inn%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">19</td><td class="hotel"><div class="hotel-zeile"><div>ibis Hannover City<small>Hotel, ★★, Ibis</small><small>Vahrenwalder Straße 113, 30165 Hannover</small></div></div></td><td class="weg">13 Min.<small>9,3 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=ibis%20Hannover%20City%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">20</td><td class="hotel"><div class="hotel-zeile"><div>Hotel Auszeit<small>Hotel</small><small>Burgwedeler Straße 151, 30916 Isernhagen</small></div></div></td><td class="weg">16 Min.<small>9,4 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hotel%20Auszeit%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">21</td><td class="hotel"><div class="hotel-zeile"><div>Hotel Mecklenheide<small>Hotel</small></div></div></td><td class="weg">11 Min.<small>9,5 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hotel%20Mecklenheide%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">22</td><td class="hotel"><div class="hotel-zeile"><div>Gasthof Tegtmeyer Zum alten Krug<small>Hotel</small><small>Resser Straße 1, 30855 Langenhagen</small></div></div></td><td class="weg">11 Min.<small>9,7 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Gasthof%20Tegtmeyer%20Zum%20alten%20Krug%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">23</td><td class="hotel"><div class="hotel-zeile"><div>Stelinger Hof<small>Hotel</small><small>Engelbosteler Straße 51, 30827 Garbsen</small></div></div></td><td class="weg">11 Min.<small>10,6 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Stelinger%20Hof%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">24</td><td class="hotel"><div class="hotel-zeile"><div>Hotel Am Schloss<small>Hotel</small><small>Alte Herrenhäuser Straße 36, 30419 Hannover</small></div></div></td><td class="weg">17 Min.<small>10,8 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Hotel%20Am%20Schloss%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr><tr><td class="nr">25</td><td class="hotel"><div class="hotel-zeile"><div>Werkhof Hotel<small>Hotel</small><small>Kniestraße 33, 30167 Hannover</small></div></div></td><td class="weg">17 Min.<small>11,0 km mit dem Auto</small></td><td class="links"><a class="buchen" href="https://www.booking.com/searchresults.de.html?ss=Werkhof%20Hotel%2C%20Hannover" rel="sponsored nofollow noopener" target="_blank">Bei Booking.com</a></td></tr></tbody>
+  </table></div>
+  <p class="note">So entsteht der Vergleich: Alle Unterkünfte stammen aus OpenStreetMap, die Wege berechnet der Routenplaner von routing.openstreetmap.de (Fußweg und Autofahrt). Sterne stehen nur dort, wo sie in den Kartendaten eingetragen sind. Preise folgen, sobald die Partnerdaten angebunden sind.</p>
+</section>
+
+<section class="prose" aria-labelledby="h-faq">
+  <h2 id="h-faq">Häufige Fragen</h2>
+  <dl class="faq"><dt>Welches Hotel liegt am nächsten am Flughafen Hannover?</dt><dd>Maritim Airport Hotel Hannover, 1 Min. zu Fuß entfernt (berechnet).</dd><dt>Wie viele Hotels gibt es in der Nähe?</dt><dd>Im Umkreis von 8 km liegen 44 Unterkünfte mit Namen in den Kartendaten, davon 31 in höchstens 15 Minuten zu Fuß oder mit dem Auto.</dd><dt>Gibt es Hotels direkt am Terminal?</dt><dd>Ja, 2 Unterkünfte liegen weniger als 1 km Luftlinie von den Terminals entfernt, zum Beispiel Maritim Airport Hotel Hannover.</dd><dt>Kann das Auto während des Urlaubs am Hotel parken?</dt><dd>Viele Flughafenhotels bieten Pakete aus Übernachtung, Parken für die Reisedauer und Shuttle an („Park, Sleep &amp; Fly“). Ob und zu welchen Bedingungen, ist je Hotel verschieden und steht beim jeweiligen Angebot.</dd><dt>Wie aktuell sind die Angaben?</dt><dd>Die Kartendaten stammen vom 9. Dezember 2026. Preise und freie Zimmer siehst du beim Buchungsportal.</dd></dl>
+</section>
+<section aria-labelledby="h-verw"><h2 id="h-verw">Passende Seiten</h2><ul class="verwandt"><li><a href="../../hotels-am-flughafen/berlin/">Flughafen Berlin Brandenburg</a></li><li><a href="../../hotels-am-flughafen/bremen/">Flughafen Bremen</a></li><li><a href="../../hotels-am-flughafen/dortmund/">Flughafen Dortmund</a></li><li><a href="../../hotels-am-flughafen/duesseldorf/">Flughafen Düsseldorf</a></li><li><a href="../../hotels-am-flughafen/frankfurt/">Flughafen Frankfurt</a></li><li><a href="../../hotels-am-flughafen/hamburg/">Flughafen Hamburg</a></li><li><a href="../../hotels-am-flughafen/koeln-bonn/">Flughafen Köln/Bonn</a></li><li><a href="../../hotels-am-flughafen/leipzig-halle/">Flughafen Leipzig/Halle</a></li><li><a href="../../hotels-am-flughafen/muenchen/">Flughafen München</a></li><li><a href="../../hotels-am-flughafen/nuernberg/">Flughafen Nürnberg</a></li><li><a href="../../ratgeber/park-sleep-fly/">Was ist Park, Sleep &amp; Fly?</a></li><li><a href="../../ratgeber/parken-am-flughafen/">Parken am Flughafen im Vergleich</a></li><li><a href="../../ratgeber/wie-wege-berechnet-werden/">Wie die Geh- und Fahrzeiten auf Urlaubsweiser berechnet werden</a></li></ul></section>
+
+</main>
+<footer class="site"><div class="innen">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-brand"><img src="../../logo/logo-hell.svg" alt="Urlaubsweiser" width="176" height="40"></p>
+      <p class="note">Hotels mit kurzen Wegen zu Strand, Flughafen, Schiff und Arena.</p>
+      <p class="note">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap-Mitwirkende</a>, Wege berechnet mit routing.openstreetmap.de. Fotos bereitgestellt von <a href="https://www.pexels.com" rel="noopener">Pexels</a> (Photos provided by Pexels).</p>
+    </div>
+    <nav aria-label="Anlässe"><a href="../../hotels-am-flughafen/">Hotels am Flughafen</a><a href="../../hotel-vor-der-kreuzfahrt/">Hotel vor der Kreuzfahrt</a><a href="../../hotels-fuer-konzerte-und-messen/">Hotels für Konzerte und Messen</a><a href="../../hotels-am-strand/">Hotels am Strand</a></nav>
+    <nav aria-label="Rechtliches">
+      <a href="../../ratgeber/">Ratgeber</a>
+      <a href="../../ueber-mich/">Über mich</a>
+      <a href="../../impressum/">Impressum</a><a href="../../impressum/#bildnachweise">Bildnachweise</a>
+      <a href="../../datenschutz/">Datenschutz</a>
+      <button type="button" class="linkbtn" data-einwilligung>Cookie-Einstellungen</button>
+      <a href="https://de.pinterest.com/Urlaubsweiser/" rel="noopener" target="_blank">Pinterest</a>
+    </nav>
+  </div>
+  <p class="note disclosure">Links zu Buchungsportalen können Affiliate-Links sein. Bei einer Buchung darüber erhält Urlaubsweiser eventuell eine Provision. Für dich ändert sich am Preis nichts.</p>
+  <p class="copy">© 2026 Urlaubsweiser</p>
+</div></footer>
+
+<div class="consent" id="consent" role="dialog" aria-labelledby="consent-h" hidden>
+  <p id="consent-h"><strong>Google Analytics erlauben?</strong> Damit lässt sich auswerten, welche Seiten gelesen werden.
+  Dabei setzt Google Cookies und verarbeitet Daten auch in den USA. Ohne Zustimmung wird nichts geladen.
+  Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
+  <div class="knoepfe"><button type="button" class="nein">Ablehnen</button><button type="button" class="ja">Akzeptieren</button></div>
+</div>
+</body>
+</html>

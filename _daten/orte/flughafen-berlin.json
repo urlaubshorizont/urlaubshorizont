@@ -1,0 +1,1565 @@
+{
+ "anker": {
+  "id": "berlin",
+  "nische": "flughafen",
+  "name": "Flughafen Berlin Brandenburg",
+  "ort": "Berlin",
+  "code": "BER"
+ },
+ "punkte": [
+  {
+   "name": "Terminals",
+   "osm": "nwr[\"aeroway\"=\"terminal\"]",
+   "lat": 52.365,
+   "lon": 13.51,
+   "gefunden": true,
+   "lat_osm": 52.367199,
+   "lon_osm": 13.509739,
+   "ziele": [
+    [
+     52.367036,
+     13.509863
+    ]
+   ],
+   "osm_treffer": [
+    "Terminal 2"
+   ]
+  }
+ ],
+ "radius_m": 8000,
+ "verkehr": "auto",
+ "abruf": "2026-12-09T15:05Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-r2119185",
+   "name": "IntercityHotel Berlin Airport BER Terminal 1+2",
+   "typ": "Hotel",
+   "lat": 52.364205,
+   "lon": 13.512867,
+   "sterne": null,
+   "marke": "IntercityHotel",
+   "website": "https://hrewards.com/de/intercityhotel-berlin-airport-ber",
+   "adresse": "Willy-Brandt-Platz 5, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 375,
+     "fuss": {
+      "m": 454,
+      "min": 6
+     },
+     "auto": {
+      "m": 1361,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r2119133",
+   "name": "Steigenberger Airport Hotel Berlin",
+   "typ": "Hotel",
+   "lat": 52.36394,
+   "lon": 13.511747,
+   "sterne": null,
+   "marke": "Steigenberger Hotels & Resorts",
+   "website": "https://hrewards.com/de/steigenberger-airport-hotel-berlin",
+   "adresse": "Willy-Brandt-Platz 3, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 367,
+     "fuss": {
+      "m": 525,
+      "min": 7
+     },
+     "auto": {
+      "m": 1454,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1042973533",
+   "name": "Moxy Berlin Airport",
+   "typ": "Hotel",
+   "lat": 52.375476,
+   "lon": 13.543652,
+   "sterne": null,
+   "marke": "Marriott",
+   "website": "https://www.marriott.de/hotels/travel/beroa-moxy-berlin-airport/",
+   "adresse": "Kienberger Allee 2, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2478,
+     "fuss": {
+      "m": 3640,
+      "min": 46
+     },
+     "auto": {
+      "m": 2940,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w314465934",
+   "name": "B&B Hotel Berlin-Airport",
+   "typ": "Hotel",
+   "lat": 52.374508,
+   "lon": 13.541693,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/berlin-airport",
+   "adresse": "Am Flughafen 21, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2315,
+     "fuss": {
+      "m": 3892,
+      "min": 49
+     },
+     "auto": {
+      "m": 3178,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w36898753",
+   "name": "Motel Airport Schönefeld",
+   "typ": "Motel",
+   "lat": 52.363206,
+   "lon": 13.556347,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Berliner Straße 8C, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3185,
+     "fuss": {
+      "m": 6224,
+      "min": 80
+     },
+     "auto": {
+      "m": 4147,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n429113202",
+   "name": "Pension Zur Hecke",
+   "typ": "Hotel",
+   "lat": 52.36539,
+   "lon": 13.557241,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Grünauer Straße 2, 12529 Schönefeld",
+   "zimmer": "5",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3222,
+     "fuss": {
+      "m": 6071,
+      "min": 78
+     },
+     "auto": {
+      "m": 4688,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n473021729",
+   "name": "ibis budget Berlin Airport Schoenefeld",
+   "typ": "Hotel",
+   "lat": 52.367891,
+   "lon": 13.56463,
+   "sterne": null,
+   "marke": "Ibis Budget",
+   "website": "https://www.accorhotels.com/de/hotel-2647-ibis-budget-berlin-airport-schoenefeld-ex-etap-hotel/index.shtml",
+   "adresse": "Lilienthalstraße 18, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3720,
+     "fuss": {
+      "m": 6707,
+      "min": 87
+     },
+     "auto": {
+      "m": 4795,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w37042105",
+   "name": "IntercityHotel Berlin Airport Area North",
+   "typ": "Hotel",
+   "lat": 52.392216,
+   "lon": 13.518306,
+   "sterne": null,
+   "marke": "IntercityHotel",
+   "website": "https://hrewards.com/es/intercityhotel-berlin-airport-area-north",
+   "adresse": "Am Seegraben 2, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2858,
+     "fuss": {
+      "m": 7828,
+      "min": 81
+     },
+     "auto": {
+      "m": 6328,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w772452798",
+   "name": "Hotel Garni El-Condor",
+   "typ": "Hotel",
+   "lat": 52.396972,
+   "lon": 13.53117,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-berlin-schoenefeld.net/",
+   "adresse": "Seeweg 2, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3629,
+     "fuss": {
+      "m": 8372,
+      "min": 96
+     },
+     "auto": {
+      "m": 6426,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w771111974",
+   "name": "Pension Schwalbenweg",
+   "typ": "Pension",
+   "lat": 52.397537,
+   "lon": 13.533965,
+   "sterne": null,
+   "marke": null,
+   "website": "https://pension-schwalbenweg.de",
+   "adresse": "Schwalbenweg 7, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3765,
+     "fuss": {
+      "m": 8279,
+      "min": 94
+     },
+     "auto": {
+      "m": 6704,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1742757439",
+   "name": "Meininger Berlin Airport",
+   "typ": "Hotel",
+   "lat": 52.396713,
+   "lon": 13.540483,
+   "sterne": 3.0,
+   "marke": "Meininger",
+   "website": "https://www.meininger-hotels.com/en/hotels/berlin/airport/",
+   "adresse": "Alexander-Meißner-Straße 1, 12526 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3900,
+     "fuss": {
+      "m": 8434,
+      "min": 99
+     },
+     "auto": {
+      "m": 6724,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1102434811",
+   "name": "Premier Inn",
+   "typ": "Hotel",
+   "lat": 52.396208,
+   "lon": 13.539827,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 3829,
+     "fuss": {
+      "m": 8402,
+      "min": 98
+     },
+     "auto": {
+      "m": 6872,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n428229961",
+   "name": "Albergo Hotel Berlin",
+   "typ": "Hotel",
+   "lat": 52.388219,
+   "lon": 13.506908,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.albergo.de/",
+   "adresse": "Waßmannsdorfer Chaussee 2, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2364,
+     "fuss": {
+      "m": 8728,
+      "min": 93
+     },
+     "auto": {
+      "m": 6931,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w23972060",
+   "name": "Loginn Hotel Berlin Airport",
+   "typ": "Hotel",
+   "lat": 52.398547,
+   "lon": 13.5412,
+   "sterne": null,
+   "marke": null,
+   "website": "https://achat-hotels.com/berlin",
+   "adresse": "Schützenstraße 33, 12526 Berlin",
+   "zimmer": "180",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4099,
+     "fuss": {
+      "m": 8693,
+      "min": 101
+     },
+     "auto": {
+      "m": 6966,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1232429383",
+   "name": "ibis Berlin Airport",
+   "typ": "Hotel",
+   "lat": 52.398655,
+   "lon": 13.542031,
+   "sterne": null,
+   "marke": "Ibis",
+   "website": "https://all.accor.com/hotel/B913/index.de.shtml",
+   "adresse": "Schwalbenweg 47, 12526 Berlin",
+   "zimmer": "114",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4139,
+     "fuss": {
+      "m": 8719,
+      "min": 100
+     },
+     "auto": {
+      "m": 7275,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6968481310",
+   "name": "Motelplus",
+   "typ": "Motel",
+   "lat": 52.393119,
+   "lon": 13.501729,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2952,
+     "fuss": {
+      "m": 9264,
+      "min": 100
+     },
+     "auto": {
+      "m": 7355,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6710315453",
+   "name": "Campanile",
+   "typ": "Hotel",
+   "lat": 52.392754,
+   "lon": 13.501201,
+   "sterne": null,
+   "marke": "Campanile",
+   "website": "https://berlin-brandenburg-airport.campanile.com/de-de/",
+   "adresse": "Hans-Grade-Allee 18, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2920,
+     "fuss": {
+      "m": 9327,
+      "min": 101
+     },
+     "auto": {
+      "m": 7699,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n262394173",
+   "name": "Holiday Inn Berlin Airport – Conference Centre",
+   "typ": "Hotel",
+   "lat": 52.388979,
+   "lon": 13.498568,
+   "sterne": null,
+   "marke": "Holiday Inn",
+   "website": "https://www.holidayinn-berlin.de/",
+   "adresse": "Hans-Grade-Allee 5, 12529 Schönefeld",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2558,
+     "fuss": {
+      "m": 9551,
+      "min": 104
+     },
+     "auto": {
+      "m": 7788,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3711008995",
+   "name": "Hotel & Restaurant Plovdiv",
+   "typ": "Hotel",
+   "lat": 52.399771,
+   "lon": 13.555235,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-plovdiv.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 4768,
+     "fuss": {
+      "m": 9022,
+      "min": 117
+     },
+     "auto": {
+      "m": 7904,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3366738921",
+   "name": "Buntzel Bettchen",
+   "typ": "Pension",
+   "lat": 52.404335,
+   "lon": 13.576243,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.buntzel-bettchen.de",
+   "adresse": "Schulzendorfer Straße 104, 12526 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6123,
+     "fuss": {
+      "m": 9836,
+      "min": 128
+     },
+     "auto": {
+      "m": 8568,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n699536599",
+   "name": "Novi Sad",
+   "typ": "Hotel",
+   "lat": 52.414941,
+   "lon": 13.497029,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelnovisad.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5398,
+     "fuss": {
+      "m": 11505,
+      "min": 138
+     },
+     "auto": {
+      "m": 8604,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w219792563",
+   "name": "Leutloff's am See",
+   "typ": "Pension",
+   "lat": 52.339401,
+   "lon": 13.60398,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://www.wirtshaus-zeuthen.de/",
+   "adresse": "Schulzendorfer Straße 5-6, 15738 Zeuthen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7092,
+     "fuss": {
+      "m": 9158,
+      "min": 126
+     },
+     "auto": {
+      "m": 9395,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1331371960",
+   "name": "Hotel Waldzeit",
+   "typ": "Hotel",
+   "lat": 52.403081,
+   "lon": 13.585695,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-waldzeit-berlin-gruenau.de",
+   "adresse": "Kablower Weg 87, 12526 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6523,
+     "fuss": {
+      "m": 9959,
+      "min": 131
+     },
+     "auto": {
+      "m": 9188,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4107169215",
+   "name": "Zur Post",
+   "typ": "Hostel",
+   "lat": 52.420745,
+   "lon": 13.490756,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.pensionzurpost.de",
+   "adresse": "Alt-Rudow 10, 12357 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6111,
+     "fuss": {
+      "m": 12326,
+      "min": 149
+     },
+     "auto": {
+      "m": 9471,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n703042587",
+   "name": "Hotel Guzulka",
+   "typ": "Hotel",
+   "lat": 52.421984,
+   "lon": 13.488961,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alt-Rudow 1, 12357 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6272,
+     "fuss": {
+      "m": 12518,
+      "min": 151
+     },
+     "auto": {
+      "m": 9668,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w258654609",
+   "name": "Hotel am Zwickauer Damm",
+   "typ": "Hotel",
+   "lat": 52.423411,
+   "lon": 13.485685,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6480,
+     "fuss": {
+      "m": 12818,
+      "min": 155
+     },
+     "auto": {
+      "m": 9777,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n429240019",
+   "name": "Port Inn Hotel",
+   "typ": "Hotel",
+   "lat": 52.373404,
+   "lon": 13.619471,
+   "sterne": null,
+   "marke": "Port Inn Hotel",
+   "website": "https://www.port-inn.de/",
+   "adresse": "Bahnhofstraße 10, 15732 Eichwalde",
+   "zimmer": "19",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7475,
+     "fuss": {
+      "m": 11666,
+      "min": 153
+     },
+     "auto": {
+      "m": 10064,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10918432705",
+   "name": "Zeuthen",
+   "typ": "Pension",
+   "lat": 52.340447,
+   "lon": 13.616939,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Straße der Freiheit 1b, 15738 Zeuthen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7850,
+     "fuss": {
+      "m": 10087,
+      "min": 138
+     },
+     "auto": {
+      "m": 10347,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2746602621",
+   "name": "Pension Adlernest",
+   "typ": "Pension",
+   "lat": 52.411811,
+   "lon": 13.575876,
+   "sterne": null,
+   "marke": null,
+   "website": "http://adlernest-pension.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6697,
+     "fuss": {
+      "m": 10984,
+      "min": 144
+     },
+     "auto": {
+      "m": 10567,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r10189036",
+   "name": "City Green Berlin",
+   "typ": "Hotel",
+   "lat": 52.413552,
+   "lon": 13.56925,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.city-green.berlin",
+   "adresse": "Bruno-Taut-Straße 6, 12524 Berlin",
+   "zimmer": "166",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6557,
+     "fuss": {
+      "m": 10698,
+      "min": 140
+     },
+     "auto": {
+      "m": 10707,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10931542254",
+   "name": "Pension Leo",
+   "typ": "Pension",
+   "lat": 52.430074,
+   "lon": 13.476697,
+   "sterne": null,
+   "marke": null,
+   "website": "https://pension-leo.com/",
+   "adresse": "Rudower Straße 198A, 12351 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7362,
+     "fuss": {
+      "m": 13820,
+      "min": 169
+     },
+     "auto": {
+      "m": 10767,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11734243289",
+   "name": "Hotel Nest",
+   "typ": "Hotel",
+   "lat": 52.430081,
+   "lon": 13.477996,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7336,
+     "fuss": {
+      "m": 13763,
+      "min": 167
+     },
+     "auto": {
+      "m": 10771,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n703042592",
+   "name": "Hotel Süden",
+   "typ": "Hotel",
+   "lat": 52.428771,
+   "lon": 13.47963,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7165,
+     "fuss": {
+      "m": 13572,
+      "min": 165
+     },
+     "auto": {
+      "m": 10823,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3297801981",
+   "name": "Ambassador-Berlin-Grünau",
+   "typ": "Hotel",
+   "lat": 52.418194,
+   "lon": 13.580288,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-ambassador-berlin-gruenau.com/",
+   "adresse": null,
+   "zimmer": "14",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7429,
+     "fuss": {
+      "m": 11559,
+      "min": 151
+     },
+     "auto": {
+      "m": 11131,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w219905391",
+   "name": "Hotel M-Pire",
+   "typ": "Hotel",
+   "lat": 52.432384,
+   "lon": 13.472408,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rudower Straße 160, 12351 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7698,
+     "fuss": {
+      "m": 14201,
+      "min": 174
+     },
+     "auto": {
+      "m": 11198,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3781083357",
+   "name": "Stieglitznest",
+   "typ": "Pension",
+   "lat": 52.430461,
+   "lon": 13.464929,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Stieglitzweg 51, 12351 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7683,
+     "fuss": {
+      "m": 14874,
+      "min": 183
+     },
+     "auto": {
+      "m": 11638,
+      "min": 17
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w145641680",
+   "name": "Apartmenthaus Petunie",
+   "typ": "Hotel",
+   "lat": 52.430652,
+   "lon": 13.491148,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Petunienweg 142, 12357 Berlin",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7187,
+     "fuss": {
+      "m": 13591,
+      "min": 166
+     },
+     "auto": {
+      "m": 11772,
+      "min": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w149504921",
+   "name": "Airporthotel Berlin - Adlershof",
+   "typ": "Hotel",
+   "lat": 52.432571,
+   "lon": 13.534324,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.airporthotel-berlin-adlershof.de/",
+   "adresse": "Rudower Chaussee 14, 12489 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7474,
+     "fuss": {
+      "m": 13526,
+      "min": 175
+     },
+     "auto": {
+      "m": 11801,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3782124546",
+   "name": "ADAPT APARTMENTS Berlin GmbH",
+   "typ": "Hotel",
+   "lat": 52.432873,
+   "lon": 13.532189,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.booking.com/hotel/de/adapt-apartments-berlin-gmbh.en.html?aid=8134623&no_rooms=1&group_adults=2",
+   "adresse": "Erich-Thilo-Straße 3, 12489 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7476,
+     "fuss": {
+      "m": 13621,
+      "min": 176
+     },
+     "auto": {
+      "m": 11808,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w142598680",
+   "name": "Dorint Adlershof",
+   "typ": "Hotel",
+   "lat": 52.431595,
+   "lon": 13.534867,
+   "sterne": 3.0,
+   "marke": "Dorint",
+   "website": "https://hotel-berlin-adlershof.dorint.com/",
+   "adresse": "Rudower Chaussee 15, 12489 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7376,
+     "fuss": {
+      "m": 13399,
+      "min": 173
+     },
+     "auto": {
+      "m": 11837,
+      "min": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n472444757",
+   "name": "Pension SASA",
+   "typ": "Pension",
+   "lat": 52.42006,
+   "lon": 13.456219,
+   "sterne": null,
+   "marke": null,
+   "website": "https://pension-sasa.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6929,
+     "fuss": {
+      "m": 14647,
+      "min": 177
+     },
+     "auto": {
+      "m": 12440,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w193381648",
+   "name": "Pension \"Gasthaus Ela\"",
+   "typ": "Hotel",
+   "lat": 52.323017,
+   "lon": 13.439633,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pension-ela.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6835,
+     "fuss": {
+      "m": 12474,
+      "min": 164
+     },
+     "auto": {
+      "m": 20086,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w184389348",
+   "name": "Townhouse",
+   "typ": "Hotel",
+   "lat": 52.310719,
+   "lon": 13.439595,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ludwig-Erhard-Ring 4, 15827 Blankenfelde-Mahlow",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7874,
+     "fuss": {
+      "m": 13394,
+      "min": 174
+     },
+     "auto": {
+      "m": 20604,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2504491829",
+   "name": "Hotel Buckow",
+   "typ": "Hotel",
+   "lat": 52.423969,
+   "lon": 13.439299,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7937,
+     "fuss": {
+      "m": 15929,
+      "min": 194
+     },
+     "auto": {
+      "m": 13573,
+      "min": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2235206691",
+   "name": "Airporthotel Bohne",
+   "typ": "Pension",
+   "lat": 52.338843,
+   "lon": 13.434568,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.airporthotel-bohne.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5998,
+     "fuss": {
+      "m": 13668,
+      "min": 180
+     },
+     "auto": {
+      "m": 17172,
+      "min": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2476642600",
+   "name": "Hotel4Hufen",
+   "typ": "Hotel",
+   "lat": 52.39545,
+   "lon": 13.442893,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel4hufen.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5536,
+     "fuss": {
+      "m": 13881,
+      "min": 162
+     },
+     "auto": {
+      "m": 13673,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n321537014",
+   "name": "Best Western Premier Airporthotel Fontane Berlin",
+   "typ": "Hotel",
+   "lat": 52.362246,
+   "lon": 13.428378,
+   "sterne": null,
+   "marke": "Best Western Premier",
+   "website": null,
+   "adresse": "Jonas-Lie-Straße 5, 15831 Blankenfelde-Mahlow",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5558,
+     "fuss": {
+      "m": 16304,
+      "min": 214
+     },
+     "auto": {
+      "m": 13728,
+      "min": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w38142168",
+   "name": "Van der Valk Hotel Berlin Brandenburg",
+   "typ": "Hotel",
+   "lat": 52.308961,
+   "lon": 13.445948,
+   "sterne": null,
+   "marke": "Van der Valk",
+   "website": "https://berlin.vandervalk.de/",
+   "adresse": "Eschenweg 18, 15827 Blankenfelde-Mahlow",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 7782,
+     "fuss": {
+      "m": 13768,
+      "min": 181
+     },
+     "auto": {
+      "m": 20802,
+      "min": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n937964243",
+   "name": "Haus Belger",
+   "typ": "Hotel",
+   "lat": 52.398817,
+   "lon": 13.442155,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.haus-belger.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5797,
+     "fuss": {
+      "m": 13823,
+      "min": 161
+     },
+     "auto": {
+      "m": 14090,
+      "min": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n319256458",
+   "name": "Gasthaus zur Bowlingbahn",
+   "typ": "Pension",
+   "lat": 52.350908,
+   "lon": 13.426466,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 5940,
+     "fuss": {
+      "m": 14451,
+      "min": 190
+     },
+     "auto": {
+      "m": 17142,
+      "min": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11252917565",
+   "name": "Pension Look In",
+   "typ": "Hotel",
+   "lat": 52.342495,
+   "lon": 13.415171,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lookinblankenfelde.de/",
+   "adresse": "Moselstraße 51a, 15827 Blankenfelde-Mahlow",
+   "zimmer": "3",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 6986,
+     "fuss": {
+      "m": 14881,
+      "min": 195
+     },
+     "auto": {
+      "m": 18556,
+      "min": 22
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1823 @@
+{
+ "anker": {
+  "id": "tuerkische-aegaeis-marmaris",
+  "nische": "strand",
+  "name": "Marmaris",
+  "ort": "Türkische Ägäis",
+  "ziel": "tuerkische-aegaeis",
+  "land": "Türkei"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 36.85,
+   "lon": 28.27,
+   "gefunden": true,
+   "lat_osm": 36.852576,
+   "lon_osm": 28.268465,
+   "ziele": [
+    [
+     36.845522,
+     28.258203
+    ],
+    [
+     36.841636,
+     28.2539
+    ],
+    [
+     36.841472,
+     28.253981
+    ],
+    [
+     36.843687,
+     28.255937
+    ],
+    [
+     36.852771,
+     28.26832
+    ],
+    [
+     36.846338,
+     28.25921
+    ],
+    [
+     36.847064,
+     28.260145
+    ],
+    [
+     36.852576,
+     28.268465
+    ],
+    [
+     36.845522,
+     28.258203
+    ],
+    [
+     36.85078,
+     28.264907
+    ],
+    [
+     36.843463,
+     28.255968
+    ],
+    [
+     36.851425,
+     28.265875
+    ],
+    [
+     36.844735,
+     28.257175
+    ],
+    [
+     36.847889,
+     28.261114
+    ],
+    [
+     36.840455,
+     28.252978
+    ],
+    [
+     36.840295,
+     28.253038
+    ],
+    [
+     36.849904,
+     28.263758
+    ],
+    [
+     36.846937,
+     28.260228
+    ],
+    [
+     36.846275,
+     28.259405
+    ],
+    [
+     36.850318,
+     28.264491
+    ],
+    [
+     36.848458,
+     28.262126
+    ],
+    [
+     36.848715,
+     28.262225
+    ],
+    [
+     36.851551,
+     28.266662
+    ],
+    [
+     36.847608,
+     28.260978
+    ],
+    [
+     36.850931,
+     28.265599
+    ],
+    [
+     36.842624,
+     28.254731
+    ],
+    [
+     36.842416,
+     28.254785
+    ],
+    [
+     36.844659,
+     28.257435
+    ]
+   ],
+   "ziel_namen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Halk Plajı",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "strände": 3,
+   "osm_treffer": [
+    "Halk Plajı"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T14:20Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n9159322118",
+   "name": "Maris Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.842459,
+   "lon": 28.254367,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 37,
+     "fuss": {
+      "m": 22,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3115482572",
+   "name": "Malibu Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.843959,
+   "lon": 28.255961,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 30,
+     "fuss": {
+      "m": 23,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2993953002",
+   "name": "Elegance Hotel",
+   "typ": "Hotel",
+   "lat": 36.841625,
+   "lon": 28.253336,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 50,
+     "fuss": {
+      "m": 32,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6956536702",
+   "name": "Yuvam Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.841325,
+   "lon": 28.253361,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 58,
+     "fuss": {
+      "m": 40,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6767547285",
+   "name": "Mehtap Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.848246,
+   "lon": 28.26138,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 46,
+     "fuss": {
+      "m": 44,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6937843637",
+   "name": "Poseidon Hotel",
+   "typ": "Hotel",
+   "lat": 36.841029,
+   "lon": 28.252909,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 64,
+     "fuss": {
+      "m": 47,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2918326451",
+   "name": "Asli Hotel",
+   "typ": "Hotel",
+   "lat": 36.844178,
+   "lon": 28.255612,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://hotelasli.com/",
+   "adresse": "238 Sokak 7, 48700 Marmaris",
+   "zimmer": "62",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 62,
+     "fuss": {
+      "m": 57,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6956536703",
+   "name": "Söl Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.841181,
+   "lon": 28.253264,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 72,
+     "fuss": {
+      "m": 59,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6767547085",
+   "name": "La Beirut Beach Hotel",
+   "typ": "Hotel",
+   "lat": 36.848413,
+   "lon": 28.261624,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 45,
+     "fuss": {
+      "m": 60,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w305886155",
+   "name": "Sun Flower",
+   "typ": "Hotel",
+   "lat": 36.846864,
+   "lon": 28.258818,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 68,
+     "fuss": {
+      "m": 72,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13089116301",
+   "name": "Hawaii by Yunus",
+   "typ": "Hotel",
+   "lat": 36.847644,
+   "lon": 28.259523,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "228. Sokak",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 85,
+     "fuss": {
+      "m": 75,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w239305013",
+   "name": "Premiere Nergis Beach",
+   "typ": "Hotel",
+   "lat": 36.845992,
+   "lon": 28.257618,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://premiernergis.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 74,
+     "fuss": {
+      "m": 92,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1281841977",
+   "name": "Sonnen Hotel",
+   "typ": "Hotel",
+   "lat": 36.84656,
+   "lon": 28.257978,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "230 Sokak 4, 48700 Marmaris",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 112,
+     "fuss": {
+      "m": 114,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2993953003",
+   "name": "Gold Kaya Hotel",
+   "typ": "Hotel",
+   "lat": 36.842588,
+   "lon": 28.252977,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 134,
+     "fuss": {
+      "m": 132,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12342557180",
+   "name": "JdW Design Hotel",
+   "typ": "Hotel",
+   "lat": 36.844543,
+   "lon": 28.255142,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 119,
+     "fuss": {
+      "m": 133,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w352551392",
+   "name": "Ada Julian Marmaris Hotel",
+   "typ": "Hotel",
+   "lat": 36.84444,
+   "lon": 28.25446,
+   "sterne": null,
+   "marke": null,
+   "website": "https://adajulianhotel.com/",
+   "adresse": "Kemal Seyfettin Elgin Bulvarı 57, 48700 Marmaris",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 156,
+     "fuss": {
+      "m": 154,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2993953000",
+   "name": "Blue Bays Hotel",
+   "typ": "Hotel",
+   "lat": 36.842477,
+   "lon": 28.252523,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 154,
+     "fuss": {
+      "m": 157,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6939994111",
+   "name": "Gold Kaya Butik",
+   "typ": "Hotel",
+   "lat": 36.842058,
+   "lon": 28.252488,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 134,
+     "fuss": {
+      "m": 174,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3799739071",
+   "name": "Reis Maris Hotel",
+   "typ": "Hotel",
+   "lat": 36.847889,
+   "lon": 28.259238,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 122,
+     "fuss": {
+      "m": 187,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13131572101",
+   "name": "Aegan Park",
+   "typ": "Hotel",
+   "lat": 36.848064,
+   "lon": 28.259747,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.aegeanpark.com",
+   "adresse": "Kemal Seyfettin Elgin Bulvarı, 48700",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 117,
+     "fuss": {
+      "m": 190,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w128621641",
+   "name": "Cihan Turk",
+   "typ": "Hotel",
+   "lat": 36.846847,
+   "lon": 28.257797,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 138,
+     "fuss": {
+      "m": 192,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n13134652801",
+   "name": "Oscar Hotel",
+   "typ": "Hotel",
+   "lat": 36.848008,
+   "lon": 28.259556,
+   "sterne": null,
+   "marke": null,
+   "website": "https://oscarhotelmarmaris.com",
+   "adresse": "Kemal Seyfettin Elgin Bulvarı 4, 48700 Muğla",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 117,
+     "fuss": {
+      "m": 208,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2993952999",
+   "name": "Karen Hotel",
+   "typ": "Hotel",
+   "lat": 36.841797,
+   "lon": 28.252174,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 155,
+     "fuss": {
+      "m": 214,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w239305011",
+   "name": "Almena Hotel",
+   "typ": "Hotel",
+   "lat": 36.846462,
+   "lon": 28.257046,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 147,
+     "fuss": {
+      "m": 216,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2993953004",
+   "name": "Sesin Hotel",
+   "typ": "Hotel",
+   "lat": 36.841479,
+   "lon": 28.251956,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 146,
+     "fuss": {
+      "m": 241,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3799733694",
+   "name": "Amore hotel",
+   "typ": "Hotel",
+   "lat": 36.845209,
+   "lon": 28.255266,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 178,
+     "fuss": {
+      "m": 248,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3799738415",
+   "name": "Almena City Hotel",
+   "typ": "Hotel",
+   "lat": 36.846637,
+   "lon": 28.257251,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 150,
+     "fuss": {
+      "m": 251,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10135155802",
+   "name": "Lalila Blue Suites",
+   "typ": "Hotel",
+   "lat": 36.842676,
+   "lon": 28.251836,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 217,
+     "fuss": {
+      "m": 253,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10135155801",
+   "name": "Blue Bay Platinum",
+   "typ": "Hotel",
+   "lat": 36.842359,
+   "lon": 28.251359,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 240,
+     "fuss": {
+      "m": 308,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8016606149",
+   "name": "Yasmin Butik Otel",
+   "typ": "Hotel",
+   "lat": 36.853027,
+   "lon": 28.271728,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "53 Sokak, 48700 Marmaris",
+   "zimmer": "11",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 295,
+     "fuss": {
+      "m": 315,
+      "min": 4
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5541855298",
+   "name": "Marmaris Öğretmenevi ve Akşam Sanat Okulu",
+   "typ": "Hotel",
+   "lat": 36.846477,
+   "lon": 28.25445,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 310,
+     "fuss": {
+      "m": 443,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8899293050",
+   "name": "Myra Hotel",
+   "typ": "Hotel",
+   "lat": 36.845959,
+   "lon": 28.254272,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.myrahotel.net/",
+   "adresse": "216 Sokak 2, 48700",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 292,
+     "fuss": {
+      "m": 463,
+      "min": 6
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w128620968",
+   "name": "Maxwell",
+   "typ": "Hotel",
+   "lat": 36.848054,
+   "lon": 28.254821,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 412,
+     "fuss": {
+      "m": 494,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10174668462",
+   "name": "Beyaz Saray",
+   "typ": "Hotel",
+   "lat": 36.851205,
+   "lon": 28.264816,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 48,
+     "fuss": {
+      "m": 496,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11228707756",
+   "name": "Begonville Hotel Marmaris",
+   "typ": "Hotel",
+   "lat": 36.848201,
+   "lon": 28.257029,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 284,
+     "fuss": {
+      "m": 511,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5795074353",
+   "name": "greenpalm otel",
+   "typ": "Hotel",
+   "lat": 36.845489,
+   "lon": 28.253699,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "208.sokak kemal seyfettin engin bulvarı",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 283,
+     "fuss": {
+      "m": 516,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10135155804",
+   "name": "Sunbay Park",
+   "typ": "Hotel",
+   "lat": 36.841416,
+   "lon": 28.250882,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 215,
+     "fuss": {
+      "m": 525,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3799733693",
+   "name": "Sun Bay",
+   "typ": "Hotel",
+   "lat": 36.84148,
+   "lon": 28.251152,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 198,
+     "fuss": {
+      "m": 540,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w369233479",
+   "name": "Mehtap Family Hotel",
+   "typ": "Hotel",
+   "lat": 36.848121,
+   "lon": 28.256471,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Marmaris/Muğla",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 314,
+     "fuss": {
+      "m": 545,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11884653247",
+   "name": "Park Mar Apart",
+   "typ": "Hotel",
+   "lat": 36.852507,
+   "lon": 28.260694,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 398,
+     "fuss": {
+      "m": 578,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1212612608",
+   "name": "Dost Hotel",
+   "typ": "Hotel",
+   "lat": 36.85247,
+   "lon": 28.262908,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://www.oteldost.com/",
+   "adresse": "Org. Mustafa Muğlalı Cd. 74, 48700 Marmaris",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 259,
+     "fuss": {
+      "m": 581,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4979597624",
+   "name": "Maltepe Pansiyon",
+   "typ": "Pension",
+   "lat": 36.854932,
+   "lon": 28.267111,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 263,
+     "fuss": {
+      "m": 606,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w128620965",
+   "name": "Jasela Apart Hotel",
+   "typ": "Hotel",
+   "lat": 36.848901,
+   "lon": 28.255242,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 454,
+     "fuss": {
+      "m": 609,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w128620973",
+   "name": "Laberna Hotel",
+   "typ": "Hotel",
+   "lat": 36.849011,
+   "lon": 28.254705,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 497,
+     "fuss": {
+      "m": 649,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w128621046",
+   "name": "Seven Hotel",
+   "typ": "Hotel",
+   "lat": 36.849269,
+   "lon": 28.25497,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 499,
+     "fuss": {
+      "m": 656,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10135354894",
+   "name": "Liman Apart",
+   "typ": "Hotel",
+   "lat": 36.856331,
+   "lon": 28.269021,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 401,
+     "fuss": {
+      "m": 681,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4513917089",
+   "name": "Metropolfinnclub",
+   "typ": "Hotel",
+   "lat": 36.853527,
+   "lon": 28.263538,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "122 Sokak 6, Marmaris",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 313,
+     "fuss": {
+      "m": 778,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2191609451",
+   "name": "Soykan Hotel",
+   "typ": "Hotel",
+   "lat": 36.849087,
+   "lon": 28.253684,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://soykanhotel.com",
+   "adresse": "İnönü Caddesi 1, 48700 Marmaris/Muğla",
+   "zimmer": "24",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 565,
+     "fuss": {
+      "m": 783,
+      "min": 10
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9079562516",
+   "name": "rosy apart hotel",
+   "typ": "Hotel",
+   "lat": 36.853982,
+   "lon": 28.26402,
+   "sterne": null,
+   "marke": "rosy apart hotel",
+   "website": null,
+   "adresse": "111. Sokak 3, 48700",
+   "zimmer": "71",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 329,
+     "fuss": {
+      "m": 847,
+      "min": 11
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11007742466",
+   "name": "Blue Yacht Marinna Apart Hotel",
+   "typ": "Hotel",
+   "lat": 36.856049,
+   "lon": 28.274984,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.yachtmarinaapart.com/",
+   "adresse": "Sarıana, 17. Sk. No:9, 48700 Marmaris/Muğla,",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 696,
+     "fuss": {
+      "m": 863,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11228707948",
+   "name": "Star",
+   "typ": "Hotel",
+   "lat": 36.854261,
+   "lon": 28.263801,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 365,
+     "fuss": {
+      "m": 901,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10239776019",
+   "name": "Akdeniz apart hotel",
+   "typ": "Hotel",
+   "lat": 36.857819,
+   "lon": 28.268134,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 562,
+     "fuss": {
+      "m": 925,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10135354882",
+   "name": "Pasabey",
+   "typ": "Hotel",
+   "lat": 36.858369,
+   "lon": 28.268389,
+   "sterne": null,
+   "marke": "Paşa Hotels",
+   "website": "https://www.pasahotels.com/en/hotel/pasabey",
+   "adresse": "83. Sokak 15, 48700 Marmaris",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 622,
+     "fuss": {
+      "m": 954,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7944234685",
+   "name": "Hallici",
+   "typ": "Hotel",
+   "lat": 36.855521,
+   "lon": 28.264466,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Abdi Karataban Sokak",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 459,
+     "fuss": {
+      "m": 991,
+      "min": 13
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5802898853",
+   "name": "Epic",
+   "typ": "Hotel",
+   "lat": 36.85416,
+   "lon": 28.253172,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 993,
+     "fuss": {
+      "m": 1153,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1186089080",
+   "name": "Club Likya",
+   "typ": "Hotel",
+   "lat": 36.850011,
+   "lon": 28.248255,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "283 Sokak, 48706 Muğla",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 981,
+     "fuss": {
+      "m": 1198,
+      "min": 16
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9083753915",
+   "name": "rosy hotel",
+   "typ": "Hotel",
+   "lat": 36.857147,
+   "lon": 28.261299,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "120. Sokak, 48700",
+   "zimmer": "41",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 755,
+     "fuss": {
+      "m": 1201,
+      "min": 16
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11754856970",
+   "name": "The Mu Hotel",
+   "typ": "Hotel",
+   "lat": 36.855374,
+   "lon": 28.254437,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1014,
+     "fuss": {
+      "m": 1217,
+      "min": 16
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4302896518",
+   "name": "Exelsior Otel",
+   "typ": "Hotel",
+   "lat": 36.85687,
+   "lon": 28.256495,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "133 Sokak 21",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1009,
+     "fuss": {
+      "m": 1240,
+      "min": 17
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4302899999",
+   "name": "Pine Maris Apart",
+   "typ": "Hotel",
+   "lat": 36.857204,
+   "lon": 28.257346,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "136 Sokak 12",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 981,
+     "fuss": {
+      "m": 1359,
+      "min": 18
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w356086758",
+   "name": "Julian Club Hotel 4*",
+   "typ": "Hotel",
+   "lat": 36.855095,
+   "lon": 28.250527,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T14:20Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1237,
+     "fuss": {
+      "m": 1426,
+      "min": 19
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

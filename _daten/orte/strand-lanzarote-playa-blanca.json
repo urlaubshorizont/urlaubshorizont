@@ -1,0 +1,902 @@
+{
+ "anker": {
+  "id": "lanzarote-playa-blanca",
+  "nische": "strand",
+  "name": "Playa Blanca",
+  "ort": "Lanzarote",
+  "ziel": "lanzarote",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 28.862,
+   "lon": -13.829,
+   "gefunden": true,
+   "lat_osm": 28.862668,
+   "lon_osm": -13.829128,
+   "ziele": [
+    [
+     28.858028,
+     -13.842242
+    ],
+    [
+     28.862041,
+     -13.822195
+    ],
+    [
+     28.862432,
+     -13.82315
+    ],
+    [
+     28.858104,
+     -13.842053
+    ],
+    [
+     28.858062,
+     -13.84315
+    ],
+    [
+     28.862461,
+     -13.824288
+    ],
+    [
+     28.862347,
+     -13.830271
+    ],
+    [
+     28.862347,
+     -13.830271
+    ],
+    [
+     28.861206,
+     -13.821761
+    ],
+    [
+     28.862803,
+     -13.82932
+    ],
+    [
+     28.862668,
+     -13.829128
+    ],
+    [
+     28.861934,
+     -13.822561
+    ],
+    [
+     28.862166,
+     -13.823811
+    ],
+    [
+     28.861759,
+     -13.824969
+    ],
+    [
+     28.861759,
+     -13.824969
+    ],
+    [
+     28.857581,
+     -13.841129
+    ]
+   ],
+   "ziel_namen": [
+    "Playa Flamingo",
+    "Playa Dorada",
+    "Playa Dorada",
+    "Playa Flamingo",
+    "Playa Flamingo",
+    "Playa Dorada",
+    "Playa del Pueblo",
+    "Playa del Pueblo",
+    "Playa Dorada",
+    "Playa del Pueblo",
+    "Playa del Pueblo",
+    "Playa Dorada",
+    "Playa Dorada",
+    "Playa Dorada",
+    "Playa Dorada",
+    "Playa Flamingo"
+   ],
+   "strände": 3,
+   "osm_treffer": [
+    "Playa Dorada",
+    "Playa Flamingo",
+    "Playa del Pueblo"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:46Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-r18313885",
+   "name": "Hotel Casa del Embajador",
+   "typ": "Hotel",
+   "lat": 28.862248,
+   "lon": -13.826961,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "La Tegala 58, 35580 Playa Blanca",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 201,
+     "fuss": {
+      "m": 183,
+      "min": 2,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n455410788",
+   "name": "Flamingo beach",
+   "typ": "Hotel",
+   "lat": 28.859586,
+   "lon": -13.841938,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 165,
+     "fuss": {
+      "m": 259,
+      "min": 3,
+      "ziel": "Playa Flamingo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w116939597",
+   "name": "H10 Lanzarote Princess",
+   "typ": "Hotel",
+   "lat": 28.864784,
+   "lon": -13.825481,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 283,
+     "fuss": {
+      "m": 285,
+      "min": 4,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w206864968",
+   "name": "Iberostar Selection Lanzarote Park",
+   "typ": "Hotel",
+   "lat": 28.856681,
+   "lon": -13.839111,
+   "sterne": 5.0,
+   "marke": "Iberostar Hotels & Resorts",
+   "website": "https://www.iberostar.com/en/hotels/lanzarote/iberostar-selection-lanzarote-park/",
+   "adresse": "Avenida Archipielago 7, 35580 Yaiza",
+   "zimmer": "388",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 309,
+      "min": 4,
+      "ziel": "Playa Flamingo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12744764001",
+   "name": "Canaryislandshost I Room",
+   "typ": "Pension",
+   "lat": 28.865056,
+   "lon": -13.82829,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle La Breca, 35580",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 270,
+     "fuss": {
+      "m": 319,
+      "min": 4,
+      "ziel": "Playa del Pueblo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n330814863",
+   "name": "Princesa Yaiza",
+   "typ": "Hotel",
+   "lat": 28.864325,
+   "lon": -13.822322,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 225,
+     "fuss": {
+      "m": 331,
+      "min": 4,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w250521923",
+   "name": "Grand Hyatt Lanzarote Playa Dorada Resort",
+   "typ": "Hotel",
+   "lat": 28.862984,
+   "lon": -13.82059,
+   "sterne": 4.0,
+   "marke": "Grand Hyatt",
+   "website": "https://www.hyattinclusivecollection.com/en/resorts-hotels/grand-hyatt/spain/lanzarote-playa-dorada-resort/",
+   "adresse": "Avenida de Papagayo 24, 35580 Yaiza",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 358,
+      "min": 5,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4631852800",
+   "name": "Ona Las Brisas",
+   "typ": "Hotel",
+   "lat": 28.864245,
+   "lon": -13.832681,
+   "sterne": null,
+   "marke": "Ona Hotels & Apartments",
+   "website": "https://www.onahotels.com/apart-hotel-las-brisas-lanzarote.html",
+   "adresse": "Calle Gomera 1, 35580 Playa Blanca",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 316,
+     "fuss": {
+      "m": 402,
+      "min": 5,
+      "ziel": "Playa del Pueblo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w250522755",
+   "name": "H10 White Suite boutique Hotel",
+   "typ": "Hotel",
+   "lat": 28.86544,
+   "lon": -13.822019,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Janubio 1, 35580",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 352,
+     "fuss": {
+      "m": 414,
+      "min": 6,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w167977999",
+   "name": "Playa Limones",
+   "typ": "Hotel",
+   "lat": 28.859935,
+   "lon": -13.840827,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 236,
+     "fuss": {
+      "m": 438,
+      "min": 6,
+      "ziel": "Playa Flamingo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w167977993",
+   "name": "Ona Las Casitas",
+   "typ": "Hotel",
+   "lat": 28.862215,
+   "lon": -13.833774,
+   "sterne": null,
+   "marke": "Ona Hotels & Apartments",
+   "website": "https://www.onahotels.com/apart-hotel-las-casitas-lanzarote.html",
+   "adresse": "Calle Fuerteventura 1, 35580 Playa Blanca",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 341,
+     "fuss": {
+      "m": 507,
+      "min": 7,
+      "ziel": "Playa del Pueblo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1615474550",
+   "name": "Timanfaya Palace",
+   "typ": "Hotel",
+   "lat": 28.860028,
+   "lon": -13.844538,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.h10hotels.com/fr/hotels-lanzarote/h10-timanfaya-palace",
+   "adresse": "Calle Gran Canaria 1, 35580",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 257,
+     "fuss": {
+      "m": 570,
+      "min": 8,
+      "ziel": "Playa Flamingo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1794343010",
+   "name": "Atlantic Gardens MarConfort",
+   "typ": "Hotel",
+   "lat": 28.862479,
+   "lon": -13.846914,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 613,
+     "fuss": {
+      "m": 754,
+      "min": 10,
+      "ziel": "Playa Flamingo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6016049257",
+   "name": "Villa Papagayo",
+   "typ": "Pension",
+   "lat": 28.86548,
+   "lon": -13.833873,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 494,
+     "fuss": {
+      "m": 784,
+      "min": 10,
+      "ziel": "Playa del Pueblo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n455441075",
+   "name": "Cay Beach Sun Hotel",
+   "typ": "Hotel",
+   "lat": 28.868285,
+   "lon": -13.824264,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.caybeach.com/en/caybeach-sun/",
+   "adresse": "Calle Las Breñas 2, 35570",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 648,
+     "fuss": {
+      "m": 796,
+      "min": 11,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n455006033",
+   "name": "Club Marmara",
+   "typ": "Hotel",
+   "lat": 28.868954,
+   "lon": -13.821796,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Janubio 5, 35580",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 737,
+     "fuss": {
+      "m": 837,
+      "min": 11,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1793034754",
+   "name": "HL Club Playa Blanca Hotel",
+   "typ": "Hotel",
+   "lat": 28.867876,
+   "lon": -13.834569,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 744,
+     "fuss": {
+      "m": 984,
+      "min": 13,
+      "ziel": "Playa del Pueblo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n456007749",
+   "name": "Aparthotel Rubimar",
+   "typ": "Hotel",
+   "lat": 28.859661,
+   "lon": -13.812698,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 899,
+     "fuss": {
+      "m": 1088,
+      "min": 14,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1615474243",
+   "name": "Lanzasur Club",
+   "typ": "Hotel",
+   "lat": 28.86165,
+   "lon": -13.844059,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 409,
+     "fuss": {
+      "m": 1145,
+      "min": 13,
+      "ziel": "Playa Flamingo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w167977988",
+   "name": "Elba Lanzarote Royal Village Resort",
+   "typ": "Hotel",
+   "lat": 28.865137,
+   "lon": -13.838672,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hoteleselba.com/en/elba-lanzarote-royal-village-resort",
+   "adresse": "Avenida Faro Pechiguera, 35580 Playa Blanca",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 849,
+     "fuss": {
+      "m": 1182,
+      "min": 16,
+      "ziel": "Playa Flamingo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w167978003",
+   "name": "HL Rio Playa Blanca Hotel",
+   "typ": "Hotel",
+   "lat": 28.862399,
+   "lon": -13.840917,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 490,
+     "fuss": {
+      "m": 1235,
+      "min": 16,
+      "ziel": "Playa Flamingo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w1308597245",
+   "name": "Barceló Playa Blanca",
+   "typ": "Hotel",
+   "lat": 28.862623,
+   "lon": -13.817236,
+   "sterne": null,
+   "marke": "Barceló",
+   "website": "https://www.barcelo.com/en-ww/barcelo-playa-blanca/",
+   "adresse": "Avenida de Papagayo 26, 35580 Yaiza",
+   "zimmer": "720",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 468,
+     "fuss": {
+      "m": 1333,
+      "min": 18,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w813302827",
+   "name": "Elba Premium Suites",
+   "typ": "Hotel",
+   "lat": 28.864976,
+   "lon": -13.83739,
+   "sterne": null,
+   "marke": "Hoteles Elba",
+   "website": "https://www.hoteleselba.com/es/hotel/elba-premium-suites",
+   "adresse": "Avenida Faro de Pechiguera 1, 35580 Playa Blanca",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 752,
+     "fuss": {
+      "m": 1352,
+      "min": 18,
+      "ziel": "Playa Flamingo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n325780654",
+   "name": "Hotel LIVVO Volcán Lanzarote",
+   "typ": "Hotel",
+   "lat": 28.857413,
+   "lon": -13.811165,
+   "sterne": 5.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1115,
+     "fuss": {
+      "m": 1459,
+      "min": 19,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n455933818",
+   "name": "THB Tropical Island",
+   "typ": "Hotel",
+   "lat": 28.871983,
+   "lon": -13.82522,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.thbhotels.com/hotel-tropical-island-playa-blanca/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1063,
+     "fuss": {
+      "m": 1466,
+      "min": 20,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n8914129616",
+   "name": "Casa Alice",
+   "typ": "Hotel",
+   "lat": 28.874462,
+   "lon": -13.823618,
+   "sterne": null,
+   "marke": null,
+   "website": "https://casa-alice-lanzarote.com/",
+   "adresse": "Calle El Rechabal 17, 35580 Yaiza",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1336,
+     "fuss": {
+      "m": 1567,
+      "min": 21,
+      "ziel": "Playa Dorada"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n381912191",
+   "name": "Paradise Island",
+   "typ": "Hotel",
+   "lat": 28.868083,
+   "lon": -13.84363,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://en.hoteleslopez.com/m2/hotel-paradise-island-in-lanzarote/",
+   "adresse": "Calle Francia 2",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1115,
+     "fuss": {
+      "m": 1568,
+      "min": 21,
+      "ziel": "Playa Flamingo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w206858752",
+   "name": "Alyssa Suite Hotel",
+   "typ": "Hotel",
+   "lat": 28.866186,
+   "lon": -13.846954,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "calle España, 1 1, 35580 Playa Blanca",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:46Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 976,
+     "fuss": {
+      "m": 1976,
+      "min": 26,
+      "ziel": "Playa Flamingo"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

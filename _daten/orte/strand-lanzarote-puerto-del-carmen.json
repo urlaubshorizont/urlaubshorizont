@@ -1,0 +1,4517 @@
+{
+ "anker": {
+  "id": "lanzarote-puerto-del-carmen",
+  "nische": "strand",
+  "name": "Puerto del Carmen",
+  "ort": "Lanzarote",
+  "ziel": "lanzarote",
+  "land": "Spanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 28.922,
+   "lon": -13.665,
+   "gefunden": true,
+   "lat_osm": 28.920483,
+   "lon_osm": -13.663835,
+   "ziele": [
+    [
+     28.919107,
+     -13.668885
+    ],
+    [
+     28.920067,
+     -13.648296
+    ],
+    [
+     28.919164,
+     -13.667632
+    ],
+    [
+     28.92059,
+     -13.662474
+    ],
+    [
+     28.920092,
+     -13.656232
+    ],
+    [
+     28.920171,
+     -13.657385
+    ],
+    [
+     28.920483,
+     -13.663835
+    ],
+    [
+     28.92036,
+     -13.661365
+    ],
+    [
+     28.919938,
+     -13.648152
+    ],
+    [
+     28.91957,
+     -13.649212
+    ],
+    [
+     28.919053,
+     -13.667722
+    ],
+    [
+     28.919844,
+     -13.665328
+    ],
+    [
+     28.920149,
+     -13.660268
+    ],
+    [
+     28.919646,
+     -13.644278
+    ],
+    [
+     28.920088,
+     -13.657651
+    ],
+    [
+     28.924149,
+     -13.639869
+    ],
+    [
+     28.924149,
+     -13.639869
+    ],
+    [
+     28.919917,
+     -13.660316
+    ],
+    [
+     28.920217,
+     -13.641966
+    ],
+    [
+     28.919281,
+     -13.666048
+    ],
+    [
+     28.919085,
+     -13.666144
+    ],
+    [
+     28.920244,
+     -13.658696
+    ]
+   ],
+   "ziel_namen": [
+    "Playa Pila de la Barrilla (Playa Chica)",
+    "La Peña del Dice",
+    "",
+    "Playa Grande",
+    "Playa Grande",
+    "Playa Grande",
+    "Playa Grande",
+    "Playa Grande",
+    "La Peña del Dice",
+    "La Peña del Dice",
+    "",
+    "Playa Grande",
+    "Playa Grande",
+    "El Barranquillo",
+    "Playa Grande",
+    "Playa de los Pocillos",
+    "Playa de los Pocillos",
+    "Playa Grande",
+    "Playa de los Pocillos",
+    "Playa Grande",
+    "",
+    "Playa Grande"
+   ],
+   "strände": 8,
+   "osm_treffer": [
+    "El Barranquillo",
+    "La Peña del Dice",
+    "Playa Grande",
+    "Playa Pila de la Barrilla (Playa Chica)",
+    "Playa de los Pocillos"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-08T12:44Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w182920692",
+   "name": "Hotel Fariones",
+   "typ": "Hotel",
+   "lat": 28.919932,
+   "lon": -13.666459,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 83,
+     "fuss": {
+      "m": 36,
+      "min": 1,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w182920689",
+   "name": "Plus Fariones Suite Hotel",
+   "typ": "Hotel",
+   "lat": 28.920535,
+   "lon": -13.664715,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.plusfariones.com/en/plus-fariones-suite-hotel.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 86,
+     "fuss": {
+      "m": 76,
+      "min": 1,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5478169948",
+   "name": "Bungalows Villas Blancas",
+   "typ": "Hotel",
+   "lat": 28.919633,
+   "lon": -13.669034,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 60,
+     "fuss": {
+      "m": 83,
+      "min": 1,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w733270299",
+   "name": "Beach Front Oasis",
+   "typ": "Hotel",
+   "lat": 28.920022,
+   "lon": -13.66957,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 122,
+     "fuss": {
+      "m": 158,
+      "min": 2,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473932256",
+   "name": "Rocas Blancas",
+   "typ": "Hotel",
+   "lat": 28.919988,
+   "lon": -13.654745,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 145,
+     "fuss": {
+      "m": 163,
+      "min": 2,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5478169954",
+   "name": "casa tiati",
+   "typ": "Hotel",
+   "lat": 28.92019,
+   "lon": -13.668995,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 121,
+     "fuss": {
+      "m": 164,
+      "min": 2,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5478169952",
+   "name": "Bungalow Primavera",
+   "typ": "Hotel",
+   "lat": 28.92012,
+   "lon": -13.668317,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 125,
+     "fuss": {
+      "m": 169,
+      "min": 2
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473858661",
+   "name": "Maribel",
+   "typ": "Hotel",
+   "lat": 28.920467,
+   "lon": -13.64683,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Frankfurt 1, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 141,
+     "fuss": {
+      "m": 174,
+      "min": 2,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473933807",
+   "name": "Elena",
+   "typ": "Hotel",
+   "lat": 28.920907,
+   "lon": -13.655324,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 127,
+     "fuss": {
+      "m": 176,
+      "min": 2,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240144313",
+   "name": "Playa Mar",
+   "typ": "Hotel",
+   "lat": 28.920958,
+   "lon": -13.660135,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 91,
+     "fuss": {
+      "m": 183,
+      "min": 2,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473854224",
+   "name": "Cabrera Aptos",
+   "typ": "Hotel",
+   "lat": 28.919825,
+   "lon": -13.646451,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 166,
+     "fuss": {
+      "m": 198,
+      "min": 3,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477365228",
+   "name": "Luz del Mar",
+   "typ": "Hotel",
+   "lat": 28.921029,
+   "lon": -13.650014,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 180,
+     "fuss": {
+      "m": 209,
+      "min": 3,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240144305",
+   "name": "Los Cocoteros",
+   "typ": "Hotel",
+   "lat": 28.920733,
+   "lon": -13.660412,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 66,
+     "fuss": {
+      "m": 215,
+      "min": 3,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477391067",
+   "name": "Los Corales",
+   "typ": "Hotel",
+   "lat": 28.921617,
+   "lon": -13.656197,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 170,
+     "fuss": {
+      "m": 225,
+      "min": 3,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477391068",
+   "name": "Los Rosales",
+   "typ": "Hotel",
+   "lat": 28.921803,
+   "lon": -13.655967,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 192,
+     "fuss": {
+      "m": 226,
+      "min": 3,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473854220",
+   "name": "Sanos Aptos",
+   "typ": "Hotel",
+   "lat": 28.919809,
+   "lon": -13.64599,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 168,
+     "fuss": {
+      "m": 229,
+      "min": 3,
+      "ziel": "El Barranquillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477380664",
+   "name": "La Concha I",
+   "typ": "Hotel",
+   "lat": 28.920167,
+   "lon": -13.651269,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 211,
+     "fuss": {
+      "m": 237,
+      "min": 3,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501615",
+   "name": "Barcarola Aptos",
+   "typ": "Hotel",
+   "lat": 28.920609,
+   "lon": -13.645991,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 198,
+     "fuss": {
+      "m": 242,
+      "min": 3,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w733058450",
+   "name": "Club Calypso",
+   "typ": "Hotel",
+   "lat": 28.921357,
+   "lon": -13.644722,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 195,
+     "fuss": {
+      "m": 244,
+      "min": 3,
+      "ziel": "El Barranquillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473900122",
+   "name": "Playa Club",
+   "typ": "Hotel",
+   "lat": 28.920335,
+   "lon": -13.651102,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 203,
+     "fuss": {
+      "m": 244,
+      "min": 3,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473905443",
+   "name": "Apartamentos Fayna & Flamingo",
+   "typ": "Hotel",
+   "lat": 28.919424,
+   "lon": -13.651318,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Pedro Barba 5",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 206,
+     "fuss": {
+      "m": 250,
+      "min": 3,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473884853",
+   "name": "San Francisco Park",
+   "typ": "Hotel",
+   "lat": 28.921271,
+   "lon": -13.64961,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 185,
+     "fuss": {
+      "m": 253,
+      "min": 3,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2421326720",
+   "name": "Arena Dorada",
+   "typ": "Hotel",
+   "lat": 28.9214,
+   "lon": -13.656899,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Tanausu 1, Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 145,
+     "fuss": {
+      "m": 263,
+      "min": 4,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473934761",
+   "name": "Relaxia Lanzaplaya",
+   "typ": "Hotel",
+   "lat": 28.921562,
+   "lon": -13.655001,
+   "sterne": 3.0,
+   "marke": "Relaxia Hotels & Resorts.U",
+   "website": "https://www.relaxia.net/relaxia-lanzaplaya",
+   "adresse": "Calle Mexico 2, 35510 Puerto Del Carmen",
+   "zimmer": "168",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 203,
+     "fuss": {
+      "m": 263,
+      "min": 4,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473913358",
+   "name": "Velázquez Aptos",
+   "typ": "Hotel",
+   "lat": 28.919496,
+   "lon": -13.651843,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 256,
+     "fuss": {
+      "m": 289,
+      "min": 4,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477391069",
+   "name": "Sol y Playa",
+   "typ": "Hotel",
+   "lat": 28.922398,
+   "lon": -13.655848,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 259,
+     "fuss": {
+      "m": 291,
+      "min": 4,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477424752",
+   "name": "Sol Beach Apartamentos",
+   "typ": "Hotel",
+   "lat": 28.921137,
+   "lon": -13.664017,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 75,
+     "fuss": {
+      "m": 294,
+      "min": 4,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477383028",
+   "name": "Columbus Aptos",
+   "typ": "Hotel",
+   "lat": 28.92018,
+   "lon": -13.653959,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 221,
+     "fuss": {
+      "m": 296,
+      "min": 4,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477391070",
+   "name": "Bouganvillas Apartamentos",
+   "typ": "Hotel",
+   "lat": 28.922596,
+   "lon": -13.655861,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 281,
+     "fuss": {
+      "m": 313,
+      "min": 4,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473916758",
+   "name": "Flamingo",
+   "typ": "Hotel",
+   "lat": 28.919771,
+   "lon": -13.652011,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 273,
+     "fuss": {
+      "m": 315,
+      "min": 4,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240144322",
+   "name": "Tabaiba",
+   "typ": "Hotel",
+   "lat": 28.92105,
+   "lon": -13.66142,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 77,
+     "fuss": {
+      "m": 321,
+      "min": 4,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240144323",
+   "name": "Moraña",
+   "typ": "Hotel",
+   "lat": 28.921392,
+   "lon": -13.66206,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 98,
+     "fuss": {
+      "m": 323,
+      "min": 4,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473970301",
+   "name": "Caletón Blanco",
+   "typ": "Hotel",
+   "lat": 28.921008,
+   "lon": -13.663117,
+   "sterne": null,
+   "marke": null,
+   "website": "https://caletonblanco.top/",
+   "adresse": "Avenida de las Playas 11, 35510 Tías",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 78,
+     "fuss": {
+      "m": 327,
+      "min": 4,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473993492",
+   "name": "El Dorado",
+   "typ": "Hotel",
+   "lat": 28.921869,
+   "lon": -13.667348,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 299,
+     "fuss": {
+      "m": 330,
+      "min": 4,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473883480",
+   "name": "La Peñita",
+   "typ": "Hotel",
+   "lat": 28.921149,
+   "lon": -13.648731,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 128,
+     "fuss": {
+      "m": 345,
+      "min": 5,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473918163",
+   "name": "Los Arcos",
+   "typ": "Hotel",
+   "lat": 28.91971,
+   "lon": -13.652312,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 302,
+     "fuss": {
+      "m": 346,
+      "min": 5,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473996498",
+   "name": "Pension Magec",
+   "typ": "Hotel",
+   "lat": 28.921071,
+   "lon": -13.670467,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 267,
+     "fuss": {
+      "m": 350,
+      "min": 5,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477374565",
+   "name": "Julia Apartamentos",
+   "typ": "Hotel",
+   "lat": 28.922105,
+   "lon": -13.649323,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 248,
+     "fuss": {
+      "m": 369,
+      "min": 5,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473971363",
+   "name": "Blue Sea Kontiki",
+   "typ": "Hotel",
+   "lat": 28.92187,
+   "lon": -13.662565,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Guanapay 5, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 143,
+     "fuss": {
+      "m": 375,
+      "min": 5,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477423204",
+   "name": "Albatros Club Puerto del Carmen",
+   "typ": "Hotel",
+   "lat": 28.921923,
+   "lon": -13.66231,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 149,
+     "fuss": {
+      "m": 381,
+      "min": 5,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w810588066",
+   "name": "Costa Volcán",
+   "typ": "Hotel",
+   "lat": 28.92172,
+   "lon": -13.669487,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 296,
+     "fuss": {
+      "m": 381,
+      "min": 5,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473930194",
+   "name": "Parque Tropical",
+   "typ": "Hotel",
+   "lat": 28.920877,
+   "lon": -13.653828,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 250,
+     "fuss": {
+      "m": 391,
+      "min": 5,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477423205",
+   "name": "Villa Ramirez",
+   "typ": "Hotel",
+   "lat": 28.922099,
+   "lon": -13.662313,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 169,
+     "fuss": {
+      "m": 398,
+      "min": 5,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478676255",
+   "name": "La Geria Aptos",
+   "typ": "Hotel",
+   "lat": 28.919547,
+   "lon": -13.653099,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 311,
+     "fuss": {
+      "m": 411,
+      "min": 5,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240144319",
+   "name": "Los Fariones Apartamentos",
+   "typ": "Hotel",
+   "lat": 28.921881,
+   "lon": -13.666011,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Timanfaya 8, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 236,
+     "fuss": {
+      "m": 414,
+      "min": 6,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473953381",
+   "name": "Las Acacias",
+   "typ": "Hotel",
+   "lat": 28.922853,
+   "lon": -13.660299,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Princesa Guayarmina 1, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 296,
+     "fuss": {
+      "m": 415,
+      "min": 6,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477391071",
+   "name": "Aries",
+   "typ": "Hotel",
+   "lat": 28.923203,
+   "lon": -13.656289,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 346,
+     "fuss": {
+      "m": 419,
+      "min": 6,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473952128",
+   "name": "Las Palmeras",
+   "typ": "Hotel",
+   "lat": 28.922715,
+   "lon": -13.660503,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 275,
+     "fuss": {
+      "m": 435,
+      "min": 6,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473947708",
+   "name": "Jable Bermudas",
+   "typ": "Hotel",
+   "lat": 28.921818,
+   "lon": -13.661479,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Bernegal 2, 35510 puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 163,
+     "fuss": {
+      "m": 446,
+      "min": 6,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473905447",
+   "name": "Las Lilas Aptos",
+   "typ": "Hotel",
+   "lat": 28.922094,
+   "lon": -13.651326,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 348,
+     "fuss": {
+      "m": 453,
+      "min": 6,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473905450",
+   "name": "Atalaya Aptos",
+   "typ": "Hotel",
+   "lat": 28.922168,
+   "lon": -13.65156,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 368,
+     "fuss": {
+      "m": 458,
+      "min": 6,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473974615",
+   "name": "Atlantis Las Lomas",
+   "typ": "Hotel",
+   "lat": 28.922268,
+   "lon": -13.66289,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 191,
+     "fuss": {
+      "m": 458,
+      "min": 6,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1088071174",
+   "name": "Apartmentos Isabel",
+   "typ": "Pension",
+   "lat": 28.923845,
+   "lon": -13.656248,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 417,
+     "fuss": {
+      "m": 469,
+      "min": 6,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473937062",
+   "name": "La Tegala",
+   "typ": "Hotel",
+   "lat": 28.923658,
+   "lon": -13.656274,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 397,
+     "fuss": {
+      "m": 473,
+      "min": 6,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w541613988",
+   "name": "La Tegla",
+   "typ": "Hotel",
+   "lat": 28.923641,
+   "lon": -13.656297,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 395,
+     "fuss": {
+      "m": 476,
+      "min": 6,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473972979",
+   "name": "Isla de Lobos",
+   "typ": "Hotel",
+   "lat": 28.922826,
+   "lon": -13.662409,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 249,
+     "fuss": {
+      "m": 479,
+      "min": 6,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473875445",
+   "name": "Acuario Sol Aptos",
+   "typ": "Hotel",
+   "lat": 28.922421,
+   "lon": -13.646579,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Rociega 46, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 311,
+     "fuss": {
+      "m": 481,
+      "min": 6,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2420905843",
+   "name": "Cinco Plazas",
+   "typ": "Hotel",
+   "lat": 28.92177,
+   "lon": -13.653792,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Anzuelo 48, 35510 Puerto del Carmne",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 302,
+     "fuss": {
+      "m": 487,
+      "min": 6,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477391072",
+   "name": "Lajares",
+   "typ": "Hotel",
+   "lat": 28.924167,
+   "lon": -13.656094,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 453,
+     "fuss": {
+      "m": 488,
+      "min": 7,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501616",
+   "name": "Barranco Seco Aptos",
+   "typ": "Hotel",
+   "lat": 28.921345,
+   "lon": -13.652139,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 347,
+     "fuss": {
+      "m": 489,
+      "min": 7,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473968258",
+   "name": "Club Océano",
+   "typ": "Hotel",
+   "lat": 28.922932,
+   "lon": -13.66101,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alcorce 3, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 288,
+     "fuss": {
+      "m": 495,
+      "min": 7,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240144301",
+   "name": "Panorama",
+   "typ": "Hotel",
+   "lat": 28.922637,
+   "lon": -13.664707,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 254,
+     "fuss": {
+      "m": 496,
+      "min": 7,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478700565",
+   "name": "Isla de la Graciosa II Aptos",
+   "typ": "Hotel",
+   "lat": 28.922578,
+   "lon": -13.670324,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 411,
+     "fuss": {
+      "m": 497,
+      "min": 7,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477420290",
+   "name": "Coloni Club",
+   "typ": "Hotel",
+   "lat": 28.922089,
+   "lon": -13.663966,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 179,
+     "fuss": {
+      "m": 499,
+      "min": 7,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w810587856",
+   "name": "Colina del Sol I",
+   "typ": "Hotel",
+   "lat": 28.922828,
+   "lon": -13.670423,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 440,
+     "fuss": {
+      "m": 503,
+      "min": 7,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w810587855",
+   "name": "Isla de la Graciosa Atos",
+   "typ": "Hotel",
+   "lat": 28.922651,
+   "lon": -13.670416,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 421,
+     "fuss": {
+      "m": 506,
+      "min": 7,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501644",
+   "name": "Rosamar Aptos",
+   "typ": "Hotel",
+   "lat": 28.922584,
+   "lon": -13.650451,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 350,
+     "fuss": {
+      "m": 512,
+      "min": 7,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477420291",
+   "name": "Caletón Blanco Trasera",
+   "typ": "Hotel",
+   "lat": 28.922081,
+   "lon": -13.663454,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 182,
+     "fuss": {
+      "m": 513,
+      "min": 7,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473975156",
+   "name": "Los Helechos",
+   "typ": "Hotel",
+   "lat": 28.92226,
+   "lon": -13.663538,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 200,
+     "fuss": {
+      "m": 517,
+      "min": 7,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501635",
+   "name": "Apartamentos THe Oasis",
+   "typ": "Hotel",
+   "lat": 28.922839,
+   "lon": -13.648552,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Arpon 5, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 309,
+     "fuss": {
+      "m": 518,
+      "min": 7,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478700562",
+   "name": "Robayna Aptos",
+   "typ": "Hotel",
+   "lat": 28.92261,
+   "lon": -13.669666,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 397,
+     "fuss": {
+      "m": 531,
+      "min": 7,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501648",
+   "name": "Teneguia Aptos",
+   "typ": "Hotel",
+   "lat": 28.923007,
+   "lon": -13.646545,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 369,
+     "fuss": {
+      "m": 541,
+      "min": 7,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501631",
+   "name": "Los Gracioseros",
+   "typ": "Hotel",
+   "lat": 28.923029,
+   "lon": -13.648957,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 336,
+     "fuss": {
+      "m": 549,
+      "min": 7,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501642",
+   "name": "Rivera Park",
+   "typ": "Hotel",
+   "lat": 28.923473,
+   "lon": -13.649006,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 385,
+     "fuss": {
+      "m": 550,
+      "min": 7,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473906399",
+   "name": "Corona Mar",
+   "typ": "Hotel",
+   "lat": 28.922979,
+   "lon": -13.651365,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Pedro Barba 21, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 433,
+     "fuss": {
+      "m": 554,
+      "min": 7,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477392340",
+   "name": "Eva Apartamentos",
+   "typ": "Hotel",
+   "lat": 28.923647,
+   "lon": -13.657123,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 387,
+     "fuss": {
+      "m": 556,
+      "min": 7,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473957129",
+   "name": "Princesa ICO",
+   "typ": "Hotel",
+   "lat": 28.923277,
+   "lon": -13.66056,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 334,
+     "fuss": {
+      "m": 560,
+      "min": 7,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240144315",
+   "name": "Club Las Vistas",
+   "typ": "Hotel",
+   "lat": 28.923125,
+   "lon": -13.667044,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 401,
+     "fuss": {
+      "m": 562,
+      "min": 7,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473907774",
+   "name": "Club Atlántico",
+   "typ": "Hotel",
+   "lat": 28.923112,
+   "lon": -13.651133,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 436,
+     "fuss": {
+      "m": 567,
+      "min": 8,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501611",
+   "name": "Aguazul Aptos",
+   "typ": "Hotel",
+   "lat": 28.922848,
+   "lon": -13.650398,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Timon 2, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 371,
+     "fuss": {
+      "m": 571,
+      "min": 8,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473998446",
+   "name": "Gregorio",
+   "typ": "Hotel",
+   "lat": 28.922783,
+   "lon": -13.669258,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 410,
+     "fuss": {
+      "m": 574,
+      "min": 8,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501637",
+   "name": "Peñas del Dice",
+   "typ": "Hotel",
+   "lat": 28.922512,
+   "lon": -13.654528,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 316,
+     "fuss": {
+      "m": 581,
+      "min": 8,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1175179514",
+   "name": "Viñas del Mar",
+   "typ": "Hotel",
+   "lat": 28.924145,
+   "lon": -13.644749,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 475,
+     "fuss": {
+      "m": 583,
+      "min": 8,
+      "ziel": "El Barranquillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477380667",
+   "name": "Soulea Aptos",
+   "typ": "Hotel",
+   "lat": 28.923201,
+   "lon": -13.651416,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 457,
+     "fuss": {
+      "m": 584,
+      "min": 8,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477392339",
+   "name": "Club Soler",
+   "typ": "Hotel",
+   "lat": 28.923778,
+   "lon": -13.657468,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 401,
+     "fuss": {
+      "m": 588,
+      "min": 8,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473867346",
+   "name": "Club Maritima Aptos",
+   "typ": "Hotel",
+   "lat": 28.923254,
+   "lon": -13.646284,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 405,
+     "fuss": {
+      "m": 590,
+      "min": 8,
+      "ziel": "El Barranquillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474000415",
+   "name": "Club La Cumbre",
+   "typ": "Hotel",
+   "lat": 28.923641,
+   "lon": -13.668623,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 505,
+     "fuss": {
+      "m": 595,
+      "min": 8,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477415042",
+   "name": "Los Tilos",
+   "typ": "Hotel",
+   "lat": 28.923305,
+   "lon": -13.66168,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 312,
+     "fuss": {
+      "m": 595,
+      "min": 8,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501634",
+   "name": "Montana Club ApartaHotel",
+   "typ": "Hotel",
+   "lat": 28.923344,
+   "lon": -13.65027,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 412,
+     "fuss": {
+      "m": 604,
+      "min": 8,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473956811",
+   "name": "Timanfaya",
+   "typ": "Hotel",
+   "lat": 28.923274,
+   "lon": -13.660048,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 348,
+     "fuss": {
+      "m": 610,
+      "min": 8,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473939157",
+   "name": "Tisalaya",
+   "typ": "Hotel",
+   "lat": 28.924894,
+   "lon": -13.655696,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 537,
+     "fuss": {
+      "m": 611,
+      "min": 8,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477365226",
+   "name": "San Fermin Apartamentos",
+   "typ": "Hotel",
+   "lat": 28.923835,
+   "lon": -13.645713,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 486,
+     "fuss": {
+      "m": 637,
+      "min": 8,
+      "ziel": "El Barranquillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501613",
+   "name": "Asomada Aptos",
+   "typ": "Hotel",
+   "lat": 28.923147,
+   "lon": -13.647993,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 344,
+     "fuss": {
+      "m": 644,
+      "min": 9,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501610",
+   "name": "Acuario Sol I Aptos",
+   "typ": "Hotel",
+   "lat": 28.923135,
+   "lon": -13.647324,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 354,
+     "fuss": {
+      "m": 646,
+      "min": 9,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477412333",
+   "name": "Malvasia",
+   "typ": "Hotel",
+   "lat": 28.924314,
+   "lon": -13.662761,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 415,
+     "fuss": {
+      "m": 646,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4458223890",
+   "name": "Casa Jazmin",
+   "typ": "Pension",
+   "lat": 28.925087,
+   "lon": -13.656438,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Princesa Teguise 42",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 554,
+     "fuss": {
+      "m": 648,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240144303",
+   "name": "Vista mar",
+   "typ": "Hotel",
+   "lat": 28.923509,
+   "lon": -13.666333,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Las Majadas 4, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 415,
+     "fuss": {
+      "m": 648,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473960281",
+   "name": "Las Palmeras II",
+   "typ": "Hotel",
+   "lat": 28.923927,
+   "lon": -13.660679,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 402,
+     "fuss": {
+      "m": 649,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478702455",
+   "name": "La Florida Aptos",
+   "typ": "Hotel",
+   "lat": 28.923335,
+   "lon": -13.671568,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 538,
+     "fuss": {
+      "m": 659,
+      "min": 9,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477365227",
+   "name": "Los Dices",
+   "typ": "Hotel",
+   "lat": 28.924054,
+   "lon": -13.646827,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 466,
+     "fuss": {
+      "m": 659,
+      "min": 9,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477393458",
+   "name": "Las Palmeras III",
+   "typ": "Hotel",
+   "lat": 28.923739,
+   "lon": -13.658057,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 394,
+     "fuss": {
+      "m": 660,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477415045",
+   "name": "Pelicanos",
+   "typ": "Hotel",
+   "lat": 28.923845,
+   "lon": -13.664024,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 374,
+     "fuss": {
+      "m": 671,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240501639",
+   "name": "Plaza Azul",
+   "typ": "Hotel",
+   "lat": 28.922911,
+   "lon": -13.654658,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 349,
+     "fuss": {
+      "m": 676,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478700559",
+   "name": "Jameos Altos",
+   "typ": "Hotel",
+   "lat": 28.923745,
+   "lon": -13.669251,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 517,
+     "fuss": {
+      "m": 677,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473960283",
+   "name": "Club Las Calas",
+   "typ": "Hotel",
+   "lat": 28.924082,
+   "lon": -13.660396,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Guayadeque 3, Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 424,
+     "fuss": {
+      "m": 679,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473863411",
+   "name": "La Laguneta Aptos",
+   "typ": "Hotel",
+   "lat": 28.924235,
+   "lon": -13.646993,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 480,
+     "fuss": {
+      "m": 683,
+      "min": 9,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477415039",
+   "name": "Las Orquideas",
+   "typ": "Hotel",
+   "lat": 28.923623,
+   "lon": -13.662197,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 338,
+     "fuss": {
+      "m": 684,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478700563",
+   "name": "Sahara Aptos",
+   "typ": "Hotel",
+   "lat": 28.922898,
+   "lon": -13.672418,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 544,
+     "fuss": {
+      "m": 693,
+      "min": 9,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473958742",
+   "name": "Princesa Guayadeque",
+   "typ": "Hotel",
+   "lat": 28.923957,
+   "lon": -13.660172,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 416,
+     "fuss": {
+      "m": 698,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477412332",
+   "name": "Cactus",
+   "typ": "Hotel",
+   "lat": 28.924334,
+   "lon": -13.662329,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 417,
+     "fuss": {
+      "m": 705,
+      "min": 9,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473863410",
+   "name": "Los Tulipanes Aptos",
+   "typ": "Hotel",
+   "lat": 28.924486,
+   "lon": -13.647085,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 505,
+     "fuss": {
+      "m": 712,
+      "min": 9,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240144300",
+   "name": "Ocean Lanzamar",
+   "typ": "Hotel",
+   "lat": 28.923766,
+   "lon": -13.665481,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 399,
+     "fuss": {
+      "m": 727,
+      "min": 10,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473840777",
+   "name": "Hyde Park",
+   "typ": "Hotel",
+   "lat": 28.924754,
+   "lon": -13.645748,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 576,
+     "fuss": {
+      "m": 737,
+      "min": 10,
+      "ziel": "El Barranquillo"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473966259",
+   "name": "Bitácora Lanzarote Club",
+   "typ": "Hotel",
+   "lat": 28.92508,
+   "lon": -13.661219,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 514,
+     "fuss": {
+      "m": 739,
+      "min": 10,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473861022",
+   "name": "Las Lagunetas Aptos",
+   "typ": "Hotel",
+   "lat": 28.924619,
+   "lon": -13.647375,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 514,
+     "fuss": {
+      "m": 740,
+      "min": 10,
+      "ziel": "La Peña del Dice"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477412330",
+   "name": "Princesa",
+   "typ": "Hotel",
+   "lat": 28.924934,
+   "lon": -13.662415,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 483,
+     "fuss": {
+      "m": 747,
+      "min": 10,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478689890",
+   "name": "Gaida Apartamentos",
+   "typ": "Hotel",
+   "lat": 28.924903,
+   "lon": -13.667535,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 602,
+     "fuss": {
+      "m": 759,
+      "min": 10,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w240144297",
+   "name": "Lomo Blanco",
+   "typ": "Hotel",
+   "lat": 28.923525,
+   "lon": -13.664539,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://www.hg-lomoblanco.com/",
+   "adresse": "Guadarfía 1, 35510 Puerto Del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 345,
+     "fuss": {
+      "m": 760,
+      "min": 10,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477412329",
+   "name": "Las Caracolas",
+   "typ": "Hotel",
+   "lat": 28.924847,
+   "lon": -13.661766,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 478,
+     "fuss": {
+      "m": 769,
+      "min": 10,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477412328",
+   "name": "Guinate Club",
+   "typ": "Hotel",
+   "lat": 28.924426,
+   "lon": -13.663651,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 439,
+     "fuss": {
+      "m": 783,
+      "min": 10,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477412327",
+   "name": "Los Delfines",
+   "typ": "Hotel",
+   "lat": 28.924616,
+   "lon": -13.663301,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 455,
+     "fuss": {
+      "m": 788,
+      "min": 11,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477412326",
+   "name": "Vista del Mar",
+   "typ": "Hotel",
+   "lat": 28.925543,
+   "lon": -13.661056,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 568,
+     "fuss": {
+      "m": 789,
+      "min": 11,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478684274",
+   "name": "Luz y Mar",
+   "typ": "Hotel",
+   "lat": 28.924522,
+   "lon": -13.665779,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 487,
+     "fuss": {
+      "m": 792,
+      "min": 11,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474009276",
+   "name": "Los Dragos",
+   "typ": "Hotel",
+   "lat": 28.922507,
+   "lon": -13.673784,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 609,
+     "fuss": {
+      "m": 802,
+      "min": 11,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2477412331",
+   "name": "Las Lapas",
+   "typ": "Hotel",
+   "lat": 28.925412,
+   "lon": -13.662497,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 536,
+     "fuss": {
+      "m": 803,
+      "min": 11,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1883442026",
+   "name": "Hotel Aqua Suite Lanzarote",
+   "typ": "Hotel",
+   "lat": 28.924791,
+   "lon": -13.654633,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Anzuelo 23, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 545,
+     "fuss": {
+      "m": 818,
+      "min": 11,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478708421",
+   "name": "Los Dragos II",
+   "typ": "Hotel",
+   "lat": 28.923146,
+   "lon": -13.673651,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 646,
+     "fuss": {
+      "m": 861,
+      "min": 11,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478692847",
+   "name": "Las Villas de Julia",
+   "typ": "Hotel",
+   "lat": 28.925892,
+   "lon": -13.667568,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 703,
+     "fuss": {
+      "m": 871,
+      "min": 12,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w447262971",
+   "name": "La Isla y el Mar Hotel Boutique",
+   "typ": "Hotel",
+   "lat": 28.92399,
+   "lon": -13.673628,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 713,
+     "fuss": {
+      "m": 909,
+      "min": 12,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478708419",
+   "name": "La Corona",
+   "typ": "Hotel",
+   "lat": 28.923141,
+   "lon": -13.674111,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 678,
+     "fuss": {
+      "m": 911,
+      "min": 12,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2473912496",
+   "name": "Aloe",
+   "typ": "Hotel",
+   "lat": 28.923941,
+   "lon": -13.652416,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 567,
+     "fuss": {
+      "m": 935,
+      "min": 12,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478696860",
+   "name": "Agua Brava",
+   "typ": "Hotel",
+   "lat": 28.92448,
+   "lon": -13.672272,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 682,
+     "fuss": {
+      "m": 947,
+      "min": 13,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478697280",
+   "name": "Colinas del Sol",
+   "typ": "Hotel",
+   "lat": 28.924086,
+   "lon": -13.669681,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 559,
+     "fuss": {
+      "m": 953,
+      "min": 13,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4444316616",
+   "name": "La Solera chill out",
+   "typ": "Hotel",
+   "lat": 28.924699,
+   "lon": -13.672215,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 701,
+     "fuss": {
+      "m": 961,
+      "min": 13,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474001616",
+   "name": "Centro De Terapia Antroposofico",
+   "typ": "Hotel",
+   "lat": 28.925222,
+   "lon": -13.669616,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Calle Salinas 12, Puerto Del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 684,
+     "fuss": {
+      "m": 964,
+      "min": 13,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474029623",
+   "name": "San Francisco II",
+   "typ": "Hotel",
+   "lat": 28.922605,
+   "lon": -13.675618,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 762,
+     "fuss": {
+      "m": 972,
+      "min": 13,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474028678",
+   "name": "Agua Marina Club Lanzarote",
+   "typ": "Hotel",
+   "lat": 28.922239,
+   "lon": -13.675533,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Teide 35, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 735,
+     "fuss": {
+      "m": 977,
+      "min": 13,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478696678",
+   "name": "Loma Verde",
+   "typ": "Hotel",
+   "lat": 28.924693,
+   "lon": -13.67183,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 684,
+     "fuss": {
+      "m": 988,
+      "min": 13,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474030151",
+   "name": "Bellavista II",
+   "typ": "Hotel",
+   "lat": 28.922436,
+   "lon": -13.676044,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 789,
+     "fuss": {
+      "m": 1013,
+      "min": 14,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474035282",
+   "name": "El Rincón Aptos",
+   "typ": "Hotel",
+   "lat": 28.922226,
+   "lon": -13.676186,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 791,
+     "fuss": {
+      "m": 1028,
+      "min": 14,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474037861",
+   "name": "Portonovo",
+   "typ": "Hotel",
+   "lat": 28.922746,
+   "lon": -13.674778,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 702,
+     "fuss": {
+      "m": 1028,
+      "min": 14,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w293601855",
+   "name": "Izaro Club Hotel",
+   "typ": "Hotel",
+   "lat": 28.925264,
+   "lon": -13.672443,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 767,
+     "fuss": {
+      "m": 1030,
+      "min": 14,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474041496",
+   "name": "THB Flora",
+   "typ": "Hotel",
+   "lat": 28.924947,
+   "lon": -13.67466,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 859,
+     "fuss": {
+      "m": 1038,
+      "min": 14,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n12238691901",
+   "name": "Gloria Izaro Club Hotel",
+   "typ": "Hotel",
+   "lat": 28.925133,
+   "lon": -13.67046,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Salinas 9, 35508",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 687,
+     "fuss": {
+      "m": 1045,
+      "min": 14,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478695713",
+   "name": "Atlantic View",
+   "typ": "Hotel",
+   "lat": 28.924925,
+   "lon": -13.670692,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 670,
+     "fuss": {
+      "m": 1103,
+      "min": 15,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w810588026",
+   "name": "Bakour Lanzarote Splash",
+   "typ": "Hotel",
+   "lat": 28.925822,
+   "lon": -13.665698,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 621,
+     "fuss": {
+      "m": 1105,
+      "min": 15,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478711022",
+   "name": "Bellavista Bungallows",
+   "typ": "Hotel",
+   "lat": 28.923953,
+   "lon": -13.674566,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 772,
+     "fuss": {
+      "m": 1135,
+      "min": 15,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474038929",
+   "name": "Terrazas del Puerto",
+   "typ": "Hotel",
+   "lat": 28.923047,
+   "lon": -13.677513,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 947,
+     "fuss": {
+      "m": 1220,
+      "min": 16,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474040807",
+   "name": "Lago Verde Suit",
+   "typ": "Hotel",
+   "lat": 28.924332,
+   "lon": -13.675226,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Testeyna 1, 35510 Puerto del Carmen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 848,
+     "fuss": {
+      "m": 1233,
+      "min": 16,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478712157",
+   "name": "Europa Aptos",
+   "typ": "Hotel",
+   "lat": 28.924436,
+   "lon": -13.675272,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 859,
+     "fuss": {
+      "m": 1234,
+      "min": 16,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478685770",
+   "name": "Casa la Felicidad",
+   "typ": "Hotel",
+   "lat": 28.927669,
+   "lon": -13.660056,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 822,
+     "fuss": {
+      "m": 1248,
+      "min": 17,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478717092",
+   "name": "Las Alondras",
+   "typ": "Hotel",
+   "lat": 28.927107,
+   "lon": -13.674279,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1033,
+     "fuss": {
+      "m": 1253,
+      "min": 17,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w810587627",
+   "name": "BLUESEA Los Fiscos",
+   "typ": "Hotel",
+   "lat": 28.924631,
+   "lon": -13.675958,
+   "sterne": 3.0,
+   "marke": "BLUESEA Hotels",
+   "website": "https://www.blueseahotels.com/hoteles/destinos/lanzarote/puerto-del-carmen/bluesea-los-fiscos",
+   "adresse": "Los Cabezos 4, 35510 Puerto del Carmen",
+   "zimmer": "99",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 923,
+     "fuss": {
+      "m": 1325,
+      "min": 18,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2474040484",
+   "name": "Los Pueblos",
+   "typ": "Hotel",
+   "lat": 28.923942,
+   "lon": -13.676521,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 917,
+     "fuss": {
+      "m": 1359,
+      "min": 18,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2478685771",
+   "name": "Casa Maria Apartamentos",
+   "typ": "Hotel",
+   "lat": 28.92866,
+   "lon": -13.66162,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 901,
+     "fuss": {
+      "m": 1547,
+      "min": 21,
+      "ziel": "Playa Grande"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w241093579",
+   "name": "Casa Heidi",
+   "typ": "Hotel",
+   "lat": 28.929091,
+   "lon": -13.67421,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-08T12:44Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1225,
+     "fuss": {
+      "m": 1646,
+      "min": 22,
+      "ziel": "Playa Pila de la Barrilla (Playa Chica)"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}

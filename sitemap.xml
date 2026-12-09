@@ -12,6 +12,14 @@
   <url><loc>https://urlaubsweiser.de/hotels-am-flughafen/frankfurt/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-flughafen/muenchen/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-flughafen/duesseldorf/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-flughafen/berlin/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-flughafen/stuttgart/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-flughafen/koeln-bonn/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-flughafen/hannover/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-flughafen/nuernberg/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-flughafen/bremen/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-flughafen/leipzig-halle/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-flughafen/dortmund/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotel-vor-der-kreuzfahrt/kiel/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-fuer-konzerte-und-messen/lanxess-arena-koeln/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/mallorca-playa-de-palma/</loc></url>
@@ -20,10 +28,16 @@
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/ibiza-platja-den-bossa/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/ibiza-sant-antoni/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/teneriffa-playa-de-las-americas/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/teneriffa-puerto-de-la-cruz/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/gran-canaria-playa-del-ingles/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/fuerteventura-corralejo/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/fuerteventura-costa-calma/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/lanzarote-puerto-del-carmen/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/lanzarote-playa-blanca/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/costa-del-sol-torremolinos/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/costa-del-sol-marbella/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/costa-brava-lloret-de-mar/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/algarve-albufeira/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/algarve-praia-da-rocha/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/kreta-hersonissos/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/kreta-chania/</loc></url>
@@ -34,25 +48,41 @@
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/malta-st-julians/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/dalmatien-makarska/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/bulgarische-schwarzmeerkueste-goldstrand/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/zypern-ayia-napa/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/zypern-paphos/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/tuerkische-riviera-lara/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/tuerkische-riviera-side/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/tuerkische-riviera-alanya/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/tuerkische-aegaeis-bodrum/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/tuerkische-aegaeis-marmaris/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/dubai-jumeirah-beach/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/akaba-akaba/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/aegypten-rotes-meer-hurghada/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/aegypten-rotes-meer-el-gouna/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/aegypten-rotes-meer-makadi-bay/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/aegypten-rotes-meer-sharm-el-sheikh/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/tunesien-hammamet/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/tunesien-sousse/</loc></url>
+  <url><loc>https://urlaubsweiser.de/hotels-am-strand/marokko-agadir/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/kapverden-santa-maria/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/mauritius-grand-baie/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/sansibar-nungwi/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-am-strand/kenia-diani-beach/</loc></url>
   <url><loc>https://urlaubsweiser.de/hotels-nach-anlass/</loc></url>
   <url><loc>https://urlaubsweiser.de/reiseziele/</loc></url>
+  <url><loc>https://urlaubsweiser.de/reiseziele/algarve/</loc></url>
   <url><loc>https://urlaubsweiser.de/reiseziele/costa-del-sol/</loc></url>
+  <url><loc>https://urlaubsweiser.de/reiseziele/fuerteventura/</loc></url>
   <url><loc>https://urlaubsweiser.de/reiseziele/ibiza/</loc></url>
   <url><loc>https://urlaubsweiser.de/reiseziele/kreta/</loc></url>
+  <url><loc>https://urlaubsweiser.de/reiseziele/koeln/</loc></url>
+  <url><loc>https://urlaubsweiser.de/reiseziele/lanzarote/</loc></url>
   <url><loc>https://urlaubsweiser.de/reiseziele/mallorca/</loc></url>
+  <url><loc>https://urlaubsweiser.de/reiseziele/teneriffa/</loc></url>
   <url><loc>https://urlaubsweiser.de/reiseziele/tunesien/</loc></url>
   <url><loc>https://urlaubsweiser.de/reiseziele/tuerkische-riviera/</loc></url>
+  <url><loc>https://urlaubsweiser.de/reiseziele/tuerkische-aegaeis/</loc></url>
+  <url><loc>https://urlaubsweiser.de/reiseziele/zypern/</loc></url>
   <url><loc>https://urlaubsweiser.de/reiseziele/aegypten-rotes-meer/</loc></url>
   <url><loc>https://urlaubsweiser.de/ratgeber/</loc></url>
   <url><loc>https://urlaubsweiser.de/ratgeber/park-sleep-fly/</loc></url>

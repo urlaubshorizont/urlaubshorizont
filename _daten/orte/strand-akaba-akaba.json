@@ -1,0 +1,1408 @@
+{
+ "anker": {
+  "id": "akaba-akaba",
+  "nische": "strand",
+  "name": "Akaba",
+  "ort": "Akaba",
+  "ziel": "akaba",
+  "land": "Jordanien"
+ },
+ "punkte": [
+  {
+   "name": "Strand",
+   "art": "strand",
+   "osm": "nwr[\"natural\"=\"beach\"]",
+   "lat": 29.525,
+   "lon": 35.0,
+   "gefunden": true,
+   "lat_osm": 29.52474,
+   "lon_osm": 35.000813,
+   "ziele": [
+    [
+     29.527088,
+     35.000842
+    ],
+    [
+     29.527708,
+     35.000638
+    ],
+    [
+     29.524758,
+     35.001024
+    ],
+    [
+     29.525861,
+     35.000813
+    ],
+    [
+     29.523653,
+     35.001277
+    ],
+    [
+     29.531166,
+     34.998222
+    ],
+    [
+     29.531166,
+     34.998222
+    ],
+    [
+     29.522721,
+     35.000702
+    ],
+    [
+     29.537161,
+     34.995401
+    ],
+    [
+     29.536996,
+     34.995055
+    ],
+    [
+     29.52474,
+     35.000813
+    ],
+    [
+     29.530151,
+     34.998418
+    ],
+    [
+     29.518881,
+     35.001335
+    ],
+    [
+     29.517739,
+     35.001465
+    ],
+    [
+     29.525727,
+     35.000573
+    ],
+    [
+     29.533024,
+     34.994766
+    ],
+    [
+     29.532733,
+     34.994672
+    ],
+    [
+     29.531642,
+     34.996486
+    ],
+    [
+     29.531642,
+     34.996486
+    ]
+   ],
+   "ziel_namen": [
+    "Alghandour",
+    "Alghandour",
+    "Alghandour",
+    "Alghandour",
+    "Alghandour",
+    "",
+    "",
+    "Alghandour",
+    "",
+    "",
+    "Alghandour",
+    "",
+    "",
+    "",
+    "Alghandour",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "strände": 17,
+   "osm_treffer": [
+    "Alghandour"
+   ]
+  }
+ ],
+ "radius_m": 2000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-09T15:22Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w237096471",
+   "name": "InterContinental Aqaba (Resort Aqaba)",
+   "typ": "Hotel",
+   "lat": 29.533456,
+   "lon": 34.995045,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://intercontinental.com/icresortaqaba",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 55,
+     "fuss": {
+      "m": 5,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w237096613",
+   "name": "Kempinski Hotel Aqaba",
+   "typ": "Hotel",
+   "lat": 29.53205,
+   "lon": 34.997273,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "King Hussein Street, 77110",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 89,
+     "fuss": {
+      "m": 100,
+      "min": 1
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n639738121",
+   "name": "Movenpick",
+   "typ": "Hotel",
+   "lat": 29.53241,
+   "lon": 34.99951,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "العقبة",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 186,
+     "fuss": {
+      "m": 238,
+      "min": 3
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788233164",
+   "name": "Ahla Talla Hotel",
+   "typ": "Hotel",
+   "lat": 29.523025,
+   "lon": 35.002832,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "شارع الملك حسين, العقبة",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 166,
+     "fuss": {
+      "m": 292,
+      "min": 4,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5220090923",
+   "name": "7 Days",
+   "typ": "Hotel",
+   "lat": 29.522987,
+   "lon": 35.003303,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 210,
+     "fuss": {
+      "m": 349,
+      "min": 5,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6004210797",
+   "name": "Afnan",
+   "typ": "Hotel",
+   "lat": 29.523212,
+   "lon": 35.003168,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "العقبة",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 189,
+     "fuss": {
+      "m": 368,
+      "min": 5,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11738687969",
+   "name": "Extra Traveller Hostel",
+   "typ": "Hostel",
+   "lat": 29.534409,
+   "lon": 35.000252,
+   "sterne": null,
+   "marke": null,
+   "website": "https://maps.app.goo.gl/jxKVJgUcTj3DNPDv9",
+   "adresse": "Al-Mutanabbi St. 5, 77100",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 411,
+     "fuss": {
+      "m": 511,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w50354780",
+   "name": "Aqaba Gulf Hotel",
+   "typ": "Hotel",
+   "lat": 29.531736,
+   "lon": 35.00128,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.aqabagulf.com/",
+   "adresse": "King Hussein Street 1312, 77110 Aqaba",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 303,
+     "fuss": {
+      "m": 516,
+      "min": 7
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4058094544",
+   "name": "Captain's Hotel",
+   "typ": "Hotel",
+   "lat": 29.531153,
+   "lon": 35.002441,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 405,
+     "fuss": {
+      "m": 563,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3396744530",
+   "name": "My Hotel",
+   "typ": "Hotel",
+   "lat": 29.532032,
+   "lon": 35.002278,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 404,
+     "fuss": {
+      "m": 582,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n660134631",
+   "name": "The Loft Hotel By Bratus",
+   "typ": "Hotel",
+   "lat": 29.53192,
+   "lon": 35.002805,
+   "sterne": null,
+   "marke": "The Loft Hotel By Bratus",
+   "website": "https://www.tlhbb.com/",
+   "adresse": "Al-Sa'Ada Street, 77110 Aqaba",
+   "zimmer": "110",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 451,
+     "fuss": {
+      "m": 606,
+      "min": 8
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788233165",
+   "name": "Sea View Hotel",
+   "typ": "Hotel",
+   "lat": 29.524942,
+   "lon": 35.002408,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ar-Razi St.",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 135,
+     "fuss": {
+      "m": 638,
+      "min": 9,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6624457685",
+   "name": "Roza Beach Hotel",
+   "typ": "Hotel",
+   "lat": 29.525176,
+   "lon": 35.002312,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 133,
+     "fuss": {
+      "m": 664,
+      "min": 9,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w51722634",
+   "name": "DoubleTree by Hilton Hotel Aqaba",
+   "typ": "Hotel",
+   "lat": 29.530183,
+   "lon": 35.00349,
+   "sterne": 5.0,
+   "marke": "DoubleTree by Hilton",
+   "website": "https://www.hilton.com/en/hotels/aqjdtdi-doubletree-aqaba/",
+   "adresse": "Al-Hammamat Al-Tunisyya Street, 77110 Aqaba",
+   "zimmer": "173",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 390,
+     "fuss": {
+      "m": 711,
+      "min": 9
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788233166",
+   "name": "Hospitality Palace Hotel",
+   "typ": "Hotel",
+   "lat": 29.525572,
+   "lon": 35.002234,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ar-Razi St.",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 141,
+     "fuss": {
+      "m": 713,
+      "min": 10,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788233168",
+   "name": "Al-Naher Al-Khaled Hotel",
+   "typ": "Hotel",
+   "lat": 29.525511,
+   "lon": 35.004626,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ar-Razi St.",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 358,
+     "fuss": {
+      "m": 716,
+      "min": 10,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w751365442",
+   "name": "City Tower Hotel Akaba",
+   "typ": "Hotel",
+   "lat": 29.520293,
+   "lon": 35.00348,
+   "sterne": null,
+   "marke": null,
+   "website": "http://city-tower.aqaba-hotels-jo.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 260,
+     "fuss": {
+      "m": 759,
+      "min": 10,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5220055627",
+   "name": "Crystal hotel",
+   "typ": "Hotel",
+   "lat": 29.526134,
+   "lon": 35.002308,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "4",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 148,
+     "fuss": {
+      "m": 785,
+      "min": 10,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788233167",
+   "name": "Beach Hotel",
+   "typ": "Hotel",
+   "lat": 29.526424,
+   "lon": 35.002238,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 151,
+     "fuss": {
+      "m": 811,
+      "min": 11,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6475804785",
+   "name": "Alreshik hotel",
+   "typ": "Hostel",
+   "lat": 29.52656,
+   "lon": 35.003391,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 254,
+     "fuss": {
+      "m": 845,
+      "min": 11,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10716874207",
+   "name": "Luciana Hotel",
+   "typ": "Hotel",
+   "lat": 29.525786,
+   "lon": 35.006184,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 512,
+     "fuss": {
+      "m": 907,
+      "min": 12,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6255399979",
+   "name": "Hakaia home",
+   "typ": "Hostel",
+   "lat": 29.537897,
+   "lon": 35.000685,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 518,
+     "fuss": {
+      "m": 922,
+      "min": 12
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6227174985",
+   "name": "Taj Hotel",
+   "typ": "Hotel",
+   "lat": 29.525112,
+   "lon": 35.006579,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 538,
+     "fuss": {
+      "m": 933,
+      "min": 12,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10295218909",
+   "name": "Alena Hotel",
+   "typ": "Hotel",
+   "lat": 29.524683,
+   "lon": 35.007444,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Prince Mohammad Street",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 608,
+     "fuss": {
+      "m": 977,
+      "min": 13,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n9921776820",
+   "name": "RAWA’AT ALAQABA",
+   "typ": "Hotel",
+   "lat": 29.525717,
+   "lon": 35.00667,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Priest George Demont street",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 557,
+     "fuss": {
+      "m": 978,
+      "min": 13,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788542113",
+   "name": "Golden Rose Hotel",
+   "typ": "Hotel",
+   "lat": 29.527893,
+   "lon": 35.005595,
+   "sterne": null,
+   "marke": null,
+   "website": "https://goldenroseaqaba.com/",
+   "adresse": "Al Reem Street",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 468,
+     "fuss": {
+      "m": 1034,
+      "min": 14,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n5901736294",
+   "name": "BARAKA AL AQABA HOTEL SUITES",
+   "typ": "Hotel",
+   "lat": 29.524301,
+   "lon": 35.008812,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Prince Mohammad Street, العقبة",
+   "zimmer": "36",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 733,
+     "fuss": {
+      "m": 1064,
+      "min": 14,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n3536436539",
+   "name": "Oryx Hotel",
+   "typ": "Hotel",
+   "lat": 29.54011,
+   "lon": 34.99938,
+   "sterne": null,
+   "marke": null,
+   "website": "https://oryx-hotel.com/",
+   "adresse": "Al Sharif Shakir Bin Zayd Street, 77110 Aqaba",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 506,
+     "fuss": {
+      "m": 1091,
+      "min": 15
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11536435334",
+   "name": "Hakaia Community Hostel",
+   "typ": "Hostel",
+   "lat": 29.527848,
+   "lon": 35.006046,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "king Talal Street 36, 77110 Aqaba",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 511,
+     "fuss": {
+      "m": 1096,
+      "min": 15,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n11998629269",
+   "name": "Hakaia Hostel",
+   "typ": "Hostel",
+   "lat": 29.528072,
+   "lon": 35.006312,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "king Talal street or Al Malek talal street 36, 77110",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 540,
+     "fuss": {
+      "m": 1130,
+      "min": 15,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788542114",
+   "name": "J Plaza Hotel",
+   "typ": "Hotel",
+   "lat": 29.52835,
+   "lon": 35.006132,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 531,
+     "fuss": {
+      "m": 1132,
+      "min": 15,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6470342685",
+   "name": "Hotel Prestige",
+   "typ": "Hotel",
+   "lat": 29.528274,
+   "lon": 35.006252,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 540,
+     "fuss": {
+      "m": 1147,
+      "min": 15,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7159245685",
+   "name": "Amer 2",
+   "typ": "Hotel",
+   "lat": 29.528833,
+   "lon": 35.003603,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 313,
+     "fuss": {
+      "m": 1174,
+      "min": 16,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788233170",
+   "name": "Amer Hotel 2",
+   "typ": "Hotel",
+   "lat": 29.528841,
+   "lon": 35.003617,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 315,
+     "fuss": {
+      "m": 1174,
+      "min": 16,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7252362687",
+   "name": "The City Centre Hostel",
+   "typ": "Hotel",
+   "lat": 29.529016,
+   "lon": 35.003651,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 326,
+     "fuss": {
+      "m": 1174,
+      "min": 16,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788233171",
+   "name": "Amira Hotel",
+   "typ": "Hotel",
+   "lat": 29.528986,
+   "lon": 35.003679,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 327,
+     "fuss": {
+      "m": 1175,
+      "min": 16,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788233169",
+   "name": "Dweik Hotel 1",
+   "typ": "Hotel",
+   "lat": 29.528774,
+   "lon": 35.003687,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 318,
+     "fuss": {
+      "m": 1185,
+      "min": 16,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n7096123211",
+   "name": "Al Amer Hostel",
+   "typ": "Hostel",
+   "lat": 29.525472,
+   "lon": 35.008992,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "64",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 773,
+     "fuss": {
+      "m": 1194,
+      "min": 16,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788542112",
+   "name": "Nairoukh Hotel",
+   "typ": "Hotel",
+   "lat": 29.526772,
+   "lon": 35.007832,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 677,
+     "fuss": {
+      "m": 1222,
+      "min": 16,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6100558501",
+   "name": "Amir Palace hotel",
+   "typ": "Hotel",
+   "lat": 29.530264,
+   "lon": 35.006548,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 639,
+     "fuss": {
+      "m": 1373,
+      "min": 18,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n1192386785",
+   "name": "Aquamarina 3",
+   "typ": "Hotel",
+   "lat": 29.527006,
+   "lon": 35.010064,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 892,
+     "fuss": {
+      "m": 1403,
+      "min": 19,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n6497841604",
+   "name": "Karam House Inn",
+   "typ": "Hotel",
+   "lat": 29.52896,
+   "lon": 35.006319,
+   "sterne": null,
+   "marke": "Independant",
+   "website": null,
+   "adresse": "Omer Kheyam Street, 77110 Aqaba",
+   "zimmer": "15",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 567,
+     "fuss": {
+      "m": 1404,
+      "min": 19,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n2344061532",
+   "name": "Cedar Hotel",
+   "typ": "Hotel",
+   "lat": 29.530559,
+   "lon": 35.00582,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 593,
+     "fuss": {
+      "m": 1443,
+      "min": 19,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n4788542115",
+   "name": "Al-Safa Tourist Hotel",
+   "typ": "Hotel",
+   "lat": 29.529648,
+   "lon": 35.004388,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Al-Tuniseah St.",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 422,
+     "fuss": {
+      "m": 1508,
+      "min": 20,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-w775210898",
+   "name": "Maswada Plaza Hotel",
+   "typ": "Hotel",
+   "lat": 29.53126,
+   "lon": 35.006498,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 691,
+     "fuss": {
+      "m": 1523,
+      "min": 20,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  },
+  {
+   "id": "osm-n10126642217",
+   "name": "Airbnb Aqaba",
+   "typ": "Pension",
+   "lat": 29.531577,
+   "lon": 35.011624,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Omar Ben Abd El Aziz Street",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-09T15:22Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1147,
+     "fuss": {
+      "m": 1804,
+      "min": 24,
+      "ziel": "Alghandour"
+     },
+     "auto": null
+    }
+   ]
+  }
+ ]
+}
