@@ -125,9 +125,9 @@ ANKER = [
 
     # ---- Kreuzfahrthäfen (je Hafen eine Seite, Entfernung zu jedem Terminal)
     {"id": "hamburg", "nische": "kreuzfahrt", "name": "Kreuzfahrtterminals Hamburg", "ort": "Hamburg",
-     "punkte": [_t("Cruise Center Steinwerder", 'nwr["name"~"Steinwerder",i]["name"~"Cruise",i]', 53.5370, 9.9620),
-                _t("Cruise Center Altona", 'nwr["name"~"Altona",i]["name"~"Cruise",i]', 53.5440, 9.9310),
-                _t("Cruise Center HafenCity", 'nwr["name"~"HafenCity",i]["name"~"Cruise",i]', 53.5420, 9.9980)]},
+     "punkte": [_t("Cruise Center Steinwerder", 'way["name"="Cruise Center Steinwerder"]', 53.5294, 9.9613),
+                _t("Cruise Center Altona", 'way["name"="Cruise Center Altona"]', 53.5437, 9.9371),
+                _t("Cruise Center HafenCity", 'way["name"="Cruise Center HafenCity"]', 53.5389, 9.9974)]},
     {"id": "kiel", "nische": "kreuzfahrt", "name": "Kreuzfahrtterminals Kiel", "ort": "Kiel",
      "punkte": [_t("Ostseekai", 'nwr["name"~"Ostseekai"]', 54.3260, 10.1410),
                 _t("Norwegenkai", 'nwr["name"~"Norwegenkai"]', 54.3160, 10.1380),
