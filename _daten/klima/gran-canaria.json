@@ -1,0 +1,140 @@
+{
+ "ziel": "gran-canaria",
+ "name": "Gran Canaria",
+ "punkt": [
+  27.76,
+  -15.57
+ ],
+ "meer_punkt": [
+  27.76,
+  -15.57
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:09Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Gran Canaria Flughafen",
+  "land": "Spanien",
+  "km": 25,
+  "wmo_id": "00060030",
+  "hoehe": 32
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Gran Canaria Flughafen",
+  "land": "Spanien",
+  "km": 25,
+  "wmo_id": "00060030",
+  "hoehe": 32
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 21.1,
+   "nacht_min": 15.6,
+   "niederschlag_mm": 26,
+   "regentage": 2.7,
+   "sonne_h": 6.2,
+   "wasser": 18.7
+  },
+  {
+   "monat": 2,
+   "tag_max": 21.4,
+   "nacht_min": 15.6,
+   "niederschlag_mm": 20,
+   "regentage": 2.8,
+   "sonne_h": 6.9,
+   "wasser": 18.0
+  },
+  {
+   "monat": 3,
+   "tag_max": 22.2,
+   "nacht_min": 16.0,
+   "niederschlag_mm": 12,
+   "regentage": 2.3,
+   "sonne_h": 7.6,
+   "wasser": 18.0
+  },
+  {
+   "monat": 4,
+   "tag_max": 22.9,
+   "nacht_min": 16.8,
+   "niederschlag_mm": 5,
+   "regentage": 1.2,
+   "sonne_h": 8.0,
+   "wasser": 18.4
+  },
+  {
+   "monat": 5,
+   "tag_max": 23.9,
+   "nacht_min": 17.9,
+   "niederschlag_mm": 1,
+   "regentage": 0.2,
+   "sonne_h": 8.8,
+   "wasser": 19.2
+  },
+  {
+   "monat": 6,
+   "tag_max": 25.4,
+   "nacht_min": 19.5,
+   "niederschlag_mm": 0,
+   "regentage": 0.1,
+   "sonne_h": 9.2,
+   "wasser": 20.2
+  },
+  {
+   "monat": 7,
+   "tag_max": 26.9,
+   "nacht_min": 20.9,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": 9.8,
+   "wasser": 20.9
+  },
+  {
+   "monat": 8,
+   "tag_max": 27.5,
+   "nacht_min": 21.8,
+   "niederschlag_mm": 1,
+   "regentage": 0.2,
+   "sonne_h": 9.9,
+   "wasser": 21.8
+  },
+  {
+   "monat": 9,
+   "tag_max": 26.9,
+   "nacht_min": 21.4,
+   "niederschlag_mm": 5,
+   "regentage": 1.1,
+   "sonne_h": 8.5,
+   "wasser": 22.4
+  },
+  {
+   "monat": 10,
+   "tag_max": 26.1,
+   "nacht_min": 20.2,
+   "niederschlag_mm": 19,
+   "regentage": 2.9,
+   "sonne_h": 7.1,
+   "wasser": 22.4
+  },
+  {
+   "monat": 11,
+   "tag_max": 24.1,
+   "nacht_min": 18.4,
+   "niederschlag_mm": 17,
+   "regentage": 3.4,
+   "sonne_h": 6.2,
+   "wasser": 21.3
+  },
+  {
+   "monat": 12,
+   "tag_max": 22.3,
+   "nacht_min": 16.7,
+   "niederschlag_mm": 26,
+   "regentage": 4.0,
+   "sonne_h": 6.1,
+   "wasser": 19.8
+  }
+ ]
+}

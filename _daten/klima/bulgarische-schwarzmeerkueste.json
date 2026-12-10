@@ -1,0 +1,140 @@
+{
+ "ziel": "bulgarische-schwarzmeerkueste",
+ "name": "Bulgarische Schwarzmeerküste",
+ "punkt": [
+  42.7,
+  27.7
+ ],
+ "meer_punkt": [
+  42.7,
+  28.04
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:19Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Burgas",
+  "land": "Bulgarien",
+  "km": 29,
+  "wmo_id": "00015655",
+  "hoehe": 21
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Varna",
+  "land": "Bulgarien",
+  "km": 61,
+  "wmo_id": "00015552",
+  "hoehe": 39
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 6.6,
+   "nacht_min": -0.1,
+   "niederschlag_mm": 48,
+   "regentage": 6.0,
+   "sonne_h": 3.2,
+   "wasser": 7.1
+  },
+  {
+   "monat": 2,
+   "tag_max": 8.8,
+   "nacht_min": 0.9,
+   "niederschlag_mm": 42,
+   "regentage": 5.0,
+   "sonne_h": 4.2,
+   "wasser": 6.2
+  },
+  {
+   "monat": 3,
+   "tag_max": 12.2,
+   "nacht_min": 3.7,
+   "niederschlag_mm": 43,
+   "regentage": 7.0,
+   "sonne_h": 5.0,
+   "wasser": 6.9
+  },
+  {
+   "monat": 4,
+   "tag_max": 16.2,
+   "nacht_min": 7.8,
+   "niederschlag_mm": 42,
+   "regentage": 6.0,
+   "sonne_h": 6.8,
+   "wasser": 9.6
+  },
+  {
+   "monat": 5,
+   "tag_max": 21.7,
+   "nacht_min": 13.0,
+   "niederschlag_mm": 47,
+   "regentage": 7.0,
+   "sonne_h": 8.4,
+   "wasser": 15.5
+  },
+  {
+   "monat": 6,
+   "tag_max": 26.5,
+   "nacht_min": 17.3,
+   "niederschlag_mm": 50,
+   "regentage": 6.0,
+   "sonne_h": 9.3,
+   "wasser": 21.2
+  },
+  {
+   "monat": 7,
+   "tag_max": 28.8,
+   "nacht_min": 19.5,
+   "niederschlag_mm": 45,
+   "regentage": 5.0,
+   "sonne_h": 10.3,
+   "wasser": 24.3
+  },
+  {
+   "monat": 8,
+   "tag_max": 28.8,
+   "nacht_min": 19.6,
+   "niederschlag_mm": 24,
+   "regentage": 3.0,
+   "sonne_h": 10.3,
+   "wasser": 25.0
+  },
+  {
+   "monat": 9,
+   "tag_max": 24.7,
+   "nacht_min": 15.6,
+   "niederschlag_mm": 50,
+   "regentage": 5.0,
+   "sonne_h": 7.9,
+   "wasser": 22.4
+  },
+  {
+   "monat": 10,
+   "tag_max": 19.2,
+   "nacht_min": 11.1,
+   "niederschlag_mm": 65,
+   "regentage": 6.0,
+   "sonne_h": 5.3,
+   "wasser": 18.3
+  },
+  {
+   "monat": 11,
+   "tag_max": 13.5,
+   "nacht_min": 6.3,
+   "niederschlag_mm": 51,
+   "regentage": 5.0,
+   "sonne_h": 3.5,
+   "wasser": 13.8
+  },
+  {
+   "monat": 12,
+   "tag_max": 8.1,
+   "nacht_min": 1.7,
+   "niederschlag_mm": 49,
+   "regentage": 7.0,
+   "sonne_h": 3.0,
+   "wasser": 9.9
+  }
+ ]
+}

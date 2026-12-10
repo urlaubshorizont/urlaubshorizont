@@ -1,0 +1,140 @@
+{
+ "ziel": "tuerkische-aegaeis",
+ "name": "Türkische Ägäis",
+ "punkt": [
+  37.04,
+  27.43
+ ],
+ "meer_punkt": [
+  37.04,
+  27.43
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:19Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Bodrum",
+  "land": "Türkei",
+  "km": 1,
+  "wmo_id": "00017290",
+  "hoehe": 26
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Bodrum",
+  "land": "Türkei",
+  "km": 1,
+  "wmo_id": "00017290",
+  "hoehe": 26
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 15.5,
+   "nacht_min": 8.5,
+   "niederschlag_mm": 138,
+   "regentage": 10.3,
+   "sonne_h": 4.8,
+   "wasser": 17.0
+  },
+  {
+   "monat": 2,
+   "tag_max": 16.0,
+   "nacht_min": 8.8,
+   "niederschlag_mm": 108,
+   "regentage": 8.8,
+   "sonne_h": 5.3,
+   "wasser": 16.2
+  },
+  {
+   "monat": 3,
+   "tag_max": 18.3,
+   "nacht_min": 10.3,
+   "niederschlag_mm": 70,
+   "regentage": 6.6,
+   "sonne_h": 6.4,
+   "wasser": 16.0
+  },
+  {
+   "monat": 4,
+   "tag_max": 21.7,
+   "nacht_min": 13.1,
+   "niederschlag_mm": 44,
+   "regentage": 5.0,
+   "sonne_h": 7.8,
+   "wasser": 16.8
+  },
+  {
+   "monat": 5,
+   "tag_max": 26.6,
+   "nacht_min": 17.2,
+   "niederschlag_mm": 20,
+   "regentage": 2.8,
+   "sonne_h": 8.6,
+   "wasser": 19.4
+  },
+  {
+   "monat": 6,
+   "tag_max": 32.1,
+   "nacht_min": 21.6,
+   "niederschlag_mm": 2,
+   "regentage": 1.6,
+   "sonne_h": 10.0,
+   "wasser": 22.4
+  },
+  {
+   "monat": 7,
+   "tag_max": 35.2,
+   "nacht_min": 24.1,
+   "niederschlag_mm": 0,
+   "regentage": 1.0,
+   "sonne_h": 10.3,
+   "wasser": 24.1
+  },
+  {
+   "monat": 8,
+   "tag_max": 35.3,
+   "nacht_min": 24.4,
+   "niederschlag_mm": 0,
+   "regentage": 1.0,
+   "sonne_h": 10.2,
+   "wasser": 25.3
+  },
+  {
+   "monat": 9,
+   "tag_max": 31.2,
+   "nacht_min": 21.2,
+   "niederschlag_mm": 20,
+   "regentage": 2.1,
+   "sonne_h": 8.9,
+   "wasser": 24.4
+  },
+  {
+   "monat": 10,
+   "tag_max": 26.4,
+   "nacht_min": 17.5,
+   "niederschlag_mm": 49,
+   "regentage": 4.0,
+   "sonne_h": 7.2,
+   "wasser": 22.5
+  },
+  {
+   "monat": 11,
+   "tag_max": 21.2,
+   "nacht_min": 13.3,
+   "niederschlag_mm": 100,
+   "regentage": 6.1,
+   "sonne_h": 5.9,
+   "wasser": 20.4
+  },
+  {
+   "monat": 12,
+   "tag_max": 17.0,
+   "nacht_min": 10.1,
+   "niederschlag_mm": 150,
+   "regentage": 10.4,
+   "sonne_h": 4.5,
+   "wasser": 18.4
+  }
+ ]
+}

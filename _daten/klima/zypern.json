@@ -1,0 +1,141 @@
+{
+ "ziel": "zypern",
+ "name": "Zypern",
+ "punkt": [
+  34.98,
+  33.98
+ ],
+ "meer_punkt": [
+  34.98,
+  33.98
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:49Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Larnaka Flughafen",
+  "land": "Zypern",
+  "km": 35,
+  "wmo_id": "00017609",
+  "hoehe": 2,
+  "regentage": "era5"
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Larnaka Flughafen",
+  "land": "Zypern",
+  "km": 35,
+  "wmo_id": "00017609",
+  "hoehe": 2
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 17.1,
+   "nacht_min": 7.8,
+   "niederschlag_mm": 83,
+   "regentage": 8.7,
+   "sonne_h": 5.9,
+   "wasser": 17.2
+  },
+  {
+   "monat": 2,
+   "tag_max": 17.5,
+   "nacht_min": 7.6,
+   "niederschlag_mm": 47,
+   "regentage": 6.1,
+   "sonne_h": 6.7,
+   "wasser": 16.6
+  },
+  {
+   "monat": 3,
+   "tag_max": 19.9,
+   "nacht_min": 9.1,
+   "niederschlag_mm": 30,
+   "regentage": 3.5,
+   "sonne_h": 7.8,
+   "wasser": 16.8
+  },
+  {
+   "monat": 4,
+   "tag_max": 23.0,
+   "nacht_min": 12.1,
+   "niederschlag_mm": 16,
+   "regentage": 2.2,
+   "sonne_h": 9.1,
+   "wasser": 17.9
+  },
+  {
+   "monat": 5,
+   "tag_max": 27.0,
+   "nacht_min": 16.4,
+   "niederschlag_mm": 12,
+   "regentage": 1.0,
+   "sonne_h": 10.9,
+   "wasser": 20.6
+  },
+  {
+   "monat": 6,
+   "tag_max": 30.6,
+   "nacht_min": 20.1,
+   "niederschlag_mm": 2,
+   "regentage": 0.0,
+   "sonne_h": 12.6,
+   "wasser": 24.1
+  },
+  {
+   "monat": 7,
+   "tag_max": 33.0,
+   "nacht_min": 22.6,
+   "niederschlag_mm": 1,
+   "regentage": 0.0,
+   "sonne_h": 12.7,
+   "wasser": 26.9
+  },
+  {
+   "monat": 8,
+   "tag_max": 33.3,
+   "nacht_min": 23.0,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": 11.9,
+   "wasser": 27.9
+  },
+  {
+   "monat": 9,
+   "tag_max": 31.4,
+   "nacht_min": 20.6,
+   "niederschlag_mm": 5,
+   "regentage": 0.5,
+   "sonne_h": 10.5,
+   "wasser": 27.1
+  },
+  {
+   "monat": 10,
+   "tag_max": 28.3,
+   "nacht_min": 17.5,
+   "niederschlag_mm": 16,
+   "regentage": 3.1,
+   "sonne_h": 8.8,
+   "wasser": 25.3
+  },
+  {
+   "monat": 11,
+   "tag_max": 23.3,
+   "nacht_min": 13.2,
+   "niederschlag_mm": 42,
+   "regentage": 5.7,
+   "sonne_h": 7.2,
+   "wasser": 22.1
+  },
+  {
+   "monat": 12,
+   "tag_max": 18.9,
+   "nacht_min": 9.7,
+   "niederschlag_mm": 95,
+   "regentage": 8.8,
+   "sonne_h": 5.7,
+   "wasser": 19.2
+  }
+ ]
+}

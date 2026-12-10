@@ -1,0 +1,133 @@
+{
+ "ziel": "aegypten-rotes-meer",
+ "name": "Ägypten (Rotes Meer)",
+ "punkt": [
+  27.2,
+  33.8
+ ],
+ "meer_punkt": [
+  27.2,
+  34.08
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:20Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Hurghada Flughafen",
+  "land": "Ägypten",
+  "km": 10,
+  "wmo_id": "00062463",
+  "hoehe": 8
+ },
+ "sonne_quelle": null,
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 22.2,
+   "nacht_min": 11.6,
+   "niederschlag_mm": 1,
+   "regentage": 0.2,
+   "sonne_h": null,
+   "wasser": 23.1
+  },
+  {
+   "monat": 2,
+   "tag_max": 23.5,
+   "nacht_min": 12.4,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": null,
+   "wasser": 22.4
+  },
+  {
+   "monat": 3,
+   "tag_max": 26.2,
+   "nacht_min": 15.1,
+   "niederschlag_mm": 1,
+   "regentage": 0.2,
+   "sonne_h": null,
+   "wasser": 22.3
+  },
+  {
+   "monat": 4,
+   "tag_max": 29.9,
+   "nacht_min": 18.7,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": null,
+   "wasser": 23.1
+  },
+  {
+   "monat": 5,
+   "tag_max": 33.7,
+   "nacht_min": 23.1,
+   "niederschlag_mm": 0,
+   "regentage": 0.1,
+   "sonne_h": null,
+   "wasser": 24.8
+  },
+  {
+   "monat": 6,
+   "tag_max": 36.3,
+   "nacht_min": 26.1,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": null,
+   "wasser": 26.2
+  },
+  {
+   "monat": 7,
+   "tag_max": 37.4,
+   "nacht_min": 27.8,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": null,
+   "wasser": 27.9
+  },
+  {
+   "monat": 8,
+   "tag_max": 37.5,
+   "nacht_min": 28.0,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": null,
+   "wasser": 28.7
+  },
+  {
+   "monat": 9,
+   "tag_max": 35.3,
+   "nacht_min": 25.6,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": null,
+   "wasser": 27.8
+  },
+  {
+   "monat": 10,
+   "tag_max": 32.1,
+   "nacht_min": 22.2,
+   "niederschlag_mm": 2,
+   "regentage": 0.2,
+   "sonne_h": null,
+   "wasser": 27.4
+  },
+  {
+   "monat": 11,
+   "tag_max": 27.8,
+   "nacht_min": 17.7,
+   "niederschlag_mm": 2,
+   "regentage": 0.1,
+   "sonne_h": null,
+   "wasser": 26.2
+  },
+  {
+   "monat": 12,
+   "tag_max": 23.8,
+   "nacht_min": 13.4,
+   "niederschlag_mm": 1,
+   "regentage": 0.1,
+   "sonne_h": null,
+   "wasser": 24.5
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "ziel": "mauritius",
+ "name": "Mauritius",
+ "punkt": [
+  -20.01,
+  57.58
+ ],
+ "meer_punkt": [
+  -20.01,
+  57.58
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:34Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Plaisance",
+  "land": "Mauritius",
+  "km": 48,
+  "wmo_id": "00061990",
+  "hoehe": 50
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Plaisance",
+  "land": "Mauritius",
+  "km": 48,
+  "wmo_id": "00061990",
+  "hoehe": 50
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 30.2,
+   "nacht_min": 23.7,
+   "niederschlag_mm": 231,
+   "regentage": 16.2,
+   "sonne_h": 7.5,
+   "wasser": 27.6
+  },
+  {
+   "monat": 2,
+   "tag_max": 30.2,
+   "nacht_min": 23.9,
+   "niederschlag_mm": 263,
+   "regentage": 16.3,
+   "sonne_h": 7.1,
+   "wasser": 28.0
+  },
+  {
+   "monat": 3,
+   "tag_max": 29.6,
+   "nacht_min": 23.6,
+   "niederschlag_mm": 243,
+   "regentage": 16.7,
+   "sonne_h": 6.8,
+   "wasser": 27.8
+  },
+  {
+   "monat": 4,
+   "tag_max": 28.7,
+   "nacht_min": 22.7,
+   "niederschlag_mm": 176,
+   "regentage": 15.8,
+   "sonne_h": 6.6,
+   "wasser": 27.3
+  },
+  {
+   "monat": 5,
+   "tag_max": 27.2,
+   "nacht_min": 21.0,
+   "niederschlag_mm": 116,
+   "regentage": 13.6,
+   "sonne_h": 6.2,
+   "wasser": 26.3
+  },
+  {
+   "monat": 6,
+   "tag_max": 25.5,
+   "nacht_min": 19.6,
+   "niederschlag_mm": 85,
+   "regentage": 13.2,
+   "sonne_h": 5.7,
+   "wasser": 25.0
+  },
+  {
+   "monat": 7,
+   "tag_max": 24.6,
+   "nacht_min": 18.9,
+   "niederschlag_mm": 86,
+   "regentage": 15.8,
+   "sonne_h": 5.3,
+   "wasser": 24.0
+  },
+  {
+   "monat": 8,
+   "tag_max": 24.7,
+   "nacht_min": 18.8,
+   "niederschlag_mm": 74,
+   "regentage": 13.4,
+   "sonne_h": 6.0,
+   "wasser": 23.5
+  },
+  {
+   "monat": 9,
+   "tag_max": 25.5,
+   "nacht_min": 19.0,
+   "niederschlag_mm": 62,
+   "regentage": 10.4,
+   "sonne_h": 6.8,
+   "wasser": 23.5
+  },
+  {
+   "monat": 10,
+   "tag_max": 26.8,
+   "nacht_min": 20.1,
+   "niederschlag_mm": 50,
+   "regentage": 8.5,
+   "sonne_h": 7.6,
+   "wasser": 24.0
+  },
+  {
+   "monat": 11,
+   "tag_max": 28.3,
+   "nacht_min": 21.2,
+   "niederschlag_mm": 76,
+   "regentage": 9.0,
+   "sonne_h": 8.4,
+   "wasser": 25.2
+  },
+  {
+   "monat": 12,
+   "tag_max": 29.6,
+   "nacht_min": 22.8,
+   "niederschlag_mm": 131,
+   "regentage": 11.3,
+   "sonne_h": 8.2,
+   "wasser": 26.6
+  }
+ ]
+}

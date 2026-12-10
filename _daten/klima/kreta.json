@@ -1,0 +1,132 @@
+{
+ "ziel": "kreta",
+ "name": "Kreta",
+ "punkt": [
+  35.32,
+  25.39
+ ],
+ "meer_punkt": [
+  35.5,
+  25.61
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:09Z",
+ "temperatur_quelle": {
+  "art": "era5land",
+  "punkt": [
+   35.3,
+   25.3
+  ]
+ },
+ "sonne_quelle": null,
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 13.9,
+   "nacht_min": 7.6,
+   "niederschlag_mm": 74,
+   "regentage": 13.1,
+   "sonne_h": null,
+   "wasser": 16.2
+  },
+  {
+   "monat": 2,
+   "tag_max": 14.6,
+   "nacht_min": 7.5,
+   "niederschlag_mm": 70,
+   "regentage": 11.5,
+   "sonne_h": null,
+   "wasser": 15.6
+  },
+  {
+   "monat": 3,
+   "tag_max": 17.1,
+   "nacht_min": 8.5,
+   "niederschlag_mm": 58,
+   "regentage": 8.8,
+   "sonne_h": null,
+   "wasser": 15.7
+  },
+  {
+   "monat": 4,
+   "tag_max": 20.8,
+   "nacht_min": 11.0,
+   "niederschlag_mm": 38,
+   "regentage": 5.9,
+   "sonne_h": null,
+   "wasser": 16.6
+  },
+  {
+   "monat": 5,
+   "tag_max": 25.3,
+   "nacht_min": 15.0,
+   "niederschlag_mm": 33,
+   "regentage": 4.6,
+   "sonne_h": null,
+   "wasser": 19.2
+  },
+  {
+   "monat": 6,
+   "tag_max": 29.1,
+   "nacht_min": 19.1,
+   "niederschlag_mm": 14,
+   "regentage": 2.2,
+   "sonne_h": null,
+   "wasser": 22.6
+  },
+  {
+   "monat": 7,
+   "tag_max": 30.4,
+   "nacht_min": 21.4,
+   "niederschlag_mm": 6,
+   "regentage": 0.8,
+   "sonne_h": null,
+   "wasser": 24.9
+  },
+  {
+   "monat": 8,
+   "tag_max": 30.4,
+   "nacht_min": 21.6,
+   "niederschlag_mm": 7,
+   "regentage": 0.9,
+   "sonne_h": null,
+   "wasser": 25.7
+  },
+  {
+   "monat": 9,
+   "tag_max": 28.1,
+   "nacht_min": 19.3,
+   "niederschlag_mm": 21,
+   "regentage": 3.5,
+   "sonne_h": null,
+   "wasser": 24.8
+  },
+  {
+   "monat": 10,
+   "tag_max": 24.1,
+   "nacht_min": 16.1,
+   "niederschlag_mm": 40,
+   "regentage": 6.6,
+   "sonne_h": null,
+   "wasser": 22.9
+  },
+  {
+   "monat": 11,
+   "tag_max": 19.3,
+   "nacht_min": 12.4,
+   "niederschlag_mm": 48,
+   "regentage": 8.0,
+   "sonne_h": null,
+   "wasser": 20.3
+  },
+  {
+   "monat": 12,
+   "tag_max": 15.3,
+   "nacht_min": 9.3,
+   "niederschlag_mm": 70,
+   "regentage": 12.3,
+   "sonne_h": null,
+   "wasser": 17.9
+  }
+ ]
+}

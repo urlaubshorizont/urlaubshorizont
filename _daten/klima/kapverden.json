@@ -1,0 +1,133 @@
+{
+ "ziel": "kapverden",
+ "name": "Kapverden",
+ "punkt": [
+  16.6,
+  -22.9
+ ],
+ "meer_punkt": [
+  16.6,
+  -22.9
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:46Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Sal",
+  "land": "Kap Verde",
+  "km": 15,
+  "wmo_id": "00008594",
+  "hoehe": 54
+ },
+ "sonne_quelle": null,
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 25.0,
+   "nacht_min": 19.2,
+   "niederschlag_mm": 3,
+   "regentage": 0.5,
+   "sonne_h": null,
+   "wasser": 22.8
+  },
+  {
+   "monat": 2,
+   "tag_max": 24.9,
+   "nacht_min": 18.8,
+   "niederschlag_mm": 0,
+   "regentage": 0.2,
+   "sonne_h": null,
+   "wasser": 22.2
+  },
+  {
+   "monat": 3,
+   "tag_max": 25.2,
+   "nacht_min": 18.9,
+   "niederschlag_mm": 0,
+   "regentage": 0.1,
+   "sonne_h": null,
+   "wasser": 22.1
+  },
+  {
+   "monat": 4,
+   "tag_max": 25.5,
+   "nacht_min": 19.6,
+   "niederschlag_mm": 1,
+   "regentage": 0.2,
+   "sonne_h": null,
+   "wasser": 22.4
+  },
+  {
+   "monat": 5,
+   "tag_max": 26.1,
+   "nacht_min": 20.6,
+   "niederschlag_mm": 0,
+   "regentage": 0.1,
+   "sonne_h": null,
+   "wasser": 22.8
+  },
+  {
+   "monat": 6,
+   "tag_max": 27.0,
+   "nacht_min": 21.6,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": null,
+   "wasser": 23.3
+  },
+  {
+   "monat": 7,
+   "tag_max": 28.1,
+   "nacht_min": 22.8,
+   "niederschlag_mm": 2,
+   "regentage": 0.1,
+   "sonne_h": null,
+   "wasser": 24.5
+  },
+  {
+   "monat": 8,
+   "tag_max": 29.6,
+   "nacht_min": 24.2,
+   "niederschlag_mm": 13,
+   "regentage": 1.2,
+   "sonne_h": null,
+   "wasser": 26.2
+  },
+  {
+   "monat": 9,
+   "tag_max": 30.1,
+   "nacht_min": 24.8,
+   "niederschlag_mm": 34,
+   "regentage": 2.7,
+   "sonne_h": null,
+   "wasser": 26.8
+  },
+  {
+   "monat": 10,
+   "tag_max": 29.6,
+   "nacht_min": 24.1,
+   "niederschlag_mm": 16,
+   "regentage": 1.1,
+   "sonne_h": null,
+   "wasser": 26.8
+  },
+  {
+   "monat": 11,
+   "tag_max": 28.1,
+   "nacht_min": 22.5,
+   "niederschlag_mm": 1,
+   "regentage": 0.4,
+   "sonne_h": null,
+   "wasser": 25.9
+  },
+  {
+   "monat": 12,
+   "tag_max": 26.1,
+   "nacht_min": 20.5,
+   "niederschlag_mm": 3,
+   "regentage": 0.5,
+   "sonne_h": null,
+   "wasser": 24.2
+  }
+ ]
+}

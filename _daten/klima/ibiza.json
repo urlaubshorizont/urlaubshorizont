@@ -1,0 +1,140 @@
+{
+ "ziel": "ibiza",
+ "name": "Ibiza",
+ "punkt": [
+  38.91,
+  1.43
+ ],
+ "meer_punkt": [
+  38.91,
+  1.75
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:09Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Ibiza Es Codolar",
+  "land": "Spanien",
+  "km": 5,
+  "wmo_id": "00008373",
+  "hoehe": 6
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Ibiza Es Codolar",
+  "land": "Spanien",
+  "km": 5,
+  "wmo_id": "00008373",
+  "hoehe": 6
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 15.9,
+   "nacht_min": 7.5,
+   "niederschlag_mm": 40,
+   "regentage": 5.0,
+   "sonne_h": 5.7,
+   "wasser": 14.9
+  },
+  {
+   "monat": 2,
+   "tag_max": 16.1,
+   "nacht_min": 7.5,
+   "niederschlag_mm": 30,
+   "regentage": 4.4,
+   "sonne_h": 6.5,
+   "wasser": 14.2
+  },
+  {
+   "monat": 3,
+   "tag_max": 17.8,
+   "nacht_min": 9.1,
+   "niederschlag_mm": 22,
+   "regentage": 3.5,
+   "sonne_h": 7.4,
+   "wasser": 14.5
+  },
+  {
+   "monat": 4,
+   "tag_max": 19.9,
+   "nacht_min": 11.2,
+   "niederschlag_mm": 27,
+   "regentage": 4.0,
+   "sonne_h": 8.6,
+   "wasser": 15.8
+  },
+  {
+   "monat": 5,
+   "tag_max": 23.0,
+   "nacht_min": 14.1,
+   "niederschlag_mm": 22,
+   "regentage": 2.6,
+   "sonne_h": 9.5,
+   "wasser": 18.4
+  },
+  {
+   "monat": 6,
+   "tag_max": 26.8,
+   "nacht_min": 18.0,
+   "niederschlag_mm": 8,
+   "regentage": 1.2,
+   "sonne_h": 10.8,
+   "wasser": 22.0
+  },
+  {
+   "monat": 7,
+   "tag_max": 29.5,
+   "nacht_min": 21.0,
+   "niederschlag_mm": 3,
+   "regentage": 0.3,
+   "sonne_h": 11.3,
+   "wasser": 25.2
+  },
+  {
+   "monat": 8,
+   "tag_max": 30.0,
+   "nacht_min": 21.9,
+   "niederschlag_mm": 18,
+   "regentage": 1.7,
+   "sonne_h": 10.2,
+   "wasser": 26.5
+  },
+  {
+   "monat": 9,
+   "tag_max": 27.4,
+   "nacht_min": 19.3,
+   "niederschlag_mm": 63,
+   "regentage": 4.4,
+   "sonne_h": 8.2,
+   "wasser": 25.2
+  },
+  {
+   "monat": 10,
+   "tag_max": 23.8,
+   "nacht_min": 15.9,
+   "niederschlag_mm": 57,
+   "regentage": 5.8,
+   "sonne_h": 6.9,
+   "wasser": 22.4
+  },
+  {
+   "monat": 11,
+   "tag_max": 19.4,
+   "nacht_min": 11.6,
+   "niederschlag_mm": 60,
+   "regentage": 5.9,
+   "sonne_h": 5.8,
+   "wasser": 19.1
+  },
+  {
+   "monat": 12,
+   "tag_max": 16.8,
+   "nacht_min": 8.7,
+   "niederschlag_mm": 52,
+   "regentage": 5.5,
+   "sonne_h": 5.3,
+   "wasser": 16.4
+  }
+ ]
+}

@@ -3,7 +3,7 @@
 Je Ziel:
   slug      Teil der Adressen /reiseziele/<slug>/ und /reisezeit/<slug>/ (nie ändern)
   name      Anzeigename, land, region ("Europa", "Naher Osten", "Afrika")
-  klima     (lat, lon) für die Klimawerte an Land (ERA5, nächste Gitterzelle über Land)
+  klima     (lat, lon) Bezugspunkt für die Klimawerte (nächste Wetterstation, sonst ERA5-Land; Wasser aus ERA5)
   orte      Strandorte: id (Teil der Adresse /hotels-am-strand/<ziel>-<id>/), name, lat/lon = ungefähre Mitte
             des Hotelviertels am Strand. Die Strände selbst holt die Pipeline aus OpenStreetMap (natural=beach).
 

@@ -1,0 +1,140 @@
+{
+ "ziel": "tuerkische-riviera",
+ "name": "Türkische Riviera",
+ "punkt": [
+  36.85,
+  30.85
+ ],
+ "meer_punkt": [
+  36.85,
+  30.85
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:19Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Antalya Flughafen",
+  "land": "Türkei",
+  "km": 8,
+  "wmo_id": "00017300",
+  "hoehe": 64
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Finike",
+  "land": "Türkei",
+  "km": 87,
+  "wmo_id": "00017375",
+  "hoehe": 2
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 15.0,
+   "nacht_min": 5.7,
+   "niederschlag_mm": 214,
+   "regentage": 9.6,
+   "sonne_h": 4.6,
+   "wasser": 16.6
+  },
+  {
+   "monat": 2,
+   "tag_max": 16.0,
+   "nacht_min": 6.5,
+   "niederschlag_mm": 111,
+   "regentage": 7.4,
+   "sonne_h": 5.6,
+   "wasser": 15.7
+  },
+  {
+   "monat": 3,
+   "tag_max": 18.5,
+   "nacht_min": 8.3,
+   "niederschlag_mm": 105,
+   "regentage": 5.7,
+   "sonne_h": 6.9,
+   "wasser": 15.5
+  },
+  {
+   "monat": 4,
+   "tag_max": 21.8,
+   "nacht_min": 11.3,
+   "niederschlag_mm": 64,
+   "regentage": 4.7,
+   "sonne_h": 8.3,
+   "wasser": 16.7
+  },
+  {
+   "monat": 5,
+   "tag_max": 26.4,
+   "nacht_min": 15.7,
+   "niederschlag_mm": 40,
+   "regentage": 3.5,
+   "sonne_h": 9.6,
+   "wasser": 19.8
+  },
+  {
+   "monat": 6,
+   "tag_max": 31.6,
+   "nacht_min": 20.1,
+   "niederschlag_mm": 8,
+   "regentage": 1.9,
+   "sonne_h": 11.3,
+   "wasser": 23.5
+  },
+  {
+   "monat": 7,
+   "tag_max": 34.9,
+   "nacht_min": 23.4,
+   "niederschlag_mm": 2,
+   "regentage": 1.3,
+   "sonne_h": 11.7,
+   "wasser": 26.7
+  },
+  {
+   "monat": 8,
+   "tag_max": 34.9,
+   "nacht_min": 23.7,
+   "niederschlag_mm": 2,
+   "regentage": 1.1,
+   "sonne_h": 10.9,
+   "wasser": 27.9
+  },
+  {
+   "monat": 9,
+   "tag_max": 31.7,
+   "nacht_min": 20.1,
+   "niederschlag_mm": 20,
+   "regentage": 2.1,
+   "sonne_h": 9.6,
+   "wasser": 26.6
+  },
+  {
+   "monat": 10,
+   "tag_max": 27.3,
+   "nacht_min": 15.9,
+   "niederschlag_mm": 82,
+   "regentage": 4.4,
+   "sonne_h": 7.8,
+   "wasser": 24.0
+  },
+  {
+   "monat": 11,
+   "tag_max": 21.6,
+   "nacht_min": 10.7,
+   "niederschlag_mm": 148,
+   "regentage": 5.8,
+   "sonne_h": 5.9,
+   "wasser": 20.9
+  },
+  {
+   "monat": 12,
+   "tag_max": 16.7,
+   "nacht_min": 7.4,
+   "niederschlag_mm": 274,
+   "regentage": 8.9,
+   "sonne_h": 4.4,
+   "wasser": 18.4
+  }
+ ]
+}

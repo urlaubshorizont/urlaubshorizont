@@ -1,0 +1,140 @@
+{
+ "ziel": "mallorca",
+ "name": "Mallorca",
+ "punkt": [
+  39.57,
+  2.65
+ ],
+ "meer_punkt": [
+  39.75,
+  2.42
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:03Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Palma Hafen",
+  "land": "Spanien",
+  "km": 3,
+  "wmo_id": "00008301",
+  "hoehe": 3
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Palma Hafen",
+  "land": "Spanien",
+  "km": 3,
+  "wmo_id": "00008301",
+  "hoehe": 3
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 16.5,
+   "nacht_min": 8.9,
+   "niederschlag_mm": 44,
+   "regentage": 6.2,
+   "sonne_h": 5.5,
+   "wasser": 14.2
+  },
+  {
+   "monat": 2,
+   "tag_max": 16.5,
+   "nacht_min": 8.7,
+   "niederschlag_mm": 37,
+   "regentage": 5.9,
+   "sonne_h": 6.2,
+   "wasser": 13.6
+  },
+  {
+   "monat": 3,
+   "tag_max": 18.3,
+   "nacht_min": 10.2,
+   "niederschlag_mm": 29,
+   "regentage": 4.6,
+   "sonne_h": 7.0,
+   "wasser": 13.9
+  },
+  {
+   "monat": 4,
+   "tag_max": 20.3,
+   "nacht_min": 12.4,
+   "niederschlag_mm": 38,
+   "regentage": 4.7,
+   "sonne_h": 8.3,
+   "wasser": 15.1
+  },
+  {
+   "monat": 5,
+   "tag_max": 23.5,
+   "nacht_min": 15.5,
+   "niederschlag_mm": 32,
+   "regentage": 3.1,
+   "sonne_h": 9.7,
+   "wasser": 17.8
+  },
+  {
+   "monat": 6,
+   "tag_max": 27.3,
+   "nacht_min": 19.3,
+   "niederschlag_mm": 14,
+   "regentage": 1.9,
+   "sonne_h": 11.0,
+   "wasser": 21.6
+  },
+  {
+   "monat": 7,
+   "tag_max": 29.9,
+   "nacht_min": 22.1,
+   "niederschlag_mm": 5,
+   "regentage": 0.6,
+   "sonne_h": 11.5,
+   "wasser": 24.8
+  },
+  {
+   "monat": 8,
+   "tag_max": 30.4,
+   "nacht_min": 22.7,
+   "niederschlag_mm": 22,
+   "regentage": 1.8,
+   "sonne_h": 10.4,
+   "wasser": 26.1
+  },
+  {
+   "monat": 9,
+   "tag_max": 27.7,
+   "nacht_min": 20.0,
+   "niederschlag_mm": 58,
+   "regentage": 5.3,
+   "sonne_h": 7.9,
+   "wasser": 24.7
+  },
+  {
+   "monat": 10,
+   "tag_max": 24.4,
+   "nacht_min": 16.8,
+   "niederschlag_mm": 73,
+   "regentage": 6.3,
+   "sonne_h": 6.8,
+   "wasser": 21.9
+  },
+  {
+   "monat": 11,
+   "tag_max": 20.1,
+   "nacht_min": 12.6,
+   "niederschlag_mm": 68,
+   "regentage": 7.2,
+   "sonne_h": 5.5,
+   "wasser": 18.4
+  },
+  {
+   "monat": 12,
+   "tag_max": 17.5,
+   "nacht_min": 10.1,
+   "niederschlag_mm": 49,
+   "regentage": 5.9,
+   "sonne_h": 5.1,
+   "wasser": 15.7
+  }
+ ]
+}

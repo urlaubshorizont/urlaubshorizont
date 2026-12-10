@@ -1,0 +1,140 @@
+{
+ "ziel": "teneriffa",
+ "name": "Teneriffa",
+ "punkt": [
+  28.06,
+  -16.72
+ ],
+ "meer_punkt": [
+  28.06,
+  -16.72
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:09Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Teneriffa Süd",
+  "land": "Spanien",
+  "km": 16,
+  "wmo_id": "00060025",
+  "hoehe": 64
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Teneriffa Süd",
+  "land": "Spanien",
+  "km": 16,
+  "wmo_id": "00060025",
+  "hoehe": 64
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 22.8,
+   "nacht_min": 15.2,
+   "niederschlag_mm": 16,
+   "regentage": 1.6,
+   "sonne_h": 7.1,
+   "wasser": 18.8
+  },
+  {
+   "monat": 2,
+   "tag_max": 22.9,
+   "nacht_min": 15.0,
+   "niederschlag_mm": 19,
+   "regentage": 1.8,
+   "sonne_h": 7.7,
+   "wasser": 18.2
+  },
+  {
+   "monat": 3,
+   "tag_max": 23.6,
+   "nacht_min": 15.5,
+   "niederschlag_mm": 13,
+   "regentage": 1.4,
+   "sonne_h": 8.3,
+   "wasser": 18.1
+  },
+  {
+   "monat": 4,
+   "tag_max": 24.0,
+   "nacht_min": 16.2,
+   "niederschlag_mm": 8,
+   "regentage": 1.0,
+   "sonne_h": 8.3,
+   "wasser": 18.4
+  },
+  {
+   "monat": 5,
+   "tag_max": 25.0,
+   "nacht_min": 17.3,
+   "niederschlag_mm": 1,
+   "regentage": 0.2,
+   "sonne_h": 8.9,
+   "wasser": 19.1
+  },
+  {
+   "monat": 6,
+   "tag_max": 26.2,
+   "nacht_min": 18.9,
+   "niederschlag_mm": 0,
+   "regentage": 0.1,
+   "sonne_h": 9.5,
+   "wasser": 20.2
+  },
+  {
+   "monat": 7,
+   "tag_max": 28.2,
+   "nacht_min": 20.2,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": 10.6,
+   "wasser": 21.0
+  },
+  {
+   "monat": 8,
+   "tag_max": 28.8,
+   "nacht_min": 21.1,
+   "niederschlag_mm": 2,
+   "regentage": 0.3,
+   "sonne_h": 10.0,
+   "wasser": 21.9
+  },
+  {
+   "monat": 9,
+   "tag_max": 28.1,
+   "nacht_min": 20.9,
+   "niederschlag_mm": 3,
+   "regentage": 0.6,
+   "sonne_h": 8.3,
+   "wasser": 22.6
+  },
+  {
+   "monat": 10,
+   "tag_max": 27.3,
+   "nacht_min": 19.9,
+   "niederschlag_mm": 13,
+   "regentage": 2.0,
+   "sonne_h": 7.6,
+   "wasser": 22.5
+  },
+  {
+   "monat": 11,
+   "tag_max": 25.4,
+   "nacht_min": 18.2,
+   "niederschlag_mm": 11,
+   "regentage": 1.4,
+   "sonne_h": 7.1,
+   "wasser": 21.4
+  },
+  {
+   "monat": 12,
+   "tag_max": 23.7,
+   "nacht_min": 16.5,
+   "niederschlag_mm": 33,
+   "regentage": 3.2,
+   "sonne_h": 6.9,
+   "wasser": 19.9
+  }
+ ]
+}

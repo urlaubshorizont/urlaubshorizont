@@ -1,0 +1,140 @@
+{
+ "ziel": "costa-del-sol",
+ "name": "Costa del Sol",
+ "punkt": [
+  36.62,
+  -4.5
+ ],
+ "meer_punkt": [
+  36.62,
+  -4.5
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:09Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Málaga Flughafen",
+  "land": "Spanien",
+  "km": 5,
+  "wmo_id": "00008482",
+  "hoehe": 5
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Málaga Flughafen",
+  "land": "Spanien",
+  "km": 5,
+  "wmo_id": "00008482",
+  "hoehe": 5
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 17.4,
+   "nacht_min": 8.1,
+   "niederschlag_mm": 62,
+   "regentage": 5.4,
+   "sonne_h": 5.5,
+   "wasser": 15.7
+  },
+  {
+   "monat": 2,
+   "tag_max": 18.1,
+   "nacht_min": 8.6,
+   "niederschlag_mm": 59,
+   "regentage": 4.6,
+   "sonne_h": 6.3,
+   "wasser": 15.3
+  },
+  {
+   "monat": 3,
+   "tag_max": 19.9,
+   "nacht_min": 10.3,
+   "niederschlag_mm": 66,
+   "regentage": 5.1,
+   "sonne_h": 6.8,
+   "wasser": 15.6
+  },
+  {
+   "monat": 4,
+   "tag_max": 21.9,
+   "nacht_min": 12.0,
+   "niederschlag_mm": 41,
+   "regentage": 4.4,
+   "sonne_h": 7.9,
+   "wasser": 16.3
+  },
+  {
+   "monat": 5,
+   "tag_max": 24.8,
+   "nacht_min": 14.9,
+   "niederschlag_mm": 23,
+   "regentage": 3.2,
+   "sonne_h": 9.3,
+   "wasser": 17.8
+  },
+  {
+   "monat": 6,
+   "tag_max": 28.5,
+   "nacht_min": 18.6,
+   "niederschlag_mm": 4,
+   "regentage": 0.6,
+   "sonne_h": 10.9,
+   "wasser": 19.8
+  },
+  {
+   "monat": 7,
+   "tag_max": 30.9,
+   "nacht_min": 21.1,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": 11.0,
+   "wasser": 21.9
+  },
+  {
+   "monat": 8,
+   "tag_max": 31.4,
+   "nacht_min": 21.8,
+   "niederschlag_mm": 3,
+   "regentage": 0.4,
+   "sonne_h": 10.0,
+   "wasser": 22.9
+  },
+  {
+   "monat": 9,
+   "tag_max": 28.4,
+   "nacht_min": 19.2,
+   "niederschlag_mm": 25,
+   "regentage": 2.3,
+   "sonne_h": 8.3,
+   "wasser": 21.7
+  },
+  {
+   "monat": 10,
+   "tag_max": 24.4,
+   "nacht_min": 15.5,
+   "niederschlag_mm": 61,
+   "regentage": 4.5,
+   "sonne_h": 6.7,
+   "wasser": 19.8
+  },
+  {
+   "monat": 11,
+   "tag_max": 20.4,
+   "nacht_min": 11.5,
+   "niederschlag_mm": 79,
+   "regentage": 5.4,
+   "sonne_h": 5.5,
+   "wasser": 17.7
+  },
+  {
+   "monat": 12,
+   "tag_max": 18.0,
+   "nacht_min": 9.2,
+   "niederschlag_mm": 88,
+   "regentage": 5.6,
+   "sonne_h": 4.9,
+   "wasser": 16.4
+  }
+ ]
+}

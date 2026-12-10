@@ -1,0 +1,133 @@
+{
+ "ziel": "sardinien",
+ "name": "Sardinien",
+ "punkt": [
+  39.14,
+  9.5
+ ],
+ "meer_punkt": [
+  39.14,
+  9.82
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:17Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Capo Carbonara",
+  "land": "Italien",
+  "km": 4,
+  "wmo_id": "00016564",
+  "hoehe": 116
+ },
+ "sonne_quelle": null,
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 14.9,
+   "nacht_min": 9.9,
+   "niederschlag_mm": 24,
+   "regentage": 4.8,
+   "sonne_h": null,
+   "wasser": 14.2
+  },
+  {
+   "monat": 2,
+   "tag_max": 15.1,
+   "nacht_min": 9.5,
+   "niederschlag_mm": 20,
+   "regentage": 4.7,
+   "sonne_h": null,
+   "wasser": 13.5
+  },
+  {
+   "monat": 3,
+   "tag_max": 16.7,
+   "nacht_min": 10.8,
+   "niederschlag_mm": 26,
+   "regentage": 4.0,
+   "sonne_h": null,
+   "wasser": 13.7
+  },
+  {
+   "monat": 4,
+   "tag_max": 18.8,
+   "nacht_min": 12.6,
+   "niederschlag_mm": 28,
+   "regentage": 4.6,
+   "sonne_h": null,
+   "wasser": 14.7
+  },
+  {
+   "monat": 5,
+   "tag_max": 22.4,
+   "nacht_min": 15.9,
+   "niederschlag_mm": 21,
+   "regentage": 3.1,
+   "sonne_h": null,
+   "wasser": 17.4
+  },
+  {
+   "monat": 6,
+   "tag_max": 27.1,
+   "nacht_min": 20.0,
+   "niederschlag_mm": 4,
+   "regentage": 1.2,
+   "sonne_h": null,
+   "wasser": 21.2
+  },
+  {
+   "monat": 7,
+   "tag_max": 30.4,
+   "nacht_min": 22.9,
+   "niederschlag_mm": 3,
+   "regentage": 0.4,
+   "sonne_h": null,
+   "wasser": 24.3
+  },
+  {
+   "monat": 8,
+   "tag_max": 31.3,
+   "nacht_min": 23.9,
+   "niederschlag_mm": 8,
+   "regentage": 1.1,
+   "sonne_h": null,
+   "wasser": 25.6
+  },
+  {
+   "monat": 9,
+   "tag_max": 27.8,
+   "nacht_min": 21.0,
+   "niederschlag_mm": 31,
+   "regentage": 3.6,
+   "sonne_h": null,
+   "wasser": 24.0
+  },
+  {
+   "monat": 10,
+   "tag_max": 24.2,
+   "nacht_min": 18.1,
+   "niederschlag_mm": 33,
+   "regentage": 4.2,
+   "sonne_h": null,
+   "wasser": 21.4
+  },
+  {
+   "monat": 11,
+   "tag_max": 19.4,
+   "nacht_min": 14.2,
+   "niederschlag_mm": 49,
+   "regentage": 6.2,
+   "sonne_h": null,
+   "wasser": 18.4
+  },
+  {
+   "monat": 12,
+   "tag_max": 16.0,
+   "nacht_min": 11.1,
+   "niederschlag_mm": 33,
+   "regentage": 5.9,
+   "sonne_h": null,
+   "wasser": 15.8
+  }
+ ]
+}

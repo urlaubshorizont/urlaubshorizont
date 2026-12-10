@@ -1,0 +1,133 @@
+{
+ "ziel": "sansibar",
+ "name": "Sansibar",
+ "punkt": [
+  -5.73,
+  39.3
+ ],
+ "meer_punkt": [
+  -5.73,
+  39.3
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:34Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Sansibar",
+  "land": "Tansania",
+  "km": 55,
+  "wmo_id": "00063870",
+  "hoehe": 18
+ },
+ "sonne_quelle": null,
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 32.6,
+   "nacht_min": 24.5,
+   "niederschlag_mm": 74,
+   "regentage": 5.6,
+   "sonne_h": null,
+   "wasser": 27.9
+  },
+  {
+   "monat": 2,
+   "tag_max": 33.2,
+   "nacht_min": 24.3,
+   "niederschlag_mm": 51,
+   "regentage": 3.6,
+   "sonne_h": null,
+   "wasser": 28.2
+  },
+  {
+   "monat": 3,
+   "tag_max": 32.5,
+   "nacht_min": 24.5,
+   "niederschlag_mm": 177,
+   "regentage": 11.0,
+   "sonne_h": null,
+   "wasser": 29.0
+  },
+  {
+   "monat": 4,
+   "tag_max": 30.6,
+   "nacht_min": 24.5,
+   "niederschlag_mm": 408,
+   "regentage": 17.5,
+   "sonne_h": null,
+   "wasser": 28.9
+  },
+  {
+   "monat": 5,
+   "tag_max": 29.7,
+   "nacht_min": 23.8,
+   "niederschlag_mm": 298,
+   "regentage": 13.8,
+   "sonne_h": null,
+   "wasser": 27.9
+  },
+  {
+   "monat": 6,
+   "tag_max": 29.3,
+   "nacht_min": 22.9,
+   "niederschlag_mm": 52,
+   "regentage": 5.3,
+   "sonne_h": null,
+   "wasser": 26.9
+  },
+  {
+   "monat": 7,
+   "tag_max": 29.0,
+   "nacht_min": 22.1,
+   "niederschlag_mm": 31,
+   "regentage": 4.3,
+   "sonne_h": null,
+   "wasser": 25.9
+  },
+  {
+   "monat": 8,
+   "tag_max": 29.4,
+   "nacht_min": 21.1,
+   "niederschlag_mm": 38,
+   "regentage": 6.0,
+   "sonne_h": null,
+   "wasser": 25.5
+  },
+  {
+   "monat": 9,
+   "tag_max": 30.4,
+   "nacht_min": 21.0,
+   "niederschlag_mm": 37,
+   "regentage": 5.1,
+   "sonne_h": null,
+   "wasser": 25.8
+  },
+  {
+   "monat": 10,
+   "tag_max": 31.2,
+   "nacht_min": 22.0,
+   "niederschlag_mm": 116,
+   "regentage": 6.9,
+   "sonne_h": null,
+   "wasser": 26.7
+  },
+  {
+   "monat": 11,
+   "tag_max": 31.0,
+   "nacht_min": 23.1,
+   "niederschlag_mm": 201,
+   "regentage": 13.7,
+   "sonne_h": null,
+   "wasser": 27.6
+  },
+  {
+   "monat": 12,
+   "tag_max": 31.8,
+   "nacht_min": 24.0,
+   "niederschlag_mm": 168,
+   "regentage": 12.2,
+   "sonne_h": null,
+   "wasser": 28.2
+  }
+ ]
+}

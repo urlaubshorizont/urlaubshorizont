@@ -1,0 +1,132 @@
+{
+ "ziel": "algarve",
+ "name": "Algarve",
+ "punkt": [
+  37.09,
+  -8.25
+ ],
+ "meer_punkt": [
+  37.09,
+  -8.25
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:12Z",
+ "temperatur_quelle": {
+  "art": "era5land",
+  "punkt": [
+   37.2,
+   -8.2
+  ]
+ },
+ "sonne_quelle": null,
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 14.9,
+   "nacht_min": 7.3,
+   "niederschlag_mm": 52,
+   "regentage": 7.8,
+   "sonne_h": null,
+   "wasser": 15.9
+  },
+  {
+   "monat": 2,
+   "tag_max": 15.9,
+   "nacht_min": 7.8,
+   "niederschlag_mm": 49,
+   "regentage": 6.2,
+   "sonne_h": null,
+   "wasser": 15.4
+  },
+  {
+   "monat": 3,
+   "tag_max": 18.3,
+   "nacht_min": 9.6,
+   "niederschlag_mm": 60,
+   "regentage": 8.0,
+   "sonne_h": null,
+   "wasser": 15.5
+  },
+  {
+   "monat": 4,
+   "tag_max": 20.0,
+   "nacht_min": 11.0,
+   "niederschlag_mm": 55,
+   "regentage": 7.7,
+   "sonne_h": null,
+   "wasser": 16.2
+  },
+  {
+   "monat": 5,
+   "tag_max": 23.4,
+   "nacht_min": 13.5,
+   "niederschlag_mm": 39,
+   "regentage": 6.6,
+   "sonne_h": null,
+   "wasser": 17.3
+  },
+  {
+   "monat": 6,
+   "tag_max": 27.7,
+   "nacht_min": 16.5,
+   "niederschlag_mm": 10,
+   "regentage": 2.0,
+   "sonne_h": null,
+   "wasser": 18.8
+  },
+  {
+   "monat": 7,
+   "tag_max": 31.1,
+   "nacht_min": 18.4,
+   "niederschlag_mm": 2,
+   "regentage": 0.4,
+   "sonne_h": null,
+   "wasser": 19.9
+  },
+  {
+   "monat": 8,
+   "tag_max": 31.0,
+   "nacht_min": 18.9,
+   "niederschlag_mm": 3,
+   "regentage": 0.6,
+   "sonne_h": null,
+   "wasser": 20.3
+  },
+  {
+   "monat": 9,
+   "tag_max": 27.5,
+   "nacht_min": 17.3,
+   "niederschlag_mm": 26,
+   "regentage": 4.2,
+   "sonne_h": null,
+   "wasser": 20.5
+  },
+  {
+   "monat": 10,
+   "tag_max": 22.9,
+   "nacht_min": 14.6,
+   "niederschlag_mm": 69,
+   "regentage": 7.9,
+   "sonne_h": null,
+   "wasser": 19.7
+  },
+  {
+   "monat": 11,
+   "tag_max": 18.2,
+   "nacht_min": 10.7,
+   "niederschlag_mm": 67,
+   "regentage": 7.9,
+   "sonne_h": null,
+   "wasser": 18.2
+  },
+  {
+   "monat": 12,
+   "tag_max": 15.7,
+   "nacht_min": 8.7,
+   "niederschlag_mm": 80,
+   "regentage": 8.1,
+   "sonne_h": null,
+   "wasser": 16.9
+  }
+ ]
+}

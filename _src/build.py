@@ -1063,9 +1063,40 @@ KLIMA = {}        # Ziel-Slug -> Klimadaten (nur vollständige Dateien)
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November",
           "Dezember"]
 MONAT_SLUG = [m.lower().translate(_UML) for m in MONATE]
-KLIMA_QUELLE = ('Klimadaten: <a href="https://cds.climate.copernicus.eu/" rel="noopener">Copernicus Climate Change Service '
-                '/ ECMWF, ERA5</a>, Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="noopener">'
-                'CC BY 4.0</a>. Verändert: Monatsmittel 1991 bis 2020, je Ziel für die nächste Gitterzelle berechnet.')
+_WMO = ('<a href="https://doi.org/10.25921/800j-vn07" rel="noopener">WMO-Klimanormalwerte 1991 bis 2020</a> '
+        '(WMO-Mitgliedsstaaten, NOAA NCEI, CC0)')
+_C3S = ('<a href="https://cds.climate.copernicus.eu/" rel="noopener">Copernicus Climate Change Service / ECMWF</a>, '
+        'Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="noopener">CC BY 4.0</a>')
+KLIMA_QUELLE = (f"Klimadaten: {_WMO} der nächsten Wetterstation; wo keine Station in der Nähe liegt, ERA5-Land. "
+                f"Wassertemperatur: ERA5. ERA5 und ERA5-Land: {_C3S}, verändert: Monatsmittel 1991 bis 2020. "
+                "Welche Quelle für ein Ziel gilt, steht auf seiner Klimaseite.")
+
+
+def station_text(q):
+    return f"Wetterstation {E(q['name'])} ({E(q['land'])}, {q['km']} km entfernt)"
+
+
+def klima_quelle(k):
+    """Quellenangabe für die Klimaseite eines Ziels."""
+    t = k.get("temperatur_quelle") or {}
+    s = k.get("sonne_quelle")
+    if t.get("art") == "station":
+        if t.get("regentage") == "era5":
+            teile = [f"Temperatur und Niederschlag: {_WMO}, {station_text(t)}. Regentage: ERA5, weil die Station auch "
+                     "Tage mit weniger als 1 mm mitzählt."]
+        else:
+            teile = [f"Temperatur, Niederschlag und Regentage: {_WMO}, {station_text(t)}."]
+    else:
+        teile = ["Temperatur, Niederschlag und Regentage: ERA5-Land, Mittel 1991 bis 2020 für den nächsten Landpunkt "
+                 "im Raster von etwa 10 km. Für dieses Ziel gibt es keine passende Wetterstation in den WMO-Normalwerten."]
+    if s and s.get("wmo_id") != t.get("wmo_id"):
+        teile.append(f"Sonnenstunden: {_WMO}, {station_text(s)}.")
+    elif not s:
+        teile.append("Sonnenstunden: keine Messwerte einer Wetterstation in der Nähe, deshalb keine Angabe.")
+    teile.append(f"Wassertemperatur: ERA5, Mittel 1991 bis 2020 der nächsten Meeres-Gitterzelle. ERA5 und ERA5-Land: {_C3S}, verändert.")
+    return " ".join(teile)
+
+
 BADEN_AB = 22     # Wassertemperatur in °C, ab der ein Monat als Badesaison gilt
 
 
@@ -1152,6 +1183,7 @@ def klima_fakten(k):
 
 
 def klima_tabelle(k, monat_root=None):
+    mit_sonne = any(m.get("sonne_h") is not None for m in k["monate"])
     zeilen = ""
     for m in k["monate"]:
         name = MONATE[m["monat"] - 1]
@@ -1159,11 +1191,11 @@ def klima_tabelle(k, monat_root=None):
             name = f'<a href="{monat_root}reisezeit/{MONAT_SLUG[m["monat"] - 1]}/">{name}</a>'
         zeilen += (f'<tr><th scope="row">{name}</th><td>{zahl(m["tag_max"])} °C</td><td>{zahl(m["nacht_min"])} °C</td>'
                    f'<td>{zahl(m.get("wasser"))}{" °C" if m.get("wasser") is not None else ""}</td>'
-                   f'<td>{zahl(m.get("sonne_h"), 1)}{" h" if m.get("sonne_h") is not None else ""}</td>'
-                   f'<td>{zahl(m["regentage"])}</td></tr>')
+                   + (f'<td>{zahl(m.get("sonne_h"), 1)}{" h" if m.get("sonne_h") is not None else ""}</td>' if mit_sonne else "")
+                   + f'<td>{zahl(m["regentage"])}</td></tr>')
     return ('<div class="tabelle"><table class="vergleich klima"><thead><tr><th scope="col">Monat</th>'
             '<th scope="col">Tag</th><th scope="col">Nacht</th><th scope="col">Wasser</th>'
-            '<th scope="col">Sonne pro Tag</th><th scope="col">Regentage</th></tr></thead>'
+            + ('<th scope="col">Sonne pro Tag</th>' if mit_sonne else "") + '<th scope="col">Regentage</th></tr></thead>'
             f'<tbody>{zeilen}</tbody></table></div>')
 
 
@@ -1244,7 +1276,7 @@ def ziel_kachel(ort, root):
         zeichen += f'<span class="n-reisezeit">{symbol("reisezeit", "mini")}</span>'
     land = f'<span class="ziel-land">{E(z["land"])}</span>' if z else ""
     return (f'<li><a class="ziel" href="{reiseziel_link(ort, root)}">'
-            f'{bildfeld("ziel:" + ort, seiten[0]["a"]["nische"], root, ersatz=("ort:" + ort, *(o["a"]["nische"] + "-" + o["a"]["id"] for o in seiten)))}'
+            f'{bildfeld("ziel:" + ort, seiten[0]["a"]["nische"] if seiten else "reisezeit", root, ersatz=("ort:" + ort, *(o["a"]["nische"] + "-" + o["a"]["id"] for o in seiten)))}'
             f'<span class="ziel-kopf"><strong>{E(ort)}</strong>{land}</span>'
             f'<span class="ziel-inhalt">{E(inhalt_text(ort))}</span>'
             f'<span class="ziel-zeichen">{zeichen}</span></a></li>')
@@ -1333,14 +1365,14 @@ def baue_reisezeit():
 {kopf_band("kopf", f'''
   <p class="crumbs"><a href="../../">Start</a> / <a href="../">Reisezeit</a></p>
   <h1>Beste Reisezeit für {E(ort)}</h1>
-  <p class="lead">Temperatur, Wasser, Sonne und Regentage für jeden Monat, gemittelt über 1991 bis 2020.</p>
+  <p class="lead">Temperatur, Wasser{", Sonne" if k.get("sonne_quelle") else ""} und Regentage für jeden Monat, gemittelt über 1991 bis 2020.</p>
 ''', bild(f"ort:{ort}"), "../../")}
 <section class="plain prose">{"".join(f"<p>{E(t)}</p>" for t in klima_fakten(k))}</section>
 <section>
   <h2>Klimatabelle {E(ort)}</h2>
   {klima_tabelle(k, "../../")}
   <p class="note">Tag und Nacht: mittlere Höchst- und Tiefsttemperatur. Regentage: Tage mit mindestens 1 mm Niederschlag.
-  {KLIMA_QUELLE}</p>
+  {klima_quelle(k)}</p>
 </section>
 {f'<section><h2>Hotels am Strand in {E(ort)}</h2><ul class="orte">{links}</ul></section>' if links else ""}"""
         write(pfad, page(pfad, f"Reisezeit {ort}: Klima, Wassertemperatur und Sonne | {SITE['name']}",

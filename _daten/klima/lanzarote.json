@@ -1,0 +1,140 @@
+{
+ "ziel": "lanzarote",
+ "name": "Lanzarote",
+ "punkt": [
+  28.95,
+  -13.6
+ ],
+ "meer_punkt": [
+  28.95,
+  -13.6
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:09Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Lanzarote Flughafen",
+  "land": "Spanien",
+  "km": 0,
+  "wmo_id": "00060040",
+  "hoehe": 14
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Lanzarote Flughafen",
+  "land": "Spanien",
+  "km": 0,
+  "wmo_id": "00060040",
+  "hoehe": 14
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 21.7,
+   "nacht_min": 13.6,
+   "niederschlag_mm": 15,
+   "regentage": 2.8,
+   "sonne_h": 6.9,
+   "wasser": 18.6
+  },
+  {
+   "monat": 2,
+   "tag_max": 22.2,
+   "nacht_min": 13.8,
+   "niederschlag_mm": 16,
+   "regentage": 2.5,
+   "sonne_h": 7.4,
+   "wasser": 17.9
+  },
+  {
+   "monat": 3,
+   "tag_max": 23.6,
+   "nacht_min": 14.6,
+   "niederschlag_mm": 11,
+   "regentage": 2.2,
+   "sonne_h": 8.3,
+   "wasser": 17.9
+  },
+  {
+   "monat": 4,
+   "tag_max": 24.4,
+   "nacht_min": 15.5,
+   "niederschlag_mm": 4,
+   "regentage": 0.9,
+   "sonne_h": 8.8,
+   "wasser": 18.4
+  },
+  {
+   "monat": 5,
+   "tag_max": 25.8,
+   "nacht_min": 16.9,
+   "niederschlag_mm": 1,
+   "regentage": 0.3,
+   "sonne_h": 9.7,
+   "wasser": 19.2
+  },
+  {
+   "monat": 6,
+   "tag_max": 27.3,
+   "nacht_min": 18.7,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": 9.9,
+   "wasser": 20.4
+  },
+  {
+   "monat": 7,
+   "tag_max": 28.9,
+   "nacht_min": 20.2,
+   "niederschlag_mm": 0,
+   "regentage": 0.0,
+   "sonne_h": 10.3,
+   "wasser": 21.2
+  },
+  {
+   "monat": 8,
+   "tag_max": 29.9,
+   "nacht_min": 21.0,
+   "niederschlag_mm": 0,
+   "regentage": 0.1,
+   "sonne_h": 10.0,
+   "wasser": 22.1
+  },
+  {
+   "monat": 9,
+   "tag_max": 29.0,
+   "nacht_min": 20.5,
+   "niederschlag_mm": 2,
+   "regentage": 0.4,
+   "sonne_h": 8.9,
+   "wasser": 22.7
+  },
+  {
+   "monat": 10,
+   "tag_max": 27.5,
+   "nacht_min": 19.1,
+   "niederschlag_mm": 13,
+   "regentage": 2.1,
+   "sonne_h": 7.8,
+   "wasser": 22.4
+  },
+  {
+   "monat": 11,
+   "tag_max": 24.9,
+   "nacht_min": 16.8,
+   "niederschlag_mm": 16,
+   "regentage": 3.0,
+   "sonne_h": 6.9,
+   "wasser": 21.2
+  },
+  {
+   "monat": 12,
+   "tag_max": 22.7,
+   "nacht_min": 14.9,
+   "niederschlag_mm": 21,
+   "regentage": 3.2,
+   "sonne_h": 6.7,
+   "wasser": 19.7
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "ziel": "marokko",
+ "name": "Marokko (Agadir)",
+ "punkt": [
+  30.42,
+  -9.6
+ ],
+ "meer_punkt": [
+  30.42,
+  -9.89
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:20Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Agadir Inezgane",
+  "land": "Marokko",
+  "km": 6,
+  "wmo_id": "00060250",
+  "hoehe": 23
+ },
+ "sonne_quelle": null,
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 21.2,
+   "nacht_min": 8.4,
+   "niederschlag_mm": 32,
+   "regentage": 2.8,
+   "sonne_h": null,
+   "wasser": 17.5
+  },
+  {
+   "monat": 2,
+   "tag_max": 22.0,
+   "nacht_min": 10.1,
+   "niederschlag_mm": 29,
+   "regentage": 2.7,
+   "sonne_h": null,
+   "wasser": 16.9
+  },
+  {
+   "monat": 3,
+   "tag_max": 23.4,
+   "nacht_min": 12.3,
+   "niederschlag_mm": 31,
+   "regentage": 3.2,
+   "sonne_h": null,
+   "wasser": 17.0
+  },
+  {
+   "monat": 4,
+   "tag_max": 23.2,
+   "nacht_min": 14.1,
+   "niederschlag_mm": 14,
+   "regentage": 1.7,
+   "sonne_h": null,
+   "wasser": 17.3
+  },
+  {
+   "monat": 5,
+   "tag_max": 24.2,
+   "nacht_min": 15.9,
+   "niederschlag_mm": 6,
+   "regentage": 0.8,
+   "sonne_h": null,
+   "wasser": 17.7
+  },
+  {
+   "monat": 6,
+   "tag_max": 25.6,
+   "nacht_min": 18.1,
+   "niederschlag_mm": 1,
+   "regentage": 0.2,
+   "sonne_h": null,
+   "wasser": 18.6
+  },
+  {
+   "monat": 7,
+   "tag_max": 26.7,
+   "nacht_min": 19.2,
+   "niederschlag_mm": 0,
+   "regentage": 0.1,
+   "sonne_h": null,
+   "wasser": 19.3
+  },
+  {
+   "monat": 8,
+   "tag_max": 27.0,
+   "nacht_min": 19.5,
+   "niederschlag_mm": 3,
+   "regentage": 0.3,
+   "sonne_h": null,
+   "wasser": 19.9
+  },
+  {
+   "monat": 9,
+   "tag_max": 26.1,
+   "nacht_min": 18.6,
+   "niederschlag_mm": 4,
+   "regentage": 0.5,
+   "sonne_h": null,
+   "wasser": 19.9
+  },
+  {
+   "monat": 10,
+   "tag_max": 26.1,
+   "nacht_min": 16.7,
+   "niederschlag_mm": 21,
+   "regentage": 1.9,
+   "sonne_h": null,
+   "wasser": 19.8
+  },
+  {
+   "monat": 11,
+   "tag_max": 24.1,
+   "nacht_min": 12.9,
+   "niederschlag_mm": 42,
+   "regentage": 3.0,
+   "sonne_h": null,
+   "wasser": 19.0
+  },
+  {
+   "monat": 12,
+   "tag_max": 22.1,
+   "nacht_min": 10.1,
+   "niederschlag_mm": 49,
+   "regentage": 3.6,
+   "sonne_h": null,
+   "wasser": 18.3
+  }
+ ]
+}

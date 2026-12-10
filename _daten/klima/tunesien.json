@@ -1,0 +1,133 @@
+{
+ "ziel": "tunesien",
+ "name": "Tunesien",
+ "punkt": [
+  36.4,
+  10.6
+ ],
+ "meer_punkt": [
+  36.4,
+  10.91
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:20Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Nabeul",
+  "land": "Tunesien",
+  "km": 13,
+  "wmo_id": "00060728",
+  "hoehe": 4
+ },
+ "sonne_quelle": null,
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 16.3,
+   "nacht_min": 9.1,
+   "niederschlag_mm": 51,
+   "regentage": 6.2,
+   "sonne_h": null,
+   "wasser": 15.5
+  },
+  {
+   "monat": 2,
+   "tag_max": 16.4,
+   "nacht_min": 8.8,
+   "niederschlag_mm": 36,
+   "regentage": 5.7,
+   "sonne_h": null,
+   "wasser": 14.6
+  },
+  {
+   "monat": 3,
+   "tag_max": 18.4,
+   "nacht_min": 10.6,
+   "niederschlag_mm": 36,
+   "regentage": 4.8,
+   "sonne_h": null,
+   "wasser": 14.7
+  },
+  {
+   "monat": 4,
+   "tag_max": 20.7,
+   "nacht_min": 12.7,
+   "niederschlag_mm": 32,
+   "regentage": 4.8,
+   "sonne_h": null,
+   "wasser": 15.8
+  },
+  {
+   "monat": 5,
+   "tag_max": 24.5,
+   "nacht_min": 15.8,
+   "niederschlag_mm": 20,
+   "regentage": 2.9,
+   "sonne_h": null,
+   "wasser": 18.2
+  },
+  {
+   "monat": 6,
+   "tag_max": 29.0,
+   "nacht_min": 19.5,
+   "niederschlag_mm": 6,
+   "regentage": 1.3,
+   "sonne_h": null,
+   "wasser": 21.7
+  },
+  {
+   "monat": 7,
+   "tag_max": 31.9,
+   "nacht_min": 22.3,
+   "niederschlag_mm": 4,
+   "regentage": 0.5,
+   "sonne_h": null,
+   "wasser": 24.8
+  },
+  {
+   "monat": 8,
+   "tag_max": 32.4,
+   "nacht_min": 23.3,
+   "niederschlag_mm": 12,
+   "regentage": 1.6,
+   "sonne_h": null,
+   "wasser": 26.4
+  },
+  {
+   "monat": 9,
+   "tag_max": 29.0,
+   "nacht_min": 21.1,
+   "niederschlag_mm": 47,
+   "regentage": 4.6,
+   "sonne_h": null,
+   "wasser": 25.6
+  },
+  {
+   "monat": 10,
+   "tag_max": 25.5,
+   "nacht_min": 18.1,
+   "niederschlag_mm": 60,
+   "regentage": 5.3,
+   "sonne_h": null,
+   "wasser": 23.3
+  },
+  {
+   "monat": 11,
+   "tag_max": 21.0,
+   "nacht_min": 13.8,
+   "niederschlag_mm": 55,
+   "regentage": 5.6,
+   "sonne_h": null,
+   "wasser": 20.5
+  },
+  {
+   "monat": 12,
+   "tag_max": 17.4,
+   "nacht_min": 10.4,
+   "niederschlag_mm": 50,
+   "regentage": 6.1,
+   "sonne_h": null,
+   "wasser": 17.6
+  }
+ ]
+}

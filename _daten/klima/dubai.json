@@ -1,0 +1,141 @@
+{
+ "ziel": "dubai",
+ "name": "Dubai",
+ "punkt": [
+  25.08,
+  55.15
+ ],
+ "meer_punkt": [
+  25.26,
+  54.95
+ ],
+ "zeitraum": "1991–2020",
+ "abruf": "2026-12-10T14:49Z",
+ "temperatur_quelle": {
+  "art": "station",
+  "name": "Dubai Flughafen",
+  "land": "Vereinigte Arabische Emirate",
+  "km": 26,
+  "wmo_id": "00041194",
+  "hoehe": 8,
+  "regentage": "era5"
+ },
+ "sonne_quelle": {
+  "art": "station",
+  "name": "Dubai Flughafen",
+  "land": "Vereinigte Arabische Emirate",
+  "km": 26,
+  "wmo_id": "00041194",
+  "hoehe": 8
+ },
+ "monate": [
+  {
+   "monat": 1,
+   "tag_max": 24.4,
+   "nacht_min": 15.3,
+   "niederschlag_mm": 21,
+   "regentage": 2.3,
+   "sonne_h": 8.2,
+   "wasser": 22.4
+  },
+  {
+   "monat": 2,
+   "tag_max": 26.1,
+   "nacht_min": 16.4,
+   "niederschlag_mm": 10,
+   "regentage": 2.0,
+   "sonne_h": 8.9,
+   "wasser": 21.6
+  },
+  {
+   "monat": 3,
+   "tag_max": 28.9,
+   "nacht_min": 18.6,
+   "niederschlag_mm": 22,
+   "regentage": 2.2,
+   "sonne_h": 9.3,
+   "wasser": 22.7
+  },
+  {
+   "monat": 4,
+   "tag_max": 33.7,
+   "nacht_min": 22.3,
+   "niederschlag_mm": 3,
+   "regentage": 0.8,
+   "sonne_h": 10.5,
+   "wasser": 25.3
+  },
+  {
+   "monat": 5,
+   "tag_max": 38.2,
+   "nacht_min": 26.1,
+   "niederschlag_mm": 0,
+   "regentage": 0.1,
+   "sonne_h": 11.3,
+   "wasser": 28.7
+  },
+  {
+   "monat": 6,
+   "tag_max": 40.3,
+   "nacht_min": 28.6,
+   "niederschlag_mm": 0,
+   "regentage": 0.1,
+   "sonne_h": 11.5,
+   "wasser": 31.5
+  },
+  {
+   "monat": 7,
+   "tag_max": 41.5,
+   "nacht_min": 31.2,
+   "niederschlag_mm": 1,
+   "regentage": 0.4,
+   "sonne_h": 11.0,
+   "wasser": 33.0
+  },
+  {
+   "monat": 8,
+   "tag_max": 41.9,
+   "nacht_min": 31.5,
+   "niederschlag_mm": 0,
+   "regentage": 0.4,
+   "sonne_h": 10.8,
+   "wasser": 33.7
+  },
+  {
+   "monat": 9,
+   "tag_max": 39.5,
+   "nacht_min": 28.9,
+   "niederschlag_mm": 0,
+   "regentage": 0.2,
+   "sonne_h": 10.3,
+   "wasser": 33.1
+  },
+  {
+   "monat": 10,
+   "tag_max": 35.9,
+   "nacht_min": 25.4,
+   "niederschlag_mm": 2,
+   "regentage": 0.3,
+   "sonne_h": 9.7,
+   "wasser": 31.4
+  },
+  {
+   "monat": 11,
+   "tag_max": 30.7,
+   "nacht_min": 21.1,
+   "niederschlag_mm": 6,
+   "regentage": 0.5,
+   "sonne_h": 8.9,
+   "wasser": 28.3
+  },
+  {
+   "monat": 12,
+   "tag_max": 26.5,
+   "nacht_min": 17.3,
+   "niederschlag_mm": 15,
+   "regentage": 1.5,
+   "sonne_h": 8.3,
+   "wasser": 24.9
+  }
+ ]
+}
