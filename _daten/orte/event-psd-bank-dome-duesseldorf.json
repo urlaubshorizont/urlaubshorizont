@@ -1,0 +1,514 @@
+{
+ "anker": {
+  "id": "psd-bank-dome-duesseldorf",
+  "nische": "event",
+  "name": "PSD Bank Dome",
+  "ort": "Düsseldorf"
+ },
+ "punkte": [
+  {
+   "name": "PSD Bank Dome",
+   "osm": "nwr[\"name\"=\"PSD Bank Dome\"][\"leisure\"]",
+   "lat": 51.2721,
+   "lon": 6.8114,
+   "gefunden": true,
+   "lat_osm": 51.272148,
+   "lon_osm": 6.811407,
+   "ziele": [
+    [
+     51.27188,
+     6.81229
+    ]
+   ],
+   "osm_id": "w24547753",
+   "osm_name": "PSD Bank Dome",
+   "abweichung_m": 5
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T20:32Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n5526338189",
+   "name": "B&B Hotel Düsseldorf-Airport",
+   "typ": "Hotel",
+   "lat": 51.271192,
+   "lon": 6.812818,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelbb.de/de/duesseldorf-airport",
+   "adresse": "Theodorstraße 285, 40472 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 85,
+     "fuss": {
+      "m": 145,
+      "min": 2
+     },
+     "auto": {
+      "m": 79,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6284549724",
+   "name": "Airporthotel Düsseldorf",
+   "typ": "Hotel",
+   "lat": 51.278175,
+   "lon": 6.807107,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.airporthotelduesseldorf.com/",
+   "adresse": "Am Hülserhof 57, 40472 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 787,
+     "fuss": {
+      "m": 1103,
+      "min": 15
+     },
+     "auto": {
+      "m": 997,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6284538019",
+   "name": "Avidon Art & Design Hotel",
+   "typ": "Hotel",
+   "lat": 51.275327,
+   "lon": 6.786492,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.avidon.de/",
+   "adresse": "Unterrather Straße 42, 40468 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1835,
+     "fuss": {
+      "m": 2191,
+      "min": 28
+     },
+     "auto": {
+      "m": 2516,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w39536933",
+   "name": "Leonardo Hotel Düsseldorf Airport - Ratingen",
+   "typ": "Hotel",
+   "lat": 51.2921,
+   "lon": 6.806101,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.leonardo-hotels.com/leonardo-hotel-duesseldorf-airport-ratingen",
+   "adresse": "Broichhofstraße 3, 40880 Ratingen",
+   "zimmer": "199",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2289,
+     "fuss": {
+      "m": 2755,
+      "min": 30
+     },
+     "auto": {
+      "m": 2605,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2896941306",
+   "name": "Hotel Kleine Oase Im Treibhaus GmbH",
+   "typ": "Hotel",
+   "lat": 51.280381,
+   "lon": 6.781672,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2330,
+     "fuss": {
+      "m": 2727,
+      "min": 35
+     },
+     "auto": {
+      "m": 2638,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12066118977",
+   "name": "Friends Hotel Ratingen",
+   "typ": "Hotel",
+   "lat": 51.291657,
+   "lon": 6.807536,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.friends-hotel.de/de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2224,
+     "fuss": {
+      "m": 2698,
+      "min": 29
+     },
+     "auto": {
+      "m": 2775,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w115022737",
+   "name": "Lindner Hotel Dusseldorf Airport",
+   "typ": "Hotel",
+   "lat": 51.273619,
+   "lon": 6.779502,
+   "sterne": 4.0,
+   "marke": "Hyatt",
+   "website": "https://www.hyatt.com/jdv-by-hyatt/en-US/dusja-lindner-hotel-dusseldorf-airport",
+   "adresse": "Unterrather Straße 108, 40468 Düsseldorf",
+   "zimmer": "241",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2289,
+     "fuss": {
+      "m": 2806,
+      "min": 37
+     },
+     "auto": {
+      "m": 2758,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n476458138",
+   "name": "relexa hotel Airport Düsseldorf-Ratingen",
+   "typ": "Hotel",
+   "lat": 51.29288,
+   "lon": 6.811314,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.relexa-hotel-duesseldorf.de/",
+   "adresse": "Berliner Straße 95-97, 40880 Ratingen",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2336,
+     "fuss": {
+      "m": 3085,
+      "min": 35
+     },
+     "auto": {
+      "m": 2986,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9985898867",
+   "name": "Novotel",
+   "typ": "Hotel",
+   "lat": 51.283154,
+   "lon": 6.784724,
+   "sterne": null,
+   "marke": "Novotel",
+   "website": null,
+   "adresse": "Wanheimer Straße 78, 40468 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2291,
+     "fuss": {
+      "m": 3019,
+      "min": 40
+     },
+     "auto": {
+      "m": 3132,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9985898868",
+   "name": "Ibis",
+   "typ": "Hotel",
+   "lat": 51.283435,
+   "lon": 6.785089,
+   "sterne": null,
+   "marke": "Ibis",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2287,
+     "fuss": {
+      "m": 3060,
+      "min": 41
+     },
+     "auto": {
+      "m": 3215,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w939345878",
+   "name": "Holiday Inn Express",
+   "typ": "Hotel",
+   "lat": 51.28379,
+   "lon": 6.783273,
+   "sterne": null,
+   "marke": "Holiday Inn Express",
+   "website": null,
+   "adresse": "E-Plus-Straße 3, 40472 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2414,
+     "fuss": {
+      "m": 3134,
+      "min": 42
+     },
+     "auto": {
+      "m": 3214,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1741458757",
+   "name": "Hotel Am Vogelsanger Weg",
+   "typ": "Hotel",
+   "lat": 51.256144,
+   "lon": 6.801408,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-vogelsanger-weg.de/",
+   "adresse": "Vogelsanger Weg 36, 40470 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1907,
+     "fuss": {
+      "m": 3139,
+      "min": 42
+     },
+     "auto": {
+      "m": 3758,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11387758220",
+   "name": "the niu Hub",
+   "typ": "Hotel",
+   "lat": 51.260263,
+   "lon": 6.795532,
+   "sterne": null,
+   "marke": "the niu",
+   "website": "https://www.ihg.com/holiday-inn-the-niu/hotels/de/de/dusseldorf/dushd/hoteldetail",
+   "adresse": "Vogelsanger Weg 155, 40470 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1740,
+     "fuss": {
+      "m": 3286,
+      "min": 44
+     },
+     "auto": {
+      "m": 3354,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n268028812",
+   "name": "Renaissance Düsseldorf Hotel",
+   "typ": "Hotel",
+   "lat": 51.2523,
+   "lon": 6.800472,
+   "sterne": null,
+   "marke": "Renaissance",
+   "website": "https://www.marriott.de/hotels/maps/travel/dusrn-renaissance-duesseldorf-hotel",
+   "adresse": "Nördlicher Zubringer 6, 40470 Düsseldorf",
+   "zimmer": "244",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2327,
+     "fuss": {
+      "m": 3371,
+      "min": 45
+     },
+     "auto": {
+      "m": 4348,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n997603725",
+   "name": "Sunday Hotel Düsseldorf City Nord",
+   "typ": "Hotel",
+   "lat": 51.253761,
+   "lon": 6.799796,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Nördlicher Zubringer 7, 40470 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2194,
+     "fuss": {
+      "m": 3409,
+      "min": 46
+     },
+     "auto": {
+      "m": 3918,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1645350962",
+   "name": "Centralhotel",
+   "typ": "Hotel",
+   "lat": 51.288506,
+   "lon": 6.832137,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.centralhotel-ratingen.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:32Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2307,
+     "fuss": {
+      "m": 3501,
+      "min": 46
+     },
+     "auto": {
+      "m": 3774,
+      "min": 6
+     }
+    }
+   ]
+  }
+ ]
+}

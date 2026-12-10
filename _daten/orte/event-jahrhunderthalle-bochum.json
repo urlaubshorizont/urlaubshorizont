@@ -1,0 +1,694 @@
+{
+ "anker": {
+  "id": "jahrhunderthalle-bochum",
+  "nische": "event",
+  "name": "Jahrhunderthalle Bochum",
+  "ort": "Bochum"
+ },
+ "punkte": [
+  {
+   "name": "Jahrhunderthalle",
+   "osm": "nwr[\"name\"~\"Jahrhunderthalle\",i]",
+   "lat": 51.48,
+   "lon": 7.205,
+   "gefunden": true,
+   "lat_osm": 51.481477,
+   "lon_osm": 7.198761,
+   "ziele": [
+    [
+     51.481477,
+     7.198761
+    ]
+   ],
+   "osm_id": "w59857691",
+   "osm_name": "Jahrhunderthalle",
+   "abweichung_m": 462
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T19:53Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w677434251",
+   "name": "Four Points Flex",
+   "typ": "Hotel",
+   "lat": 51.478744,
+   "lon": 7.200074,
+   "sterne": null,
+   "marke": "Four Points by Sheraton",
+   "website": "https://www.marriott.com/de/hotels/dtmbf-four-points-flex-bochum/overview/",
+   "adresse": "Alleestraße 140, 44793 Bochum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 317,
+     "fuss": {
+      "m": 568,
+      "min": 8
+     },
+     "auto": {
+      "m": 678,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11109172252",
+   "name": "Nena Apparments Bochum City",
+   "typ": "Hotel",
+   "lat": 51.481127,
+   "lon": 7.210487,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.nena-apartments.de/standorte/bochum/nena-bochum-city/",
+   "adresse": "Alleestraße 32, 44793 Bochum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 813,
+     "fuss": {
+      "m": 1252,
+      "min": 17
+     },
+     "auto": {
+      "m": 1364,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11109172253",
+   "name": "B&B-Hotel",
+   "typ": "Hotel",
+   "lat": 51.48125,
+   "lon": 7.210989,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 847,
+     "fuss": {
+      "m": 1597,
+      "min": 21
+     },
+     "auto": {
+      "m": 1400,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1469068732",
+   "name": "Hotel Kolpinghaus",
+   "typ": "Hotel",
+   "lat": 51.477809,
+   "lon": 7.212397,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Maximilian-Kolbe-Straße 14-18, 44793 Bochum",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1029,
+     "fuss": {
+      "m": 1504,
+      "min": 20
+     },
+     "auto": {
+      "m": 1668,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11687937593",
+   "name": "Holiday Inn Express",
+   "typ": "Hotel",
+   "lat": 51.480458,
+   "lon": 7.214661,
+   "sterne": null,
+   "marke": "Holiday Inn Express",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/de/de/bochum/qbobh/hoteldetail",
+   "adresse": "Viktoriastraße 14b, 44787 Bochum",
+   "zimmer": "170",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1107,
+     "fuss": {
+      "m": 1566,
+      "min": 21
+     },
+     "auto": {
+      "m": 1750,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n264125890",
+   "name": "Ostmeier",
+   "typ": "Hotel",
+   "lat": 51.482398,
+   "lon": 7.21192,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-ostmeier.de/",
+   "adresse": "Westring 35, 44787 Bochum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 917,
+     "fuss": {
+      "m": 1729,
+      "min": 23
+     },
+     "auto": {
+      "m": 1654,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13042544151",
+   "name": "limehome Bochum Kortumstraße",
+   "typ": "Hotel",
+   "lat": 51.478822,
+   "lon": 7.217133,
+   "sterne": null,
+   "marke": "limehome",
+   "website": "https://www.limehome.com/suites?city=142&property=369",
+   "adresse": "Kortumstraße 46-48, 44787 Bochum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1306,
+     "fuss": {
+      "m": 1754,
+      "min": 23
+     },
+     "auto": {
+      "m": 1857,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13327985383",
+   "name": "Stayery Bochum",
+   "typ": "Hotel",
+   "lat": 51.471922,
+   "lon": 7.211259,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.stayery.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1370,
+     "fuss": {
+      "m": 1780,
+      "min": 24
+     },
+     "auto": {
+      "m": 1855,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6355134490",
+   "name": "DJH Jugendherberge Bochum",
+   "typ": "Hostel",
+   "lat": 51.476387,
+   "lon": 7.214221,
+   "sterne": null,
+   "marke": "Deutsches Jugendherbergswerk",
+   "website": "https://www.jugendherberge.de/713",
+   "adresse": "Humboldtstraße 59-63, 44787 Bochum",
+   "zimmer": "69",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1211,
+     "fuss": {
+      "m": 1823,
+      "min": 24
+     },
+     "auto": {
+      "m": 2345,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n944455797",
+   "name": "Art Hotel Tucholsky",
+   "typ": "Hotel",
+   "lat": 51.476256,
+   "lon": 7.215751,
+   "sterne": null,
+   "marke": null,
+   "website": "https://art-hotel-tucholsky.de/",
+   "adresse": "Viktoriastraße 73, 44787 Bochum",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1312,
+     "fuss": {
+      "m": 1910,
+      "min": 25
+     },
+     "auto": {
+      "m": 2043,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6823690554",
+   "name": "Plaza",
+   "typ": "Hotel",
+   "lat": 51.479115,
+   "lon": 7.220101,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Hellweg 20, 44787 Bochum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1501,
+     "fuss": {
+      "m": 1977,
+      "min": 26
+     },
+     "auto": {
+      "m": 2137,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13892650906",
+   "name": "Apart Hotel „An‘ne 40“",
+   "typ": "Hotel",
+   "lat": 51.496683,
+   "lon": 7.190557,
+   "sterne": null,
+   "marke": "Petul Apart Hotel",
+   "website": "https://www.petul.de/de/hotels-zimmer/anne-40/",
+   "adresse": "Freudenbergstraße 6, 44809 Bochum",
+   "zimmer": "19",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1784,
+     "fuss": {
+      "m": 2154,
+      "min": 26
+     },
+     "auto": {
+      "m": 2960,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5262918606",
+   "name": "B&B HOTEL Bochum-Hbf Nord",
+   "typ": "Hotel",
+   "lat": 51.479266,
+   "lon": 7.22359,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": null,
+   "adresse": "Kurt-Schumacher-Platz 13-15, 44787 Bochum",
+   "zimmer": "82",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1737,
+     "fuss": {
+      "m": 2267,
+      "min": 30
+     },
+     "auto": {
+      "m": 2350,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6355991252",
+   "name": "Garner Hotel Bochum",
+   "typ": "Hotel",
+   "lat": 51.486397,
+   "lon": 7.216229,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ihg.com/garner-hotels/hotels/de/de/bochum/qboab/hoteldetail",
+   "adresse": "Nordring 44, 44787 Bochum",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1328,
+     "fuss": {
+      "m": 2308,
+      "min": 31
+     },
+     "auto": {
+      "m": 2589,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4679919944",
+   "name": "Mercure Hotel Bochum City",
+   "typ": "Hotel",
+   "lat": 51.48036,
+   "lon": 7.2235,
+   "sterne": 4.0,
+   "marke": "Mercure",
+   "website": "https://www.mercure-hotel-bochum.de/",
+   "adresse": "Massenbergstraße 19-21, 44787 Bochum",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1718,
+     "fuss": {
+      "m": 2314,
+      "min": 31
+     },
+     "auto": {
+      "m": 2485,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6355147742",
+   "name": "B&B HOTEL Bochum Hbf-Süd",
+   "typ": "Hotel",
+   "lat": 51.477474,
+   "lon": 7.223479,
+   "sterne": 2.0,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/bochum-hbf-sued",
+   "adresse": "Universitätsstraße 3, 44789 Bochum",
+   "zimmer": "170",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1769,
+     "fuss": {
+      "m": 2371,
+      "min": 31
+     },
+     "auto": {
+      "m": 2386,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n686542252",
+   "name": "Hotel Fey",
+   "typ": "Hotel",
+   "lat": 51.48914,
+   "lon": 7.210294,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1168,
+     "fuss": {
+      "m": 2379,
+      "min": 29
+     },
+     "auto": {
+      "m": 2911,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6324917195",
+   "name": "Hotel Aleo",
+   "typ": "Hotel",
+   "lat": 51.48748,
+   "lon": 7.214728,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-aleo.de/",
+   "adresse": "Nordring 30, 44787 Bochum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1291,
+     "fuss": {
+      "m": 2445,
+      "min": 33
+     },
+     "auto": {
+      "m": 2474,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10219281027",
+   "name": "Hotel Claudius",
+   "typ": "Hotel",
+   "lat": 51.476657,
+   "lon": 7.226399,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-claudius.de",
+   "adresse": "Claudius-Höfe 10, 44789 Bochum",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1988,
+     "fuss": {
+      "m": 2692,
+      "min": 35
+     },
+     "auto": {
+      "m": 2903,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w92166970",
+   "name": "Welcome Parkhotel Bochum",
+   "typ": "Hotel",
+   "lat": 51.489363,
+   "lon": 7.22723,
+   "sterne": null,
+   "marke": "Welcome Hotels",
+   "website": "https://www.welcome-hotels.com/hotels/parkhotel-bochum/",
+   "adresse": "Klinikstraße 43-45, 44791 Bochum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2158,
+     "fuss": {
+      "m": 3186,
+      "min": 42
+     },
+     "auto": {
+      "m": 3998,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w334682448",
+   "name": "Hotel Antoni",
+   "typ": "Hotel",
+   "lat": 51.483986,
+   "lon": 7.234309,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-antoni.de",
+   "adresse": "Flurstraße 1, 44791 Bochum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2477,
+     "fuss": {
+      "m": 3200,
+      "min": 43
+     },
+     "auto": {
+      "m": 4103,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8622810886",
+   "name": "Gästehaus Am Waldring",
+   "typ": "Pension",
+   "lat": 51.470284,
+   "lon": 7.22835,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.am-waldring.de/",
+   "adresse": "Querenburger Straße 24, 44789 Bochum",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:53Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2398,
+     "fuss": {
+      "m": 3321,
+      "min": 44
+     },
+     "auto": {
+      "m": 3293,
+      "min": 7
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "anker": {
+  "id": "barclays-arena-hamburg",
+  "nische": "event",
+  "name": "Barclays Arena",
+  "ort": "Hamburg"
+ },
+ "punkte": [
+  {
+   "name": "Barclays Arena",
+   "osm": "nwr[\"name\"~\"Barclays Arena\",i]",
+   "lat": 53.589,
+   "lon": 9.899,
+   "gefunden": true,
+   "lat_osm": 53.589377,
+   "lon_osm": 9.899126,
+   "ziele": [
+    [
+     53.589864,
+     9.899285
+    ],
+    [
+     53.589128,
+     9.90019
+    ],
+    [
+     53.589309,
+     9.89806
+    ]
+   ],
+   "osm_id": "w19617586",
+   "osm_name": "Barclays Arena",
+   "abweichung_m": 43
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T18:30Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w1358345141",
+   "name": "Zleep Hotel Hamburg Volkspark",
+   "typ": "Hotel",
+   "lat": 53.592863,
+   "lon": 9.90194,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hrewards.com/de/zleep-hotel-hamburg-volkspark",
+   "adresse": "Farnhornstieg 8, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 377,
+     "fuss": {
+      "m": 591,
+      "min": 8
+     },
+     "auto": {
+      "m": 918,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2965205404",
+   "name": "Arena Hostel Hamburg",
+   "typ": "Hostel",
+   "lat": 53.595884,
+   "lon": 9.903498,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.arena-hostel-hamburg.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 725,
+     "fuss": {
+      "m": 1084,
+      "min": 14
+     },
+     "auto": {
+      "m": 1271,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1263113628",
+   "name": "Hostel Fangdieck",
+   "typ": "Hostel",
+   "lat": 53.596612,
+   "lon": 9.901072,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hostel-fangdieck.de/",
+   "adresse": "Fangdieckstraße 55, 22547 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 760,
+     "fuss": {
+      "m": 1275,
+      "min": 17
+     },
+     "auto": {
+      "m": 1463,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2166005402",
+   "name": "bedpark",
+   "typ": "Hotel",
+   "lat": 53.590345,
+   "lon": 9.918519,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1217,
+     "fuss": {
+      "m": 1741,
+      "min": 23
+     },
+     "auto": {
+      "m": 1938,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w101103302",
+   "name": "Hotel SleepInn Volkspark",
+   "typ": "Hotel",
+   "lat": 53.588237,
+   "lon": 9.919932,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-sleepinn-volkspark.de",
+   "adresse": "Försterweg 163, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1307,
+     "fuss": {
+      "m": 2163,
+      "min": 29
+     },
+     "auto": {
+      "m": 2333,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9163440613",
+   "name": "The Hostel",
+   "typ": "Hotel",
+   "lat": 53.603247,
+   "lon": 9.910519,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.thehostel.de/",
+   "adresse": "Kieler Straße 645",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1663,
+     "fuss": {
+      "m": 2206,
+      "min": 29
+     },
+     "auto": {
+      "m": 2423,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w333215823",
+   "name": "Mercure Hotel Hamburg am Volkspark",
+   "typ": "Hotel",
+   "lat": 53.575143,
+   "lon": 9.889593,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": null,
+   "adresse": "Albert-Einstein-Ring 2, 22761 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1671,
+     "fuss": {
+      "m": 2220,
+      "min": 30
+     },
+     "auto": {
+      "m": 2307,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34123998",
+   "name": "sylc Apartmenthotel",
+   "typ": "Hotel",
+   "lat": 53.596854,
+   "lon": 9.919053,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sylc.de/",
+   "adresse": "Kronsaalsweg 88, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1513,
+     "fuss": {
+      "m": 2434,
+      "min": 32
+     },
+     "auto": {
+      "m": 2582,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9290782643",
+   "name": "Gästhaus Picklapp",
+   "typ": "Pension",
+   "lat": 53.604454,
+   "lon": 9.89632,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1634,
+     "fuss": {
+      "m": 2486,
+      "min": 33
+     },
+     "auto": {
+      "m": 2500,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11455580869",
+   "name": "Hansezimmer",
+   "typ": "Hostel",
+   "lat": 53.59351,
+   "lon": 9.927379,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hansezimmer.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1859,
+     "fuss": {
+      "m": 2716,
+      "min": 34
+     },
+     "auto": {
+      "m": 3256,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5190678196",
+   "name": "Hotel Stadion Stadt",
+   "typ": "Hotel",
+   "lat": 53.59095,
+   "lon": 9.930731,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2026,
+     "fuss": {
+      "m": 2795,
+      "min": 35
+     },
+     "auto": {
+      "m": 3266,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w71194648",
+   "name": "Arcade Hostel",
+   "typ": "Hostel",
+   "lat": 53.590137,
+   "lon": 9.929708,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.arcade-hostel-hamburg.de/",
+   "adresse": "Kieler Straße 385, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1951,
+     "fuss": {
+      "m": 2884,
+      "min": 37
+     },
+     "auto": {
+      "m": 3355,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w70464258",
+   "name": "Camping Buchholz",
+   "typ": "Pension",
+   "lat": 53.589967,
+   "lon": 9.931121,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kieler Straße 374, 22525 Hamburg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2044,
+     "fuss": {
+      "m": 2963,
+      "min": 40
+     },
+     "auto": {
+      "m": 3356,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n445987039",
+   "name": "Park Hotel Hamburg Arena",
+   "typ": "Hotel",
+   "lat": 53.586182,
+   "lon": 9.932153,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "157",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2135,
+     "fuss": {
+      "m": 3021,
+      "min": 40
+     },
+     "auto": {
+      "m": 3541,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w145258074",
+   "name": "33/Gästehaus 3",
+   "typ": "Pension",
+   "lat": 53.573245,
+   "lon": 9.882074,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Im Quantenfeld 33a,33b",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2075,
+     "fuss": {
+      "m": 3312,
+      "min": 44
+     },
+     "auto": {
+      "m": 3169,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w95816649",
+   "name": "32/Gästehaus 2",
+   "typ": "Pension",
+   "lat": 53.573329,
+   "lon": 9.881151,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Im Quantenfeld 32a,32b",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2098,
+     "fuss": {
+      "m": 3256,
+      "min": 43
+     },
+     "auto": {
+      "m": 3246,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8955292425",
+   "name": "Hostel Margot",
+   "typ": "Hostel",
+   "lat": 53.58177,
+   "lon": 9.933073,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:30Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2320,
+     "fuss": {
+      "m": 3255,
+      "min": 42
+     },
+     "auto": {
+      "m": 4045,
+      "min": 7
+     }
+    }
+   ]
+  }
+ ]
+}

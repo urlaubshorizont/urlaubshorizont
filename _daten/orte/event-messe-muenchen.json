@@ -1,0 +1,754 @@
+{
+ "anker": {
+  "id": "messe-muenchen",
+  "nische": "event",
+  "name": "Messe München",
+  "ort": "München"
+ },
+ "punkte": [
+  {
+   "name": "Messe München",
+   "osm": "nwr[\"name\"~\"Messe München\",i]",
+   "lat": 48.136,
+   "lon": 11.695,
+   "gefunden": true,
+   "lat_osm": 48.136654,
+   "lon_osm": 11.698122,
+   "ziele": [
+    [
+     48.136654,
+     11.698122
+    ]
+   ],
+   "osm_id": "w10445463",
+   "osm_name": "Messe München",
+   "abweichung_m": 243
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T19:05Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-r192397",
+   "name": "Novotel München Messe",
+   "typ": "Hotel",
+   "lat": 48.132735,
+   "lon": 11.69227,
+   "sterne": 4.0,
+   "marke": "Novotel",
+   "website": "https://all.accor.com/hotel/5563/index.de.shtml",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 615,
+     "fuss": {
+      "m": 583,
+      "min": 8
+     },
+     "auto": {
+      "m": 2374,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6190485804",
+   "name": "Motel One",
+   "typ": "Hotel",
+   "lat": 48.132508,
+   "lon": 11.690308,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/muenchen/hotel-muenchen-messe/",
+   "adresse": "Willy-Brandt-Platz 8, 81829 München",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 741,
+     "fuss": {
+      "m": 731,
+      "min": 10
+     },
+     "auto": {
+      "m": 2190,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3045148536",
+   "name": "H2 Hotel München Messe",
+   "typ": "Hotel",
+   "lat": 48.136376,
+   "lon": 11.689807,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.h-hotels.com/de/h2/hotels/h2-hotel-muenchen-messe/",
+   "adresse": "Olof-Palme-Straße 12, 81829 München",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 618,
+     "fuss": {
+      "m": 1068,
+      "min": 13
+     },
+     "auto": {
+      "m": 1597,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3045153775",
+   "name": "H4 Hotel München Messe",
+   "typ": "Hotel",
+   "lat": 48.137112,
+   "lon": 11.689328,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.h-hotels.com/de/h4/hotels/h4-hotel-muenchen-messe/",
+   "adresse": "Konrad-Zuse-Platz 14, 81829 München",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 655,
+     "fuss": {
+      "m": 1226,
+      "min": 16
+     },
+     "auto": {
+      "m": 1511,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n292736045",
+   "name": "Garner Hotel Munich - Messe by ihg",
+   "typ": "Hotel",
+   "lat": 48.130987,
+   "lon": 11.716508,
+   "sterne": null,
+   "marke": "Novum Hotels",
+   "website": "https://www.novum-hotels.com/hotel-seidlhof-muenchen",
+   "adresse": "Johann-Karg-Straße 45-48, 85540 Haar",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1503,
+     "fuss": {
+      "m": 1795,
+      "min": 23
+     },
+     "auto": {
+      "m": 6693,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n559411047",
+   "name": "Hotel Prinzregent",
+   "typ": "Hotel",
+   "lat": 48.140558,
+   "lon": 11.681825,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.prinzregent.de/",
+   "adresse": "Riemer Straße 350, 81829 München",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1285,
+     "fuss": {
+      "m": 1996,
+      "min": 25
+     },
+     "auto": {
+      "m": 2109,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3220226674",
+   "name": "Quality Hotel & Suites Muenchen Messe",
+   "typ": "Hotel",
+   "lat": 48.128811,
+   "lon": 11.715757,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mas-hotel.com/",
+   "adresse": "Johann-Karg-Straße 3, 85540 Haar",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1573,
+     "fuss": {
+      "m": 2011,
+      "min": 25
+     },
+     "auto": {
+      "m": 6958,
+      "min": 12
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n296957934",
+   "name": "Landhotel Martinshof",
+   "typ": "Hotel",
+   "lat": 48.139623,
+   "lon": 11.681471,
+   "sterne": null,
+   "marke": null,
+   "website": "https://classik-hotel-collection.com/hotels/classik-hotel-martinshof-muenchen/",
+   "adresse": "Martin-Empl-Ring 8, 81829 München",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1279,
+     "fuss": {
+      "m": 2072,
+      "min": 26
+     },
+     "auto": {
+      "m": 2136,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w44035874",
+   "name": "Hotel Graf Lehndorff",
+   "typ": "Hotel",
+   "lat": 48.140996,
+   "lon": 11.680209,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://hotel-graf-lehndorff.de",
+   "adresse": "Graf-Lehndorff-Straße 4, 81829 München",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1414,
+     "fuss": {
+      "m": 2157,
+      "min": 26
+     },
+     "auto": {
+      "m": 2207,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w649394138",
+   "name": "the niu Fury",
+   "typ": "Hotel",
+   "lat": 48.147257,
+   "lon": 11.68369,
+   "sterne": null,
+   "marke": "the niu",
+   "website": "https://www.ihg.com/holiday-inn-the-niu/hotels/de/de/aschheim/mucfa/hoteldetail",
+   "adresse": "Otto-Hahn-Straße 1, 85609 Aschheim",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1593,
+     "fuss": {
+      "m": 2758,
+      "min": 36
+     },
+     "auto": {
+      "m": 2508,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w222174446",
+   "name": "Ibis Budget München Ost Messe",
+   "typ": "Hotel",
+   "lat": 48.147109,
+   "lon": 11.684117,
+   "sterne": null,
+   "marke": "Ibis Budget",
+   "website": null,
+   "adresse": "Bahnhofstraße 4, 85609 Aschheim",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1559,
+     "fuss": {
+      "m": 2787,
+      "min": 36
+     },
+     "auto": {
+      "m": 2510,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n320752541",
+   "name": "NH Hotel München Ost Conference Center",
+   "typ": "Hotel",
+   "lat": 48.14705,
+   "lon": 11.687018,
+   "sterne": null,
+   "marke": "NH Hotels",
+   "website": "https://www.nh-hotels.com/de",
+   "adresse": "Einsteinring 20, 85609 Aschheim",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1420,
+     "fuss": {
+      "m": 2906,
+      "min": 35
+     },
+     "auto": {
+      "m": 2594,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w222174445",
+   "name": "B&B Hotel München Messe",
+   "typ": "Hotel",
+   "lat": 48.147662,
+   "lon": 11.683307,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/muenchen-messe",
+   "adresse": "Otto-Hahn-Straße 11, 85609 Aschheim",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1645,
+     "fuss": {
+      "m": 2878,
+      "min": 36
+     },
+     "auto": {
+      "m": 2608,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r13354320",
+   "name": "Maseven",
+   "typ": "Hotel",
+   "lat": 48.146445,
+   "lon": 11.683489,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.maseven.de/muenchen/dornach",
+   "adresse": "Bahnhofstraße 6, 85609 Aschheim",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1538,
+     "fuss": {
+      "m": 2737,
+      "min": 36
+     },
+     "auto": {
+      "m": 2650,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w486530235",
+   "name": "moxy munich messe",
+   "typ": "Hotel",
+   "lat": 48.147862,
+   "lon": 11.682381,
+   "sterne": null,
+   "marke": "Moxy",
+   "website": "https://www.marriott.com/de/hotels/mucom-moxy-munich-messe/overview/",
+   "adresse": "Otto-Hahn-Straße 21, 85609 Aschheim",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1708,
+     "fuss": {
+      "m": 2873,
+      "min": 36
+     },
+     "auto": {
+      "m": 2735,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3523616566",
+   "name": "Pension Seitz",
+   "typ": "Pension",
+   "lat": 48.145485,
+   "lon": 11.72729,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Münchner Straße 15, 85622 Feldkirchen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2377,
+     "fuss": {
+      "m": 3001,
+      "min": 39
+     },
+     "auto": {
+      "m": 2794,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11987692758",
+   "name": "Hotel Wasserburg",
+   "typ": "Hotel",
+   "lat": 48.117632,
+   "lon": 11.691096,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-wasserburg.de/",
+   "adresse": "Wasserburger Landstraße 145, 81827 München",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2178,
+     "fuss": {
+      "m": 2837,
+      "min": 38
+     },
+     "auto": {
+      "m": 5458,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3493067213",
+   "name": "Hotel Bauer",
+   "typ": "Hotel",
+   "lat": 48.146806,
+   "lon": 11.728008,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.bauerhotel.de/",
+   "adresse": "Münchner Straße 6, 85622 Feldkirchen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2488,
+     "fuss": {
+      "m": 3135,
+      "min": 41
+     },
+     "auto": {
+      "m": 2935,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n159049071",
+   "name": "FOUR Points by Sheraton Munich Messe",
+   "typ": "Hotel",
+   "lat": 48.151439,
+   "lon": 11.682523,
+   "sterne": 4.0,
+   "marke": "Four Points by Sheraton",
+   "website": "https://www.marriott.com/de/hotels/mucmu-four-munich-neue-messe/overview/",
+   "adresse": "Humboldtstraße 12, 85609 Aschheim",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2011,
+     "fuss": {
+      "m": 3324,
+      "min": 43
+     },
+     "auto": {
+      "m": 2990,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4475049286",
+   "name": "Hotel New Fair Munich",
+   "typ": "Hotel",
+   "lat": 48.133801,
+   "lon": 11.669335,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelnewfairmunich.de/",
+   "adresse": "Karl-Schmid-Straße 13, 81829 München",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2160,
+     "fuss": {
+      "m": 3016,
+      "min": 40
+     },
+     "auto": {
+      "m": 3320,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1082593743",
+   "name": "Ramada Encore",
+   "typ": "Hotel",
+   "lat": 48.134987,
+   "lon": 11.66918,
+   "sterne": null,
+   "marke": "Ramada",
+   "website": "https://aspire-hotels.com/ramada-encore/de/startseite/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2156,
+     "fuss": {
+      "m": 3064,
+      "min": 41
+     },
+     "auto": {
+      "m": 3351,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w640503061",
+   "name": "my Hostel",
+   "typ": "Hostel",
+   "lat": 48.132553,
+   "lon": 11.667056,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Stahlgruberring 15",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2350,
+     "fuss": {
+      "m": 3124,
+      "min": 40
+     },
+     "auto": {
+      "m": 3638,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n320753262",
+   "name": "Hotel Heigerhof (Garni)",
+   "typ": "Hotel",
+   "lat": 48.154911,
+   "lon": 11.689379,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-heigerhof.de/",
+   "adresse": "Martin-Festl-Ring 5, 85609 Aschheim",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2131,
+     "fuss": {
+      "m": 3662,
+      "min": 48
+     },
+     "auto": {
+      "m": 3344,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11925156711",
+   "name": "MASEVEN München Messe Trudering",
+   "typ": "Hotel",
+   "lat": 48.134353,
+   "lon": 11.665759,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.maseven.de/muenchen/trudering/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:05Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2415,
+     "fuss": {
+      "m": 3424,
+      "min": 44
+     },
+     "auto": {
+      "m": 3826,
+      "min": 7
+     }
+    }
+   ]
+  }
+ ]
+}

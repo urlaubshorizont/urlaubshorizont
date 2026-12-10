@@ -1,0 +1,2344 @@
+{
+ "anker": {
+  "id": "uber-arena-berlin",
+  "nische": "event",
+  "name": "Uber Arena",
+  "ort": "Berlin"
+ },
+ "punkte": [
+  {
+   "name": "Uber Arena",
+   "osm": "nwr[\"name\"~\"Uber Arena\",i]",
+   "lat": 52.5054,
+   "lon": 13.4433,
+   "gefunden": true,
+   "lat_osm": 52.50634,
+   "lon_osm": 13.443759,
+   "ziele": [
+    [
+     52.50569,
+     13.443107
+    ]
+   ],
+   "osm_id": "w25007895",
+   "osm_name": "Uber Arena",
+   "abweichung_m": 109
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T18:34Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n6504618663",
+   "name": "Hampton by Hilton Berlin City East Side Gallery",
+   "typ": "Hotel",
+   "lat": 52.505083,
+   "lon": 13.441257,
+   "sterne": 3.0,
+   "marke": "Hampton",
+   "website": "https://www.booking.com/hotel/de/hampton-by-hilton-berlin-city-east-side-gallery.en.html?aid=8134623&no_rooms=1&group_adults=2",
+   "adresse": "Mildred-Harnack-Straße 15, 10243 Berlin",
+   "zimmer": "254",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 142,
+     "fuss": {
+      "m": 184,
+      "min": 2
+     },
+     "auto": {
+      "m": 122,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6052683128",
+   "name": "Hotel Indigo",
+   "typ": "Hotel",
+   "lat": 52.504889,
+   "lon": 13.441173,
+   "sterne": null,
+   "marke": "Hotel Indigo",
+   "website": "https://www.ihg.com/hotelindigo/hotels/us/en/berlin/beres/hoteldetail",
+   "adresse": "Mühlenstraße 13-19, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 158,
+     "fuss": {
+      "m": 201,
+      "min": 3
+     },
+     "auto": {
+      "m": 182,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2954444684",
+   "name": "Holiday Inn Berlin - City East Side",
+   "typ": "Hotel",
+   "lat": 52.504849,
+   "lon": 13.444605,
+   "sterne": null,
+   "marke": "Holiday Inn",
+   "website": null,
+   "adresse": "Wanda-Kallenbach-Straße 2, 10243 Berlin",
+   "zimmer": "217",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 138,
+     "fuss": {
+      "m": 185,
+      "min": 2
+     },
+     "auto": {
+      "m": 541,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w242254364",
+   "name": "Shipotel",
+   "typ": "Hostel",
+   "lat": 52.503107,
+   "lon": 13.443776,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.shipotel.com/",
+   "adresse": "Mühlenstraße 73, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 291,
+     "fuss": {
+      "m": 396,
+      "min": 5
+     },
+     "auto": {
+      "m": 842,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11177448936",
+   "name": "Locke at East Side Gallery",
+   "typ": "Hotel",
+   "lat": 52.50594,
+   "lon": 13.437658,
+   "sterne": null,
+   "marke": "Locke",
+   "website": "https://www.lockeliving.com/en/berlin/locke-at-east-side-gallery",
+   "adresse": "Mühlenstraße 61-63, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 370,
+     "fuss": {
+      "m": 498,
+      "min": 7
+     },
+     "auto": {
+      "m": 418,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w48202902",
+   "name": "East Side Hotel",
+   "typ": "Hotel",
+   "lat": 52.503406,
+   "lon": 13.445517,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Mühlenstraße 6, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 302,
+     "fuss": {
+      "m": 430,
+      "min": 6
+     },
+     "auto": {
+      "m": 564,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1181625806",
+   "name": "Industriepalast Hostel",
+   "typ": "Hostel",
+   "lat": 52.504026,
+   "lon": 13.447473,
+   "sterne": null,
+   "marke": null,
+   "website": "https://ip-hostel.com/",
+   "adresse": "Warschauer Straße 43, 10243 Berlin",
+   "zimmer": "90",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 349,
+     "fuss": {
+      "m": 616,
+      "min": 8
+     },
+     "auto": {
+      "m": 798,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1033893408",
+   "name": "Michelberger Hotel",
+   "typ": "Hotel",
+   "lat": 52.504618,
+   "lon": 13.447962,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.michelbergerhotel.com",
+   "adresse": "Warschauer Straße 39-40, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 350,
+     "fuss": {
+      "m": 619,
+      "min": 8
+     },
+     "auto": {
+      "m": 866,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w506743681",
+   "name": "Meininger Hotel Berlin East Side Gallery",
+   "typ": "Hostel",
+   "lat": 52.508306,
+   "lon": 13.436265,
+   "sterne": null,
+   "marke": "Meininger",
+   "website": "https://www.meininger-hotels.com/de/hotels/berlin/east-side-gallery/",
+   "adresse": "Am Postbahnhof 4, 10243 Berlin",
+   "zimmer": "245",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 547,
+     "fuss": {
+      "m": 787,
+      "min": 10
+     },
+     "auto": {
+      "m": 786,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5976573882",
+   "name": "Hotel Schulz",
+   "typ": "Hotel",
+   "lat": 52.508602,
+   "lon": 13.433938,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.schulzhotels.com/hotel-facts/",
+   "adresse": "Stralauer Platz 36, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 700,
+     "fuss": {
+      "m": 876,
+      "min": 12
+     },
+     "auto": {
+      "m": 808,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n727335235",
+   "name": "Hotel Klassik Berlin",
+   "typ": "Hotel",
+   "lat": 52.508607,
+   "lon": 13.451611,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotelklassik-berlin.de/",
+   "adresse": "Revaler Straße 6, 10245 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 661,
+     "fuss": {
+      "m": 898,
+      "min": 12
+     },
+     "auto": {
+      "m": 1395,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w86813081",
+   "name": "nhow Berlin",
+   "typ": "Hotel",
+   "lat": 52.501095,
+   "lon": 13.450848,
+   "sterne": 4.0,
+   "marke": "nhow",
+   "website": "https://www.nhow-hotels.com/en/nhow-berlin/",
+   "adresse": "Stralauer Allee 3, 10245 Berlin",
+   "zimmer": "304",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 732,
+     "fuss": {
+      "m": 953,
+      "min": 13
+     },
+     "auto": {
+      "m": 993,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1504564887",
+   "name": "Goldmarie",
+   "typ": "Hotel",
+   "lat": 52.509391,
+   "lon": 13.451603,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 707,
+     "fuss": {
+      "m": 961,
+      "min": 13
+     },
+     "auto": {
+      "m": 2152,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w970032515",
+   "name": "AMANO",
+   "typ": "Hotel",
+   "lat": 52.509503,
+   "lon": 13.431244,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.amanogroup.de/en/hotels/amano-east-side/",
+   "adresse": "Stralauer Platz 31, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 908,
+     "fuss": {
+      "m": 1085,
+      "min": 14
+     },
+     "auto": {
+      "m": 1017,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3781065289",
+   "name": "Kiez Hostel Berlin",
+   "typ": "Hostel",
+   "lat": 52.509837,
+   "lon": 13.447424,
+   "sterne": null,
+   "marke": null,
+   "website": "https://kiezhostel.berlin/",
+   "adresse": "Marchlewskistraße 88, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 546,
+     "fuss": {
+      "m": 1040,
+      "min": 14
+     },
+     "auto": {
+      "m": 1571,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n295084271",
+   "name": "SunFlower Hostel",
+   "typ": "Hostel",
+   "lat": 52.509612,
+   "lon": 13.446298,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.sunflower-hostel.de",
+   "adresse": "Helsingforser Straße 17, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 487,
+     "fuss": {
+      "m": 1051,
+      "min": 14
+     },
+     "auto": {
+      "m": 1600,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5486308620",
+   "name": "Die Fabrik",
+   "typ": "Hostel",
+   "lat": 52.498753,
+   "lon": 13.446005,
+   "sterne": null,
+   "marke": null,
+   "website": "https://diefabrik.com/",
+   "adresse": "Schlesische Straße 18, 10997 Berlin",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 796,
+     "fuss": {
+      "m": 1083,
+      "min": 14
+     },
+     "auto": {
+      "m": 1462,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w336063501",
+   "name": "IntercityHotel Berlin Ostbahnhof",
+   "typ": "Hotel",
+   "lat": 52.510218,
+   "lon": 13.433341,
+   "sterne": 3.0,
+   "marke": "IntercityHotel",
+   "website": "https://hrewards.com/de/intercityhotel-berlin-ostbahnhof/",
+   "adresse": "Am Ostbahnhof 5, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 831,
+     "fuss": {
+      "m": 1096,
+      "min": 15
+     },
+     "auto": {
+      "m": 1171,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w42163095",
+   "name": "Me and All Hotel Berlin East Side",
+   "typ": "Hotel",
+   "lat": 52.509987,
+   "lon": 13.429572,
+   "sterne": 3.0,
+   "marke": "Hyatt",
+   "website": "https://www.hyatt.com/me-and-all-hotels/de-DE/berje-me-and-all-hotel-berlin-east-side",
+   "adresse": "An der Schillingbrücke 2, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1033,
+     "fuss": {
+      "m": 1226,
+      "min": 16
+     },
+     "auto": {
+      "m": 1161,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w108607225",
+   "name": "Minimal hostel",
+   "typ": "Hostel",
+   "lat": 52.498091,
+   "lon": 13.446842,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Schlesische Straße 22, 10997 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 882,
+     "fuss": {
+      "m": 1206,
+      "min": 16
+     },
+     "auto": {
+      "m": 1577,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14086812750",
+   "name": "Lotti",
+   "typ": "Pension",
+   "lat": 52.51174,
+   "lon": 13.448846,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 777,
+     "fuss": {
+      "m": 1209,
+      "min": 16
+     },
+     "auto": {
+      "m": 1830,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w404775652",
+   "name": "Moxy Berlin Ostbahnhof",
+   "typ": "Hotel",
+   "lat": 52.511045,
+   "lon": 13.429953,
+   "sterne": 3.0,
+   "marke": "Marriott",
+   "website": "http://www.moxyberlinostbahnhof.com/",
+   "adresse": "Andreasstraße 76-78, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1071,
+     "fuss": {
+      "m": 1278,
+      "min": 17
+     },
+     "auto": {
+      "m": 1214,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4392550841",
+   "name": "Hotel 26",
+   "typ": "Hotel",
+   "lat": 52.512073,
+   "lon": 13.451247,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel26-berlin.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 898,
+     "fuss": {
+      "m": 1215,
+      "min": 16
+     },
+     "auto": {
+      "m": 1855,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4303805095",
+   "name": "Pension Hexe",
+   "typ": "Pension",
+   "lat": 52.511739,
+   "lon": 13.45278,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.pension-hexe.de/",
+   "adresse": "Warschauer Straße 70, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 939,
+     "fuss": {
+      "m": 1240,
+      "min": 17
+     },
+     "auto": {
+      "m": 1889,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2582086309",
+   "name": "Nu Wave Hotel",
+   "typ": "Hotel",
+   "lat": 52.512132,
+   "lon": 13.449049,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://nuwave-hotel.com/",
+   "adresse": "Gubener Straße 46, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 821,
+     "fuss": {
+      "m": 1243,
+      "min": 17
+     },
+     "auto": {
+      "m": 1847,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10879163306",
+   "name": "Hotel Comenius",
+   "typ": "Hotel",
+   "lat": 52.512631,
+   "lon": 13.450718,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "http://www.hotel-comenius-berlin-city.de/",
+   "adresse": "Grünberger Straße 22",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 928,
+     "fuss": {
+      "m": 1376,
+      "min": 18
+     },
+     "auto": {
+      "m": 1900,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4265717292",
+   "name": "JETpak ALTERNATIVE",
+   "typ": "Hostel",
+   "lat": 52.495808,
+   "lon": 13.4433,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.jetpakberlin.com/ALTERNATIVE.htm",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1099,
+     "fuss": {
+      "m": 1488,
+      "min": 20
+     },
+     "auto": {
+      "m": 2604,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1306698841",
+   "name": "Sketch",
+   "typ": "Hotel",
+   "lat": 52.511469,
+   "lon": 13.455733,
+   "sterne": null,
+   "marke": null,
+   "website": "https://numastays.com/locations/germany/berlin/friedrichshain/sketch",
+   "adresse": "Grünberger Straße 54, 10245 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": "no",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1069,
+     "fuss": {
+      "m": 1543,
+      "min": 21
+     },
+     "auto": {
+      "m": 2066,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n317449636",
+   "name": "Pegasus Hostel Berlin",
+   "typ": "Hostel",
+   "lat": 52.515935,
+   "lon": 13.440039,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.pegasushostel.de/",
+   "adresse": "Straße der Pariser Kommune 35, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1158,
+     "fuss": {
+      "m": 1725,
+      "min": 23
+     },
+     "auto": {
+      "m": 1690,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1755950625",
+   "name": "BackpackerBerlin",
+   "typ": "Hostel",
+   "lat": 52.508781,
+   "lon": 13.462296,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.backpackerberlin.com",
+   "adresse": "Knorrpromenade 10, 10245 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1343,
+     "fuss": {
+      "m": 1787,
+      "min": 24
+     },
+     "auto": {
+      "m": 2631,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3235827767",
+   "name": "A&O Hotel and Hostel Berlin Mitte",
+   "typ": "Hostel",
+   "lat": 52.50878,
+   "lon": 13.424074,
+   "sterne": null,
+   "marke": "A&O",
+   "website": "http://www.aohostels.com/de/berlin/berlin-mitte",
+   "adresse": "Köpenicker Straße 127-129, 10179 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1333,
+     "fuss": {
+      "m": 1814,
+      "min": 24
+     },
+     "auto": {
+      "m": 1794,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4317227893",
+   "name": "36 Rooms",
+   "typ": "Hostel",
+   "lat": 52.498497,
+   "lon": 13.431121,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Spreewaldplatz 8",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1139,
+     "fuss": {
+      "m": 1844,
+      "min": 25
+     },
+     "auto": {
+      "m": 2204,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n785054753",
+   "name": "Hotel Hauptstadtperle",
+   "typ": "Hotel",
+   "lat": 52.513264,
+   "lon": 13.460288,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kreutzigerstraße 20, 10247 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1436,
+     "fuss": {
+      "m": 1868,
+      "min": 25
+     },
+     "auto": {
+      "m": 2479,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n667799989",
+   "name": "Hotel Bolgerini Inn",
+   "typ": "Hotel",
+   "lat": 52.515822,
+   "lon": 13.460187,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Proskauer Straße 38, 10247 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1614,
+     "fuss": {
+      "m": 2020,
+      "min": 27
+     },
+     "auto": {
+      "m": 2705,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n876726265",
+   "name": "baxpax Kreuzberg Hostel",
+   "typ": "Hostel",
+   "lat": 52.499713,
+   "lon": 13.427732,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.baxpax.de/",
+   "adresse": "Skalitzer Straße 104, 10997 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1235,
+     "fuss": {
+      "m": 2035,
+      "min": 27
+     },
+     "auto": {
+      "m": 2694,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1182595451",
+   "name": "Hotel Pension Reiter",
+   "typ": "Hostel",
+   "lat": 52.51865,
+   "lon": 13.43983,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pension-reiter-berlin.de/",
+   "adresse": "Palisadenstraße 53, 10243 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1458,
+     "fuss": {
+      "m": 2070,
+      "min": 28
+     },
+     "auto": {
+      "m": 2051,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w29386807",
+   "name": "Singer109",
+   "typ": "Hostel",
+   "lat": 52.516739,
+   "lon": 13.425364,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.singer109.com/",
+   "adresse": "Singerstraße 109, 10179 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1718,
+     "fuss": {
+      "m": 2177,
+      "min": 29
+     },
+     "auto": {
+      "m": 2517,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1165969865",
+   "name": "Vier Jahreszeiten",
+   "typ": "Hotel",
+   "lat": 52.49873,
+   "lon": 13.426096,
+   "sterne": null,
+   "marke": null,
+   "website": "http://vj-hotels.com/",
+   "adresse": "Skalitzer Straße 36, 10999 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1387,
+     "fuss": {
+      "m": 2189,
+      "min": 29
+     },
+     "auto": {
+      "m": 2659,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3780986023",
+   "name": "A&O Berlin Friedrichshain",
+   "typ": "Hotel",
+   "lat": 52.507005,
+   "lon": 13.46895,
+   "sterne": null,
+   "marke": "A&O",
+   "website": "https://www.booking.com/hotel/de/friedrichshainaohostel.en.html?aid=8134623&no_rooms=1&group_adults=2",
+   "adresse": "Boxhagener Straße 73, 10245 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1755,
+     "fuss": {
+      "m": 2248,
+      "min": 30
+     },
+     "auto": {
+      "m": 2862,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12997164609",
+   "name": "Numa Berlin Friedrichshain",
+   "typ": "Hotel",
+   "lat": 52.512908,
+   "lon": 13.466302,
+   "sterne": null,
+   "marke": "Numa",
+   "website": "https://numastays.com/locations/germany/berlin/friedrichshain/friedrichshain",
+   "adresse": "Scharnweberstraße 21-22, 10247 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1763,
+     "fuss": {
+      "m": 2296,
+      "min": 31
+     },
+     "auto": {
+      "m": 3367,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3780800156",
+   "name": "Berliner City Pension",
+   "typ": "Pension",
+   "lat": 52.517805,
+   "lon": 13.461886,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.berliner-city-pension.de/",
+   "adresse": "Proskauer Straße 13, 10247 Berlin",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1852,
+     "fuss": {
+      "m": 2313,
+      "min": 31
+     },
+     "auto": {
+      "m": 2962,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1289504973",
+   "name": "Regenbogenfabrik Hostel",
+   "typ": "Hostel",
+   "lat": 52.496209,
+   "lon": 13.42621,
+   "sterne": null,
+   "marke": null,
+   "website": "https://regenbogenfabrik.de/uebernachtungen/",
+   "adresse": "Lausitzer Straße 21a, 10999 Berlin",
+   "zimmer": "9",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1556,
+     "fuss": {
+      "m": 2353,
+      "min": 31
+     },
+     "auto": {
+      "m": 2584,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12968850506",
+   "name": "FFA62",
+   "typ": "Pension",
+   "lat": 52.514347,
+   "lon": 13.466292,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1841,
+     "fuss": {
+      "m": 2375,
+      "min": 32
+     },
+     "auto": {
+      "m": 3258,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2014602124",
+   "name": "B&B Hotel Berlin City-Ost",
+   "typ": "Hotel",
+   "lat": 52.514777,
+   "lon": 13.466181,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.booking.com/hotel/de/best-western-city-ost.en.html?aid=8134623&no_rooms=1&group_adults=2",
+   "adresse": "Frankfurter Allee 57-59, 10247 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1860,
+     "fuss": {
+      "m": 2391,
+      "min": 32
+     },
+     "auto": {
+      "m": 3019,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1157288903",
+   "name": "The Social Hub",
+   "typ": "Hotel",
+   "lat": 52.5168,
+   "lon": 13.417487,
+   "sterne": null,
+   "marke": "The Social Hub",
+   "website": "https://thesocialhub.co/berlin-mitte",
+   "adresse": "Alexanderstraße 40, 10179 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2129,
+     "fuss": {
+      "m": 2405,
+      "min": 32
+     },
+     "auto": {
+      "m": 2444,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r10339767",
+   "name": "Catalonia Berlin-Mitte",
+   "typ": "Hotel",
+   "lat": 52.511476,
+   "lon": 13.415777,
+   "sterne": null,
+   "marke": "Catalonia Hotels & Resorts",
+   "website": "https://cataloniahotels.com/de/hotel/catalonia-berlin-mitte",
+   "adresse": "Köpenicker Straße 80-82, 10179 Berlin",
+   "zimmer": "131",
+   "rollstuhl": "limited",
+   "hunde": "yes",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1958,
+     "fuss": {
+      "m": 2481,
+      "min": 33
+     },
+     "auto": {
+      "m": 2454,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n571427439",
+   "name": "Kiez Pension",
+   "typ": "Hotel",
+   "lat": 52.513933,
+   "lon": 13.467612,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.kiez-pension-berlin.de",
+   "adresse": "Jungstraße 41, 10247 Berlin",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1895,
+     "fuss": {
+      "m": 2484,
+      "min": 33
+     },
+     "auto": {
+      "m": 3174,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w128979026",
+   "name": "Almansi Hostel",
+   "typ": "Hostel",
+   "lat": 52.520791,
+   "lon": 13.458363,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.al-mansi.com",
+   "adresse": "Eldenaer Straße 60, 10247 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1971,
+     "fuss": {
+      "m": 2490,
+      "min": 33
+     },
+     "auto": {
+      "m": 3485,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14024313728",
+   "name": "Living in the box",
+   "typ": "Hostel",
+   "lat": 52.512245,
+   "lon": 13.416798,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1924,
+     "fuss": {
+      "m": 2498,
+      "min": 33
+     },
+     "auto": {
+      "m": 2533,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3780138653",
+   "name": "NH Berlin Kreuzberg",
+   "typ": "Hotel",
+   "lat": 52.506081,
+   "lon": 13.415929,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.nh-hotels.de/hotel/nh-berlin-kreuzberg",
+   "adresse": "Heinrich-Heine-Platz 11, 10179 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1840,
+     "fuss": {
+      "m": 2538,
+      "min": 34
+     },
+     "auto": {
+      "m": 2548,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n481694341",
+   "name": "U Inn Berlin Hostel",
+   "typ": "Hostel",
+   "lat": 52.513339,
+   "lon": 13.469576,
+   "sterne": null,
+   "marke": null,
+   "website": "http://uinnberlinhostel.com",
+   "adresse": "Finowstraße 36, 10247 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1983,
+     "fuss": {
+      "m": 2551,
+      "min": 34
+     },
+     "auto": {
+      "m": 3876,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w61670661",
+   "name": "Holiday Inn Express Alexanderplatz",
+   "typ": "Hotel",
+   "lat": 52.515666,
+   "lon": 13.411872,
+   "sterne": null,
+   "marke": "Holiday Inn Express",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/de/de/berlin/berax/hoteldetail",
+   "adresse": "Stralauer Straße 45, 10179 Berlin",
+   "zimmer": "186",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2387,
+     "fuss": {
+      "m": 2674,
+      "min": 36
+     },
+     "auto": {
+      "m": 2560,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w509448182",
+   "name": "B&B Hotel Berlin-Alexanderplatz",
+   "typ": "Hotel",
+   "lat": 52.517424,
+   "lon": 13.415206,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/en/hotel/berlin-alexanderplatz",
+   "adresse": "Voltairestraße 3a, 10179 Berlin",
+   "zimmer": "161",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2295,
+     "fuss": {
+      "m": 2561,
+      "min": 34
+     },
+     "auto": {
+      "m": 2565,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12409543504",
+   "name": "Jugendherberge Berlin-Ostkreuz",
+   "typ": "Hostel",
+   "lat": 52.504066,
+   "lon": 13.471224,
+   "sterne": null,
+   "marke": "Deutsches Jugendherbergswerk",
+   "website": "https://www.jugendherbergeberlinostkreuz.de/",
+   "adresse": "Marktstraße 9-12, 10317 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1912,
+     "fuss": {
+      "m": 2603,
+      "min": 34
+     },
+     "auto": {
+      "m": 3234,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n245287545",
+   "name": "Bob W.",
+   "typ": "Hotel",
+   "lat": 52.511729,
+   "lon": 13.413654,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.booking.com/hotel/de/the-dude.en.html?aid=8134623&no_rooms=1&group_adults=2",
+   "adresse": "Köpenicker Straße 92, 10179 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2103,
+     "fuss": {
+      "m": 2614,
+      "min": 35
+     },
+     "auto": {
+      "m": 2922,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5431053321",
+   "name": "Orania",
+   "typ": "Hotel",
+   "lat": 52.502057,
+   "lon": 13.41699,
+   "sterne": null,
+   "marke": null,
+   "website": "https://orania.berlin/",
+   "adresse": "Oranienstraße 40, 10999 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1813,
+     "fuss": {
+      "m": 2682,
+      "min": 36
+     },
+     "auto": {
+      "m": 2648,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n444600407",
+   "name": "Insor Berlin",
+   "typ": "Pension",
+   "lat": 52.518335,
+   "lon": 13.466297,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Samariterstraße 15, 10247 Berlin",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2107,
+     "fuss": {
+      "m": 2680,
+      "min": 36
+     },
+     "auto": {
+      "m": 3339,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11188353279",
+   "name": "Minimal No. 41",
+   "typ": "Hostel",
+   "lat": 52.493854,
+   "lon": 13.425536,
+   "sterne": null,
+   "marke": null,
+   "website": "https://minimalhostel.com/",
+   "adresse": null,
+   "zimmer": "3",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1774,
+     "fuss": {
+      "m": 2703,
+      "min": 36
+     },
+     "auto": {
+      "m": 3590,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w29056578",
+   "name": "NH Berlin Alexanderplatz",
+   "typ": "Hotel",
+   "lat": 52.522941,
+   "lon": 13.436771,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.nh-hotels.de/nh/de/hotels/deutschland/berlin/nh-berlin-alexanderplatz.html",
+   "adresse": "Landsberger Allee 26, 10249 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1966,
+     "fuss": {
+      "m": 2706,
+      "min": 36
+     },
+     "auto": {
+      "m": 3038,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n872308129",
+   "name": "Comebackpackers",
+   "typ": "Hostel",
+   "lat": 52.499968,
+   "lon": 13.417849,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.comebackpackers.com/",
+   "adresse": "Adalbertstraße 97, 10999 Berlin",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1824,
+     "fuss": {
+      "m": 2716,
+      "min": 36
+     },
+     "auto": {
+      "m": 2965,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w23970967",
+   "name": "New Berlin",
+   "typ": "Hotel",
+   "lat": 52.524346,
+   "lon": 13.448424,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Petersburger Straße 24, 10249 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2105,
+     "fuss": {
+      "m": 2717,
+      "min": 36
+     },
+     "auto": {
+      "m": 3638,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11188353278",
+   "name": "Minimal No. 43",
+   "typ": "Hostel",
+   "lat": 52.494081,
+   "lon": 13.425058,
+   "sterne": null,
+   "marke": null,
+   "website": "https://minimalhostel.com/",
+   "adresse": null,
+   "zimmer": "4",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1777,
+     "fuss": {
+      "m": 2731,
+      "min": 36
+     },
+     "auto": {
+      "m": 3560,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r14388847",
+   "name": "Habyt - The Waterfront",
+   "typ": "Hotel",
+   "lat": 52.50135,
+   "lon": 13.474268,
+   "sterne": null,
+   "marke": null,
+   "website": "https://thewaterfront.habyt.com/",
+   "adresse": "Hauptstraße 2-3, 10317 Berlin",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2164,
+     "fuss": {
+      "m": 2741,
+      "min": 37
+     },
+     "auto": {
+      "m": 3181,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11487413269",
+   "name": "EBERTY",
+   "typ": "Hotel",
+   "lat": 52.524498,
+   "lon": 13.452457,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ebertystraße 13",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2185,
+     "fuss": {
+      "m": 2753,
+      "min": 37
+     },
+     "auto": {
+      "m": 4081,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2844490311",
+   "name": "sly Berlin",
+   "typ": "Hotel",
+   "lat": 52.52494,
+   "lon": 13.448131,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.sly-berlin.com/",
+   "adresse": "Petersburger Straße 16, 10249 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2167,
+     "fuss": {
+      "m": 2762,
+      "min": 37
+     },
+     "auto": {
+      "m": 3260,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1909903030",
+   "name": "Pension Regenbogen",
+   "typ": "Hotel",
+   "lat": 52.517777,
+   "lon": 13.468665,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2190,
+     "fuss": {
+      "m": 2826,
+      "min": 38
+     },
+     "auto": {
+      "m": 3515,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n60105927",
+   "name": "art’otel Berlin Mitte",
+   "typ": "Hotel",
+   "lat": 52.512544,
+   "lon": 13.410335,
+   "sterne": null,
+   "marke": "Art'otel",
+   "website": "http://www.artotels.com/berlin-hotel-de-d-10179/germiart",
+   "adresse": "Wallstraße 70-73, 10179 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2345,
+     "fuss": {
+      "m": 2901,
+      "min": 39
+     },
+     "auto": {
+      "m": 2870,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2013009701",
+   "name": "Hotel Prens",
+   "typ": "Hotel",
+   "lat": 52.495127,
+   "lon": 13.421036,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kottbusser Damm 102",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1900,
+     "fuss": {
+      "m": 2887,
+      "min": 38
+     },
+     "auto": {
+      "m": 3235,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12416069003",
+   "name": "art'otel",
+   "typ": "Hotel",
+   "lat": 52.512392,
+   "lon": 13.409892,
+   "sterne": null,
+   "marke": "Art'otel",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2368,
+     "fuss": {
+      "m": 2933,
+      "min": 39
+     },
+     "auto": {
+      "m": 2893,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2068646526",
+   "name": "Hüttenpalast",
+   "typ": "Hotel",
+   "lat": 52.489252,
+   "lon": 13.426385,
+   "sterne": null,
+   "marke": null,
+   "website": "https://huettenpalast.de/",
+   "adresse": "Hobrechtstraße 66, 12047 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2150,
+     "fuss": {
+      "m": 2953,
+      "min": 39
+     },
+     "auto": {
+      "m": 4127,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2320624912",
+   "name": "Lekkerurlaub",
+   "typ": "Hostel",
+   "lat": 52.494773,
+   "lon": 13.41934,
+   "sterne": null,
+   "marke": null,
+   "website": "http://lekkerurlaub.de/",
+   "adresse": "Graefestraße 89, 10967 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2015,
+     "fuss": {
+      "m": 2979,
+      "min": 40
+     },
+     "auto": {
+      "m": 3305,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n60105926",
+   "name": "Living Hotel Großer Kurfürst",
+   "typ": "Hotel",
+   "lat": 52.512249,
+   "lon": 13.408788,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.living-hotels.com/hotel-grosser-kurfuerst-berlin/",
+   "adresse": "Neue Roßstraße 11-12, 10179 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2434,
+     "fuss": {
+      "m": 3029,
+      "min": 40
+     },
+     "auto": {
+      "m": 3005,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n60105928",
+   "name": "Living Hotel Berlin-Mitte",
+   "typ": "Hotel",
+   "lat": 52.512082,
+   "lon": 13.40825,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.living-hotels.com/hotel-berlin-mitte",
+   "adresse": "Neue Roßstraße 13, 10179 Berlin",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2464,
+     "fuss": {
+      "m": 3052,
+      "min": 41
+     },
+     "auto": {
+      "m": 3015,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r14587479",
+   "name": "Motel One Berlin-Mitte",
+   "typ": "Hotel",
+   "lat": 52.504226,
+   "lon": 13.411532,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "http://www.motel-one.com/de/hotels/hotels-berlin/hotel-berlin-mitte.html",
+   "adresse": "Prinzenstraße 40, 10969 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2143,
+     "fuss": {
+      "m": 3016,
+      "min": 40
+     },
+     "auto": {
+      "m": 3193,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2484792432",
+   "name": "Hotel am Hermannplatz",
+   "typ": "Hotel",
+   "lat": 52.489864,
+   "lon": 13.423747,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-am-hermannplatz.de/",
+   "adresse": "Kottbusser Damm 24, 10967 Berlin",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2194,
+     "fuss": {
+      "m": 3038,
+      "min": 40
+     },
+     "auto": {
+      "m": 4257,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n68363380",
+   "name": "Grand Hostel Berlin Urban",
+   "typ": "Hostel",
+   "lat": 52.487462,
+   "lon": 13.425758,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://grandhostel-berlin.de/urban/",
+   "adresse": "Sonnenallee 6, 12047 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2343,
+     "fuss": {
+      "m": 3047,
+      "min": 41
+     },
+     "auto": {
+      "m": 4314,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r19150030",
+   "name": "the niu Hide",
+   "typ": "Hotel",
+   "lat": 52.514447,
+   "lon": 13.476708,
+   "sterne": null,
+   "marke": "the niu",
+   "website": "https://the.niu.de/hide",
+   "adresse": "Frankfurter Allee 113, 10365 Berlin",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2474,
+     "fuss": {
+      "m": 3178,
+      "min": 42
+     },
+     "auto": {
+      "m": 3958,
+      "min": 7
+     }
+    }
+   ]
+  }
+ ]
+}

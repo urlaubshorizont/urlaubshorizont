@@ -1,0 +1,1324 @@
+{
+ "anker": {
+  "id": "warnemuende",
+  "nische": "kreuzfahrt",
+  "name": "Kreuzfahrtterminal Warnemünde",
+  "ort": "Rostock-Warnemünde"
+ },
+ "punkte": [
+  {
+   "name": "Warnemünde Cruise Center",
+   "osm": "nwr[\"name\"~\"Cruise Center|Passagierkai\",i]",
+   "lat": 54.179,
+   "lon": 12.09,
+   "gefunden": true,
+   "lat_osm": 54.174339,
+   "lon_osm": 12.094253,
+   "ziele": [
+    [
+     54.174339,
+     12.094253
+    ]
+   ],
+   "osm_id": "w799480721",
+   "osm_name": "Warnemünde Cruise Center 8",
+   "abweichung_m": 588
+  }
+ ],
+ "radius_m": 3000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T18:23Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n473010314",
+   "name": "Am Alten Strom",
+   "typ": "Hotel",
+   "lat": 54.176855,
+   "lon": 12.088014,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 493,
+     "fuss": {
+      "m": 686,
+      "min": 9
+     },
+     "auto": {
+      "m": 2524,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34356303",
+   "name": "Belvedere",
+   "typ": "Hotel",
+   "lat": 54.176497,
+   "lon": 12.088029,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.belvedere-warnemuende.de/",
+   "adresse": "Am Strom 58, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 471,
+     "fuss": {
+      "m": 762,
+      "min": 10
+     },
+     "auto": {
+      "m": 2524,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7395933649",
+   "name": "Antik-Pension Birnbom",
+   "typ": "Pension",
+   "lat": 54.176437,
+   "lon": 12.087337,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alexandrinenstraße 30, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 507,
+     "fuss": {
+      "m": 763,
+      "min": 10
+     },
+     "auto": {
+      "m": 2524,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w726552162",
+   "name": "Zum Kater",
+   "typ": "Hotel",
+   "lat": 54.177326,
+   "lon": 12.087009,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.zum-kater-warnemuende.de/",
+   "adresse": "Alexandrinenstraße 115/116, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 577,
+     "fuss": {
+      "m": 799,
+      "min": 11
+     },
+     "auto": {
+      "m": 2696,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34314449",
+   "name": "WIROtel Mittelmole",
+   "typ": "Hostel",
+   "lat": 54.179425,
+   "lon": 12.089211,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.wiro.de/wirotel-warnemuende.html",
+   "adresse": "Am Bahnhof 3a, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 654,
+     "fuss": {
+      "m": 810,
+      "min": 11
+     },
+     "auto": {
+      "m": 3366,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34356300",
+   "name": "Ostsee Art Hotel",
+   "typ": "Hotel",
+   "lat": 54.175763,
+   "lon": 12.087781,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.vogel-hotels.m-vp.de/",
+   "adresse": "Alexandrinenstraße 124, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 450,
+     "fuss": {
+      "m": 842,
+      "min": 11
+     },
+     "auto": {
+      "m": 2420,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34356648",
+   "name": "Zum Alten Strom",
+   "typ": "Pension",
+   "lat": 54.17546,
+   "lon": 12.087984,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alexandrinenstraße 128, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 427,
+     "fuss": {
+      "m": 850,
+      "min": 11
+     },
+     "auto": {
+      "m": 2418,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6810145187",
+   "name": "Twee Linden Gästehaus",
+   "typ": "Pension",
+   "lat": 54.175556,
+   "lon": 12.087945,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alexandrinenstraße 127a, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 432,
+     "fuss": {
+      "m": 851,
+      "min": 11
+     },
+     "auto": {
+      "m": 2420,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34356533",
+   "name": "Hotel Fischerhus",
+   "typ": "Hotel",
+   "lat": 54.17559,
+   "lon": 12.087302,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.vogel-hotels.m-vp.de/",
+   "adresse": "Alexandrinenstraße 17, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 473,
+     "fuss": {
+      "m": 855,
+      "min": 11
+     },
+     "auto": {
+      "m": 2768,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w368984544",
+   "name": "Dock Inn",
+   "typ": "Hostel",
+   "lat": 54.170178,
+   "lon": 12.085969,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.dock-inn.de/",
+   "adresse": "Zum Zollamt 4, 18119 Rostock",
+   "zimmer": "64",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 710,
+     "fuss": {
+      "m": 923,
+      "min": 12
+     },
+     "auto": {
+      "m": 2031,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329344",
+   "name": "Hr. Ober",
+   "typ": "Hotel",
+   "lat": 54.17902,
+   "lon": 12.087029,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 701,
+     "fuss": {
+      "m": 934,
+      "min": 12
+     },
+     "auto": {
+      "m": 2935,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34221358",
+   "name": "Residenz Olympic",
+   "typ": "Hotel",
+   "lat": 54.178387,
+   "lon": 12.097558,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Am Yachthafen 5, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 499,
+     "fuss": {
+      "m": 951,
+      "min": 13
+     },
+     "auto": {
+      "m": 1301,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9482187740",
+   "name": "Aparthotel Versteck am Strom",
+   "typ": "Pension",
+   "lat": 54.174184,
+   "lon": 12.089216,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 328,
+     "fuss": {
+      "m": 963,
+      "min": 13
+     },
+     "auto": {
+      "m": 2441,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34221359",
+   "name": "Residenz Ariston",
+   "typ": "Hotel",
+   "lat": 54.178899,
+   "lon": 12.097227,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Am Yachthafen 4, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 543,
+     "fuss": {
+      "m": 990,
+      "min": 14
+     },
+     "auto": {
+      "m": 1305,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3263722762",
+   "name": "Pension Arielle",
+   "typ": "Pension",
+   "lat": 54.176179,
+   "lon": 12.085696,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pensionarielle.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 593,
+     "fuss": {
+      "m": 991,
+      "min": 13
+     },
+     "auto": {
+      "m": 2626,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34221369",
+   "name": "Residenz Aquarama",
+   "typ": "Hotel",
+   "lat": 54.177852,
+   "lon": 12.098005,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Am Yachthafen 6, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 461,
+     "fuss": {
+      "m": 991,
+      "min": 14
+     },
+     "auto": {
+      "m": 1352,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329109",
+   "name": "Ringelnatz",
+   "typ": "Hotel",
+   "lat": 54.178613,
+   "lon": 12.086206,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ringelnatz-warnemuende.de/",
+   "adresse": "Alexandrinenstraße 60, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 707,
+     "fuss": {
+      "m": 991,
+      "min": 13
+     },
+     "auto": {
+      "m": 2913,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n347321760",
+   "name": "Hotel Asia Palast",
+   "typ": "Hotel",
+   "lat": 54.176077,
+   "lon": 12.085352,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.asia-palast.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 611,
+     "fuss": {
+      "m": 1036,
+      "min": 14
+     },
+     "auto": {
+      "m": 2611,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329527",
+   "name": "Apartmenthaus \"Strandnähe\"",
+   "typ": "Pension",
+   "lat": 54.178323,
+   "lon": 12.084375,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Anastasiastraße 11, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 781,
+     "fuss": {
+      "m": 1071,
+      "min": 14
+     },
+     "auto": {
+      "m": 2752,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5063664246",
+   "name": "Pension Captain Hook",
+   "typ": "Pension",
+   "lat": 54.179848,
+   "lon": 12.086258,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ferienwohnung-warnemuende.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 804,
+     "fuss": {
+      "m": 1074,
+      "min": 14
+     },
+     "auto": {
+      "m": 2996,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7759961398",
+   "name": "Villa Ostseegruss",
+   "typ": "Hotel",
+   "lat": 54.175764,
+   "lon": 12.084849,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Fritz-Reuter-Straße 4, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 632,
+     "fuss": {
+      "m": 1076,
+      "min": 14
+     },
+     "auto": {
+      "m": 2395,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329452",
+   "name": "Germania",
+   "typ": "Hotel",
+   "lat": 54.180508,
+   "lon": 12.08662,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 847,
+     "fuss": {
+      "m": 1100,
+      "min": 15
+     },
+     "auto": {
+      "m": 3436,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329079",
+   "name": "Alabama",
+   "typ": "Pension",
+   "lat": 54.180159,
+   "lon": 12.086072,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alexandrinenstraße 80, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 838,
+     "fuss": {
+      "m": 1110,
+      "min": 15
+     },
+     "auto": {
+      "m": 2984,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34221167",
+   "name": "Hotel Yachthafenresidenz Hohe Düne",
+   "typ": "Hotel",
+   "lat": 54.179522,
+   "lon": 12.098731,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hohe-duene.de/",
+   "adresse": "Am Yachthafen 1, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 646,
+     "fuss": {
+      "m": 1162,
+      "min": 16
+     },
+     "auto": {
+      "m": 1375,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329293",
+   "name": "Hotel Am Leuchtturm",
+   "typ": "Hotel",
+   "lat": 54.180905,
+   "lon": 12.085121,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-am-leuchtturm.de/DE/home.html",
+   "adresse": "Am Leuchtturm 16, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 941,
+     "fuss": {
+      "m": 1248,
+      "min": 17
+     },
+     "auto": {
+      "m": 3097,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329140",
+   "name": "Pension Zum Strand",
+   "typ": "Hotel",
+   "lat": 54.180033,
+   "lon": 12.084186,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-zum-strand.de/",
+   "adresse": "Luisenstraße 4, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 911,
+     "fuss": {
+      "m": 1251,
+      "min": 17
+     },
+     "auto": {
+      "m": 3118,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n347321779",
+   "name": "Baltic Hideaway",
+   "typ": "Hotel",
+   "lat": 54.18046,
+   "lon": 12.084084,
+   "sterne": null,
+   "marke": null,
+   "website": "https://beachhotel-warnemuende.de/",
+   "adresse": "Seestraße 6, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 949,
+     "fuss": {
+      "m": 1304,
+      "min": 17
+     },
+     "auto": {
+      "m": 3070,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n347321777",
+   "name": "Hotel Bellevue",
+   "typ": "Hotel",
+   "lat": 54.180394,
+   "lon": 12.083746,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.bellevue-ostsee.de/",
+   "adresse": "Seestraße 7, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 960,
+     "fuss": {
+      "m": 1324,
+      "min": 18
+     },
+     "auto": {
+      "m": 3017,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w55932400",
+   "name": "Park-Hotel Hübner",
+   "typ": "Hotel",
+   "lat": 54.179622,
+   "lon": 12.08221,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-huebner.de/park-hotel",
+   "adresse": "Heinrich-Heine-Straße 31, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 979,
+     "fuss": {
+      "m": 1358,
+      "min": 18
+     },
+     "auto": {
+      "m": 2912,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329410",
+   "name": "Pension Troja",
+   "typ": "Pension",
+   "lat": 54.176919,
+   "lon": 12.079028,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pensionkaty.de/startseite.html",
+   "adresse": "Kurhausstraße 9, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1032,
+     "fuss": {
+      "m": 1362,
+      "min": 18
+     },
+     "auto": {
+      "m": 2538,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329523",
+   "name": "Strandhotel Hübner",
+   "typ": "Hotel",
+   "lat": 54.180123,
+   "lon": 12.082891,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotel-huebner.de/park-hotel",
+   "adresse": "Seestraße 12, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 980,
+     "fuss": {
+      "m": 1367,
+      "min": 18
+     },
+     "auto": {
+      "m": 2956,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329306",
+   "name": "Kurparkhotel Warnemünde",
+   "typ": "Hotel",
+   "lat": 54.177741,
+   "lon": 12.078723,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.kur-park-hotel.de",
+   "adresse": "Kurhausstraße 4, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1079,
+     "fuss": {
+      "m": 1410,
+      "min": 19
+     },
+     "auto": {
+      "m": 2790,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329415",
+   "name": "Ostseehotel Warnemünde",
+   "typ": "Hotel",
+   "lat": 54.178319,
+   "lon": 12.078557,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ostseehotel-warnemuende.com/",
+   "adresse": "Kurhausstraße 1, 18119 Rostock",
+   "zimmer": "22",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1113,
+     "fuss": {
+      "m": 1494,
+      "min": 20
+     },
+     "auto": {
+      "m": 2683,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34329576",
+   "name": "Hotel Neptun",
+   "typ": "Hotel",
+   "lat": 54.178859,
+   "lon": 12.077572,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.hotel-neptun.de/",
+   "adresse": "Seestraße 19, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1196,
+     "fuss": {
+      "m": 1555,
+      "min": 21
+     },
+     "auto": {
+      "m": 3340,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2121345485",
+   "name": "Haus Meerkultur",
+   "typ": "Pension",
+   "lat": 54.175255,
+   "lon": 12.077123,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1120,
+     "fuss": {
+      "m": 1585,
+      "min": 21
+     },
+     "auto": {
+      "m": 2405,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w141320618",
+   "name": "a-ja Warnemünde",
+   "typ": "Hotel",
+   "lat": 54.17811,
+   "lon": 12.075489,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.aja.de/standorte/warnemuende.html",
+   "adresse": "Zur Promenade 2, 18119 Rostock",
+   "zimmer": "233",
+   "rollstuhl": "yes",
+   "hunde": "yes",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1291,
+     "fuss": {
+      "m": 1880,
+      "min": 25
+     },
+     "auto": {
+      "m": 2774,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n843357467",
+   "name": "Burg Freienstein",
+   "typ": "Hotel",
+   "lat": 54.176611,
+   "lon": 12.068,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ostseevillen.com/",
+   "adresse": "Parkstraße 30, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1727,
+     "fuss": {
+      "m": 2090,
+      "min": 28
+     },
+     "auto": {
+      "m": 3086,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n347321754",
+   "name": "Hotel Sanddorn",
+   "typ": "Hotel",
+   "lat": 54.17759,
+   "lon": 12.068839,
+   "sterne": null,
+   "marke": null,
+   "website": "https://kurhotel-sanddorn.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1693,
+     "fuss": {
+      "m": 2162,
+      "min": 29
+     },
+     "auto": {
+      "m": 3229,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n347321752",
+   "name": "Parkhotel Seeblick",
+   "typ": "Hotel",
+   "lat": 54.177579,
+   "lon": 12.068358,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.parkhotel-seeblick.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1723,
+     "fuss": {
+      "m": 2180,
+      "min": 29
+     },
+     "auto": {
+      "m": 3198,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n347321751",
+   "name": "Hotel Stolteraa",
+   "typ": "Hotel",
+   "lat": 54.17746,
+   "lon": 12.066527,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-stolteraa.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1838,
+     "fuss": {
+      "m": 2278,
+      "min": 30
+     },
+     "auto": {
+      "m": 3289,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34258393",
+   "name": "DJH Jugendherberge Warnemünde",
+   "typ": "Hostel",
+   "lat": 54.1755,
+   "lon": 12.058228,
+   "sterne": 3.0,
+   "marke": "Deutsches Jugendherbergswerk",
+   "website": "https://www.jugendherberge.de/jugendherbergen/warnemuende/",
+   "adresse": "Parkstraße 47, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2348,
+     "fuss": {
+      "m": 2830,
+      "min": 38
+     },
+     "auto": {
+      "m": 3878,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w40847902",
+   "name": "grünblau Vitalpension",
+   "typ": "Pension",
+   "lat": 54.171028,
+   "lon": 12.053672,
+   "sterne": null,
+   "marke": null,
+   "website": "https://gruenblau-vitalpension.de/",
+   "adresse": "Groß Kleiner Weg 11, 18119 Rostock",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2667,
+     "fuss": {
+      "m": 3908,
+      "min": 50
+     },
+     "auto": {
+      "m": 4868,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n392768751",
+   "name": "Hotel Warnemünder Hof",
+   "typ": "Hotel",
+   "lat": 54.167805,
+   "lon": 12.049684,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.warnemuender-hof.de/",
+   "adresse": "Stolteraer Weg 8, 18119 Rostock",
+   "zimmer": "113",
+   "rollstuhl": null,
+   "hunde": "yes",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:23Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2991,
+     "fuss": {
+      "m": 4560,
+      "min": 58
+     },
+     "auto": {
+      "m": 6371,
+      "min": 14
+     }
+    }
+   ]
+  }
+ ]
+}

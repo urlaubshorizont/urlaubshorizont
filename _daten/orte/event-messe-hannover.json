@@ -1,0 +1,724 @@
+{
+ "anker": {
+  "id": "messe-hannover",
+  "nische": "event",
+  "name": "Messegelände Hannover",
+  "ort": "Hannover"
+ },
+ "punkte": [
+  {
+   "name": "Messegelände",
+   "osm": "nwr[\"name\"~\"Messegelände|Deutsche Messe\",i]",
+   "lat": 52.321,
+   "lon": 9.805,
+   "gefunden": true,
+   "lat_osm": 52.324284,
+   "lon_osm": 9.805343,
+   "ziele": [
+    [
+     52.319456,
+     9.810009
+    ]
+   ],
+   "osm_id": "w23973872",
+   "osm_name": "Messegelände Hannover",
+   "abweichung_m": 366
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T20:13Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n275688449",
+   "name": "Hotel Aparthaus-Select",
+   "typ": "Pension",
+   "lat": 52.317902,
+   "lon": 9.803844,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-aparthaus-select.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 453,
+     "fuss": {
+      "m": 502,
+      "min": 6
+     },
+     "auto": {
+      "m": 570,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n275688447",
+   "name": "Opal",
+   "typ": "Hotel",
+   "lat": 52.317912,
+   "lon": 9.803492,
+   "sterne": null,
+   "marke": null,
+   "website": "https://othman-hotel-opal.com/",
+   "adresse": "Kronsbergstraße 53, 30880 Laatzen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 475,
+     "fuss": {
+      "m": 525,
+      "min": 6
+     },
+     "auto": {
+      "m": 593,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w22889143",
+   "name": "Radisson Blu Hotel Hannover",
+   "typ": "Hotel",
+   "lat": 52.322161,
+   "lon": 9.814388,
+   "sterne": null,
+   "marke": "Radisson Blu",
+   "website": "https://www.radissonhotels.com/de-de/hotels/radisson-blu-hannover",
+   "adresse": "Expo Plaza 5, 30539 Hannover",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 423,
+     "fuss": {
+      "m": 784,
+      "min": 11
+     },
+     "auto": {
+      "m": 765,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w27639728",
+   "name": "Best Western Premier Parkhotel Kronsberg",
+   "typ": "Hotel",
+   "lat": 52.323707,
+   "lon": 9.815089,
+   "sterne": null,
+   "marke": "Best Western Premier",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 585,
+     "fuss": {
+      "m": 973,
+      "min": 13
+     },
+     "auto": {
+      "m": 954,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w27639727",
+   "name": "Kronsberg Residence",
+   "typ": "Hotel",
+   "lat": 52.324553,
+   "lon": 9.814251,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 636,
+     "fuss": {
+      "m": 1103,
+      "min": 15
+     },
+     "auto": {
+      "m": 1040,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n386170842",
+   "name": "Adriatic",
+   "typ": "Hotel",
+   "lat": 52.316632,
+   "lon": 9.795628,
+   "sterne": null,
+   "marke": null,
+   "website": "https://adriatic-hotel.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1027,
+     "fuss": {
+      "m": 1098,
+      "min": 15
+     },
+     "auto": {
+      "m": 1178,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12529806935",
+   "name": "midoma",
+   "typ": "Hotel",
+   "lat": 52.318107,
+   "lon": 9.79657,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-midoma.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 926,
+     "fuss": {
+      "m": 1178,
+      "min": 15
+     },
+     "auto": {
+      "m": 1281,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n275688430",
+   "name": "Ramada by Wyndham",
+   "typ": "Hotel",
+   "lat": 52.320291,
+   "lon": 9.79611,
+   "sterne": null,
+   "marke": "Ramada",
+   "website": "https://www.wyndhamhotels.com/ramada/hannover-germany/ramada-hannover/overview",
+   "adresse": "Karlsruher Straße 8a, 30880 Laatzen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 949,
+     "fuss": {
+      "m": 1338,
+      "min": 16
+     },
+     "auto": {
+      "m": 1406,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n598362026",
+   "name": "H4 Hotel Hannover Messe",
+   "typ": "Hotel",
+   "lat": 52.309913,
+   "lon": 9.809273,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.h-hotels.com/de/h4/hotels/h4-hotel-hannover-messe",
+   "adresse": "Würzburger Straße 21, 30880 Laatzen",
+   "zimmer": "221",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1062,
+     "fuss": {
+      "m": 1469,
+      "min": 21
+     },
+     "auto": {
+      "m": 1868,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w404533036",
+   "name": "[Bee]Village Messehotel",
+   "typ": "Hotel",
+   "lat": 52.318108,
+   "lon": 9.792852,
+   "sterne": null,
+   "marke": null,
+   "website": "https://beepartment.com/beevillage-fair-hannover-laatzen/",
+   "adresse": "Münchener Straße 1a, 30880 Laatzen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1176,
+     "fuss": {
+      "m": 1473,
+      "min": 20
+     },
+     "auto": {
+      "m": 1524,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5871364464",
+   "name": "Near By",
+   "typ": "Hotel",
+   "lat": 52.309173,
+   "lon": 9.807662,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.nearby.de/",
+   "adresse": "Würzburger Straße 17, 30880 Laatzen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1154,
+     "fuss": {
+      "m": 1537,
+      "min": 22
+     },
+     "auto": {
+      "m": 1634,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n279136171",
+   "name": "Haus Apportin",
+   "typ": "Hotel",
+   "lat": 52.308912,
+   "lon": 9.797938,
+   "sterne": null,
+   "marke": null,
+   "website": "https://apportin.de/",
+   "adresse": "Hildesheimer Straße 144, 30880 Laatzen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1431,
+     "fuss": {
+      "m": 1650,
+      "min": 19
+     },
+     "auto": {
+      "m": 2357,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1488559806",
+   "name": "Expotel Hannover",
+   "typ": "Hotel",
+   "lat": 52.320099,
+   "lon": 9.792687,
+   "sterne": null,
+   "marke": null,
+   "website": "https://expotel-hannover-messe.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1180,
+     "fuss": {
+      "m": 1769,
+      "min": 24
+     },
+     "auto": {
+      "m": 1829,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1579401696",
+   "name": "Hotel Garni Kraushaar",
+   "typ": "Hotel",
+   "lat": 52.316233,
+   "lon": 9.778804,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.tennishotel-kraushaar.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2151,
+     "fuss": {
+      "m": 2386,
+      "min": 32
+     },
+     "auto": {
+      "m": 2427,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w440501186",
+   "name": "Inos Taverne",
+   "typ": "Hotel",
+   "lat": 52.30401,
+   "lon": 9.802148,
+   "sterne": null,
+   "marke": null,
+   "website": "https://inos-taverne.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1799,
+     "fuss": {
+      "m": 2410,
+      "min": 33
+     },
+     "auto": {
+      "m": 2658,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w96044130",
+   "name": "Median Hotel",
+   "typ": "Hotel",
+   "lat": 52.327529,
+   "lon": 9.790768,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1586,
+     "fuss": {
+      "m": 2520,
+      "min": 33
+     },
+     "auto": {
+      "m": 2432,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n938884803",
+   "name": "Brauereigaststätte Wienecke XI.",
+   "typ": "Hotel",
+   "lat": 52.327568,
+   "lon": 9.77791,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.wienecke.de",
+   "adresse": "Hildesheimer Straße 380, 30519 Hannover",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2361,
+     "fuss": {
+      "m": 3318,
+      "min": 44
+     },
+     "auto": {
+      "m": 3201,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n295000230",
+   "name": "Designhotel + CongressCentrum Wienecke XI.",
+   "typ": "Hotel",
+   "lat": 52.327252,
+   "lon": 9.777221,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.wienecke.de/",
+   "adresse": "Hildesheimer Straße 380, 30519 Hannover",
+   "zimmer": "140",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2391,
+     "fuss": {
+      "m": 3368,
+      "min": 45
+     },
+     "auto": {
+      "m": 3251,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w113972340",
+   "name": "Bed'n Budget Hostel",
+   "typ": "Hostel",
+   "lat": 52.327965,
+   "lon": 9.777164,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.bednbudget.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2424,
+     "fuss": {
+      "m": 3369,
+      "min": 45
+     },
+     "auto": {
+      "m": 3252,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13437498759",
+   "name": "VIU2",
+   "typ": "Hotel",
+   "lat": 52.336628,
+   "lon": 9.828787,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.viu2h.de/",
+   "adresse": "Bergstraße 9, 30539 Hannover",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2297,
+     "fuss": {
+      "m": 3366,
+      "min": 44
+     },
+     "auto": {
+      "m": 4797,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w113981940",
+   "name": "Hotel Wiehberg",
+   "typ": "Hotel",
+   "lat": 52.328765,
+   "lon": 9.775851,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-wiehberg.de/",
+   "adresse": "Wiehbergstraße 55A, 30519 Hannover",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2542,
+     "fuss": {
+      "m": 3477,
+      "min": 47
+     },
+     "auto": {
+      "m": 3367,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1077531244",
+   "name": "H+ Hotel Hannover",
+   "typ": "Hotel",
+   "lat": 52.338054,
+   "lon": 9.831497,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": "179",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2532,
+     "fuss": {
+      "m": 3488,
+      "min": 46
+     },
+     "auto": {
+      "m": 4828,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w163064531",
+   "name": "Bei Hölzchen",
+   "typ": "Hotel",
+   "lat": 52.34083,
+   "lon": 9.78325,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.beihoelzchen.de/",
+   "adresse": "Peiner Straße 87, 30519 Hannover",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:13Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2992,
+     "fuss": {
+      "m": 4395,
+      "min": 58
+     },
+     "auto": {
+      "m": 5031,
+      "min": 6
+     }
+    }
+   ]
+  }
+ ]
+}

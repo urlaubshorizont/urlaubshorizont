@@ -1,0 +1,904 @@
+{
+ "anker": {
+  "id": "messe-duesseldorf",
+  "nische": "event",
+  "name": "Messe Düsseldorf",
+  "ort": "Düsseldorf"
+ },
+ "punkte": [
+  {
+   "name": "Messe Düsseldorf",
+   "osm": "nwr[\"name\"~\"Messe Düsseldorf\",i]",
+   "lat": 51.2614,
+   "lon": 6.74,
+   "gefunden": true,
+   "lat_osm": 51.259879,
+   "lon_osm": 6.740733,
+   "ziele": [
+    [
+     51.259879,
+     6.740733
+    ]
+   ],
+   "osm_id": "r20778133",
+   "osm_name": "Messe Düsseldorf",
+   "abweichung_m": 177
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T18:52Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n1120139803",
+   "name": "Schnellenburg",
+   "typ": "Hotel",
+   "lat": 51.254901,
+   "lon": 6.742822,
+   "sterne": null,
+   "marke": null,
+   "website": "https://schnellenburg.de/",
+   "adresse": "Rotterdamer Straße 120, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 572,
+     "fuss": {
+      "m": 512,
+      "min": 7
+     },
+     "auto": {
+      "m": 822,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4839968533",
+   "name": "Allie's Bed and Breakfast",
+   "typ": "Pension",
+   "lat": 51.259261,
+   "lon": 6.751023,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.Allies-Bed-and-Breakfast.de",
+   "adresse": "Weidenweg 2, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 719,
+     "fuss": {
+      "m": 764,
+      "min": 10
+     },
+     "auto": {
+      "m": 892,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1558005313",
+   "name": "Familie Boden",
+   "typ": "Pension",
+   "lat": 51.258684,
+   "lon": 6.752132,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.messezimmer4u.de",
+   "adresse": "Nordparksiedlung 16, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 804,
+     "fuss": {
+      "m": 921,
+      "min": 12
+     },
+     "auto": {
+      "m": 1030,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n448588269",
+   "name": "Hotel Carlton",
+   "typ": "Hotel",
+   "lat": 51.259901,
+   "lon": 6.753478,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelmayfair.de/",
+   "adresse": "Stockumer Kirchstraße 3, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 887,
+     "fuss": {
+      "m": 924,
+      "min": 12
+     },
+     "auto": {
+      "m": 1042,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6284519699",
+   "name": "Tulip Inn Düsseldorf Arena - Hotel",
+   "typ": "Hotel",
+   "lat": 51.260869,
+   "lon": 6.734152,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.tulipinnduesseldorfarena.com/",
+   "adresse": "Arena-Straße 3, 40474 Düsseldorf",
+   "zimmer": "288",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 471,
+     "fuss": {
+      "m": 1524,
+      "min": 20
+     },
+     "auto": {
+      "m": 1170,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6993644964",
+   "name": "Messezimmer Düsseldorf",
+   "typ": "Pension",
+   "lat": 51.259175,
+   "lon": 6.756492,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.zimmer-dus.de/",
+   "adresse": "Eichendorffstraße 7, 40474 Düsseldorf",
+   "zimmer": "2",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1099,
+     "fuss": {
+      "m": 1200,
+      "min": 16
+     },
+     "auto": {
+      "m": 1451,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6284525283",
+   "name": "Messeapartment Stockum",
+   "typ": "Pension",
+   "lat": 51.262726,
+   "lon": 6.752696,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Amsterdamer Straße 21, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 891,
+     "fuss": {
+      "m": 1223,
+      "min": 16
+     },
+     "auto": {
+      "m": 1714,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1506170953",
+   "name": "Ashley's Garden",
+   "typ": "Hotel",
+   "lat": 51.25381,
+   "lon": 6.755399,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Karl-Kleppe-Straße 20, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1224,
+     "fuss": {
+      "m": 1470,
+      "min": 16
+     },
+     "auto": {
+      "m": 1827,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13391116420",
+   "name": "Essential by Dorint",
+   "typ": "Hotel",
+   "lat": 51.262022,
+   "lon": 6.761221,
+   "sterne": null,
+   "marke": null,
+   "website": "https://essential-hotel-duesseldorf.dorint.com/de/?cHash=1af90a37361a943c598bd8aceaf83fb7&etcc_med=",
+   "adresse": "Herma-Körding-Straße 2, 40468 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1445,
+     "fuss": {
+      "m": 1666,
+      "min": 22
+     },
+     "auto": {
+      "m": 2722,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1558003551",
+   "name": "Familie Boden",
+   "typ": "Pension",
+   "lat": 51.264162,
+   "lon": 6.76311,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.messezimmer4u.de",
+   "adresse": "Reiherweg 10, 40468 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1628,
+     "fuss": {
+      "m": 1907,
+      "min": 26
+     },
+     "auto": {
+      "m": 2012,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8917385487",
+   "name": "Gästehaus an der Messe",
+   "typ": "Pension",
+   "lat": 51.267071,
+   "lon": 6.755168,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Sandweg 5a, 40468 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1284,
+     "fuss": {
+      "m": 1940,
+      "min": 26
+     },
+     "auto": {
+      "m": 2092,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2949561233",
+   "name": "Hotel Alexsandra",
+   "typ": "Hotel",
+   "lat": 51.251624,
+   "lon": 6.762891,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kaiserswerther Straße 265, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1795,
+     "fuss": {
+      "m": 2105,
+      "min": 28
+     },
+     "auto": {
+      "m": 2282,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6284522093",
+   "name": "Hotel Garni Hein",
+   "typ": "Hotel",
+   "lat": 51.270802,
+   "lon": 6.745811,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-hein.de/",
+   "adresse": "Niederrheinstraße 34, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1265,
+     "fuss": {
+      "m": 2362,
+      "min": 31
+     },
+     "auto": {
+      "m": 3508,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4426984083",
+   "name": "Airhotel Wartburg",
+   "typ": "Hotel",
+   "lat": 51.272533,
+   "lon": 6.745563,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.airhotel-wartburg.de/",
+   "adresse": "Niederrheinstraße 59, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1447,
+     "fuss": {
+      "m": 2548,
+      "min": 34
+     },
+     "auto": {
+      "m": 2687,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4733979427",
+   "name": "Meteora Restaurant/Gästehaus",
+   "typ": "Pension",
+   "lat": 51.273037,
+   "lon": 6.745344,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.grillstube-meteora.de/",
+   "adresse": "Niederrheinstraße 65, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1498,
+     "fuss": {
+      "m": 2608,
+      "min": 34
+     },
+     "auto": {
+      "m": 2747,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5485540369",
+   "name": "Radisson Blu Scandinavia Hotel",
+   "typ": "Hotel",
+   "lat": 51.247128,
+   "lon": 6.769458,
+   "sterne": null,
+   "marke": "Radisson Blu",
+   "website": "http://www.radissonblu.de/scandinaviahotel-duesseldorf",
+   "adresse": "Karl-Arnold-Platz 5, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2451,
+     "fuss": {
+      "m": 2669,
+      "min": 36
+     },
+     "auto": {
+      "m": 2967,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n269152158",
+   "name": "Hilton Dusseldorf",
+   "typ": "Hotel",
+   "lat": 51.250887,
+   "lon": 6.769671,
+   "sterne": 5.0,
+   "marke": "Hilton",
+   "website": "https://hilton.com/de/hotels/dushitw-hilton-dusseldorf/",
+   "adresse": "Georg-Glock-Straße 20, 40474 Düsseldorf",
+   "zimmer": "375",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2248,
+     "fuss": {
+      "m": 2696,
+      "min": 36
+     },
+     "auto": {
+      "m": 2993,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6284533641",
+   "name": "Messehotel Medici",
+   "typ": "Hotel",
+   "lat": 51.273407,
+   "lon": 6.743879,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.messehotel-medici.de/",
+   "adresse": "Lohauser Dorfstraße 3, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1520,
+     "fuss": {
+      "m": 2753,
+      "min": 36
+     },
+     "auto": {
+      "m": 2897,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1334523092",
+   "name": "Messe-Hotel Lohauser Hof",
+   "typ": "Hotel",
+   "lat": 51.271915,
+   "lon": 6.736297,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.lohauserhof.de",
+   "adresse": "Lohauser Dorfstraße 53, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1373,
+     "fuss": {
+      "m": 2847,
+      "min": 37
+     },
+     "auto": {
+      "m": 3675,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11362691224",
+   "name": "Im kuehlen Grund",
+   "typ": "Pension",
+   "lat": 51.273689,
+   "lon": 6.73713,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.im-kuehlen-grund.de/",
+   "adresse": "Lohauser Dorfstraße 41, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1556,
+     "fuss": {
+      "m": 3097,
+      "min": 41
+     },
+     "auto": {
+      "m": 3367,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4426984085",
+   "name": "Hotel Messeschlaf",
+   "typ": "Hotel",
+   "lat": 51.274238,
+   "lon": 6.738814,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.messeschlaf.de/",
+   "adresse": "Lohauser Dorfstraße 29a, 40474 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1602,
+     "fuss": {
+      "m": 3196,
+      "min": 42
+     },
+     "auto": {
+      "m": 3451,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6284494320",
+   "name": "Courtyard Düsseldorf Seestern",
+   "typ": "Hotel",
+   "lat": 51.242362,
+   "lon": 6.738502,
+   "sterne": null,
+   "marke": "Courtyard",
+   "website": "http://www.marriott.de/hotels/travel/duscy-courtyard-duesseldorf-seestern/",
+   "adresse": "Am Seestern 16, 40547 Düsseldorf",
+   "zimmer": "221",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1954,
+     "fuss": {
+      "m": 4184,
+      "min": 44
+     },
+     "auto": {
+      "m": 6095,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n260094094",
+   "name": "voco Düsseldorf Seestern",
+   "typ": "Hotel",
+   "lat": 51.240607,
+   "lon": 6.737422,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ihg.com/spnd/hotels/us/en/dusseldorf/dusds/hoteldetail",
+   "adresse": "Fritz-Vomfelde-Straße 38, 40547 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2155,
+     "fuss": {
+      "m": 4251,
+      "min": 45
+     },
+     "auto": {
+      "m": 6319,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1340218164",
+   "name": "H2 Hotel",
+   "typ": "Hotel",
+   "lat": 51.243169,
+   "lon": 6.738979,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.h-hotels.com/de/h2/hotels/h2-hotel-duesseldorf-seestern",
+   "adresse": "Emanuel-Leutze-Straße 4, 40547 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1862,
+     "fuss": {
+      "m": 4330,
+      "min": 46
+     },
+     "auto": {
+      "m": 6175,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n260094092",
+   "name": "Novotel Düsseldorf City West",
+   "typ": "Hotel",
+   "lat": 51.241222,
+   "lon": 6.736332,
+   "sterne": null,
+   "marke": "Novotel",
+   "website": "https://www.accorhotels.com/de/hotel-3279-novotel-duesseldorf-city-west-seestern/index.shtml",
+   "adresse": "Niederkasseler Lohweg 179, 40547 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2097,
+     "fuss": {
+      "m": 4344,
+      "min": 46
+     },
+     "auto": {
+      "m": 6289,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6284488415",
+   "name": "Lindner Congress Hotel",
+   "typ": "Hotel",
+   "lat": 51.244882,
+   "lon": 6.73906,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.lindner.de/de/RST/",
+   "adresse": "Lütticher Straße 130, 40547 Düsseldorf",
+   "zimmer": "215",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1672,
+     "fuss": {
+      "m": 4441,
+      "min": 48
+     },
+     "auto": {
+      "m": 6339,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w520947651",
+   "name": "Lindner Hotel Dusseldorf Seestern",
+   "typ": "Hotel",
+   "lat": 51.244671,
+   "lon": 6.73952,
+   "sterne": 4.0,
+   "marke": "Hyatt",
+   "website": "https://www.hyatt.com/jdv-by-hyatt/en-US/dusjd-lindner-hotel-dusseldorf-seestern",
+   "adresse": "Lütticher Straße 130, 40547 Düsseldorf",
+   "zimmer": "264",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1693,
+     "fuss": {
+      "m": 4498,
+      "min": 49
+     },
+     "auto": {
+      "m": 6384,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6284498506",
+   "name": "Innside Düsseldorf Seestern",
+   "typ": "Hotel",
+   "lat": 51.242131,
+   "lon": 6.734719,
+   "sterne": 4.0,
+   "marke": "Innside",
+   "website": "https://www.melia.com/en/hotels/germany/dusseldorf/innside-dusseldorf-seestern/",
+   "adresse": "Niederkasseler Lohweg 18a, 40547 Düsseldorf",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2017,
+     "fuss": {
+      "m": 4507,
+      "min": 49
+     },
+     "auto": {
+      "m": 6442,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4866798569",
+   "name": "Hotel Fischerhaus",
+   "typ": "Hotel",
+   "lat": 51.250172,
+   "lon": 6.725474,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.fischerhaus-hotel.de/",
+   "adresse": "Bonifatiusstraße 35, 40547 Düsseldorf",
+   "zimmer": "39",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1514,
+     "fuss": {
+      "m": 5391,
+      "min": 58
+     },
+     "auto": {
+      "m": 7201,
+      "min": 12
+     }
+    }
+   ]
+  }
+ ]
+}

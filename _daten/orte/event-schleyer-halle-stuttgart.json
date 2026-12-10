@@ -1,0 +1,964 @@
+{
+ "anker": {
+  "id": "schleyer-halle-stuttgart",
+  "nische": "event",
+  "name": "Hanns-Martin-Schleyer-Halle",
+  "ort": "Stuttgart"
+ },
+ "punkte": [
+  {
+   "name": "Hanns-Martin-Schleyer-Halle",
+   "osm": "nwr[\"name\"~\"Schleyer-Halle\",i]",
+   "lat": 48.794,
+   "lon": 9.2268,
+   "gefunden": true,
+   "lat_osm": 48.794008,
+   "lon_osm": 9.226831,
+   "ziele": [
+    [
+     48.793593,
+     9.226584
+    ]
+   ],
+   "osm_id": "w24169069",
+   "osm_name": "Hanns-Martin-Schleyer-Halle",
+   "abweichung_m": 2
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T20:34Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n9188012777",
+   "name": "Hotel Hilton Garden Inn",
+   "typ": "Hotel",
+   "lat": 48.792695,
+   "lon": 9.229601,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 243,
+     "fuss": {
+      "m": 332,
+      "min": 4
+     },
+     "auto": {
+      "m": 390,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13081833612",
+   "name": "Adagio Stuttgart NeckarPark",
+   "typ": "Hotel",
+   "lat": 48.796227,
+   "lon": 9.224885,
+   "sterne": null,
+   "marke": "Adagio",
+   "website": "https://www.adagio-city.com/gb/hotel-b842-aparthotel-adagio-stuttgart-neckarpark.shtml#location",
+   "adresse": "Lenore-Volz-Straße 15, 70372 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 318,
+     "fuss": {
+      "m": 447,
+      "min": 3
+     },
+     "auto": {
+      "m": 456,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w122764391",
+   "name": "Stadthotel am Wasen",
+   "typ": "Hotel",
+   "lat": 48.787016,
+   "lon": 9.219919,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.stadthotelamwasen.de/",
+   "adresse": "Schlachthofstraße 19, 70188 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 879,
+     "fuss": {
+      "m": 1012,
+      "min": 14
+     },
+     "auto": {
+      "m": 955,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2636458980",
+   "name": "Hotel Discovery",
+   "typ": "Hotel",
+   "lat": 48.78613,
+   "lon": 9.217111,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hoteldiscovery.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1082,
+     "fuss": {
+      "m": 1172,
+      "min": 16
+     },
+     "auto": {
+      "m": 1116,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1825152137",
+   "name": "Jugendherberge Stuttgart Neckarpark",
+   "typ": "Hostel",
+   "lat": 48.800466,
+   "lon": 9.218932,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.jugendherberge-stuttgart-neckarpark.de",
+   "adresse": "Elwertstraße 2, 70372 Stuttgart",
+   "zimmer": "43",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 948,
+     "fuss": {
+      "m": 1190,
+      "min": 16
+     },
+     "auto": {
+      "m": 1158,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14243847274",
+   "name": "Schiff AHOY",
+   "typ": "Hotel",
+   "lat": 48.786177,
+   "lon": 9.228914,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.schiffahoy.de/",
+   "adresse": null,
+   "zimmer": "12",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 842,
+     "fuss": {
+      "m": 1240,
+      "min": 10
+     },
+     "auto": {
+      "m": 1207,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2973462983",
+   "name": "attimo Gasthaus",
+   "typ": "Hotel",
+   "lat": 48.802408,
+   "lon": 9.220052,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://attimo-hotel.de/",
+   "adresse": "Daimlerstraße 63, Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1091,
+     "fuss": {
+      "m": 1265,
+      "min": 17
+     },
+     "auto": {
+      "m": 1221,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1749566409",
+   "name": "attimo Hotel Stuttgart",
+   "typ": "Hotel",
+   "lat": 48.802238,
+   "lon": 9.220396,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.attimo-hotel.de/",
+   "adresse": "Wildunger Straße 5, 70372 Stuttgart",
+   "zimmer": "46",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1063,
+     "fuss": {
+      "m": 1243,
+      "min": 16
+     },
+     "auto": {
+      "m": 1231,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w805214684",
+   "name": "Krone",
+   "typ": "Pension",
+   "lat": 48.785092,
+   "lon": 9.217736,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alfdorfer Straße 40, 70188 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1146,
+     "fuss": {
+      "m": 1343,
+      "min": 18
+     },
+     "auto": {
+      "m": 1958,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w366818773",
+   "name": "B&B Hotel Stuttgart-Bad Cannstatt",
+   "typ": "Hotel",
+   "lat": 48.801434,
+   "lon": 9.213586,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotelbb.de/de/stuttgart-bad-cannstatt",
+   "adresse": "König-Karl-Straße 78, 70372 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1291,
+     "fuss": {
+      "m": 1438,
+      "min": 19
+     },
+     "auto": {
+      "m": 1398,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w136213490",
+   "name": "Geissler",
+   "typ": "Hotel",
+   "lat": 48.803934,
+   "lon": 9.219685,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-geissler.de/",
+   "adresse": "Waiblinger Straße 21, 70372 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1256,
+     "fuss": {
+      "m": 1450,
+      "min": 19
+     },
+     "auto": {
+      "m": 1398,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n417674804",
+   "name": "Relax Hotel",
+   "typ": "Hotel",
+   "lat": 48.78345,
+   "lon": 9.218473,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1275,
+     "fuss": {
+      "m": 1536,
+      "min": 21
+     },
+     "auto": {
+      "m": 1901,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1059970690",
+   "name": "Livisit",
+   "typ": "Pension",
+   "lat": 48.794382,
+   "lon": 9.212423,
+   "sterne": null,
+   "marke": null,
+   "website": "https://livisit.de/",
+   "adresse": "Poststraße 62, 70190 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1041,
+     "fuss": {
+      "m": 2282,
+      "min": 30
+     },
+     "auto": {
+      "m": 1664,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n417674811",
+   "name": "Bellevue",
+   "typ": "Hotel",
+   "lat": 48.782041,
+   "lon": 9.216456,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1483,
+     "fuss": {
+      "m": 1682,
+      "min": 23
+     },
+     "auto": {
+      "m": 1969,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w136216993",
+   "name": "Wiesbadener Hof",
+   "typ": "Hotel",
+   "lat": 48.80585,
+   "lon": 9.222005,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.wiesbadener-hof.de/",
+   "adresse": "Wiesbadener Straße 23, 70372 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1404,
+     "fuss": {
+      "m": 1861,
+      "min": 25
+     },
+     "auto": {
+      "m": 1794,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w366818782",
+   "name": "Motel One Stuttgart-Bad Cannstatt",
+   "typ": "Hotel",
+   "lat": 48.803522,
+   "lon": 9.214411,
+   "sterne": 2.0,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/stuttgart/hotel-stuttgart-bad-cannstatt",
+   "adresse": "Badstraße 20, 70372 Stuttgart",
+   "zimmer": "145",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1419,
+     "fuss": {
+      "m": 1824,
+      "min": 24
+     },
+     "auto": {
+      "m": 2050,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w136213562",
+   "name": "Hotel Spahr",
+   "typ": "Hotel",
+   "lat": 48.805158,
+   "lon": 9.224992,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-spahr.de/",
+   "adresse": "Waiblinger Straße 63, 70372 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1291,
+     "fuss": {
+      "m": 1969,
+      "min": 26
+     },
+     "auto": {
+      "m": 1855,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10197834472",
+   "name": "Hotel Lamm",
+   "typ": "Hotel",
+   "lat": 48.796773,
+   "lon": 9.208537,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-lamm-stuttgart.de/",
+   "adresse": "Karl-Schurz-Straße 7, 70190 Stuttgart",
+   "zimmer": "15",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1368,
+     "fuss": {
+      "m": 1862,
+      "min": 23
+     },
+     "auto": {
+      "m": 2895,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3835050420",
+   "name": "Hotel Krone",
+   "typ": "Hotel",
+   "lat": 48.804343,
+   "lon": 9.21251,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hotel-badcannstatt-krone.de/",
+   "adresse": "Zieglergasse 24, 70372 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1578,
+     "fuss": {
+      "m": 1970,
+      "min": 26
+     },
+     "auto": {
+      "m": 1925,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w121663407",
+   "name": "Hotel Berg",
+   "typ": "Hotel",
+   "lat": 48.795845,
+   "lon": 9.20846,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-berg-stuttgart.de/",
+   "adresse": "Karl-Schurz-Straße 16, 70190 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1351,
+     "fuss": {
+      "m": 1967,
+      "min": 24
+     },
+     "auto": {
+      "m": 2873,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1263879947",
+   "name": "Premier Inn",
+   "typ": "Hotel",
+   "lat": 48.809781,
+   "lon": 9.221502,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/de/de/hotels/deutschland/baden-wuerttemberg/stuttgart/stuttgart-bad-cannstatt.html",
+   "adresse": "Teinacher Straße 20, 70372 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1838,
+     "fuss": {
+      "m": 2252,
+      "min": 28
+     },
+     "auto": {
+      "m": 2695,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w118394742",
+   "name": "Elha Hotel",
+   "typ": "Hotel",
+   "lat": 48.778342,
+   "lon": 9.232436,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.elhahotel.de",
+   "adresse": "Ulmer Straße 216, 70327 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1749,
+     "fuss": {
+      "m": 2275,
+      "min": 30
+     },
+     "auto": {
+      "m": 2560,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w47120891",
+   "name": "Krehl's Linde",
+   "typ": "Hotel",
+   "lat": 48.806722,
+   "lon": 9.231874,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://krehl-gastronomie.de/",
+   "adresse": "Obere Waiblinger Straße 113, 70374 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1510,
+     "fuss": {
+      "m": 2442,
+      "min": 32
+     },
+     "auto": {
+      "m": 2351,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w99917897",
+   "name": "Hotel Astoria am Urachplatz",
+   "typ": "Hotel",
+   "lat": 48.786056,
+   "lon": 9.200226,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-astoria-urachplatz.de",
+   "adresse": "Rotenbergstraße 16, 70190 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2105,
+     "fuss": {
+      "m": 2466,
+      "min": 32
+     },
+     "auto": {
+      "m": 2675,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6116407604",
+   "name": "Aparthotel Cosy",
+   "typ": "Hotel",
+   "lat": 48.792577,
+   "lon": 9.2016,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.aparthotel-cosy.com/",
+   "adresse": "Neckarstraße 216, 70190 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1834,
+     "fuss": {
+      "m": 2656,
+      "min": 35
+     },
+     "auto": {
+      "m": 2597,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1773676367",
+   "name": "Stern",
+   "typ": "Hotel",
+   "lat": 48.793197,
+   "lon": 9.201859,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Neckarstraße 215A, 70190 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1812,
+     "fuss": {
+      "m": 2686,
+      "min": 36
+     },
+     "auto": {
+      "m": 2981,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3980132475",
+   "name": "Wohnheim am Viadukt",
+   "typ": "Hostel",
+   "lat": 48.812376,
+   "lon": 9.22688,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.monteurzimmer-stuttgart.de/raaf-wohnheime-70372-stuttgart.html",
+   "adresse": "Sichelstraße 33, 70372 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2089,
+     "fuss": {
+      "m": 2713,
+      "min": 34
+     },
+     "auto": {
+      "m": 3060,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1773676357",
+   "name": "Hotel Köhler",
+   "typ": "Hotel",
+   "lat": 48.792923,
+   "lon": 9.201437,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-koehler.com/",
+   "adresse": "Neckarstraße 209, 70190 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1844,
+     "fuss": {
+      "m": 2725,
+      "min": 36
+     },
+     "auto": {
+      "m": 2937,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w542697882",
+   "name": "Internationales Studierendenhotel",
+   "typ": "Hotel",
+   "lat": 48.790331,
+   "lon": 9.197971,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.studierendenhotel-stuttgart.de/",
+   "adresse": "Neckarstraße 172, 70190 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2127,
+     "fuss": {
+      "m": 2796,
+      "min": 37
+     },
+     "auto": {
+      "m": 2963,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w121252949",
+   "name": "Bavaria Hotel Münchner Hof",
+   "typ": "Hotel",
+   "lat": 48.790275,
+   "lon": 9.197595,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-muenchnerhof.com/",
+   "adresse": "Neckarstraße 170, 70190 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2155,
+     "fuss": {
+      "m": 2822,
+      "min": 37
+     },
+     "auto": {
+      "m": 2988,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1072310135",
+   "name": "Hotel Adler",
+   "typ": "Hotel",
+   "lat": 48.780601,
+   "lon": 9.253495,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.adler-ut.de/home.html",
+   "adresse": "Großglocknerstraße 25, 70327 Stuttgart",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:34Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2444,
+     "fuss": {
+      "m": 3075,
+      "min": 36
+     },
+     "auto": {
+      "m": 3311,
+      "min": 6
+     }
+    }
+   ]
+  }
+ ]
+}

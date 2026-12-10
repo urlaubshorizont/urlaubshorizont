@@ -812,7 +812,16 @@ def baue_finder(o, alle):
              "naechstes": h0["name"], "naechstes_weg": weg_kurz(bester_weg(h0, verkehr), verkehr),
              "in_reichweite": n_reich, "reichweite_min": reich_min,
              "terminals": " und ".join(", ".join(pts[i]["name"] for i in gef).rsplit(", ", 1))}
-    intro = "".join(f"<p>{E(t.format(**werte))}</p>" for t in texte.INTRO[a["nische"]])
+    def zahl_satz(t):
+        # „0 Unterkünfte liegen“ und „1 Unterkünfte liegen“ grammatisch glätten
+        if n_reich == 0:
+            t = t.replace("0 Unterkünfte liegen", "Keine Unterkunft liegt").replace("0 Unterkünfte sind", "Keine Unterkunft ist")
+            t = t.replace("0 davon sind", "Keine davon ist")
+        elif n_reich == 1:
+            t = t.replace("1 Unterkünfte liegen", "Eine Unterkunft liegt").replace("1 Unterkünfte sind", "Eine Unterkunft ist")
+            t = t.replace("1 davon sind", "Eine davon ist")
+        return t
+    intro = "".join(f"<p>{E(zahl_satz(t.format(**werte)))}</p>" for t in texte.INTRO[a["nische"]])
 
     # Tabelle
     kopf_wege = "".join(f'<th scope="col">{"Weg" if len(gef) == 1 else E(pts[i]["name"])}</th>' for i in gef)

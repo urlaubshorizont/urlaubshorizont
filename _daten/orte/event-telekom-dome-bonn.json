@@ -1,0 +1,274 @@
+{
+ "anker": {
+  "id": "telekom-dome-bonn",
+  "nische": "event",
+  "name": "Telekom Dome",
+  "ort": "Bonn"
+ },
+ "punkte": [
+  {
+   "name": "Telekom Dome",
+   "osm": "nwr[\"name\"=\"Telekom Dome\"]",
+   "lat": 50.7051,
+   "lon": 7.0604,
+   "gefunden": true,
+   "lat_osm": 50.705162,
+   "lon_osm": 7.06034,
+   "ziele": [
+    [
+     50.705162,
+     7.06034
+    ]
+   ],
+   "osm_id": "w1273941076",
+   "osm_name": "Telekom Dome",
+   "abweichung_m": 8
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T20:54Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n6199623712",
+   "name": "Platzhirsch",
+   "typ": "Hotel",
+   "lat": 50.713778,
+   "lon": 7.045941,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.platzhirschhotel.de/",
+   "adresse": "Rochusstraße 235, 53123 Bonn",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:54Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1395,
+     "fuss": {
+      "m": 1889,
+      "min": 25
+     },
+     "auto": {
+      "m": 1927,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w170191309",
+   "name": "Hotel Alexander",
+   "typ": "Hotel",
+   "lat": 50.714412,
+   "lon": 7.046569,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.alexander-bonn.de/hotel.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:54Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1414,
+     "fuss": {
+      "m": 1954,
+      "min": 26
+     },
+     "auto": {
+      "m": 2783,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6199623711",
+   "name": "Hotel Garni Kluth",
+   "typ": "Hotel",
+   "lat": 50.714253,
+   "lon": 7.047153,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-kluth.de/",
+   "adresse": "Rochusstraße 221, 53123 Bonn",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:54Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1373,
+     "fuss": {
+      "m": 1958,
+      "min": 26
+     },
+     "auto": {
+      "m": 2796,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w164757367",
+   "name": "Hotel Nettekoven",
+   "typ": "Hotel",
+   "lat": 50.714022,
+   "lon": 7.041689,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-nettekoven.de/",
+   "adresse": "Rochusstraße 301, 53123 Bonn",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:54Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1642,
+     "fuss": {
+      "m": 2254,
+      "min": 30
+     },
+     "auto": {
+      "m": 2782,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w170276307",
+   "name": "Butscheit's",
+   "typ": "Pension",
+   "lat": 50.694469,
+   "lon": 7.070899,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Hubertusstraße 1, 53125 Bonn",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:54Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1402,
+     "fuss": {
+      "m": 2363,
+      "min": 31
+     },
+     "auto": {
+      "m": 2562,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w174428951",
+   "name": "home2share",
+   "typ": "Hotel",
+   "lat": 50.72588,
+   "lon": 7.069337,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Schmittenpfädchen 5, 53121 Bonn",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:54Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2389,
+     "fuss": {
+      "m": 3257,
+      "min": 43
+     },
+     "auto": {
+      "m": 3949,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w48265498",
+   "name": "DJH Jugendherberge Bonn",
+   "typ": "Hostel",
+   "lat": 50.69952,
+   "lon": 7.091537,
+   "sterne": null,
+   "marke": "Deutsches Jugendherbergswerk",
+   "website": "https://bonn.jugendherberge.de",
+   "adresse": "Haager Weg 42, 53127 Bonn",
+   "zimmer": "91",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:54Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2285,
+     "fuss": {
+      "m": 3736,
+      "min": 50
+     },
+     "auto": {
+      "m": 6577,
+      "min": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w165201031",
+   "name": "V Hotel",
+   "typ": "Hotel",
+   "lat": 50.69866,
+   "lon": 7.092032,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.v-hotel.de/",
+   "adresse": "Haager Weg 44, 53127 Bonn",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:54Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2346,
+     "fuss": {
+      "m": 4061,
+      "min": 54
+     },
+     "auto": {
+      "m": 6429,
+      "min": 11
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4988 @@
+{
+ "anker": {
+  "id": "messe-frankfurt",
+  "nische": "event",
+  "name": "Messe Frankfurt",
+  "ort": "Frankfurt am Main"
+ },
+ "punkte": [
+  {
+   "name": "Messe Frankfurt",
+   "osm": "nwr[\"name\"~\"Messe Frankfurt\",i]",
+   "lat": 50.1117,
+   "lon": 8.6475,
+   "gefunden": true,
+   "lat_osm": 50.111592,
+   "lon_osm": 8.644569,
+   "ziele": [
+    [
+     50.112507,
+     8.650459
+    ],
+    [
+     50.112477,
+     8.650194
+    ]
+   ],
+   "osm_id": "w244749317",
+   "osm_name": "Messe Frankfurt",
+   "abweichung_m": 209
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T18:56Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w1393593022",
+   "name": "Maritim Hotel Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.112851,
+   "lon": 8.649218,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.maritim.de/de/hotels/deutschland/hotel-frankfurt/unser-hotel",
+   "adresse": "Theodor-Heuss-Allee 3, 60486 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 81,
+     "fuss": {
+      "m": 133,
+      "min": 2
+     },
+     "auto": {
+      "m": 115,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n132581485",
+   "name": "Frankfurt Marriott Hotel",
+   "typ": "Hotel",
+   "lat": 50.114419,
+   "lon": 8.650532,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.marriott.de/hotels/travel/fradt-frankfurt-marriott-hotel/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 213,
+     "fuss": {
+      "m": 266,
+      "min": 4
+     },
+     "auto": {
+      "m": 1205,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9963071123",
+   "name": "Aparthotel Adagio Frankfurt City Messe",
+   "typ": "Hotel",
+   "lat": 50.114583,
+   "lon": 8.650057,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.adagio-city.com/de/hotel-9939-aparthotel-adagio-frankfurt-city-messe/index.shtml",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 233,
+     "fuss": {
+      "m": 304,
+      "min": 4
+     },
+     "auto": {
+      "m": 1167,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10891402892",
+   "name": "Premier Inn Frankfurt Westend",
+   "typ": "Hotel",
+   "lat": 50.114819,
+   "lon": 8.64964,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/de/de/hotels/deutschland/hessen/frankfurt/frankfurt-westend.html",
+   "adresse": "Hamburger Allee 12, 60486 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 263,
+     "fuss": {
+      "m": 352,
+      "min": 5
+     },
+     "auto": {
+      "m": 1127,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10225815387",
+   "name": "Villa Hotel Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.115345,
+   "lon": 8.64888,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.villa-hotel-frankfurt.de/",
+   "adresse": "Emil-Sulzbach-Straße 14-16, 60486 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 332,
+     "fuss": {
+      "m": 442,
+      "min": 6
+     },
+     "auto": {
+      "m": 952,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6432469186",
+   "name": "Hotel Meliã Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.11618,
+   "lon": 8.65147,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.melia.com/de/hotels/deutschland/frankfurt/melia-frankfurt-city/index.htm",
+   "adresse": "Senckenberganlage 13, 60325 Frankfurt am Main",
+   "zimmer": "430",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 415,
+     "fuss": {
+      "m": 557,
+      "min": 7
+     },
+     "auto": {
+      "m": 1335,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n632792271",
+   "name": "Hotel an der Messe",
+   "typ": "Hotel",
+   "lat": 50.115694,
+   "lon": 8.653313,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotel-an-der-messe.de/",
+   "adresse": "Westendstraße 104, 60325 Frankfurt am Main",
+   "zimmer": "45",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 409,
+     "fuss": {
+      "m": 573,
+      "min": 8
+     },
+     "auto": {
+      "m": 1310,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13991897547",
+   "name": "TAJ Hessischer Hof",
+   "typ": "Hotel",
+   "lat": 50.112372,
+   "lon": 8.655921,
+   "sterne": null,
+   "marke": "Taj",
+   "website": "https://www.taj-hessischer-hof.com/",
+   "adresse": "Friedrich-Ebert-Anlage 40, 60325 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 390,
+     "fuss": {
+      "m": 586,
+      "min": 6
+     },
+     "auto": {
+      "m": 1473,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1876322958",
+   "name": "NH Frankfurt Messe",
+   "typ": "Hotel",
+   "lat": 50.112269,
+   "lon": 8.656213,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.nh-hotels.de/hotel/nh-frankfurt-messe",
+   "adresse": "Friedrich-Ebert-Anlage 38, 60325 Frankfurt am Main",
+   "zimmer": "65",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 411,
+     "fuss": {
+      "m": 615,
+      "min": 6
+     },
+     "auto": {
+      "m": 1495,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12012116004",
+   "name": "Hotel Garni Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.1166,
+   "lon": 8.648084,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelgarnifrankfurt.com",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 483,
+     "fuss": {
+      "m": 618,
+      "min": 8
+     },
+     "auto": {
+      "m": 1113,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10009222035",
+   "name": "nhow Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.110247,
+   "lon": 8.653659,
+   "sterne": null,
+   "marke": "nhow",
+   "website": "https://www.nhow-hotels.com/de/nhow-frankfurt/",
+   "adresse": null,
+   "zimmer": "375",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 339,
+     "fuss": {
+      "m": 694,
+      "min": 9
+     },
+     "auto": {
+      "m": 2004,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w375714705",
+   "name": "Adina Apartment Hotel Frankfurt Westend",
+   "typ": "Hotel",
+   "lat": 50.109107,
+   "lon": 8.654411,
+   "sterne": null,
+   "marke": "Adina Hotels",
+   "website": "https://www.adinahotels.com/de/hotel/frankfurt-westend/",
+   "adresse": "Osloer Straße 3, 60327 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 472,
+     "fuss": {
+      "m": 802,
+      "min": 11
+     },
+     "auto": {
+      "m": 2232,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n619213912",
+   "name": "Art-Hotel Robert Mayer",
+   "typ": "Hotel",
+   "lat": 50.117565,
+   "lon": 8.645044,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 674,
+     "fuss": {
+      "m": 811,
+      "min": 11
+     },
+     "auto": {
+      "m": 1092,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12049627369",
+   "name": "Trip Inn Messe Westend",
+   "typ": "Hotel",
+   "lat": 50.115028,
+   "lon": 8.656309,
+   "sterne": null,
+   "marke": null,
+   "website": "https://tripinn-hotels.com/messe-hotel/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 503,
+     "fuss": {
+      "m": 820,
+      "min": 11
+     },
+     "auto": {
+      "m": 1556,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1874139965",
+   "name": "Fair Hotel Villa Diana",
+   "typ": "Hotel",
+   "lat": 50.115251,
+   "lon": 8.657259,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://villadianafrankfurt.de/",
+   "adresse": null,
+   "zimmer": "26",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 573,
+     "fuss": {
+      "m": 862,
+      "min": 11
+     },
+     "auto": {
+      "m": 1596,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n715551523",
+   "name": "Hotel Gölz",
+   "typ": "Hotel",
+   "lat": 50.116715,
+   "lon": 8.656446,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-goelz.de/",
+   "adresse": null,
+   "zimmer": "12",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 633,
+     "fuss": {
+      "m": 884,
+      "min": 12
+     },
+     "auto": {
+      "m": 1650,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n715551539",
+   "name": "Hotel Beethoven",
+   "typ": "Hotel",
+   "lat": 50.116824,
+   "lon": 8.656453,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 643,
+     "fuss": {
+      "m": 897,
+      "min": 12
+     },
+     "auto": {
+      "m": 1662,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n411722101",
+   "name": "Hotel West an der Bockenheimer Warte",
+   "typ": "Hotel",
+   "lat": 50.119703,
+   "lon": 8.649866,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotelwest.de/",
+   "adresse": "Gräfstraße 81, 60486 Frankfurt am Main",
+   "zimmer": "13",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 801,
+     "fuss": {
+      "m": 931,
+      "min": 12
+     },
+     "auto": {
+      "m": 1440,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1163663056",
+   "name": "President Hotel",
+   "typ": "Hotel",
+   "lat": 50.108713,
+   "lon": 8.657629,
+   "sterne": null,
+   "marke": null,
+   "website": "http://frankfurt-cityhotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 663,
+     "fuss": {
+      "m": 952,
+      "min": 13
+     },
+     "auto": {
+      "m": 1944,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10857181660",
+   "name": "NH Collection Frankfurt Spin Tower",
+   "typ": "Hotel",
+   "lat": 50.107662,
+   "lon": 8.65512,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.nh-hotels.de/hotel/nh-collection-frankfurt-spin-tower",
+   "adresse": null,
+   "zimmer": "414",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 633,
+     "fuss": {
+      "m": 964,
+      "min": 13
+     },
+     "auto": {
+      "m": 2307,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8079080131",
+   "name": "Skyline Hotel",
+   "typ": "Hotel",
+   "lat": 50.108636,
+   "lon": 8.655855,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.skylinehotel.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 577,
+     "fuss": {
+      "m": 964,
+      "min": 13
+     },
+     "auto": {
+      "m": 1944,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r15896692",
+   "name": "Novotel",
+   "typ": "Hotel",
+   "lat": 50.115872,
+   "lon": 8.642155,
+   "sterne": null,
+   "marke": "Novotel",
+   "website": "http://www.novotel.com/gb/hotel-1049-novotel-frankfurt-city/index.shtml",
+   "adresse": "Lise-Meitner-Straße 2, 60486 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 686,
+     "fuss": {
+      "m": 967,
+      "min": 13
+     },
+     "auto": {
+      "m": 1251,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3121873655",
+   "name": "B&B Hotel Frankfurt Hbf",
+   "typ": "Hotel",
+   "lat": 50.109335,
+   "lon": 8.659605,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/frankfurt-hbf",
+   "adresse": null,
+   "zimmer": "164",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 741,
+     "fuss": {
+      "m": 976,
+      "min": 13
+     },
+     "auto": {
+      "m": 2111,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11215809514",
+   "name": "Düsseldorfer hof",
+   "typ": "Hotel",
+   "lat": 50.109131,
+   "lon": 8.660568,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Düsseldorfer Straße 19",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 813,
+     "fuss": {
+      "m": 1000,
+      "min": 13
+     },
+     "auto": {
+      "m": 2920,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w100657358",
+   "name": "Hotel Lumière",
+   "typ": "Hotel",
+   "lat": 50.108989,
+   "lon": 8.660411,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 810,
+     "fuss": {
+      "m": 1005,
+      "min": 13
+     },
+     "auto": {
+      "m": 2965,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13676740177",
+   "name": "Citadines City Centre Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.108284,
+   "lon": 8.652012,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.discoverasr.com/en/citadines/germany/citadines-city-centre-frankfurt",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 482,
+     "fuss": {
+      "m": 1021,
+      "min": 14
+     },
+     "auto": {
+      "m": 1707,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1163662866",
+   "name": "Fair Hotel Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.108083,
+   "lon": 8.656544,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 656,
+     "fuss": {
+      "m": 1033,
+      "min": 14
+     },
+     "auto": {
+      "m": 2052,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10890978386",
+   "name": "Premier Inn Frankfurt City Europaviertel",
+   "typ": "Hotel",
+   "lat": 50.10822,
+   "lon": 8.658069,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 722,
+     "fuss": {
+      "m": 1033,
+      "min": 14
+     },
+     "auto": {
+      "m": 2513,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9927438715",
+   "name": "Motel One Frankfurt-Messe",
+   "typ": "Hotel",
+   "lat": 50.108486,
+   "lon": 8.651063,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/frankfurt/hotel-frankfurt-messe/",
+   "adresse": "Europa-Allee 25",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 448,
+     "fuss": {
+      "m": 1040,
+      "min": 14
+     },
+     "auto": {
+      "m": 1710,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w53752139",
+   "name": "LyvInn",
+   "typ": "Hotel",
+   "lat": 50.108927,
+   "lon": 8.643878,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lyvinn.com/our-hotels/frankfurt-messe/",
+   "adresse": "Europa-Allee 64, 60327 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 599,
+     "fuss": {
+      "m": 1063,
+      "min": 14
+     },
+     "auto": {
+      "m": 1044,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2193241757",
+   "name": "The Corner Hostel",
+   "typ": "Hostel",
+   "lat": 50.109415,
+   "lon": 8.661298,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 846,
+     "fuss": {
+      "m": 1068,
+      "min": 14
+     },
+     "auto": {
+      "m": 1981,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2069315514",
+   "name": "Bliss Hotel",
+   "typ": "Hotel",
+   "lat": 50.108822,
+   "lon": 8.659538,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelbliss-frankfurt.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 766,
+     "fuss": {
+      "m": 1071,
+      "min": 14
+     },
+     "auto": {
+      "m": 2632,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w100657484",
+   "name": "Mercure Hotel Frankfurt City Messe",
+   "typ": "Hotel",
+   "lat": 50.109231,
+   "lon": 8.661554,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": "http://www.mercure.com/de/hotel-9224-mercure-hotel-frankfurt-city-messe/index.shtml",
+   "adresse": "Düsseldorfer Straße 20, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 871,
+     "fuss": {
+      "m": 1080,
+      "min": 14
+     },
+     "auto": {
+      "m": 2008,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w100657368",
+   "name": "Bristol Hotel",
+   "typ": "Hotel",
+   "lat": 50.107775,
+   "lon": 8.658553,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ludwigstraße 15, 60327 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 781,
+     "fuss": {
+      "m": 1088,
+      "min": 14
+     },
+     "auto": {
+      "m": 2418,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w30652477",
+   "name": "Mercure Hotel & Residenz Frankfurt Messe",
+   "typ": "Hotel",
+   "lat": 50.116624,
+   "lon": 8.639184,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": "https://all.accor.com/hotel/1204/index.de.shtml",
+   "adresse": "Voltastraße 29, 60486 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 910,
+     "fuss": {
+      "m": 1101,
+      "min": 15
+     },
+     "auto": {
+      "m": 1367,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9881748681",
+   "name": "Hotel Topas",
+   "typ": "Hotel",
+   "lat": 50.107929,
+   "lon": 8.65919,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hoteltopas.de/",
+   "adresse": null,
+   "zimmer": "33",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 804,
+     "fuss": {
+      "m": 1113,
+      "min": 15
+     },
+     "auto": {
+      "m": 2427,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3711601485",
+   "name": "Capri by Fraser",
+   "typ": "Hotel",
+   "lat": 50.109001,
+   "lon": 8.648618,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.frasershospitality.com/de/germany/frankfurt/capri-by-fraser-frankfurt/",
+   "adresse": "Europa-Allee 42, 60327 Frankfurt am Main",
+   "zimmer": "153",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 403,
+     "fuss": {
+      "m": 1121,
+      "min": 15
+     },
+     "auto": {
+      "m": 1397,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9881796270",
+   "name": "The Pure",
+   "typ": "Hotel",
+   "lat": 50.108015,
+   "lon": 8.659405,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.the-pure.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 810,
+     "fuss": {
+      "m": 1131,
+      "min": 15
+     },
+     "auto": {
+      "m": 2445,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w100657459",
+   "name": "Hotel Columbus",
+   "typ": "Hotel",
+   "lat": 50.108274,
+   "lon": 8.660041,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ottostraße 13, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 830,
+     "fuss": {
+      "m": 1137,
+      "min": 15
+     },
+     "auto": {
+      "m": 2534,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13159848369",
+   "name": "Fleming's Hotel",
+   "typ": "Hotel",
+   "lat": 50.108519,
+   "lon": 8.660817,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 862,
+     "fuss": {
+      "m": 1157,
+      "min": 15
+     },
+     "auto": {
+      "m": 2561,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2752160185",
+   "name": "Manhattan Hotel",
+   "typ": "Hotel",
+   "lat": 50.108786,
+   "lon": 8.662538,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.manhattan-hotel.com/de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 956,
+     "fuss": {
+      "m": 1166,
+      "min": 15
+     },
+     "auto": {
+      "m": 2094,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n564130995",
+   "name": "Attaché",
+   "typ": "Hotel",
+   "lat": 50.10771,
+   "lon": 8.651012,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kölner Straße 10",
+   "zimmer": "41",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 533,
+     "fuss": {
+      "m": 1179,
+      "min": 16
+     },
+     "auto": {
+      "m": 1938,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w174457203",
+   "name": "Hotel Adler",
+   "typ": "Hotel",
+   "lat": 50.109007,
+   "lon": 8.662868,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-adler-frankfurt.de",
+   "adresse": "Niddastraße 65, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 967,
+     "fuss": {
+      "m": 1191,
+      "min": 16
+     },
+     "auto": {
+      "m": 2358,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4353371024",
+   "name": "Premier Inn",
+   "typ": "Hotel",
+   "lat": 50.10904,
+   "lon": 8.647666,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/gb/en/hotels/germany/hesse/frankfurt/frankfurt-messe.html",
+   "adresse": "Europa-Allee 44, 60327 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 423,
+     "fuss": {
+      "m": 1197,
+      "min": 16
+     },
+     "auto": {
+      "m": 1330,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w100657366",
+   "name": "Hamburger Hof",
+   "typ": "Hotel",
+   "lat": 50.107856,
+   "lon": 8.660945,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://hamburgerhof.com/",
+   "adresse": "Poststraße 10,12, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 909,
+     "fuss": {
+      "m": 1200,
+      "min": 16
+     },
+     "auto": {
+      "m": 2570,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5739398394",
+   "name": "SAKS Urban Design Hotel Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.117979,
+   "lon": 8.658858,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.saksfrankfurt.com/",
+   "adresse": null,
+   "zimmer": "39",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 854,
+     "fuss": {
+      "m": 1204,
+      "min": 16
+     },
+     "auto": {
+      "m": 1929,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6933070777",
+   "name": "the niu Charly",
+   "typ": "Hotel",
+   "lat": 50.109293,
+   "lon": 8.662858,
+   "sterne": null,
+   "marke": "the niu",
+   "website": "http://the.niu.de/charly",
+   "adresse": "Niddastraße 60-62",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 954,
+     "fuss": {
+      "m": 1206,
+      "min": 16
+     },
+     "auto": {
+      "m": 2343,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9505997227",
+   "name": "Hotel Bova",
+   "typ": "Hotel",
+   "lat": 50.107758,
+   "lon": 8.660546,
+   "sterne": null,
+   "marke": null,
+   "website": "http://frankfurt-cityhotel.com/hotel-bova/",
+   "adresse": null,
+   "zimmer": "21",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 892,
+     "fuss": {
+      "m": 1208,
+      "min": 16
+     },
+     "auto": {
+      "m": 2564,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w86544656",
+   "name": "DORMERO Hotel",
+   "typ": "Hotel",
+   "lat": 50.108038,
+   "lon": 8.64412,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.dormero.de/hotel-frankfurt-messe/",
+   "adresse": "Lissabonner Straße 2, 60327 Frankfurt am Main",
+   "zimmer": "148",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 657,
+     "fuss": {
+      "m": 1209,
+      "min": 16
+     },
+     "auto": {
+      "m": 2337,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9505997228",
+   "name": "Hotel Cristall",
+   "typ": "Hotel",
+   "lat": 50.107659,
+   "lon": 8.660639,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelcristall.com/",
+   "adresse": null,
+   "zimmer": "30",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 904,
+     "fuss": {
+      "m": 1221,
+      "min": 16
+     },
+     "auto": {
+      "m": 2577,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n643498475",
+   "name": "25hours",
+   "typ": "Hotel",
+   "lat": 50.109393,
+   "lon": 8.663113,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Niddastraße 58, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 967,
+     "fuss": {
+      "m": 1227,
+      "min": 16
+     },
+     "auto": {
+      "m": 2322,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w85421992",
+   "name": "The Cloud One Frankfurt-Metropolitan",
+   "typ": "Hotel",
+   "lat": 50.108203,
+   "lon": 8.661673,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.the-cloud-one.com/de/hotels/frankfurt/hotel-frankfurt-metropolitan",
+   "adresse": "Poststraße 6, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 932,
+     "fuss": {
+      "m": 1229,
+      "min": 16
+     },
+     "auto": {
+      "m": 2667,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3747865322",
+   "name": "Hampton by Hilton Frankfurt City Centre Messe",
+   "typ": "Hotel",
+   "lat": 50.108939,
+   "lon": 8.647067,
+   "sterne": 3.0,
+   "marke": "Hampton",
+   "website": "https://www.hilton.com/en/hotels/fracchx-hampton-frankfurt-city-centre-messe/",
+   "adresse": "Europa-Allee 46, 60327 Frankfurt am Main",
+   "zimmer": "158",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 452,
+     "fuss": {
+      "m": 1233,
+      "min": 16
+     },
+     "auto": {
+      "m": 1286,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13915242758",
+   "name": "ATLANTIC Hotel Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.108972,
+   "lon": 8.642309,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.atlantic-hotels.de/hotel-frankfurt-main/",
+   "adresse": "Europa-Allee 68",
+   "zimmer": "373",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 684,
+     "fuss": {
+      "m": 1234,
+      "min": 16
+     },
+     "auto": {
+      "m": 2020,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n897440694",
+   "name": "Hotel Villa Florentina",
+   "typ": "Hotel",
+   "lat": 50.112305,
+   "lon": 8.662003,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelflorentina.de/",
+   "adresse": null,
+   "zimmer": "32",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 823,
+     "fuss": {
+      "m": 1236,
+      "min": 16
+     },
+     "auto": {
+      "m": 2615,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5528467785",
+   "name": "Motel One",
+   "typ": "Hotel",
+   "lat": 50.107926,
+   "lon": 8.661188,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/frankfurt/hotel-frankfurt-hauptbahnhof/",
+   "adresse": "Poststraße 8",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 919,
+     "fuss": {
+      "m": 1238,
+      "min": 16
+     },
+     "auto": {
+      "m": 2616,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w30707393",
+   "name": "Hotel Mercure",
+   "typ": "Hotel",
+   "lat": 50.117272,
+   "lon": 8.638469,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Voltastraße 32, 60486 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 992,
+     "fuss": {
+      "m": 1271,
+      "min": 17
+     },
+     "auto": {
+      "m": 1603,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12422865725",
+   "name": "Gekko House",
+   "typ": "Hotel",
+   "lat": 50.106009,
+   "lon": 8.652858,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 743,
+     "fuss": {
+      "m": 1273,
+      "min": 17
+     },
+     "auto": {
+      "m": 2132,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n443917265",
+   "name": "Hotel Palmenhof",
+   "typ": "Hotel",
+   "lat": 50.119176,
+   "lon": 8.658283,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelpalmenhof.de/",
+   "adresse": "Bockenheimer Landstraße 89-91, 60325 Frankfurt am Main",
+   "zimmer": "45",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 928,
+     "fuss": {
+      "m": 1273,
+      "min": 17
+     },
+     "auto": {
+      "m": 2173,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13476646522",
+   "name": "Backer",
+   "typ": "Pension",
+   "lat": 50.118536,
+   "lon": 8.659826,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 946,
+     "fuss": {
+      "m": 1286,
+      "min": 17
+     },
+     "auto": {
+      "m": 2010,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n643483224",
+   "name": "Carlton",
+   "typ": "Hotel",
+   "lat": 50.109091,
+   "lon": 8.663526,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Karlstraße 11, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1006,
+     "fuss": {
+      "m": 1298,
+      "min": 17
+     },
+     "auto": {
+      "m": 2322,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12122675743",
+   "name": "Gute Stuben",
+   "typ": "Hotel",
+   "lat": 50.107676,
+   "lon": 8.648408,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kölner Straße 42, 60327 Frankfurt am Main",
+   "zimmer": "13",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 549,
+     "fuss": {
+      "m": 1299,
+      "min": 17
+     },
+     "auto": {
+      "m": 1638,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13742867415",
+   "name": "Hotel am Kurfürstenplatz",
+   "typ": "Hotel",
+   "lat": 50.121046,
+   "lon": 8.641559,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1134,
+     "fuss": {
+      "m": 1303,
+      "min": 17
+     },
+     "auto": {
+      "m": 2171,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3223543665",
+   "name": "Concorde",
+   "typ": "Hotel",
+   "lat": 50.109009,
+   "lon": 8.663453,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelconcorde.de/",
+   "adresse": "Karlstraße 9, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1005,
+     "fuss": {
+      "m": 1304,
+      "min": 17
+     },
+     "auto": {
+      "m": 2332,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n554155972",
+   "name": "The Domicil Hotel",
+   "typ": "Hotel",
+   "lat": 50.110092,
+   "lon": 8.664073,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-domicil-frankfurt.de/",
+   "adresse": null,
+   "zimmer": "67",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1007,
+     "fuss": {
+      "m": 1309,
+      "min": 17
+     },
+     "auto": {
+      "m": 2216,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12926394750",
+   "name": "Mooncity Hotels",
+   "typ": "Hotel",
+   "lat": 50.106038,
+   "lon": 8.651311,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 720,
+     "fuss": {
+      "m": 1330,
+      "min": 17
+     },
+     "auto": {
+      "m": 2511,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6049605301",
+   "name": "Hotel mosel",
+   "typ": "Hotel",
+   "lat": 50.109557,
+   "lon": 8.664781,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1073,
+     "fuss": {
+      "m": 1370,
+      "min": 18
+     },
+     "auto": {
+      "m": 2455,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w318115668",
+   "name": "Hotel Frankfurt Messe",
+   "typ": "Hotel",
+   "lat": 50.118358,
+   "lon": 8.639912,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hotelfrankfurtmesse.de/",
+   "adresse": "Kreuznacher Straße 47, 60486 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 982,
+     "fuss": {
+      "m": 1379,
+      "min": 18
+     },
+     "auto": {
+      "m": 1470,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3228803262",
+   "name": "Scope Hotel City Stay Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.109849,
+   "lon": 8.665095,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.scope-hotels.de/hotels/hotel-city-stay/",
+   "adresse": "Niddastraße 45, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1085,
+     "fuss": {
+      "m": 1389,
+      "min": 18
+     },
+     "auto": {
+      "m": 2537,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4937901184",
+   "name": "Grand Hotel Downtown",
+   "typ": "Hotel",
+   "lat": 50.108764,
+   "lon": 8.665228,
+   "sterne": null,
+   "marke": null,
+   "website": "https://clarion-collection-frankfurt.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1132,
+     "fuss": {
+      "m": 1398,
+      "min": 18
+     },
+     "auto": {
+      "m": 2327,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w60598378",
+   "name": "Holiday Inn Frankfurt - Alte Oper",
+   "typ": "Hotel",
+   "lat": 50.111038,
+   "lon": 8.665612,
+   "sterne": null,
+   "marke": "Holiday Inn",
+   "website": "https://www.ihg.com/holidayinn/hotels/gb/en/frankfurt-am-main/fraao/hoteldetail",
+   "adresse": "Mainzer Landstraße 27-31, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1093,
+     "fuss": {
+      "m": 1428,
+      "min": 19
+     },
+     "auto": {
+      "m": 3127,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w157460719",
+   "name": "Five Elements Hostel",
+   "typ": "Hostel",
+   "lat": 50.109089,
+   "lon": 8.665472,
+   "sterne": null,
+   "marke": null,
+   "website": "https://5elementshostel.de/",
+   "adresse": "Moselstraße 40, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1136,
+     "fuss": {
+      "m": 1442,
+      "min": 19
+     },
+     "auto": {
+      "m": 2384,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n616762390",
+   "name": "Frankfurt Hostel",
+   "typ": "Hostel",
+   "lat": 50.107845,
+   "lon": 8.665546,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.frankfurt-hostel.com",
+   "adresse": "Kaiserstraße 74, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1194,
+     "fuss": {
+      "m": 1450,
+      "min": 19
+     },
+     "auto": {
+      "m": 2317,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w174307579",
+   "name": "City Hotel West",
+   "typ": "Hotel",
+   "lat": 50.108426,
+   "lon": 8.665729,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.cityhotelwest.com/",
+   "adresse": "Moselstraße 35, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1180,
+     "fuss": {
+      "m": 1454,
+      "min": 19
+     },
+     "auto": {
+      "m": 2385,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w48921224",
+   "name": "Hotel Rossija",
+   "typ": "Hotel",
+   "lat": 50.109445,
+   "lon": 8.665546,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelrossija.de",
+   "adresse": "Moselstraße 46-48, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1128,
+     "fuss": {
+      "m": 1456,
+      "min": 19
+     },
+     "auto": {
+      "m": 2609,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w157460722",
+   "name": "Hotel Angel",
+   "typ": "Hotel",
+   "lat": 50.108641,
+   "lon": 8.666047,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Moselstraße 34, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1192,
+     "fuss": {
+      "m": 1459,
+      "min": 19
+     },
+     "auto": {
+      "m": 2382,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w174303243",
+   "name": "Hotel Crown",
+   "typ": "Hotel",
+   "lat": 50.108442,
+   "lon": 8.666339,
+   "sterne": null,
+   "marke": null,
+   "website": "http://crown.hotelefrankfurt.net/",
+   "adresse": "Moselstraße 30, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1219,
+     "fuss": {
+      "m": 1490,
+      "min": 20
+     },
+     "auto": {
+      "m": 2412,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1451326555",
+   "name": "Leonardo Hotel Frankfurt City Center",
+   "typ": "Hotel",
+   "lat": 50.106541,
+   "lon": 8.666045,
+   "sterne": null,
+   "marke": "Leonardo Boutique",
+   "website": "https://www.leonardo-hotels.de/frankfurt/leonardo-hotel-frankfurt-city-center",
+   "adresse": "Münchener Straße 59, 60329 Frankfurt am Main",
+   "zimmer": "108",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1294,
+     "fuss": {
+      "m": 1533,
+      "min": 20
+     },
+     "auto": {
+      "m": 2704,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n253746210",
+   "name": "Sophien Hotel",
+   "typ": "Hotel",
+   "lat": 50.123218,
+   "lon": 8.650473,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.sophienhotelfrankfurt.de/",
+   "adresse": null,
+   "zimmer": "36",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1191,
+     "fuss": {
+      "m": 1550,
+      "min": 21
+     },
+     "auto": {
+      "m": 2194,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14059829093",
+   "name": "Hotel Falk",
+   "typ": "Hotel",
+   "lat": 50.123179,
+   "lon": 8.648421,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1196,
+     "fuss": {
+      "m": 1552,
+      "min": 21
+     },
+     "auto": {
+      "m": 2450,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11613224654",
+   "name": "Hotel City Star",
+   "typ": "Hotel",
+   "lat": 50.109038,
+   "lon": 8.667166,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1252,
+     "fuss": {
+      "m": 1572,
+      "min": 21
+     },
+     "auto": {
+      "m": 2691,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n437333731",
+   "name": "Mercure Hotel Kaiserhof Frankfurt City Center",
+   "typ": "Hotel",
+   "lat": 50.108231,
+   "lon": 8.667076,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": null,
+   "adresse": null,
+   "zimmer": "106",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1277,
+     "fuss": {
+      "m": 1572,
+      "min": 21
+     },
+     "auto": {
+      "m": 2508,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w971778845",
+   "name": "Bold Hotel Frankfurt Messe",
+   "typ": "Hotel",
+   "lat": 50.105715,
+   "lon": 8.641035,
+   "sterne": null,
+   "marke": null,
+   "website": "https://bold-hotels.com/de/hotels/bold-frankfurt-messe/kontakt",
+   "adresse": "Idsteiner Straße 15, 60326 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 996,
+     "fuss": {
+      "m": 1626,
+      "min": 21
+     },
+     "auto": {
+      "m": 1577,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n253746209",
+   "name": "Garner",
+   "typ": "Hotel",
+   "lat": 50.123388,
+   "lon": 8.650195,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Sophienstraße 40, 60487 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1210,
+     "fuss": {
+      "m": 1579,
+      "min": 21
+     },
+     "auto": {
+      "m": 2237,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3818746465",
+   "name": "Pensio A&M",
+   "typ": "Pension",
+   "lat": 50.106884,
+   "lon": 8.666574,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1308,
+     "fuss": {
+      "m": 1580,
+      "min": 21
+     },
+     "auto": {
+      "m": 2655,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n315870507",
+   "name": "Münchener Hof",
+   "typ": "Hotel",
+   "lat": 50.107197,
+   "lon": 8.666797,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Münchener Straße 46, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1306,
+     "fuss": {
+      "m": 1587,
+      "min": 21
+     },
+     "auto": {
+      "m": 2628,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n658446087",
+   "name": "Hotel Excelsior",
+   "typ": "Hotel",
+   "lat": 50.105562,
+   "lon": 8.664215,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelexcelsior-frankfurt.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1248,
+     "fuss": {
+      "m": 1591,
+      "min": 21
+     },
+     "auto": {
+      "m": 2589,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n315870505",
+   "name": "Hotel Ocean Pearl",
+   "typ": "Hotel",
+   "lat": 50.107381,
+   "lon": 8.667256,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Moselstraße 23, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1327,
+     "fuss": {
+      "m": 1591,
+      "min": 21
+     },
+     "auto": {
+      "m": 2544,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5474869468",
+   "name": "Hotel Tabitha",
+   "typ": "Hotel",
+   "lat": 50.10909,
+   "lon": 8.667518,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-tabitha.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1274,
+     "fuss": {
+      "m": 1595,
+      "min": 21
+     },
+     "auto": {
+      "m": 2681,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w173992027",
+   "name": "The Frankfurt Hotel",
+   "typ": "Hotel",
+   "lat": 50.1063,
+   "lon": 8.665607,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.the-frankfurt.com",
+   "adresse": "Am Hauptbahnhof 2, 60329 Frankfurt am Main",
+   "zimmer": "88",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1282,
+     "fuss": {
+      "m": 1596,
+      "min": 21
+     },
+     "auto": {
+      "m": 2468,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3818757799",
+   "name": "Hotel Apollo",
+   "typ": "Hotel",
+   "lat": 50.107234,
+   "lon": 8.66694,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1313,
+     "fuss": {
+      "m": 1598,
+      "min": 21
+     },
+     "auto": {
+      "m": 2616,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5474869469",
+   "name": "Hotel garni ELBE",
+   "typ": "Hotel",
+   "lat": 50.109017,
+   "lon": 8.667587,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelelbe.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1282,
+     "fuss": {
+      "m": 1604,
+      "min": 21
+     },
+     "auto": {
+      "m": 2672,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6050977003",
+   "name": "Mk hotel Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.108035,
+   "lon": 8.667772,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1331,
+     "fuss": {
+      "m": 1604,
+      "min": 21
+     },
+     "auto": {
+      "m": 2546,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2752182297",
+   "name": "Townhouse",
+   "typ": "Hotel",
+   "lat": 50.107261,
+   "lon": 8.6671,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1322,
+     "fuss": {
+      "m": 1610,
+      "min": 21
+     },
+     "auto": {
+      "m": 2605,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w53125932",
+   "name": "Hotel Frankfurt Messe Affiliated by Melia",
+   "typ": "Hotel",
+   "lat": 50.115013,
+   "lon": 8.629057,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Braunfelsstraße 17, 60486 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1533,
+     "fuss": {
+      "m": 1888,
+      "min": 25
+     },
+     "auto": {
+      "m": 1612,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n714101816",
+   "name": "Savoy Hotel Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.106117,
+   "lon": 8.665724,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1300,
+     "fuss": {
+      "m": 1618,
+      "min": 21
+     },
+     "auto": {
+      "m": 3010,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n349002904",
+   "name": "Garner IHG",
+   "typ": "Hotel",
+   "lat": 50.105972,
+   "lon": 8.665445,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Baseler Straße 56, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1292,
+     "fuss": {
+      "m": 1625,
+      "min": 22
+     },
+     "auto": {
+      "m": 2504,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n658446088",
+   "name": "Hotel Monopol",
+   "typ": "Hotel",
+   "lat": 50.105377,
+   "lon": 8.663765,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelmonopol-frankfurt.com",
+   "adresse": "Mannheimer Straße 11, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1237,
+     "fuss": {
+      "m": 1630,
+      "min": 22
+     },
+     "auto": {
+      "m": 2627,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4079488772",
+   "name": "Grand Hotel Empire",
+   "typ": "Hotel",
+   "lat": 50.105287,
+   "lon": 8.663526,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1230,
+     "fuss": {
+      "m": 1644,
+      "min": 22
+     },
+     "auto": {
+      "m": 2647,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4408866446",
+   "name": "Hilton Garden Inn Frankfurt City Centre",
+   "typ": "Hotel",
+   "lat": 50.110142,
+   "lon": 8.667808,
+   "sterne": 4.0,
+   "marke": "Hilton Garden Inn",
+   "website": "https://www.hilton.com/en/hotels/fracegi-hilton-garden-inn-frankfurt-city-centre/",
+   "adresse": "Weserstraße 43, 60329 Frankfurt am Main",
+   "zimmer": "167",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1265,
+     "fuss": {
+      "m": 1664,
+      "min": 22
+     },
+     "auto": {
+      "m": 2634,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3279218605",
+   "name": "Ibis Styles Hotel",
+   "typ": "Hotel",
+   "lat": 50.107099,
+   "lon": 8.668179,
+   "sterne": null,
+   "marke": "Ibis Styles",
+   "website": "http://www.ibis.com/de/hotel-7561-ibis-styles-frankfurt-city/index.shtml",
+   "adresse": "Moselstraße 12, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1399,
+     "fuss": {
+      "m": 1669,
+      "min": 22
+     },
+     "auto": {
+      "m": 2611,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w529500875",
+   "name": "IntercityHotel Frankfurt Hauptbahnhof Süd",
+   "typ": "Hotel",
+   "lat": 50.104958,
+   "lon": 8.662839,
+   "sterne": 4.0,
+   "marke": "IntercityHotel",
+   "website": "https://www.intercityhotel.com/hotels/alle-hotels/deutschland/frankfurt/intercityhotel-frankfurt-hauptbahnhof-sued",
+   "adresse": "Mannheimer Straße 21, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1218,
+     "fuss": {
+      "m": 1669,
+      "min": 22
+     },
+     "auto": {
+      "m": 2701,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1193916501",
+   "name": "Colour Hotel",
+   "typ": "Hotel",
+   "lat": 50.10557,
+   "lon": 8.665222,
+   "sterne": null,
+   "marke": null,
+   "website": "https://colourhotel.net/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1305,
+     "fuss": {
+      "m": 1673,
+      "min": 22
+     },
+     "auto": {
+      "m": 2551,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1794347603",
+   "name": "Victoria",
+   "typ": "Hotel",
+   "lat": 50.108139,
+   "lon": 8.668533,
+   "sterne": null,
+   "marke": null,
+   "website": "https://victoriahotel.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1377,
+     "fuss": {
+      "m": 1674,
+      "min": 22
+     },
+     "auto": {
+      "m": 2615,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1193916474",
+   "name": "Le Méridien Parkhotel Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.105818,
+   "lon": 8.666292,
+   "sterne": 5.0,
+   "marke": "Le Méridien",
+   "website": "https://www.marriott.com/hotels/travel/framd-le-meridien-frankfurt/",
+   "adresse": "Wiesenhüttenplatz 38, 60329 Frankfurt am Main",
+   "zimmer": "220",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1352,
+     "fuss": {
+      "m": 1680,
+      "min": 22
+     },
+     "auto": {
+      "m": 2969,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6266422188",
+   "name": "Villa Oriental",
+   "typ": "Hotel",
+   "lat": 50.104658,
+   "lon": 8.664433,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Baseler Straße 21, 60329 Frankfurt am Main",
+   "zimmer": "30",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1325,
+     "fuss": {
+      "m": 1688,
+      "min": 22
+     },
+     "auto": {
+      "m": 2901,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1821595631",
+   "name": "Boutique Kaiser Hotel & Apartments",
+   "typ": "Hotel",
+   "lat": 50.108643,
+   "lon": 8.668729,
+   "sterne": null,
+   "marke": null,
+   "website": "https://boutique-kaiser.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1372,
+     "fuss": {
+      "m": 1698,
+      "min": 22
+     },
+     "auto": {
+      "m": 2634,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1548356387",
+   "name": "A&O Galluswarte",
+   "typ": "Hostel",
+   "lat": 50.104069,
+   "lon": 8.645732,
+   "sterne": null,
+   "marke": "A&O",
+   "website": "https://www.aohostels.com/de/frankfurt",
+   "adresse": "Mainzer Landstraße 226-230, 60327 Frankfurt am Main",
+   "zimmer": "273",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 988,
+     "fuss": {
+      "m": 1700,
+      "min": 22
+     },
+     "auto": {
+      "m": 2082,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n807697867",
+   "name": "Hotel Europa",
+   "typ": "Hotel",
+   "lat": 50.104425,
+   "lon": 8.664393,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hoteleuropa-frankfurt.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1340,
+     "fuss": {
+      "m": 1714,
+      "min": 23
+     },
+     "auto": {
+      "m": 2876,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9183500826",
+   "name": "Hotel Little Paris",
+   "typ": "Hotel",
+   "lat": 50.104592,
+   "lon": 8.663994,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotelparis.de/",
+   "adresse": "Karlsruher Straße 8, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1306,
+     "fuss": {
+      "m": 1726,
+      "min": 23
+     },
+     "auto": {
+      "m": 2761,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13358935602",
+   "name": "Soaltee Westend Hotel",
+   "typ": "Hotel",
+   "lat": 50.103335,
+   "lon": 8.645775,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Mainzer Landstraße 257",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1064,
+     "fuss": {
+      "m": 1742,
+      "min": 23
+     },
+     "auto": {
+      "m": 2297,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9521834088",
+   "name": "The Atrium Hotel",
+   "typ": "Hotel",
+   "lat": 50.108441,
+   "lon": 8.669579,
+   "sterne": null,
+   "marke": null,
+   "website": "https://theatriumhotel.de",
+   "adresse": "Kaiserstraße 51, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1436,
+     "fuss": {
+      "m": 1755,
+      "min": 23
+     },
+     "auto": {
+      "m": 2855,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1788473914",
+   "name": "Pension Alpha",
+   "typ": "Hotel",
+   "lat": 50.104312,
+   "lon": 8.663846,
+   "sterne": null,
+   "marke": null,
+   "website": "http://pension-frankfurt.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1320,
+     "fuss": {
+      "m": 1760,
+      "min": 23
+     },
+     "auto": {
+      "m": 2782,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1983503604",
+   "name": "Ramada Frankfurt City Centre",
+   "typ": "Hotel",
+   "lat": 50.108324,
+   "lon": 8.669676,
+   "sterne": null,
+   "marke": "Ramada",
+   "website": "https://www.ramada-frankfurt.com/",
+   "adresse": "Weserstraße 17, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1447,
+     "fuss": {
+      "m": 1770,
+      "min": 23
+     },
+     "auto": {
+      "m": 2840,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w174140524",
+   "name": "Premier Inn Frankfurt City Centre",
+   "typ": "Hotel",
+   "lat": 50.107067,
+   "lon": 8.669209,
+   "sterne": 3.0,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/gb/en/hotels/germany/hesse/frankfurt/frankfurt-city-centre.html",
+   "adresse": "Elbestraße 5, 60329 Frankfurt am Main",
+   "zimmer": "116",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1468,
+     "fuss": {
+      "m": 1778,
+      "min": 24
+     },
+     "auto": {
+      "m": 2878,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w60598395",
+   "name": "Lume Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 50.109363,
+   "lon": 8.669837,
+   "sterne": null,
+   "marke": "Autograph Collection",
+   "website": "https://lumeboutiquehotel.com/",
+   "adresse": "Neckarstraße 11, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1425,
+     "fuss": {
+      "m": 1783,
+      "min": 24
+     },
+     "auto": {
+      "m": 3114,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1755170510",
+   "name": "Nizza",
+   "typ": "Hotel",
+   "lat": 50.107193,
+   "lon": 8.669597,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelnizza.de/",
+   "adresse": "Elbestraße 10, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1487,
+     "fuss": {
+      "m": 1795,
+      "min": 24
+     },
+     "auto": {
+      "m": 2874,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5361287758",
+   "name": "Vision Apartments",
+   "typ": "Hotel",
+   "lat": 50.105963,
+   "lon": 8.669114,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Gutleutstraße 45, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1516,
+     "fuss": {
+      "m": 1801,
+      "min": 24
+     },
+     "auto": {
+      "m": 2751,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8432456328",
+   "name": "The Place",
+   "typ": "Hotel",
+   "lat": 50.103407,
+   "lon": 8.643934,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1103,
+     "fuss": {
+      "m": 1803,
+      "min": 24
+     },
+     "auto": {
+      "m": 1849,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9900805436",
+   "name": "Toyoko Inn Frankfurt Hauptbahnhof",
+   "typ": "Hotel",
+   "lat": 50.104199,
+   "lon": 8.661996,
+   "sterne": null,
+   "marke": "Toyoko Inn",
+   "website": "https://www.toyoko-inn.com/search/detail/00257",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1237,
+     "fuss": {
+      "m": 1824,
+      "min": 24
+     },
+     "auto": {
+      "m": 2879,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w603767844",
+   "name": "The Flag West M.",
+   "typ": "Hotel",
+   "lat": 50.117584,
+   "lon": 8.665476,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel.the-flag.de/frankfurt/west-m/",
+   "adresse": "Bockenheimer Landstraße 38-40, 60323 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1210,
+     "fuss": {
+      "m": 1829,
+      "min": 24
+     },
+     "auto": {
+      "m": 3380,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n326040630",
+   "name": "Hotel Isha",
+   "typ": "Hotel",
+   "lat": 50.123786,
+   "lon": 8.635094,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelisha.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1655,
+     "fuss": {
+      "m": 1847,
+      "min": 25
+     },
+     "auto": {
+      "m": 2300,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12795916032",
+   "name": "The Square Hotel",
+   "typ": "Hotel",
+   "lat": 50.107903,
+   "lon": 8.670607,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1525,
+     "fuss": {
+      "m": 1852,
+      "min": 25
+     },
+     "auto": {
+      "m": 2802,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9900878726",
+   "name": "Trip Inn Hotel Minerva",
+   "typ": "Hotel",
+   "lat": 50.10387,
+   "lon": 8.662294,
+   "sterne": null,
+   "marke": null,
+   "website": "https://tripinn-hotels.com/minerva/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1279,
+     "fuss": {
+      "m": 1862,
+      "min": 25
+     },
+     "auto": {
+      "m": 2884,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w174290402",
+   "name": "Memphis Hotel",
+   "typ": "Hotel",
+   "lat": 50.10794,
+   "lon": 8.670856,
+   "sterne": null,
+   "marke": null,
+   "website": "https://memphis-hotel.de",
+   "adresse": "Münchener Straße 15, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1541,
+     "fuss": {
+      "m": 1870,
+      "min": 25
+     },
+     "auto": {
+      "m": 2821,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10901867195",
+   "name": "studiomuc Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.102674,
+   "lon": 8.643734,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.studiomuc.de",
+   "adresse": "Kleyerstraße 1, 60326 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1183,
+     "fuss": {
+      "m": 1899,
+      "min": 25
+     },
+     "auto": {
+      "m": 2463,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w85604713",
+   "name": "ROOMERS",
+   "typ": "Hotel",
+   "lat": 50.104551,
+   "lon": 8.666705,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.roomers.eu/",
+   "adresse": "Gutleutstraße 85, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1458,
+     "fuss": {
+      "m": 1920,
+      "min": 25
+     },
+     "auto": {
+      "m": 2822,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13950724305",
+   "name": "Brera Serviced Appartments",
+   "typ": "Hotel",
+   "lat": 50.118717,
+   "lon": 8.629958,
+   "sterne": null,
+   "marke": null,
+   "website": "https://brera.de/serviced-apartments-frankfurt-am-main/",
+   "adresse": "Solmsstraße 56, 60486 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1601,
+     "fuss": {
+      "m": 1928,
+      "min": 26
+     },
+     "auto": {
+      "m": 2154,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10203214040",
+   "name": "Scandic Frankfurt Museumsufer",
+   "typ": "Hotel",
+   "lat": 50.104941,
+   "lon": 8.668095,
+   "sterne": null,
+   "marke": "Scandic Hotels",
+   "website": "https://www.scandichotels.de/hotelsuche/deutschland/frankfurt/scandic-frankfurt-museumsufer",
+   "adresse": null,
+   "zimmer": "293",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1513,
+     "fuss": {
+      "m": 1946,
+      "min": 26
+     },
+     "auto": {
+      "m": 2962,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1777965850",
+   "name": "Apadana",
+   "typ": "Hotel",
+   "lat": 50.102842,
+   "lon": 8.663894,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hotelapadana.de/",
+   "adresse": "Stuttgarter Straße 9, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1440,
+     "fuss": {
+      "m": 1997,
+      "min": 26
+     },
+     "auto": {
+      "m": 3283,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1133906118",
+   "name": "Hotel Lloyed",
+   "typ": "Hotel",
+   "lat": 50.100647,
+   "lon": 8.656126,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1379,
+     "fuss": {
+      "m": 2001,
+      "min": 22
+     },
+     "auto": {
+      "m": 3677,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w11017688",
+   "name": "Radisson Blu",
+   "typ": "Hotel",
+   "lat": 50.11744,
+   "lon": 8.627017,
+   "sterne": null,
+   "marke": "Radisson Blu",
+   "website": "http://www.radissonblu.de/hotel-frankfurt",
+   "adresse": "Franklinstraße 65, 60486 Frankfurt am Main",
+   "zimmer": "428",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1742,
+     "fuss": {
+      "m": 2019,
+      "min": 27
+     },
+     "auto": {
+      "m": 2126,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n482615489",
+   "name": "Hotel Liebig",
+   "typ": "Hotel",
+   "lat": 50.122424,
+   "lon": 8.66472,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelliebig.de/",
+   "adresse": null,
+   "zimmer": "18",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1500,
+     "fuss": {
+      "m": 2046,
+      "min": 27
+     },
+     "auto": {
+      "m": 3275,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2898936490",
+   "name": "INNSIDE by melia",
+   "typ": "Hotel",
+   "lat": 50.113157,
+   "lon": 8.671875,
+   "sterne": null,
+   "marke": "INNSiDE by Meliá",
+   "website": "https://www.melia.com/de/hotels/deutschland/frankfurt/innside-frankfurt-eurotheum/index.htm",
+   "adresse": "Neue Mainzer Straße 66, 60311 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1529,
+     "fuss": {
+      "m": 2050,
+      "min": 27
+     },
+     "auto": {
+      "m": 2924,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1777965870",
+   "name": "Hotel Plaza Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.102544,
+   "lon": 8.663374,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Esslinger Straße 8, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": "yes",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1441,
+     "fuss": {
+      "m": 2066,
+      "min": 27
+     },
+     "auto": {
+      "m": 3183,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4927483521",
+   "name": "ibis Frankfurt Centrum",
+   "typ": "Hotel",
+   "lat": 50.1021,
+   "lon": 8.664282,
+   "sterne": null,
+   "marke": "Ibis",
+   "website": "http://www.ibis.com/de/hotel-1445-ibis-frankfurt-centrum/index.shtml",
+   "adresse": "Speicherstraße 4, 60327 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1520,
+     "fuss": {
+      "m": 2082,
+      "min": 28
+     },
+     "auto": {
+      "m": 3254,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1163693609",
+   "name": "Adina Apartment Hotel Frankfurt Neue Oper",
+   "typ": "Hotel",
+   "lat": 50.107218,
+   "lon": 8.672423,
+   "sterne": null,
+   "marke": "Adina Hotels",
+   "website": "https://www.adinahotels.com/de/apartments/frankfurt-neue-oper/",
+   "adresse": "Wilhelm-Leuschner-Straße 6, 60329 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1673,
+     "fuss": {
+      "m": 2086,
+      "min": 28
+     },
+     "auto": {
+      "m": 3557,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1137675712",
+   "name": "Best Western Plus Welcome Hotel",
+   "typ": "Hotel",
+   "lat": 50.113847,
+   "lon": 8.627516,
+   "sterne": null,
+   "marke": "Best Western Plus",
+   "website": "https://www.welcome-hotels.com/welcomehotel-frankfurt/",
+   "adresse": "Leonardo-da-Vinci-Allee 2, 60486 Frankfurt am Main",
+   "zimmer": "173",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1624,
+     "fuss": {
+      "m": 2134,
+      "min": 28
+     },
+     "auto": {
+      "m": 2203,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14334319701",
+   "name": "Willy Hotel Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.10978,
+   "lon": 8.674497,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.willyhotel.de",
+   "adresse": "Neue Mainzer Straße 24, 60311 Frankfurt am Main",
+   "zimmer": "30",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1741,
+     "fuss": {
+      "m": 2152,
+      "min": 29
+     },
+     "auto": {
+      "m": 3128,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14472859634",
+   "name": "Roomers ParkView",
+   "typ": "Hotel",
+   "lat": 50.123396,
+   "lon": 8.665775,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.marriott.com/de/hotels/frarp-roomers-parkview-a-luxury-collection-hotel-frankfurt/overview/",
+   "adresse": "Grüneburgweg 102, 60323 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1631,
+     "fuss": {
+      "m": 2172,
+      "min": 29
+     },
+     "auto": {
+      "m": 3484,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9535256495",
+   "name": "Trip Inn Budget Hotel",
+   "typ": "Hotel",
+   "lat": 50.1037,
+   "lon": 8.634469,
+   "sterne": null,
+   "marke": null,
+   "website": "https://tripinn-hotels.com/budget-messe/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1487,
+     "fuss": {
+      "m": 2173,
+      "min": 29
+     },
+     "auto": {
+      "m": 2234,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1359709918",
+   "name": "Hotel Franken",
+   "typ": "Hotel",
+   "lat": 50.103687,
+   "lon": 8.634317,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelfranken.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1496,
+     "fuss": {
+      "m": 2184,
+      "min": 29
+     },
+     "auto": {
+      "m": 2245,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1364986121",
+   "name": "Hyatt House Frankfurt Goetheplatz",
+   "typ": "Hotel",
+   "lat": 50.112017,
+   "lon": 8.674379,
+   "sterne": null,
+   "marke": "Hyatt House",
+   "website": "https://www.hyatt.com/hyatt-house/en-US/fraxg-hyatt-house-frankfurt-goetheplatz",
+   "adresse": "Große Gallusstraße 10, 60311 Frankfurt am Main",
+   "zimmer": "86",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1707,
+     "fuss": {
+      "m": 2233,
+      "min": 30
+     },
+     "auto": {
+      "m": 3076,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n14049924256",
+   "name": "Kimpton Main Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.11269,
+   "lon": 8.674462,
+   "sterne": 5.0,
+   "marke": "Kimpton",
+   "website": "https://www.ihg.com/kimptonhotels/hotels/de/de/frankfurt/frajg/hoteldetail",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1712,
+     "fuss": {
+      "m": 2241,
+      "min": 30
+     },
+     "auto": {
+      "m": 3345,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10012571979",
+   "name": "Ruby Louise",
+   "typ": "Hotel",
+   "lat": 50.113512,
+   "lon": 8.674453,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ruby-hotels.com/hotels-destinations/frankfurt/ruby-louise",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1715,
+     "fuss": {
+      "m": 2267,
+      "min": 30
+     },
+     "auto": {
+      "m": 3101,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2395294164",
+   "name": "Frankfurt Central Hostel",
+   "typ": "Hostel",
+   "lat": 50.101972,
+   "lon": 8.636105,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1541,
+     "fuss": {
+      "m": 2278,
+      "min": 30
+     },
+     "auto": {
+      "m": 2348,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1814312701",
+   "name": "Pearl Hotel",
+   "typ": "Hotel",
+   "lat": 50.10103,
+   "lon": 8.658682,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pearlhotel.de",
+   "adresse": "Gutleutstraße 173, 60327 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1404,
+     "fuss": {
+      "m": 2286,
+      "min": 30
+     },
+     "auto": {
+      "m": 3304,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12608311902",
+   "name": "Home",
+   "typ": "Hostel",
+   "lat": 50.121314,
+   "lon": 8.634554,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hostel-home.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1486,
+     "fuss": {
+      "m": 2290,
+      "min": 31
+     },
+     "auto": {
+      "m": 3678,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1554611576",
+   "name": "Hotel Arosa",
+   "typ": "Hotel",
+   "lat": 50.102362,
+   "lon": 8.63488,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Mainzer Landstraße 316, 60326 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1568,
+     "fuss": {
+      "m": 2330,
+      "min": 31
+     },
+     "auto": {
+      "m": 2637,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5483884436",
+   "name": "Sofitel Frankfurt Opera",
+   "typ": "Hotel",
+   "lat": 50.116053,
+   "lon": 8.673458,
+   "sterne": 5.0,
+   "marke": "Sofitel",
+   "website": "https://www.sofitel-frankfurt.com/",
+   "adresse": "Opernplatz 16, 60313 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1687,
+     "fuss": {
+      "m": 2333,
+      "min": 31
+     },
+     "auto": {
+      "m": 3280,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n251786600",
+   "name": "Steigenberger Frankfurter Hof",
+   "typ": "Hotel",
+   "lat": 50.110142,
+   "lon": 8.675918,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.steigenberger.com/hotels/alle-hotels/deutschland/frankfurt/steigenberger-frankfurter-hof",
+   "adresse": null,
+   "zimmer": "303",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1834,
+     "fuss": {
+      "m": 2337,
+      "min": 31
+     },
+     "auto": {
+      "m": 3488,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6069856780",
+   "name": "Motel One Frankfurt-Römer",
+   "typ": "Hotel",
+   "lat": 50.110304,
+   "lon": 8.677909,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/frankfurt/hotel-frankfurt-roemer/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1973,
+     "fuss": {
+      "m": 2461,
+      "min": 33
+     },
+     "auto": {
+      "m": 3858,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3003659385",
+   "name": "The Doorman - Die Welle Frankfurt",
+   "typ": "Hotel",
+   "lat": 50.118122,
+   "lon": 8.672386,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.thedoorman.de/the-doorman-welle-frankfurt/",
+   "adresse": "Leerbachstraße 7",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1684,
+     "fuss": {
+      "m": 2480,
+      "min": 33
+     },
+     "auto": {
+      "m": 3363,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n264143436",
+   "name": "Hilton Frankfurt City Centre",
+   "typ": "Hotel",
+   "lat": 50.116895,
+   "lon": 8.677237,
+   "sterne": 4.0,
+   "marke": "Hilton",
+   "website": "https://www.hilton.com/en/hotels/frahitw-hilton-frankfurt-city-centre/",
+   "adresse": "Hochstraße 4, 60313 Frankfurt am Main",
+   "zimmer": "342",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1971,
+     "fuss": {
+      "m": 2557,
+      "min": 34
+     },
+     "auto": {
+      "m": 3990,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w28371393",
+   "name": "Ibis Frankfurt City West",
+   "typ": "Hotel",
+   "lat": 50.126985,
+   "lon": 8.630981,
+   "sterne": null,
+   "marke": "Ibis",
+   "website": null,
+   "adresse": "Breitenbachstraße 7, 60487 Frankfurt am Main",
+   "zimmer": "114",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2116,
+     "fuss": {
+      "m": 2562,
+      "min": 34
+     },
+     "auto": {
+      "m": 4176,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n269840617",
+   "name": "B&B Hotel Frankfurt Messe",
+   "typ": "Hotel",
+   "lat": 50.113967,
+   "lon": 8.618485,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/frankfurt-messe",
+   "adresse": "Leonardo-da-Vinci-Allee 40",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2267,
+     "fuss": {
+      "m": 2794,
+      "min": 37
+     },
+     "auto": {
+      "m": 2564,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n568435117",
+   "name": "The Suite Garden",
+   "typ": "Hotel",
+   "lat": 50.118538,
+   "lon": 8.676402,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.the-suite-hotel.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1968,
+     "fuss": {
+      "m": 2667,
+      "min": 35
+     },
+     "auto": {
+      "m": 3560,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1552512603",
+   "name": "Hotel Frankenhof",
+   "typ": "Hotel",
+   "lat": 50.103558,
+   "lon": 8.627023,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotelfrankenhof.de/",
+   "adresse": null,
+   "zimmer": "14",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1927,
+     "fuss": {
+      "m": 2694,
+      "min": 36
+     },
+     "auto": {
+      "m": 3464,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7213740748",
+   "name": "the niu Air",
+   "typ": "Hotel",
+   "lat": 50.114496,
+   "lon": 8.619604,
+   "sterne": null,
+   "marke": "the niu",
+   "website": "https://the.niu.de/hotels/deutschland/frankfurt/the-niu-air",
+   "adresse": "Leonardo-da-Vinci-Allee 30, 60486 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2193,
+     "fuss": {
+      "m": 2716,
+      "min": 36
+     },
+     "auto": {
+      "m": 2821,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13873092937",
+   "name": "The Florentin",
+   "typ": "Hotel",
+   "lat": 50.09738,
+   "lon": 8.668642,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.theflorentin.com/de",
+   "adresse": "Paul-Ehrlich-Straße 9, 60596 Frankfurt am Main",
+   "zimmer": "147",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2124,
+     "fuss": {
+      "m": 2734,
+      "min": 36
+     },
+     "auto": {
+      "m": 3848,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w86258227",
+   "name": "Holiday Inn Express Frankfurt-Messe",
+   "typ": "Hotel",
+   "lat": 50.097559,
+   "lon": 8.646089,
+   "sterne": null,
+   "marke": "Holiday Inn Express",
+   "website": null,
+   "adresse": "Gutleutstraße 296, 60327 Frankfurt am Main",
+   "zimmer": "175",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1684,
+     "fuss": {
+      "m": 2757,
+      "min": 37
+     },
+     "auto": {
+      "m": 3051,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w669671786",
+   "name": "Kennedy 89 - The Unbound Collection by Hyatt",
+   "typ": "Hotel",
+   "lat": 50.096565,
+   "lon": 8.670151,
+   "sterne": 5.0,
+   "marke": "Hyatt",
+   "website": "https://kennedy89.de/",
+   "adresse": "Stresemannallee 28, 60596 Frankfurt am Main",
+   "zimmer": "181",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2262,
+     "fuss": {
+      "m": 2848,
+      "min": 37
+     },
+     "auto": {
+      "m": 3700,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1543047821",
+   "name": "THE ROOMS – Hotel & House",
+   "typ": "Hotel",
+   "lat": 50.119512,
+   "lon": 8.624234,
+   "sterne": null,
+   "marke": null,
+   "website": "https://the-rooms-frankfurt.de/",
+   "adresse": "Morsestraße 26, 60486 Frankfurt am Main",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2010,
+     "fuss": {
+      "m": 2883,
+      "min": 38
+     },
+     "auto": {
+      "m": 3069,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7548885520",
+   "name": "Hotel Isabella",
+   "typ": "Hotel",
+   "lat": 50.121384,
+   "lon": 8.615552,
+   "sterne": null,
+   "marke": null,
+   "website": "https://isabella-hotel.com/",
+   "adresse": null,
+   "zimmer": "18",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2661,
+     "fuss": {
+      "m": 3216,
+      "min": 42
+     },
+     "auto": {
+      "m": 2928,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1669067965",
+   "name": "Goethe Business Hotel",
+   "typ": "Hotel",
+   "lat": 50.1044,
+   "lon": 8.616728,
+   "sterne": null,
+   "marke": null,
+   "website": "https://tripinn-hotels.com/goethe-business/",
+   "adresse": "Schmidtstraße 55, 60326",
+   "zimmer": "34",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:56Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2550,
+     "fuss": {
+      "m": 3879,
+      "min": 49
+     },
+     "auto": {
+      "m": 3886,
+      "min": 8
+     }
+    }
+   ]
+  }
+ ]
+}

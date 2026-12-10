@@ -1,0 +1,406 @@
+{
+ "anker": {
+  "id": "arena-nuernberg",
+  "nische": "event",
+  "name": "PSD Bank Nürnberg ARENA",
+  "ort": "Nürnberg"
+ },
+ "punkte": [
+  {
+   "name": "PSD Bank Nürnberg ARENA",
+   "osm": "nwr[\"name\"~\"Nürnberg ARENA\",i][\"leisure\"]",
+   "lat": 49.4276,
+   "lon": 11.1229,
+   "gefunden": true,
+   "lat_osm": 49.427598,
+   "lon_osm": 11.122903,
+   "ziele": [
+    [
+     49.427237,
+     11.123505
+    ],
+    [
+     49.427287,
+     11.123552
+    ],
+    [
+     49.427356,
+     11.123616
+    ],
+    [
+     49.427414,
+     11.123669
+    ]
+   ],
+   "osm_id": "w143984905",
+   "osm_name": "PSD Bank Nürnberg ARENA",
+   "abweichung_m": 0
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T20:50Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n707642341",
+   "name": "Creativ Park Hotel",
+   "typ": "Hotel",
+   "lat": 49.431931,
+   "lon": 11.130349,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.creativ-park-hotel.de/",
+   "adresse": "Regensburger Straße 334, 90480 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 697,
+     "fuss": {
+      "m": 835,
+      "min": 11
+     },
+     "auto": {
+      "m": 794,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w47073917",
+   "name": "Seminaris Nuremberg Hotel",
+   "typ": "Hotel",
+   "lat": 49.43531,
+   "lon": 11.132034,
+   "sterne": 4.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Valznerweiherstraße 200, 90480 Nürnberg",
+   "zimmer": "152",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1066,
+     "fuss": {
+      "m": 1349,
+      "min": 18
+     },
+     "auto": {
+      "m": 1258,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10708125805",
+   "name": "Apartments House",
+   "typ": "Pension",
+   "lat": 49.436753,
+   "lon": 11.116782,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1152,
+     "fuss": {
+      "m": 1642,
+      "min": 21
+     },
+     "auto": {
+      "m": 1637,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r318588",
+   "name": "Arvena Messe",
+   "typ": "Hotel",
+   "lat": 49.415891,
+   "lon": 11.121829,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.arvenamesse.de/",
+   "adresse": "Bertolt-Brecht-Straße 2, 90471 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1267,
+     "fuss": {
+      "m": 1946,
+      "min": 25
+     },
+     "auto": {
+      "m": 2590,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1585044542",
+   "name": "Mercure Congress Hotel",
+   "typ": "Hotel",
+   "lat": 49.42398,
+   "lon": 11.106866,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": "https://www.mercure-hotel-nuernberg-congress.de/",
+   "adresse": "Münchener Straße 283, 90471 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1257,
+     "fuss": {
+      "m": 2043,
+      "min": 21
+     },
+     "auto": {
+      "m": 3561,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1580750775",
+   "name": "Jägerheim",
+   "typ": "Hotel",
+   "lat": 49.439701,
+   "lon": 11.127736,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-jaegerheim.de/",
+   "adresse": "Valznerweiherstraße 75, 90480 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1398,
+     "fuss": {
+      "m": 2164,
+      "min": 19
+     },
+     "auto": {
+      "m": 2068,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n910337800",
+   "name": "A1 Hostel",
+   "typ": "Hostel",
+   "lat": 49.41417,
+   "lon": 11.116332,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.a1wohnheime.de/hostels/nuernberg.html",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1543,
+     "fuss": {
+      "m": 2421,
+      "min": 31
+     },
+     "auto": {
+      "m": 3392,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w44107771",
+   "name": "Hotel Langwasser",
+   "typ": "Hotel",
+   "lat": 49.415072,
+   "lon": 11.138148,
+   "sterne": null,
+   "marke": null,
+   "website": "https://web.archive.org/web/20210509111457/http://langwasser-hotel.de/",
+   "adresse": "Thomas-Mann-Straße 71, 90471 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1718,
+     "fuss": {
+      "m": 2449,
+      "min": 25
+     },
+     "auto": {
+      "m": 2631,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w74191904",
+   "name": "Novotel",
+   "typ": "Hotel",
+   "lat": 49.41168,
+   "lon": 11.112265,
+   "sterne": 4.0,
+   "marke": "Novotel",
+   "website": "https://all.accor.com/hotel/0498/",
+   "adresse": "Münchener Straße 340, 90471 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1911,
+     "fuss": {
+      "m": 2796,
+      "min": 37
+     },
+     "auto": {
+      "m": 3469,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3853274550",
+   "name": "Number One",
+   "typ": "Hotel",
+   "lat": 49.411126,
+   "lon": 11.112717,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-numberone.de/",
+   "adresse": "Münchener Straße 342, 90471 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1954,
+     "fuss": {
+      "m": 2915,
+      "min": 39
+     },
+     "auto": {
+      "m": 3588,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w30111196",
+   "name": "Ramada Nürnberg Parkhotel",
+   "typ": "Hotel",
+   "lat": 49.436605,
+   "lon": 11.103428,
+   "sterne": null,
+   "marke": "Ramada",
+   "website": "https://www.ramada-nuernberg.de/",
+   "adresse": "Münchener Straße 25, 90478 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1785,
+     "fuss": {
+      "m": 2940,
+      "min": 38
+     },
+     "auto": {
+      "m": 3165,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1565168816",
+   "name": "Hotel Restaurant Petzengarten",
+   "typ": "Hotel",
+   "lat": 49.440783,
+   "lon": 11.098489,
+   "sterne": null,
+   "marke": null,
+   "website": "https://petzengarten.de/",
+   "adresse": "Wilhelm-Spaeth-Straße 47, 90461 Nürnberg",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:50Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2351,
+     "fuss": {
+      "m": 3188,
+      "min": 40
+     },
+     "auto": {
+      "m": 3410,
+      "min": 7
+     }
+    }
+   ]
+  }
+ ]
+}

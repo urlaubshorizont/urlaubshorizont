@@ -1,0 +1,2708 @@
+{
+ "anker": {
+  "id": "quarterback-arena-leipzig",
+  "nische": "event",
+  "name": "QUARTERBACK Immobilien ARENA",
+  "ort": "Leipzig"
+ },
+ "punkte": [
+  {
+   "name": "QUARTERBACK Immobilien ARENA",
+   "osm": "nwr[\"name\"~\"QUARTERBACK\",i]",
+   "lat": 51.3429,
+   "lon": 12.3547,
+   "gefunden": true,
+   "lat_osm": 51.342774,
+   "lon_osm": 12.354771,
+   "ziele": [
+    [
+     51.342281,
+     12.354353
+    ],
+    [
+     51.342543,
+     12.355588
+    ]
+   ],
+   "osm_id": "w18942836",
+   "osm_name": "Quarterback Immobilien Arena",
+   "abweichung_m": 15
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T20:42Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w109384216",
+   "name": "Arena City Hotel Leipzig",
+   "typ": "Hotel",
+   "lat": 51.345152,
+   "lon": 12.357095,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.arena-city.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 308,
+     "fuss": {
+      "m": 448,
+      "min": 6
+     },
+     "auto": {
+      "m": 554,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w109384219",
+   "name": "Apartmenthaus Haus Feuerbach",
+   "typ": "Pension",
+   "lat": 51.345593,
+   "lon": 12.355773,
+   "sterne": null,
+   "marke": null,
+   "website": "https://feuerbach.apartment-leipzig.de",
+   "adresse": "Feuerbachstraße 17, 04105 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 339,
+     "fuss": {
+      "m": 455,
+      "min": 6
+     },
+     "auto": {
+      "m": 696,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2079653978",
+   "name": "Guesthouse",
+   "typ": "Pension",
+   "lat": 51.340146,
+   "lon": 12.362138,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.mendelssohn7.de",
+   "adresse": "Mendelssohnstraße 7, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 527,
+     "fuss": {
+      "m": 712,
+      "min": 9
+     },
+     "auto": {
+      "m": 570,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w62294312",
+   "name": "Wombat’s City Hostel Leipzig",
+   "typ": "Hostel",
+   "lat": 51.344363,
+   "lon": 12.368843,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.wombats-hostels.com/leipzig",
+   "adresse": "Jacobstraße 1, 04105 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 943,
+     "fuss": {
+      "m": 1038,
+      "min": 14
+     },
+     "auto": {
+      "m": 1015,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w45444566",
+   "name": "Apartment Central Thomaskirche",
+   "typ": "Hotel",
+   "lat": 51.338605,
+   "lon": 12.36819,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.apartment-central.de/",
+   "adresse": "Dorotheenplatz 3b, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 979,
+     "fuss": {
+      "m": 1081,
+      "min": 14
+     },
+     "auto": {
+      "m": 1344,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4542785444",
+   "name": "INNSIDE by Meliá",
+   "typ": "Hotel",
+   "lat": 51.339724,
+   "lon": 12.370747,
+   "sterne": null,
+   "marke": "INNSiDE by Meliá",
+   "website": null,
+   "adresse": "Gottschedstraße 1, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1099,
+     "fuss": {
+      "m": 1189,
+      "min": 16
+     },
+     "auto": {
+      "m": 1338,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4472481299",
+   "name": "Apartment Central Leipzig",
+   "typ": "Hotel",
+   "lat": 51.345417,
+   "lon": 12.37168,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Pfaffendorfer Straße 4-10, 04105 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1162,
+     "fuss": {
+      "m": 1266,
+      "min": 17
+     },
+     "auto": {
+      "m": 1214,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6080247989",
+   "name": "Apartment Central am Zoo",
+   "typ": "Hotel",
+   "lat": 51.34542,
+   "lon": 12.371345,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Pfaffendorfer Straße 3, 04105 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1140,
+     "fuss": {
+      "m": 1269,
+      "min": 17
+     },
+     "auto": {
+      "m": 1217,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13651990982",
+   "name": "Lumière Boutiquehotel im Fürstenhof",
+   "typ": "Hotel",
+   "lat": 51.3448,
+   "lon": 12.372752,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://www.hotelfuerstenhof-leipzig.com",
+   "adresse": "Tröndlinring 8, 04105 Leipzig",
+   "zimmer": "100",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1218,
+     "fuss": {
+      "m": 1324,
+      "min": 18
+     },
+     "auto": {
+      "m": 1225,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w32459520",
+   "name": "Fürstenhof",
+   "typ": "Hotel",
+   "lat": 51.344837,
+   "lon": 12.372797,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Tröndlinring 8, 04105 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1222,
+     "fuss": {
+      "m": 1326,
+      "min": 18
+     },
+     "auto": {
+      "m": 1227,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w32459524",
+   "name": "Travel24 Hotel - Ringmessehaus",
+   "typ": "Hotel",
+   "lat": 51.345064,
+   "lon": 12.372288,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-travel24.com/",
+   "adresse": "Tröndlinring 9, 04105 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1193,
+     "fuss": {
+      "m": 1319,
+      "min": 18
+     },
+     "auto": {
+      "m": 1268,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8062160507",
+   "name": "Brera Serviced Appartments",
+   "typ": "Hotel",
+   "lat": 51.341834,
+   "lon": 12.372222,
+   "sterne": null,
+   "marke": "Brera",
+   "website": "https://brera.de/serviced-apartments-leipzig/",
+   "adresse": "Große Fleischergasse 19, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1158,
+     "fuss": {
+      "m": 1368,
+      "min": 18
+     },
+     "auto": {
+      "m": 1747,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n401788367",
+   "name": "Zills Tunnel",
+   "typ": "Pension",
+   "lat": 51.340797,
+   "lon": 12.373258,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.zillstunnel.de/",
+   "adresse": "Barfußgäßchen 9, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1243,
+     "fuss": {
+      "m": 1406,
+      "min": 18
+     },
+     "auto": {
+      "m": 1674,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n662847827",
+   "name": "Apartmenthotel Quartier M",
+   "typ": "Hotel",
+   "lat": 51.337543,
+   "lon": 12.372274,
+   "sterne": null,
+   "marke": null,
+   "website": "https://quartier-m.apartment-leipzig.de/",
+   "adresse": "Markgrafenstraße 10, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1286,
+     "fuss": {
+      "m": 1427,
+      "min": 19
+     },
+     "auto": {
+      "m": 1789,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3321046074",
+   "name": "Hostel & Hotel Five Elements",
+   "typ": "Hostel",
+   "lat": 51.341406,
+   "lon": 12.373011,
+   "sterne": null,
+   "marke": null,
+   "website": "http://leipzig.5elementshostel.de/",
+   "adresse": "Kleine Fleischergasse 8, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1217,
+     "fuss": {
+      "m": 1428,
+      "min": 19
+     },
+     "auto": {
+      "m": 1704,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w32459488",
+   "name": "The Westin Leipzig",
+   "typ": "Hotel",
+   "lat": 51.346683,
+   "lon": 12.3756,
+   "sterne": 4.0,
+   "marke": "Westin",
+   "website": "http://www.westinleipzig.com/",
+   "adresse": "Gerberstraße 15, 04105 Leipzig",
+   "zimmer": "436",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1464,
+     "fuss": {
+      "m": 1457,
+      "min": 19
+     },
+     "auto": {
+      "m": 2185,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4542918563",
+   "name": "Elaya Hotel Leipzig City Center",
+   "typ": "Hotel",
+   "lat": 51.342596,
+   "lon": 12.373111,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.elaya-hotels.com/leipzig-city-center/",
+   "adresse": "Hainstraße 21, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1217,
+     "fuss": {
+      "m": 1479,
+      "min": 19
+     },
+     "auto": {
+      "m": 1862,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r14338528",
+   "name": "IntercityHotel Leipzig",
+   "typ": "Hotel",
+   "lat": 51.344727,
+   "lon": 12.376076,
+   "sterne": 4.0,
+   "marke": "IntercityHotel",
+   "website": "https://hrewards.com/de/intercityhotel-leipzig/",
+   "adresse": "Tröndlinring 2, 04105 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1444,
+     "fuss": {
+      "m": 1614,
+      "min": 22
+     },
+     "auto": {
+      "m": 1504,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n663692447",
+   "name": "Gästehaus Leipzig",
+   "typ": "Hotel",
+   "lat": 51.333998,
+   "lon": 12.369113,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gaestehaus-leipzig.de/",
+   "adresse": "Wächterstraße 32, 04107 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1336,
+     "fuss": {
+      "m": 1534,
+      "min": 20
+     },
+     "auto": {
+      "m": 2085,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5659341073",
+   "name": "Lindenau Inn",
+   "typ": "Hotel",
+   "lat": 51.335492,
+   "lon": 12.338506,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-lindenau-inn.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1335,
+     "fuss": {
+      "m": 1545,
+      "min": 19
+     },
+     "auto": {
+      "m": 3083,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6477334222",
+   "name": "NH Leipzig Zentrum",
+   "typ": "Hotel",
+   "lat": 51.337012,
+   "lon": 12.373628,
+   "sterne": null,
+   "marke": "NH Hotels",
+   "website": "https://www.nh-hotels.de/hotel/nh-leipzig-zentrum",
+   "adresse": "Burgplatz 5, 04109 Leipzig",
+   "zimmer": "197",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1396,
+     "fuss": {
+      "m": 1553,
+      "min": 21
+     },
+     "auto": {
+      "m": 1758,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1824760157",
+   "name": "Townhouse Vagabond Club",
+   "typ": "Hotel",
+   "lat": 51.338814,
+   "lon": 12.372568,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.vagabondclub.com/leipzig/",
+   "adresse": "Thomaskirchhof 13/14, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1250,
+     "fuss": {
+      "m": 1569,
+      "min": 21
+     },
+     "auto": {
+      "m": 1631,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1453950922",
+   "name": "Royal International",
+   "typ": "Hotel",
+   "lat": 51.343691,
+   "lon": 12.377099,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.royal-leipzig.de/",
+   "adresse": "Richard-Wagner-Straße 10, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1500,
+     "fuss": {
+      "m": 1681,
+      "min": 22
+     },
+     "auto": {
+      "m": 1576,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5659211842",
+   "name": "Multitude",
+   "typ": "Hostel",
+   "lat": 51.335251,
+   "lon": 12.338119,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.multitude.de",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1372,
+     "fuss": {
+      "m": 1597,
+      "min": 19
+     },
+     "auto": {
+      "m": 3111,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n310178191",
+   "name": "Marriott",
+   "typ": "Hotel",
+   "lat": 51.343335,
+   "lon": 12.376963,
+   "sterne": null,
+   "marke": "Marriott",
+   "website": "https://www.marriott.de/hotels/travel/lejdt-leipzig-marriott-hotel/",
+   "adresse": "Am Hallischen Tor 1, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1487,
+     "fuss": {
+      "m": 1721,
+      "min": 22
+     },
+     "auto": {
+      "m": 1617,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5072120052",
+   "name": "Fregehaus",
+   "typ": "Hotel",
+   "lat": 51.341881,
+   "lon": 12.374531,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-fregehaus.de/",
+   "adresse": "Katharinenstraße 11",
+   "zimmer": "20",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1318,
+     "fuss": {
+      "m": 1621,
+      "min": 21
+     },
+     "auto": {
+      "m": 1900,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7262865156",
+   "name": "Groners Hostel",
+   "typ": "Hostel",
+   "lat": 51.342115,
+   "lon": 12.374615,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.groners.com/de/hostels/hostel-leipzig/",
+   "adresse": "Katharinenstraße 13, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1322,
+     "fuss": {
+      "m": 1630,
+      "min": 21
+     },
+     "auto": {
+      "m": 1875,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w24606487",
+   "name": "Steigenberger Grandhotel Handelshof",
+   "typ": "Hotel",
+   "lat": 51.340528,
+   "lon": 12.376252,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hrewards.com/de/steigenberger-icon-grandhotel-handelshof-leipzig",
+   "adresse": "Salzgäßchen 6, 04109 Leipzig",
+   "zimmer": "177",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1453,
+     "fuss": {
+      "m": 1659,
+      "min": 22
+     },
+     "auto": {
+      "m": 1954,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12244403853",
+   "name": "AMANO Home Leipzig",
+   "typ": "Hotel",
+   "lat": 51.34346,
+   "lon": 12.378593,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.amanogroup.com/de/leipzig",
+   "adresse": "Nikolaistraße 59, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1601,
+     "fuss": {
+      "m": 1834,
+      "min": 24
+     },
+     "auto": {
+      "m": 1681,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4460140101",
+   "name": "ibis budget Leipzig City",
+   "typ": "Hotel",
+   "lat": 51.342782,
+   "lon": 12.376352,
+   "sterne": null,
+   "marke": "Ibis Budget",
+   "website": "http://www.ibis.com/de/hotel-8000-ibis-budget-leipzig-city/index.shtml",
+   "adresse": "Reichsstraße 19, 04109 Leipzig",
+   "zimmer": "168",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1442,
+     "fuss": {
+      "m": 1690,
+      "min": 22
+     },
+     "auto": {
+      "m": 1693,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n248571788",
+   "name": "Seaside Park",
+   "typ": "Hotel",
+   "lat": 51.343351,
+   "lon": 12.378936,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.seaside-collection.com/hotels/park-hotel/",
+   "adresse": "Richard-Wagner-Straße 7, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1624,
+     "fuss": {
+      "m": 1835,
+      "min": 24
+     },
+     "auto": {
+      "m": 1710,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4460184867",
+   "name": "ibis Leipzig City",
+   "typ": "Hotel",
+   "lat": 51.342488,
+   "lon": 12.376365,
+   "sterne": null,
+   "marke": "Ibis",
+   "website": "http://www.ibis.com/de/hotel-9008-ibis-leipzig-city/index.shtml",
+   "adresse": "Reichsstraße 17, 04109 Leipzig",
+   "zimmer": "125",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1443,
+     "fuss": {
+      "m": 1722,
+      "min": 22
+     },
+     "auto": {
+      "m": 1725,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5222919653",
+   "name": "Adina Apartment Hotel Leipzig",
+   "typ": "Hotel",
+   "lat": 51.342745,
+   "lon": 12.377549,
+   "sterne": null,
+   "marke": "Adina Hotels",
+   "website": "https://www.adinahotels.com/de/apartments/leipzig",
+   "adresse": "Brühl 50, 04109 Leipzig",
+   "zimmer": "166",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1526,
+     "fuss": {
+      "m": 1749,
+      "min": 23
+     },
+     "auto": {
+      "m": 1724,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1576456653",
+   "name": "Best Western Hotel Leipzig City Center",
+   "typ": "Hotel",
+   "lat": 51.345636,
+   "lon": 12.378438,
+   "sterne": null,
+   "marke": "Best Western",
+   "website": "https://plazahotels.de/de/hotels/hotel-leipzig",
+   "adresse": "Kurt-Schumacher-Straße 3, 04105 Leipzig",
+   "zimmer": "115",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1624,
+     "fuss": {
+      "m": 1784,
+      "min": 23
+     },
+     "auto": {
+      "m": 1724,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2994403928",
+   "name": "Hostel Blauer Stern",
+   "typ": "Hostel",
+   "lat": 51.337786,
+   "lon": 12.333903,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hostel-blauer-stern.de/",
+   "adresse": "Lindenauer Markt 20, 04177 Leipzig",
+   "zimmer": "11",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1506,
+     "fuss": {
+      "m": 1749,
+      "min": 21
+     },
+     "auto": {
+      "m": 3591,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w131723752",
+   "name": "Motel One Leipzig-Nikolaikirche",
+   "typ": "Hotel",
+   "lat": 51.340911,
+   "lon": 12.377773,
+   "sterne": 2.0,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/leipzig/hotel-leipzig-nikolaikirche/",
+   "adresse": "Nikolaistraße 23, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1552,
+     "fuss": {
+      "m": 1762,
+      "min": 23
+     },
+     "auto": {
+      "m": 2036,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12330581616",
+   "name": "Best Western Premier Royal Blue",
+   "typ": "Hotel",
+   "lat": 51.340043,
+   "lon": 12.378344,
+   "sterne": null,
+   "marke": "Best Western Premier",
+   "website": "https://bestwestern.de/hotels/Leipzig/Best-Western-Premier-Hotel-Royal-Blue/hotel",
+   "adresse": "Grimmaische Straße 19, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1605,
+     "fuss": {
+      "m": 1773,
+      "min": 24
+     },
+     "auto": {
+      "m": 2003,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3748244827",
+   "name": "B&B Hotel",
+   "typ": "Hotel",
+   "lat": 51.342225,
+   "lon": 12.37827,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/leipzig-city",
+   "adresse": "Nikolaistraße 34",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1576,
+     "fuss": {
+      "m": 1847,
+      "min": 24
+     },
+     "auto": {
+      "m": 1793,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n725623449",
+   "name": "Aparion Apartments",
+   "typ": "Pension",
+   "lat": 51.341797,
+   "lon": 12.377051,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.aparion.de/",
+   "adresse": "Reichsstraße 16, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1493,
+     "fuss": {
+      "m": 1830,
+      "min": 24
+     },
+     "auto": {
+      "m": 1806,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3274473131",
+   "name": "Motel One Leipzig-Augustusplatz",
+   "typ": "Hotel",
+   "lat": 51.339825,
+   "lon": 12.379187,
+   "sterne": 2.0,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/leipzig/leipzig-augustusplatz",
+   "adresse": "Ritterstraße 4, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1667,
+     "fuss": {
+      "m": 1819,
+      "min": 24
+     },
+     "auto": {
+      "m": 2536,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n664463067",
+   "name": "SchlafGut Pension",
+   "typ": "Hotel",
+   "lat": 51.342275,
+   "lon": 12.378778,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.schlafgut-leipzig.de/",
+   "adresse": "Brühl 64-66, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1611,
+     "fuss": {
+      "m": 1887,
+      "min": 25
+     },
+     "auto": {
+      "m": 1824,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10087578544",
+   "name": "Spirit Lodge",
+   "typ": "Hostel",
+   "lat": 51.332174,
+   "lon": 12.338883,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.spirit-lodge.de",
+   "adresse": "Zschochersche Straße 23, 04229 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1555,
+     "fuss": {
+      "m": 1828,
+      "min": 22
+     },
+     "auto": {
+      "m": 2823,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w32116862",
+   "name": "Big Mama",
+   "typ": "Hotel",
+   "lat": 51.347055,
+   "lon": 12.378008,
+   "sterne": 3.0,
+   "marke": "Big Mama Hotels",
+   "website": "https://www.bigmamahotels.com/big-mama-leipzig/startseite",
+   "adresse": "Kurt-Schumacher-Straße 23, 04105 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1636,
+     "fuss": {
+      "m": 1832,
+      "min": 23
+     },
+     "auto": {
+      "m": 1890,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w32116885",
+   "name": "Art Hotel City Leipzig",
+   "typ": "Hotel",
+   "lat": 51.349572,
+   "lon": 12.376043,
+   "sterne": 4.0,
+   "marke": "Mercure",
+   "website": "https://www.arthotelcityleipzig.com/",
+   "adresse": "Eutritzscher Straße 15, 04105 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1621,
+     "fuss": {
+      "m": 1843,
+      "min": 25
+     },
+     "auto": {
+      "m": 2044,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w32116864",
+   "name": "Luga Homes",
+   "typ": "Hotel",
+   "lat": 51.34727,
+   "lon": 12.377965,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Kurt-Schumacher-Straße 31, 04105 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1641,
+     "fuss": {
+      "m": 1856,
+      "min": 24
+     },
+     "auto": {
+      "m": 1914,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w32116928",
+   "name": "Pension Leipzig",
+   "typ": "Pension",
+   "lat": 51.350716,
+   "lon": 12.374616,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Nordstraße 58, 04105 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1604,
+     "fuss": {
+      "m": 1884,
+      "min": 25
+     },
+     "auto": {
+      "m": 2107,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4620910995",
+   "name": "Trafford Sky Homes",
+   "typ": "Hotel",
+   "lat": 51.341644,
+   "lon": 12.378466,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://trafford.de/",
+   "adresse": "Nikolaistraße 20, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1592,
+     "fuss": {
+      "m": 1924,
+      "min": 25
+     },
+     "auto": {
+      "m": 2479,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5092797021",
+   "name": "MEININGER Hotel Leipzig Hauptbahnhof",
+   "typ": "Hotel",
+   "lat": 51.342265,
+   "lon": 12.380442,
+   "sterne": null,
+   "marke": "Meininger",
+   "website": "https://www.meininger-hotels.com/de/hotels/leipzig/",
+   "adresse": "Brühl 69, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1727,
+     "fuss": {
+      "m": 1960,
+      "min": 26
+     },
+     "auto": {
+      "m": 2348,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n316522740",
+   "name": "Capri by Fraser",
+   "typ": "Hotel",
+   "lat": 51.342022,
+   "lon": 12.38042,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.frasershospitality.com/en/germany/leipzig/capri-by-fraser-leipzig/",
+   "adresse": "Brühl 76, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1726,
+     "fuss": {
+      "m": 1966,
+      "min": 26
+     },
+     "auto": {
+      "m": 2342,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1285304698",
+   "name": "Radisson Hotel Leipzig",
+   "typ": "Hotel",
+   "lat": 51.349547,
+   "lon": 12.379728,
+   "sterne": 4.0,
+   "marke": "Radisson",
+   "website": "https://www.radissonhotels.com/de-de/hotels/radisson-leipzig",
+   "adresse": "Berliner Straße 24, 04105",
+   "zimmer": "224",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1849,
+     "fuss": {
+      "m": 1976,
+      "min": 26
+     },
+     "auto": {
+      "m": 2184,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5728170436",
+   "name": "Sunday Hotel Leipzig City",
+   "typ": "Hotel",
+   "lat": 51.342518,
+   "lon": 12.380957,
+   "sterne": null,
+   "marke": null,
+   "website": "https://leipzigcity.booksundays.com/",
+   "adresse": "Goethestraße 11, 04109 Leipzig",
+   "zimmer": "205",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1762,
+     "fuss": {
+      "m": 2038,
+      "min": 27
+     },
+     "auto": {
+      "m": 2362,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7720670601",
+   "name": "Premier Inn Leipzig City Oper",
+   "typ": "Hotel",
+   "lat": 51.341659,
+   "lon": 12.380605,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/de/de/hotels/deutschland/sachsen/leipzig/leipzig-city-oper.html",
+   "adresse": "Goethestraße 8, 04109 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1740,
+     "fuss": {
+      "m": 2044,
+      "min": 27
+     },
+     "auto": {
+      "m": 2760,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w41709819",
+   "name": "Pension Schützenhof",
+   "typ": "Hotel",
+   "lat": 51.350421,
+   "lon": 12.335264,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gasthaus-pension-schuetzenhof-leipzig.de/",
+   "adresse": "Hans-Driesch-Straße 2b, 04179 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1605,
+     "fuss": {
+      "m": 2132,
+      "min": 28
+     },
+     "auto": {
+      "m": 2046,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w703802244",
+   "name": "Motel One Leipzig-Post",
+   "typ": "Hotel",
+   "lat": 51.338761,
+   "lon": 12.383155,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/leipzig/hotel-leipzig-post/",
+   "adresse": null,
+   "zimmer": "300",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1961,
+     "fuss": {
+      "m": 2090,
+      "min": 27
+     },
+     "auto": {
+      "m": 2468,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w228494724",
+   "name": "Radisson Blu",
+   "typ": "Hotel",
+   "lat": 51.337954,
+   "lon": 12.382239,
+   "sterne": 4.0,
+   "marke": "Radisson Blu",
+   "website": "https://www.radissonhotels.com/de-de/hotels/radisson-leipzig",
+   "adresse": "Augustusplatz 5-6, 04109 Leipzig",
+   "zimmer": "224",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1920,
+     "fuss": {
+      "m": 2095,
+      "min": 28
+     },
+     "auto": {
+      "m": 2824,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w33527464",
+   "name": "A&O Hostel",
+   "typ": "Hostel",
+   "lat": 51.344523,
+   "lon": 12.385603,
+   "sterne": 2.0,
+   "marke": "A&O",
+   "website": "https://www.aohostels.com/de/leipzig/",
+   "adresse": "Brandenburger Straße 2, 04103 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2096,
+     "fuss": {
+      "m": 2436,
+      "min": 31
+     },
+     "auto": {
+      "m": 2170,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11303268850",
+   "name": "Felix Suiten",
+   "typ": "Hotel",
+   "lat": 51.339371,
+   "lon": 12.382765,
+   "sterne": null,
+   "marke": null,
+   "website": "https://dein-felix.de/leipzig/suiten",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1920,
+     "fuss": {
+      "m": 2173,
+      "min": 29
+     },
+     "auto": {
+      "m": 2437,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4726074383",
+   "name": "Music Hostel im Noch Besser Leben",
+   "typ": "Hotel",
+   "lat": 51.331043,
+   "lon": 12.33325,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1926,
+     "fuss": {
+      "m": 2209,
+      "min": 27
+     },
+     "auto": {
+      "m": 3385,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1947539322",
+   "name": "Apartmenthaus Elster Lofts",
+   "typ": "Pension",
+   "lat": 51.327827,
+   "lon": 12.341977,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.apartment-leipzig.de/elster-lofts",
+   "adresse": "Nonnenstraße 21, 04229 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1823,
+     "fuss": {
+      "m": 2217,
+      "min": 30
+     },
+     "auto": {
+      "m": 2800,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n814769473",
+   "name": "Pension Großmann",
+   "typ": "Pension",
+   "lat": 51.328991,
+   "lon": 12.373108,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Karl-Liebknecht-Straße 22, 04107 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1937,
+     "fuss": {
+      "m": 2218,
+      "min": 29
+     },
+     "auto": {
+      "m": 2350,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n264977188",
+   "name": "Victors Residenz-Hotel Leipzig",
+   "typ": "Hotel",
+   "lat": 51.343583,
+   "lon": 12.38379,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.victors.de/hotels/victor-s-residenz-hotel-leipzig",
+   "adresse": "Georgiring 13, 04103 Leipzig",
+   "zimmer": "101",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1962,
+     "fuss": {
+      "m": 2267,
+      "min": 29
+     },
+     "auto": {
+      "m": 2673,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w332341115",
+   "name": "Book Hotel",
+   "typ": "Hotel",
+   "lat": 51.335737,
+   "lon": 12.381336,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.book-hotel-leipzig.de/",
+   "adresse": "Auguste-Schmidt-Straße 6, 04103 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1942,
+     "fuss": {
+      "m": 2269,
+      "min": 30
+     },
+     "auto": {
+      "m": 2726,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w35771356",
+   "name": "Hotel de Saxe",
+   "typ": "Hotel",
+   "lat": 51.356616,
+   "lon": 12.36898,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-de-saxe.de/",
+   "adresse": "Gohliser Straße 25, 04155 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1820,
+     "fuss": {
+      "m": 2271,
+      "min": 27
+     },
+     "auto": {
+      "m": 2598,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n676632463",
+   "name": "SchlafGut AppartementHotel",
+   "typ": "Hotel",
+   "lat": 51.337762,
+   "lon": 12.385035,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://www.schlafgut-leipzig.de/",
+   "adresse": "Nürnberger Straße 1, 04103 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2113,
+     "fuss": {
+      "m": 2284,
+      "min": 30
+     },
+     "auto": {
+      "m": 3066,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r13824758",
+   "name": "Hyperion",
+   "typ": "Hotel",
+   "lat": 51.344396,
+   "lon": 12.383978,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.h-hotels.com/de/hyperion/hotels/hyperion-hotel-leipzig",
+   "adresse": "Sachsenseite 7, 04103 Leipzig",
+   "zimmer": "189",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1983,
+     "fuss": {
+      "m": 2300,
+      "min": 30
+     },
+     "auto": {
+      "m": 2769,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5790760369",
+   "name": "Gwuni Mopera",
+   "typ": "Hotel",
+   "lat": 51.334743,
+   "lon": 12.379704,
+   "sterne": null,
+   "marke": null,
+   "website": "https://gwuni-mopera.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1886,
+     "fuss": {
+      "m": 2310,
+      "min": 31
+     },
+     "auto": {
+      "m": 2602,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w370314091",
+   "name": "Miaboda Appartements",
+   "typ": "Pension",
+   "lat": 51.328562,
+   "lon": 12.374004,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.michaelis-leipzig.de/de/wir-betreiben/miaboda-appartements/",
+   "adresse": "Paul-Gruner-Straße 44A, 04107 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2013,
+     "fuss": {
+      "m": 2315,
+      "min": 30
+     },
+     "auto": {
+      "m": 2512,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w41426879",
+   "name": "Hotel Michaelis",
+   "typ": "Hotel",
+   "lat": 51.32851,
+   "lon": 12.374382,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.michaelis-leipzig.de/",
+   "adresse": "Paul-Gruner-Straße 44, 04107 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2035,
+     "fuss": {
+      "m": 2342,
+      "min": 31
+     },
+     "auto": {
+      "m": 2539,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6534816713",
+   "name": "Best Western Plus Royal Suites",
+   "typ": "Hotel",
+   "lat": 51.343401,
+   "lon": 12.384713,
+   "sterne": null,
+   "marke": "Best Western Plus",
+   "website": "https://www.bestwestern.de/hotels/Leipzig/Best-Western-Plus-Royal-Suites",
+   "adresse": "Wintergartenstraße 4, 04103 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2025,
+     "fuss": {
+      "m": 2351,
+      "min": 31
+     },
+     "auto": {
+      "m": 2839,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n661204009",
+   "name": "Merseburger Hof",
+   "typ": "Hotel",
+   "lat": 51.337504,
+   "lon": 12.327031,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.merseburger-hof.eu/",
+   "adresse": "Merseburger Straße 107, 04177 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1971,
+     "fuss": {
+      "m": 2353,
+      "min": 29
+     },
+     "auto": {
+      "m": 3986,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3964858651",
+   "name": "McDreams Hotel",
+   "typ": "Hotel",
+   "lat": 51.329162,
+   "lon": 12.336434,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mcdreamshotels.de/hotel-in-leipzig.html",
+   "adresse": "Zschochersche Straße 48b, 04229 Leipzig",
+   "zimmer": "79",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1918,
+     "fuss": {
+      "m": 2380,
+      "min": 30
+     },
+     "auto": {
+      "m": 3197,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w24607009",
+   "name": "Premier Inn",
+   "typ": "Hotel",
+   "lat": 51.344021,
+   "lon": 12.384858,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": null,
+   "adresse": "Brandenburger Straße 2b, 04103 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2040,
+     "fuss": {
+      "m": 2382,
+      "min": 31
+     },
+     "auto": {
+      "m": 2861,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-r13824759",
+   "name": "H2 Hotel",
+   "typ": "Hotel",
+   "lat": 51.34462,
+   "lon": 12.384356,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.h-hotels.com/de/h2/hotels/h2-hotel-leipzig/",
+   "adresse": "Sachsenseite 5, 04103 Leipzig",
+   "zimmer": "337",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2011,
+     "fuss": {
+      "m": 2388,
+      "min": 31
+     },
+     "auto": {
+      "m": 2683,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w136163218",
+   "name": "Hostel & Garten Eden",
+   "typ": "Hostel",
+   "lat": 51.33572,
+   "lon": 12.326055,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.eden-leipzig.de/",
+   "adresse": "Demmeringstraße 57, 04177 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2097,
+     "fuss": {
+      "m": 2390,
+      "min": 30
+     },
+     "auto": {
+      "m": 4055,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8731862487",
+   "name": "N8 Rooms",
+   "typ": "Motel",
+   "lat": 51.331627,
+   "lon": 12.379024,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2031,
+     "fuss": {
+      "m": 2392,
+      "min": 31
+     },
+     "auto": {
+      "m": 2893,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1282370201",
+   "name": "Me and All Hotel Leipzig",
+   "typ": "Hotel",
+   "lat": 51.343915,
+   "lon": 12.385777,
+   "sterne": null,
+   "marke": "Me and All Hotel",
+   "website": "https://www.hyatt.com/me-and-all-hotels/en-US/lejjl-me-and-all-hotel-leipzig",
+   "adresse": "Wintergartenstraße 15-17, 04103 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2102,
+     "fuss": {
+      "m": 2413,
+      "min": 31
+     },
+     "auto": {
+      "m": 2733,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9535119473",
+   "name": "Zimmervermietung Markus Kiy",
+   "typ": "Hostel",
+   "lat": 51.339399,
+   "lon": 12.326722,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.zimmer-in-leipzig.de/",
+   "adresse": "Georg-Schwarz-Straße 16",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1946,
+     "fuss": {
+      "m": 2512,
+      "min": 32
+     },
+     "auto": {
+      "m": 3672,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1042411595",
+   "name": "Pension piano forte",
+   "typ": "Pension",
+   "lat": 51.326653,
+   "lon": 12.374411,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pensionpianoforte.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2198,
+     "fuss": {
+      "m": 2515,
+      "min": 33
+     },
+     "auto": {
+      "m": 2712,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w97228560",
+   "name": "Pentahotel Leipzig",
+   "typ": "Hotel",
+   "lat": 51.3409,
+   "lon": 12.386896,
+   "sterne": null,
+   "marke": "Penta Hotels",
+   "website": "https://www.pentahotels.com/hotels/germany/leipzig",
+   "adresse": "Großer Brockhaus 3, 04103 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2182,
+     "fuss": {
+      "m": 2519,
+      "min": 34
+     },
+     "auto": {
+      "m": 3220,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w23591015",
+   "name": "Hotel am Bayrischen Platz",
+   "typ": "Hotel",
+   "lat": 51.330592,
+   "lon": 12.381819,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hotel-am-bayrischen-platz.de/",
+   "adresse": "Paul-List-Straße 5, 04103 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2255,
+     "fuss": {
+      "m": 2604,
+      "min": 34
+     },
+     "auto": {
+      "m": 2551,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w40905455",
+   "name": "ViaCity",
+   "typ": "Hotel",
+   "lat": 51.325755,
+   "lon": 12.373383,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.pension-leipzig.de/city/",
+   "adresse": "Karl-Liebknecht-Straße 40, 04107 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2239,
+     "fuss": {
+      "m": 2580,
+      "min": 34
+     },
+     "auto": {
+      "m": 2707,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n352680167",
+   "name": "Adagio",
+   "typ": "Hotel",
+   "lat": 51.334085,
+   "lon": 12.386936,
+   "sterne": null,
+   "marke": "Adagio",
+   "website": "https://www.hotel-adagio.de/",
+   "adresse": "Seeburgstraße 96, 04103 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2372,
+     "fuss": {
+      "m": 2694,
+      "min": 36
+     },
+     "auto": {
+      "m": 2892,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w40808806",
+   "name": "Hotel Markgraf",
+   "typ": "Hotel",
+   "lat": 51.325059,
+   "lon": 12.37533,
+   "sterne": null,
+   "marke": null,
+   "website": "https://markgraf-hotel-leipzig.com/",
+   "adresse": "Körnerstraße 36, 04107 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2379,
+     "fuss": {
+      "m": 2756,
+      "min": 36
+     },
+     "auto": {
+      "m": 2954,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6616172020",
+   "name": "Gästezentrum Ernst Jäschke",
+   "typ": "Pension",
+   "lat": 51.330335,
+   "lon": 12.384279,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.lmw-mission.de/gaestezentrum.html",
+   "adresse": null,
+   "zimmer": "12",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2411,
+     "fuss": {
+      "m": 2833,
+      "min": 37
+     },
+     "auto": {
+      "m": 2775,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n267372618",
+   "name": "Dorint Hotel Leipzig",
+   "typ": "Hotel",
+   "lat": 51.334994,
+   "lon": 12.388297,
+   "sterne": null,
+   "marke": "Dorint",
+   "website": "https://hotel-leipzig.dorint.com/de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2422,
+     "fuss": {
+      "m": 2833,
+      "min": 38
+     },
+     "auto": {
+      "m": 3153,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w98223608",
+   "name": "Pension Zur 102",
+   "typ": "Pension",
+   "lat": 51.363405,
+   "lon": 12.362272,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Georg-Schumann-Straße 102, 04155 Leipzig",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2366,
+     "fuss": {
+      "m": 2908,
+      "min": 39
+     },
+     "auto": {
+      "m": 3069,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2400756977",
+   "name": "Pension Auenwald",
+   "typ": "Pension",
+   "lat": 51.344265,
+   "lon": 12.321384,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.auenwald-pension-leipzig.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2301,
+     "fuss": {
+      "m": 2996,
+      "min": 38
+     },
+     "auto": {
+      "m": 4112,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n946588057",
+   "name": "Gaststätte \"Neuer Weg\" (Schönfeld)",
+   "typ": "Pension",
+   "lat": 51.363105,
+   "lon": 12.343265,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Bachstelzenweg",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2440,
+     "fuss": {
+      "m": 3170,
+      "min": 42
+     },
+     "auto": {
+      "m": 3875,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13885669338",
+   "name": "Alte Bahnstation Leipzig-Möckern",
+   "typ": "Pension",
+   "lat": 51.363981,
+   "lon": 12.35188,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.ferienwohnungen-leipzig.de",
+   "adresse": "Kirschbergstraße 57, 04155 Leipzig",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:42Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2398,
+     "fuss": {
+      "m": 3214,
+      "min": 44
+     },
+     "auto": {
+      "m": 3172,
+      "min": 7
+     }
+    }
+   ]
+  }
+ ]
+}

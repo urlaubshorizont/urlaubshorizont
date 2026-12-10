@@ -1,0 +1,784 @@
+{
+ "anker": {
+  "id": "olympiahalle-muenchen",
+  "nische": "event",
+  "name": "Olympiahalle München",
+  "ort": "München"
+ },
+ "punkte": [
+  {
+   "name": "Olympiahalle",
+   "osm": "nwr[\"name\"~\"Olympiahalle\",i]",
+   "lat": 48.1747,
+   "lon": 11.5503,
+   "gefunden": true,
+   "lat_osm": 48.174906,
+   "lon_osm": 11.550031,
+   "ziele": [
+    [
+     48.174906,
+     11.550031
+    ]
+   ],
+   "osm_id": "w303099272",
+   "osm_name": "Olympiahalle",
+   "abweichung_m": 30
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T18:39Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n372886822",
+   "name": "Arthotel ANA im Olympiapark",
+   "typ": "Hotel",
+   "lat": 48.181839,
+   "lon": 11.552992,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://ana-olympiapark.com/",
+   "adresse": "Helene-Mayer-Ring 12, 80809 München",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 802,
+     "fuss": {
+      "m": 1270,
+      "min": 9
+     },
+     "auto": {
+      "m": 2469,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13202883635",
+   "name": "The Flag München M.",
+   "typ": "Hotel",
+   "lat": 48.178702,
+   "lon": 11.533335,
+   "sterne": null,
+   "marke": "The Flag",
+   "website": "https://hotel.the-flag.de/muenchen/muenchen-m",
+   "adresse": "Gneisenaustraße 24, 80992 München",
+   "zimmer": "334",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1308,
+     "fuss": {
+      "m": 2009,
+      "min": 19
+     },
+     "auto": {
+      "m": 1600,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w107303234",
+   "name": "B&B Hotel München-Olympiapark",
+   "typ": "Hotel",
+   "lat": 48.181567,
+   "lon": 11.535636,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/muenchen-olympiapark",
+   "adresse": "Pelkovenstraße 156, 80992 München",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1299,
+     "fuss": {
+      "m": 2334,
+      "min": 23
+     },
+     "auto": {
+      "m": 1796,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6377446344",
+   "name": "H2 Hotel München Olympiapark",
+   "typ": "Hotel",
+   "lat": 48.186697,
+   "lon": 11.545774,
+   "sterne": null,
+   "marke": "H2",
+   "website": "https://www.h-hotels.com/de/h2/hotels/h2-hotel-muenchen-messe",
+   "adresse": "Moosacher Straße 82, 80809 München",
+   "zimmer": "205",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1349,
+     "fuss": {
+      "m": 1806,
+      "min": 20
+     },
+     "auto": {
+      "m": 2493,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6471891551",
+   "name": "H.ome Serviced Apartments",
+   "typ": "Hotel",
+   "lat": 48.187205,
+   "lon": 11.545804,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.h-hotels.com/de/homes/hotels/apartments-muenchen",
+   "adresse": "Am Oberwiesenfeld 7, 80809 München",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1403,
+     "fuss": {
+      "m": 1827,
+      "min": 21
+     },
+     "auto": {
+      "m": 2562,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9343763949",
+   "name": "Meininger Hotel München Olympiapark",
+   "typ": "Hotel",
+   "lat": 48.164776,
+   "lon": 11.538418,
+   "sterne": null,
+   "marke": "Meininger",
+   "website": "https://www.meininger-hotels.com/de/hotels/muenchen/hotel-muenchen-olympiapark/",
+   "adresse": "Landshuter Allee 174, 80637 München",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1418,
+     "fuss": {
+      "m": 1864,
+      "min": 16
+     },
+     "auto": {
+      "m": 1888,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2765520009",
+   "name": "Pension Fleischmann",
+   "typ": "Hotel",
+   "lat": 48.182754,
+   "lon": 11.564571,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.pension-fleischmann.de/",
+   "adresse": "Bischof-Adalbert-Straße 10, München",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1387,
+     "fuss": {
+      "m": 2061,
+      "min": 27
+     },
+     "auto": {
+      "m": 2908,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w340609771",
+   "name": "Adagio Access Hotel",
+   "typ": "Hotel",
+   "lat": 48.188578,
+   "lon": 11.543128,
+   "sterne": null,
+   "marke": "Adagio",
+   "website": "https://www.adagio-city.com/de/hotel-9274-adagio-access-muenchen-city-olympiapark/index.shtml",
+   "adresse": "Am Oberwiesenfeld 20, 80809 München",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1604,
+     "fuss": {
+      "m": 2155,
+      "min": 25
+     },
+     "auto": {
+      "m": 2892,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6423844455",
+   "name": "the niu Brass",
+   "typ": "Hotel",
+   "lat": 48.186321,
+   "lon": 11.55946,
+   "sterne": null,
+   "marke": "the niu",
+   "website": "https://the.niu.de/",
+   "adresse": "Moosacher Straße 45, 80809 München",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1449,
+     "fuss": {
+      "m": 2164,
+      "min": 21
+     },
+     "auto": {
+      "m": 3894,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w100651194",
+   "name": "Leonardo Royal",
+   "typ": "Hotel",
+   "lat": 48.186997,
+   "lon": 11.542939,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.leonardo-hotels.de/munich/leonardo-royal-hotel-munich",
+   "adresse": "Moosacher Straße 90, 80809 München",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1444,
+     "fuss": {
+      "m": 2180,
+      "min": 25
+     },
+     "auto": {
+      "m": 2329,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w340609770",
+   "name": "Ibis Budget München City Olympiapark",
+   "typ": "Hotel",
+   "lat": 48.188586,
+   "lon": 11.542682,
+   "sterne": null,
+   "marke": "Ibis Budget",
+   "website": "https://all.accor.com/hotel/8726/index.de.shtml",
+   "adresse": "Am Oberwiesenfeld 22, 80809 München",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1616,
+     "fuss": {
+      "m": 2190,
+      "min": 26
+     },
+     "auto": {
+      "m": 2923,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w43723269",
+   "name": "Living Hotel am Olympiapark",
+   "typ": "Hotel",
+   "lat": 48.165394,
+   "lon": 11.533958,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.living-hotels.com/standorte/muenchen/living-hotel-am-olympiapark",
+   "adresse": "Paschstraße 46, 80637 München",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1594,
+     "fuss": {
+      "m": 2217,
+      "min": 24
+     },
+     "auto": {
+      "m": 3671,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w361035571",
+   "name": "Motel One München-Olympia Gate",
+   "typ": "Hotel",
+   "lat": 48.162031,
+   "lon": 11.557241,
+   "sterne": 3.0,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/de/hotels/muenchen/hotel-muenchen-olympia-gate/",
+   "adresse": "Petra-Kelly-Straße 4, 80797 München",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1528,
+     "fuss": {
+      "m": 2235,
+      "min": 26
+     },
+     "auto": {
+      "m": 3589,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n8394913270",
+   "name": "Holiday Inn Express",
+   "typ": "Hotel",
+   "lat": 48.186371,
+   "lon": 11.537994,
+   "sterne": null,
+   "marke": "Holiday Inn Express",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1556,
+     "fuss": {
+      "m": 2335,
+      "min": 27
+     },
+     "auto": {
+      "m": 2292,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5239125765",
+   "name": "Frederics München City Olympiapark",
+   "typ": "Hotel",
+   "lat": 48.168093,
+   "lon": 11.527186,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1856,
+     "fuss": {
+      "m": 2435,
+      "min": 27
+     },
+     "auto": {
+      "m": 2815,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n307757375",
+   "name": "Landhaus Ambiente",
+   "typ": "Hotel",
+   "lat": 48.191555,
+   "lon": 11.548598,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-landhausambiente.de/",
+   "adresse": "Lerchenauer Straße 145, 80935 München",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1854,
+     "fuss": {
+      "m": 2491,
+      "min": 26
+     },
+     "auto": {
+      "m": 3496,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n736358450",
+   "name": "Leonardo Hotel Munich City Olympiapark",
+   "typ": "Hotel",
+   "lat": 48.160859,
+   "lon": 11.545148,
+   "sterne": 3.0,
+   "marke": "Leonardo Boutique",
+   "website": "https://www.leonardo-hotels.de/munich/leonardo-hotel-munich-city-olympiapark",
+   "adresse": "Dachauer Straße 199, 80637 München",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1603,
+     "fuss": {
+      "m": 2579,
+      "min": 26
+     },
+     "auto": {
+      "m": 3033,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n320227379",
+   "name": "Bob W.",
+   "typ": "Hotel",
+   "lat": 48.162325,
+   "lon": 11.572047,
+   "sterne": null,
+   "marke": null,
+   "website": "https://booking.bobw.co/?city=Munich&property=munich-fal22",
+   "adresse": "Fallmerayerstraße 22, 80796 München",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2150,
+     "fuss": {
+      "m": 2898,
+      "min": 36
+     },
+     "auto": {
+      "m": 3756,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n678046307",
+   "name": "Mercure München am Olympiapark garni",
+   "typ": "Hotel",
+   "lat": 48.158527,
+   "lon": 11.545157,
+   "sterne": 3.0,
+   "marke": "Mercure",
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1857,
+     "fuss": {
+      "m": 2938,
+      "min": 30
+     },
+     "auto": {
+      "m": 2913,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9972004211",
+   "name": "Novitel Boardinghouse",
+   "typ": "Hotel",
+   "lat": 48.158614,
+   "lon": 11.549338,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Dachauer Straße 112c, 80636 München",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1812,
+     "fuss": {
+      "m": 3064,
+      "min": 32
+     },
+     "auto": {
+      "m": 3085,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w124710898",
+   "name": "Hotel Königstein",
+   "typ": "Hotel",
+   "lat": 48.18731,
+   "lon": 11.57358,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-koenigstein-muenchen.de/",
+   "adresse": "Frankfurter Ring 30, 80807 München",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2225,
+     "fuss": {
+      "m": 3115,
+      "min": 41
+     },
+     "auto": {
+      "m": 3753,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11920392844",
+   "name": "Pension Isabella",
+   "typ": "Hotel",
+   "lat": 48.159036,
+   "lon": 11.572189,
+   "sterne": null,
+   "marke": null,
+   "website": "http://pensionisabella.de/Website/Pension_Isabella.html",
+   "adresse": "Isabellastraße 35",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2411,
+     "fuss": {
+      "m": 3245,
+      "min": 41
+     },
+     "auto": {
+      "m": 4323,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2494510950",
+   "name": "A1 Apartments Moosach",
+   "typ": "Hostel",
+   "lat": 48.186258,
+   "lon": 11.525602,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Alzeyer Straße 2, München",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2208,
+     "fuss": {
+      "m": 3259,
+      "min": 35
+     },
+     "auto": {
+      "m": 3328,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2502905396",
+   "name": "Munich Rooms",
+   "typ": "Hotel",
+   "lat": 48.162631,
+   "lon": 11.5778,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.mucrooms.de/",
+   "adresse": "Herzogstraße 51, 80803 München",
+   "zimmer": "8",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2471,
+     "fuss": {
+      "m": 3288,
+      "min": 41
+     },
+     "auto": {
+      "m": 4056,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12259256992",
+   "name": "The Base",
+   "typ": "Hotel",
+   "lat": 48.194497,
+   "lon": 11.564501,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Schätzweg 1, 80935 München",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:39Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2428,
+     "fuss": {
+      "m": 3587,
+      "min": 48
+     },
+     "auto": {
+      "m": 4797,
+      "min": 7
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1204 @@
+{
+ "anker": {
+  "id": "halle-muensterland",
+  "nische": "event",
+  "name": "MCC Halle Münsterland",
+  "ort": "Münster"
+ },
+ "punkte": [
+  {
+   "name": "Halle Münsterland",
+   "osm": "nwr[\"name\"~\"Halle Münsterland\",i]",
+   "lat": 51.951,
+   "lon": 7.639,
+   "gefunden": true,
+   "lat_osm": 51.946864,
+   "lon_osm": 7.637591,
+   "ziele": [
+    [
+     51.946864,
+     7.637591
+    ]
+   ],
+   "osm_id": "w25640695",
+   "osm_name": "MCC Halle Münsterland",
+   "abweichung_m": 470
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T20:09Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w25640692",
+   "name": "Hotel Münster Kongresscenter Affiliated by Meliá",
+   "typ": "Hotel",
+   "lat": 51.949287,
+   "lon": 7.637834,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://melia.com",
+   "adresse": "Albersloher Weg 28, 48155 Münster",
+   "zimmer": "131",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 270,
+     "fuss": {
+      "m": 767,
+      "min": 10
+     },
+     "auto": {
+      "m": 679,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4439781783",
+   "name": "B&B Hotel Münster Hafen",
+   "typ": "Hotel",
+   "lat": 51.951994,
+   "lon": 7.636388,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/muenster-hafen",
+   "adresse": "Albersloher Weg 7-13, 48155 Münster",
+   "zimmer": "80",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 576,
+     "fuss": {
+      "m": 768,
+      "min": 9
+     },
+     "auto": {
+      "m": 758,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9995559357",
+   "name": "Prize by Radisson, Münster City",
+   "typ": "Hotel",
+   "lat": 51.956179,
+   "lon": 7.637185,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.radissonhotels.com/de-de/hotels/prize-by-radisson-munster-city",
+   "adresse": "Bremer Platz 54, 48155 Münster",
+   "zimmer": "195",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1036,
+     "fuss": {
+      "m": 1295,
+      "min": 17
+     },
+     "auto": {
+      "m": 2501,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9668501178",
+   "name": "limehome",
+   "typ": "Hotel",
+   "lat": 51.954945,
+   "lon": 7.63241,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.limehome.com/listings/properties?city=66&guests=1",
+   "adresse": "Von-Steuben-Straße 15, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 966,
+     "fuss": {
+      "m": 1381,
+      "min": 18
+     },
+     "auto": {
+      "m": 1589,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7264586584",
+   "name": "Trip Inn Münster City",
+   "typ": "Hotel",
+   "lat": 51.956314,
+   "lon": 7.633018,
+   "sterne": null,
+   "marke": null,
+   "website": "https://tripinn-hotels.com/muenster/",
+   "adresse": "Berliner Platz 24, 48143 Münster",
+   "zimmer": "75",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1097,
+     "fuss": {
+      "m": 1662,
+      "min": 22
+     },
+     "auto": {
+      "m": 1441,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w651059238",
+   "name": "Novotel",
+   "typ": "Hotel",
+   "lat": 51.955556,
+   "lon": 7.632104,
+   "sterne": null,
+   "marke": "Novotel",
+   "website": null,
+   "adresse": "Herwarthstraße, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1037,
+     "fuss": {
+      "m": 1460,
+      "min": 19
+     },
+     "auto": {
+      "m": 1544,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w141183433",
+   "name": "Ibis",
+   "typ": "Hotel",
+   "lat": 51.955439,
+   "lon": 7.630972,
+   "sterne": 2.0,
+   "marke": "Ibis",
+   "website": "https://www.accorhotels.com/de/hotel-2206-ibis-muenster-city/index.shtml#origin=ibis",
+   "adresse": "Engelstraße 53, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1056,
+     "fuss": {
+      "m": 1508,
+      "min": 19
+     },
+     "auto": {
+      "m": 1504,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n955893867",
+   "name": "Marco Polo",
+   "typ": "Hotel",
+   "lat": 51.957906,
+   "lon": 7.637209,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-marcopolo.de/",
+   "adresse": "Bremer Platz 36, 48155 Münster",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1228,
+     "fuss": {
+      "m": 1518,
+      "min": 20
+     },
+     "auto": {
+      "m": 2398,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3439369985",
+   "name": "Cityhotel Münster",
+   "typ": "Hotel",
+   "lat": 51.94982,
+   "lon": 7.632058,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.cityhotel-muenster.de/",
+   "adresse": "Friedrich-Ebert-Straße 63, 48153 Münster",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 502,
+     "fuss": {
+      "m": 1559,
+      "min": 19
+     },
+     "auto": {
+      "m": 1633,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w139433866",
+   "name": "Hotel Conti",
+   "typ": "Hotel",
+   "lat": 51.957031,
+   "lon": 7.633728,
+   "sterne": null,
+   "marke": null,
+   "website": "http://hotel-conti-muenster.com/",
+   "adresse": "Berliner Platz 2, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1161,
+     "fuss": {
+      "m": 1582,
+      "min": 20
+     },
+     "auto": {
+      "m": 2133,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w562267788",
+   "name": "Hotel Atlantic",
+   "typ": "Hotel",
+   "lat": 51.956442,
+   "lon": 7.631866,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.atlantic-hotels.de/en/hotel-muenster",
+   "adresse": "Engelstraße 39, 48143 Münster",
+   "zimmer": "224",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1135,
+     "fuss": {
+      "m": 1633,
+      "min": 21
+     },
+     "auto": {
+      "m": 1593,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6010639546",
+   "name": "Flowers",
+   "typ": "Hotel",
+   "lat": 51.958619,
+   "lon": 7.637477,
+   "sterne": null,
+   "marke": "Flowers Hotels GmbH",
+   "website": "https://flowershotels.de/muenster/",
+   "adresse": "Wolbecker Straße 16a, Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1307,
+     "fuss": {
+      "m": 1603,
+      "min": 21
+     },
+     "auto": {
+      "m": 2312,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1101023050",
+   "name": "ibis budget",
+   "typ": "Hotel",
+   "lat": 51.955632,
+   "lon": 7.631888,
+   "sterne": null,
+   "marke": "Ibis Budget",
+   "website": null,
+   "adresse": "Herwarthstraße 8, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1050,
+     "fuss": {
+      "m": 1608,
+      "min": 21
+     },
+     "auto": {
+      "m": 1610,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w141507227",
+   "name": "Hotel Windthorst",
+   "typ": "Hotel",
+   "lat": 51.957228,
+   "lon": 7.631873,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-windthorst.de/",
+   "adresse": "Windthorststraße 19, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1217,
+     "fuss": {
+      "m": 1708,
+      "min": 22
+     },
+     "auto": {
+      "m": 1681,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w185704883",
+   "name": "Kaiserhof",
+   "typ": "Hotel",
+   "lat": 51.958006,
+   "lon": 7.634224,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.kaiserhof-muenster.de/",
+   "adresse": "Bahnhofstraße 14, 48143 Münster",
+   "zimmer": "100",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1260,
+     "fuss": {
+      "m": 1687,
+      "min": 22
+     },
+     "auto": {
+      "m": 1841,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3262631704",
+   "name": "Sleep Station",
+   "typ": "Hostel",
+   "lat": 51.959638,
+   "lon": 7.635946,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.sleep-station.de/",
+   "adresse": "Wolbecker Straße 1, 48155 Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1425,
+     "fuss": {
+      "m": 1789,
+      "min": 23
+     },
+     "auto": {
+      "m": 2168,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1311834350",
+   "name": "Hubert",
+   "typ": "Hostel",
+   "lat": 51.953668,
+   "lon": 7.649731,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hubert-hostel.de",
+   "adresse": "Hubertistraße 14, 48155 Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1125,
+     "fuss": {
+      "m": 1902,
+      "min": 20
+     },
+     "auto": {
+      "m": 2074,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n550240423",
+   "name": "H4 Hotel",
+   "typ": "Hotel",
+   "lat": 51.959398,
+   "lon": 7.629181,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.h-hotels.com/hotels/h4-hotel-muenster-city-centre/hoteluebersicht.html",
+   "adresse": "Stubengasse 33, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1508,
+     "fuss": {
+      "m": 2055,
+      "min": 27
+     },
+     "auto": {
+      "m": 1976,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n919337451",
+   "name": "Tom & Polly",
+   "typ": "Hostel",
+   "lat": 51.949451,
+   "lon": 7.624767,
+   "sterne": null,
+   "marke": null,
+   "website": "https://tomundpolly.de/",
+   "adresse": "Hammer Straße 67, 48153 Münster",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 925,
+     "fuss": {
+      "m": 2000,
+      "min": 25
+     },
+     "auto": {
+      "m": 2289,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w171243170",
+   "name": "stories by Grimm's",
+   "typ": "Hostel",
+   "lat": 51.957837,
+   "lon": 7.627891,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Verspoel 1, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1389,
+     "fuss": {
+      "m": 2054,
+      "min": 27
+     },
+     "auto": {
+      "m": 2006,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w320662934",
+   "name": "Mauritzhof",
+   "typ": "Hotel",
+   "lat": 51.961325,
+   "lon": 7.635011,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.mauritzhof.de/",
+   "adresse": "Eisenbahnstraße 15, 48143 Münster",
+   "zimmer": "52",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1618,
+     "fuss": {
+      "m": 2041,
+      "min": 26
+     },
+     "auto": {
+      "m": 2211,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w172096794",
+   "name": "Feldmann",
+   "typ": "Hotel",
+   "lat": 51.960999,
+   "lon": 7.631154,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-feldmann.de/",
+   "adresse": "An der Clemenskirche 14, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1632,
+     "fuss": {
+      "m": 2191,
+      "min": 29
+     },
+     "auto": {
+      "m": 2198,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w49058766",
+   "name": "Stadthotel Münster",
+   "typ": "Hotel",
+   "lat": 51.958897,
+   "lon": 7.622743,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.stadthotel-muenster.de/",
+   "adresse": "Aegidiistraße 21, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1681,
+     "fuss": {
+      "m": 2227,
+      "min": 29
+     },
+     "auto": {
+      "m": 2356,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1795608798",
+   "name": "Rossi´s Bed & Breakfast",
+   "typ": "Pension",
+   "lat": 51.952844,
+   "lon": 7.619565,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1403,
+     "fuss": {
+      "m": 2340,
+      "min": 30
+     },
+     "auto": {
+      "m": 2325,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n941186604",
+   "name": "Central Hotel",
+   "typ": "Hotel",
+   "lat": 51.960411,
+   "lon": 7.624193,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.central-hotel-muenster.de/",
+   "adresse": "Aegidiistraße 1, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1764,
+     "fuss": {
+      "m": 2491,
+      "min": 32
+     },
+     "auto": {
+      "m": 2430,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1540527149",
+   "name": "Agora",
+   "typ": "Hotel",
+   "lat": 51.955707,
+   "lon": 7.617607,
+   "sterne": null,
+   "marke": null,
+   "website": "https://agora-muenster.de/",
+   "adresse": "Bismarckallee 5, 48151 Münster",
+   "zimmer": "25",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1686,
+     "fuss": {
+      "m": 2502,
+      "min": 33
+     },
+     "auto": {
+      "m": 2669,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2504650929",
+   "name": "Martinihof",
+   "typ": "Hotel",
+   "lat": 51.965122,
+   "lon": 7.632347,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.martinihof.de",
+   "adresse": "Hörsterstraße 25, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2062,
+     "fuss": {
+      "m": 2649,
+      "min": 34
+     },
+     "auto": {
+      "m": 2972,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w99625494",
+   "name": "Apothekerhaus",
+   "typ": "Hotel",
+   "lat": 51.954356,
+   "lon": 7.614847,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Bismarckallee 25, 48151 Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1767,
+     "fuss": {
+      "m": 2748,
+      "min": 36
+     },
+     "auto": {
+      "m": 2658,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n663390244",
+   "name": "Hotel Busche",
+   "typ": "Hotel",
+   "lat": 51.963926,
+   "lon": 7.626379,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-busche.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2047,
+     "fuss": {
+      "m": 2682,
+      "min": 35
+     },
+     "auto": {
+      "m": 3435,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w99511868",
+   "name": "DJH Jugendherberge Jugendgästehaus Aasee",
+   "typ": "Hostel",
+   "lat": 51.954031,
+   "lon": 7.613813,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.djh-wl.de/de/jugendherbergen/muenster",
+   "adresse": "Bismarckallee 31, 48151 Münster",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1814,
+     "fuss": {
+      "m": 2813,
+      "min": 37
+     },
+     "auto": {
+      "m": 2700,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7868432269",
+   "name": "Münster Apartment",
+   "typ": "Pension",
+   "lat": 51.964293,
+   "lon": 7.649306,
+   "sterne": null,
+   "marke": null,
+   "website": "https://muenster-apartment.de",
+   "adresse": "Warendorfer Straße 82, 48145 Münster",
+   "zimmer": "2",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2098,
+     "fuss": {
+      "m": 2737,
+      "min": 36
+     },
+     "auto": {
+      "m": 2735,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w122963470",
+   "name": "Hotel Europa",
+   "typ": "Hotel",
+   "lat": 51.965911,
+   "lon": 7.64667,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://hotel-conti-muenster.de/",
+   "adresse": "Kaiser-Wilhelm-Ring 26, 48145 Münster",
+   "zimmer": "61",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2207,
+     "fuss": {
+      "m": 2813,
+      "min": 37
+     },
+     "auto": {
+      "m": 2811,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n278296140",
+   "name": "Hotel International am Theater",
+   "typ": "Hotel",
+   "lat": 51.965418,
+   "lon": 7.628445,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotel-international-am-theater.de",
+   "adresse": "Neubrückenstraße 12-14, 48143 Münster",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2156,
+     "fuss": {
+      "m": 2841,
+      "min": 37
+     },
+     "auto": {
+      "m": 3351,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n833239926",
+   "name": "Pensioni",
+   "typ": "Pension",
+   "lat": 51.936927,
+   "lon": 7.619452,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1663,
+     "fuss": {
+      "m": 2850,
+      "min": 35
+     },
+     "auto": {
+      "m": 4006,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w99625468",
+   "name": "Seezeit",
+   "typ": "Hotel",
+   "lat": 51.952899,
+   "lon": 7.610892,
+   "sterne": 3.0,
+   "marke": null,
+   "website": null,
+   "adresse": "Bismarckallee 47, 48151 Münster",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1949,
+     "fuss": {
+      "m": 3072,
+      "min": 40
+     },
+     "auto": {
+      "m": 2949,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1770257078",
+   "name": "Johanniter-Gästehaus und Akademie",
+   "typ": "Hostel",
+   "lat": 51.940855,
+   "lon": 7.6199,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1385,
+     "fuss": {
+      "m": 3037,
+      "min": 41
+     },
+     "auto": {
+      "m": 3664,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w99275467",
+   "name": "Tagungshotel Dunant",
+   "typ": "Hotel",
+   "lat": 51.946838,
+   "lon": 7.61093,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.drk-bildungsinstitut.de/",
+   "adresse": "Sperlichstraße 27, 48151 Münster",
+   "zimmer": "56",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1827,
+     "fuss": {
+      "m": 3396,
+      "min": 44
+     },
+     "auto": {
+      "m": 3534,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w51365567",
+   "name": "Mövenpick Hotel Münster",
+   "typ": "Hotel",
+   "lat": 51.955597,
+   "lon": 7.605271,
+   "sterne": 4.0,
+   "marke": "Mövenpick",
+   "website": "https://movenpick.accor.com/en/europe/germany/muenster/hotel-muenster.html",
+   "adresse": "Kardinal-von-Galen-Ring 65, 48149 Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2418,
+     "fuss": {
+      "m": 3406,
+      "min": 45
+     },
+     "auto": {
+      "m": 4288,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w176676294",
+   "name": "Restaurant Münnich",
+   "typ": "Hotel",
+   "lat": 51.928128,
+   "lon": 7.657408,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.hotelmuennich.de/",
+   "adresse": "Heeremansweg 11, 48167 Münster",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:09Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2487,
+     "fuss": {
+      "m": 3449,
+      "min": 46
+     },
+     "auto": {
+      "m": 3510,
+      "min": 7
+     }
+    }
+   ]
+  }
+ ]
+}

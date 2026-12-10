@@ -1,0 +1,604 @@
+{
+ "anker": {
+  "id": "bremerhaven",
+  "nische": "kreuzfahrt",
+  "name": "Columbus Cruise Center Bremerhaven",
+  "ort": "Bremerhaven"
+ },
+ "punkte": [
+  {
+   "name": "Columbus Cruise Center",
+   "osm": "nwr[\"name\"~\"Columbus\",i]",
+   "lat": 53.56,
+   "lon": 8.556,
+   "gefunden": true,
+   "lat_osm": 53.559775,
+   "lon_osm": 8.55386,
+   "ziele": [
+    [
+     53.559775,
+     8.55386
+    ]
+   ],
+   "osm_id": "w1469951256",
+   "osm_name": "Columbuskaje",
+   "abweichung_m": 144
+  }
+ ],
+ "radius_m": 3000,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T18:25Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n13938126703",
+   "name": "Premier Inn Bremerhaven",
+   "typ": "Hotel",
+   "lat": 53.550612,
+   "lon": 8.566037,
+   "sterne": null,
+   "marke": "Premier Inn",
+   "website": "https://www.premierinn.com/de/de/hotels/deutschland/bremen/bremerhaven/bremerhaven.html",
+   "adresse": "Schleusenstraße 3, 27568 Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1298,
+     "fuss": {
+      "m": 1592,
+      "min": 21
+     },
+     "auto": {
+      "m": 1753,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w180252066",
+   "name": "im-jaich hotel bremerhaven",
+   "typ": "Hotel",
+   "lat": 53.548656,
+   "lon": 8.568352,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.im-jaich.de/",
+   "adresse": "Am Neuen Hafen 19, 27568 Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1564,
+     "fuss": {
+      "m": 1931,
+      "min": 26
+     },
+     "auto": {
+      "m": 2026,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w37733630",
+   "name": "im jaich boardinghouse bremerhaven",
+   "typ": "Pension",
+   "lat": 53.547434,
+   "lon": 8.569291,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Am Leuchtturm 1, 27568 Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1709,
+     "fuss": {
+      "m": 1990,
+      "min": 27
+     },
+     "auto": {
+      "m": 2244,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w685289141",
+   "name": "B&B Hotel Bremerhaven",
+   "typ": "Hotel",
+   "lat": 53.548818,
+   "lon": 8.572121,
+   "sterne": 2.0,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotelbb.de",
+   "adresse": "Barkhausenstraße 3, 27568 Bremerhaven",
+   "zimmer": "88",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1714,
+     "fuss": {
+      "m": 2262,
+      "min": 30
+     },
+     "auto": {
+      "m": 2393,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12039526630",
+   "name": "Schulschiff Deutschland",
+   "typ": "Hotel",
+   "lat": 53.546583,
+   "lon": 8.572192,
+   "sterne": null,
+   "marke": null,
+   "website": "https://schulschiff-deutschland.de/preise-buchen/uebernachtungen/",
+   "adresse": "Lloydplatz, 27568 Bremerhaven",
+   "zimmer": "30",
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1902,
+     "fuss": {
+      "m": 2421,
+      "min": 32
+     },
+     "auto": {
+      "m": 3095,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13819517036",
+   "name": "Nordstern",
+   "typ": "Pension",
+   "lat": 53.548782,
+   "lon": 8.572851,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Schifferstraße 53, 27568 Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1752,
+     "fuss": {
+      "m": 2450,
+      "min": 33
+     },
+     "auto": {
+      "m": 2851,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9183647982",
+   "name": "The Liberty",
+   "typ": "Hotel",
+   "lat": 53.545967,
+   "lon": 8.573274,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.liberty-bremerhaven.com/",
+   "adresse": null,
+   "zimmer": "98",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2001,
+     "fuss": {
+      "m": 2496,
+      "min": 33
+     },
+     "auto": {
+      "m": 3053,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1629706755",
+   "name": "Atlantic Hotel Sail City",
+   "typ": "Hotel",
+   "lat": 53.542777,
+   "lon": 8.573738,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.atlantic-hotels.de/sailcity/de/Start.html",
+   "adresse": "Am Strom 1, 27568 Bremerhaven",
+   "zimmer": "120",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2301,
+     "fuss": {
+      "m": 2635,
+      "min": 35
+     },
+     "auto": {
+      "m": 4728,
+      "min": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w229311923",
+   "name": "Hotel Adena",
+   "typ": "Hotel",
+   "lat": 53.55184,
+   "lon": 8.579793,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-adena.de/",
+   "adresse": "Am Leher Tor 2, 27568 Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1927,
+     "fuss": {
+      "m": 2876,
+      "min": 39
+     },
+     "auto": {
+      "m": 2888,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11251059107",
+   "name": "limehome",
+   "typ": "Hotel",
+   "lat": 53.558812,
+   "lon": 8.568293,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.limehome.com/de/",
+   "adresse": "Kantstraße 4, 27568 Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 959,
+     "fuss": {
+      "m": 2900,
+      "min": 39
+     },
+     "auto": {
+      "m": 3043,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w184010189",
+   "name": "havenhostel Bremerhaven",
+   "typ": "Hostel",
+   "lat": 53.559549,
+   "lon": 8.567321,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.havenhostel.de/",
+   "adresse": "Bürgermeister-Smidt-Straße 209, 27568 Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 889,
+     "fuss": {
+      "m": 3011,
+      "min": 40
+     },
+     "auto": {
+      "m": 3372,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9178713694",
+   "name": "Haverkamp Suites",
+   "typ": "Hotel",
+   "lat": 53.543187,
+   "lon": 8.580486,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2549,
+     "fuss": {
+      "m": 3259,
+      "min": 44
+     },
+     "auto": {
+      "m": 3995,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1129307562",
+   "name": "Hotel Haverkamp",
+   "typ": "Hotel",
+   "lat": 53.543635,
+   "lon": 8.581036,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.hotel-haverkamp.de/",
+   "adresse": "Prager Straße 34, 27568 Bremerhaven",
+   "zimmer": "85",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2538,
+     "fuss": {
+      "m": 3276,
+      "min": 44
+     },
+     "auto": {
+      "m": 3888,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1152848921",
+   "name": "Nordsee Hotel",
+   "typ": "Hotel",
+   "lat": 53.541722,
+   "lon": 8.581561,
+   "sterne": null,
+   "marke": null,
+   "website": "https://snw-hotels.de/nordsee-hotel-bremerhaven/",
+   "adresse": "Theodor-Heuss-Platz 14-18, 27568 Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2716,
+     "fuss": {
+      "m": 3362,
+      "min": 45
+     },
+     "auto": {
+      "m": 4762,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1624310346",
+   "name": "Hotel am Theaterplatz",
+   "typ": "Hotel",
+   "lat": 53.542167,
+   "lon": 8.581774,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-am-theaterplatz.de/",
+   "adresse": "Schleswiger Straße 3, 27568 Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2690,
+     "fuss": {
+      "m": 3367,
+      "min": 45
+     },
+     "auto": {
+      "m": 4798,
+      "min": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1459910652",
+   "name": "Hotel an der Karlstadt",
+   "typ": "Hotel",
+   "lat": 53.540405,
+   "lon": 8.584066,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "An der Karlstadt 35, 27568 Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2936,
+     "fuss": {
+      "m": 3619,
+      "min": 48
+     },
+     "auto": {
+      "m": 4587,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n192556642",
+   "name": "Arthotel ANA Nautic",
+   "typ": "Hotel",
+   "lat": 53.554345,
+   "lon": 8.593951,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "http://www.ana-hotels.de/nautic",
+   "adresse": null,
+   "zimmer": "86",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2716,
+     "fuss": {
+      "m": 4056,
+      "min": 54
+     },
+     "auto": {
+      "m": 4589,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w423435239",
+   "name": "Hanseat",
+   "typ": "Pension",
+   "lat": 53.562582,
+   "lon": 8.588801,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Neuelandstraße 18, Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2329,
+     "fuss": {
+      "m": 4313,
+      "min": 58
+     },
+     "auto": {
+      "m": 4432,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n302934606",
+   "name": "Columbus",
+   "typ": "Hotel",
+   "lat": 53.56378,
+   "lon": 8.587941,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.columbus-hotel.de/",
+   "adresse": "Lange Straße 141-145, 27580 Bremerhaven",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T18:25Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2295,
+     "fuss": {
+      "m": 4423,
+      "min": 59
+     },
+     "auto": {
+      "m": 4662,
+      "min": 10
+     }
+    }
+   ]
+  }
+ ]
+}

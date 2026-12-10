@@ -1,0 +1,728 @@
+{
+ "anker": {
+  "id": "seidensticker-halle-bielefeld",
+  "nische": "event",
+  "name": "Seidensticker Halle",
+  "ort": "Bielefeld"
+ },
+ "punkte": [
+  {
+   "name": "Seidensticker Halle",
+   "osm": "nwr[\"name\"=\"Seidensticker Halle\"]",
+   "lat": 52.0257,
+   "lon": 8.5511,
+   "gefunden": true,
+   "lat_osm": 52.02574,
+   "lon_osm": 8.551109,
+   "ziele": [
+    [
+     52.025766,
+     8.550316
+    ],
+    [
+     52.025771,
+     8.551984
+    ]
+   ],
+   "osm_id": "w23993006",
+   "osm_name": "Seidensticker Halle",
+   "abweichung_m": 4
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T20:52Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-n3903676767",
+   "name": "Entrada",
+   "typ": "Hotel",
+   "lat": 52.025528,
+   "lon": 8.543444,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.entrada-bielefeld.de/",
+   "adresse": "Walther-Rathenau-Straße 28, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 471,
+     "fuss": {
+      "m": 661,
+      "min": 9
+     },
+     "auto": {
+      "m": 842,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n449588419",
+   "name": "Hotel Wali",
+   "typ": "Hotel",
+   "lat": 52.025283,
+   "lon": 8.540044,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "August-Bebel-Straße 83, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 705,
+     "fuss": {
+      "m": 820,
+      "min": 11
+     },
+     "auto": {
+      "m": 1066,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n302244875",
+   "name": "Bartsch",
+   "typ": "Hotel",
+   "lat": 52.021232,
+   "lon": 8.542892,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-restaurant-bartsch.de/",
+   "adresse": "Viktoriastraße 54, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 716,
+     "fuss": {
+      "m": 994,
+      "min": 13
+     },
+     "auto": {
+      "m": 1092,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4710509994",
+   "name": "légère express bielefeld",
+   "typ": "Hotel",
+   "lat": 52.025909,
+   "lon": 8.537544,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.legere-hotelgroup.com/destinations/deutschland/bielefeld/lx-bielefeld",
+   "adresse": "Kavalleriestraße 9, 33602 Bielefeld",
+   "zimmer": "112",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 874,
+     "fuss": {
+      "m": 1089,
+      "min": 15
+     },
+     "auto": {
+      "m": 1264,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w384332407",
+   "name": "Légère Hotel",
+   "typ": "Hotel",
+   "lat": 52.025725,
+   "lon": 8.536422,
+   "sterne": null,
+   "marke": null,
+   "website": "http://bielefeld.legere-hotels-online.com/",
+   "adresse": "Neumarkt 2, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 951,
+     "fuss": {
+      "m": 1108,
+      "min": 15
+     },
+     "auto": {
+      "m": 1586,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2047707601",
+   "name": "aappartel boardinghouse city center",
+   "typ": "Hotel",
+   "lat": 52.023741,
+   "lon": 8.535597,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.aappartel.de/",
+   "adresse": "Friedrich-Verleger-Straße 1, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1032,
+     "fuss": {
+      "m": 1187,
+      "min": 15
+     },
+     "auto": {
+      "m": 1299,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3876322467",
+   "name": "Stay-Inn Boardinghouse",
+   "typ": "Hotel",
+   "lat": 52.026252,
+   "lon": 8.53481,
+   "sterne": null,
+   "marke": null,
+   "website": "https://city-apartments-bielefeld.de/",
+   "adresse": "Herforder Straße 29, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1062,
+     "fuss": {
+      "m": 1293,
+      "min": 17
+     },
+     "auto": {
+      "m": 1716,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2459904015",
+   "name": "DJH Jugendherberge Jugendgästehaus Bielefeld",
+   "typ": "Hostel",
+   "lat": 52.019274,
+   "lon": 8.541419,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.jugendherberge.de/626",
+   "adresse": "Hermann-Kleinewächter-Straße 1, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 944,
+     "fuss": {
+      "m": 1330,
+      "min": 18
+     },
+     "auto": {
+      "m": 1542,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n7673530626",
+   "name": "Stayery",
+   "typ": "Hotel",
+   "lat": 52.030732,
+   "lon": 8.536732,
+   "sterne": null,
+   "marke": "Stayery",
+   "website": "https://www.stayery.com/de/bielefeld/",
+   "adresse": "Herforder Straße 69, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1081,
+     "fuss": {
+      "m": 1426,
+      "min": 19
+     },
+     "auto": {
+      "m": 1849,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1389065454",
+   "name": "Local's Stadthotel Bielefeld",
+   "typ": "Hotel",
+   "lat": 52.0264,
+   "lon": 8.531603,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.localshotel.de",
+   "adresse": "Bahnhofstraße 32, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1282,
+     "fuss": {
+      "m": 1501,
+      "min": 20
+     },
+     "auto": {
+      "m": 1658,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1951791159",
+   "name": "Steigenberger Hotel Bielefelder Hof",
+   "typ": "Hotel",
+   "lat": 52.029097,
+   "lon": 8.53407,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hrewards.com/de/steigenberger-hotel-bielefelder-hof",
+   "adresse": "Am Bahnhof 3, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1172,
+     "fuss": {
+      "m": 1502,
+      "min": 20
+     },
+     "auto": {
+      "m": 2192,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13723346252",
+   "name": "Zzzpace",
+   "typ": "Hotel",
+   "lat": 52.023087,
+   "lon": 8.531031,
+   "sterne": null,
+   "marke": null,
+   "website": "https://my.zzzpace.com/search/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1353,
+     "fuss": {
+      "m": 1510,
+      "min": 20
+     },
+     "auto": {
+      "m": 1631,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n612799584",
+   "name": "Altstadt Hotel Bielefeld",
+   "typ": "Hotel",
+   "lat": 52.022325,
+   "lon": 8.530166,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Ritterstraße 15, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1431,
+     "fuss": {
+      "m": 1585,
+      "min": 21
+     },
+     "auto": {
+      "m": 1982,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10957415164",
+   "name": "Boardinghouse Bielefeld Altstadt",
+   "typ": "Hotel",
+   "lat": 52.020967,
+   "lon": 8.531477,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.boardinghouse-bielefeld.de/hotel/de/",
+   "adresse": "Niedernstraße 5-7, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1395,
+     "fuss": {
+      "m": 1604,
+      "min": 21
+     },
+     "auto": {
+      "m": 2066,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2691530378",
+   "name": "Centro Hotel Ravensberger Hof",
+   "typ": "Hotel",
+   "lat": 52.021655,
+   "lon": 8.530794,
+   "sterne": 4.0,
+   "marke": "Centro Hotels",
+   "website": "https://www.centro-hotels.de/de/standorte/bielefeld/Centro-Hotel-Ravensberger-Hof/Hotel-Ravensberger-Hof.html",
+   "adresse": "Güsenstraße 4, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1412,
+     "fuss": {
+      "m": 1634,
+      "min": 22
+     },
+     "auto": {
+      "m": 2026,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n449588431",
+   "name": "Ibis Styles Bielefeld",
+   "typ": "Hotel",
+   "lat": 52.0199,
+   "lon": 8.534862,
+   "sterne": null,
+   "marke": "Ibis Styles",
+   "website": "https://all.accor.com/hotel/B8G6/index.de.shtml",
+   "adresse": "Niederwall 31-35, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1242,
+     "fuss": {
+      "m": 1638,
+      "min": 22
+     },
+     "auto": {
+      "m": 1716,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w1353005433",
+   "name": "smartments",
+   "typ": "Hotel",
+   "lat": 52.028176,
+   "lon": 8.53194,
+   "sterne": null,
+   "marke": null,
+   "website": "https://smartments.com/de/serviced-apartments-bielefeld/hauptbahnhof/",
+   "adresse": "Bahnhofstraße 55, 33602 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1285,
+     "fuss": {
+      "m": 1685,
+      "min": 21
+     },
+     "auto": {
+      "m": 1731,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13413367315",
+   "name": "Schiller Pension",
+   "typ": "Hotel",
+   "lat": 52.038136,
+   "lon": 8.55595,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Schillerstraße 85, 33609 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1401,
+     "fuss": {
+      "m": 1774,
+      "min": 24
+     },
+     "auto": {
+      "m": 1753,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w217668897",
+   "name": "B&B Hotel",
+   "typ": "Hotel",
+   "lat": 52.031243,
+   "lon": 8.532508,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "https://www.hotel-bb.com/de/hotel/bielefeld-city",
+   "adresse": "Europa Platz 2, 33613 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1362,
+     "fuss": {
+      "m": 1875,
+      "min": 25
+     },
+     "auto": {
+      "m": 2757,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6691769990",
+   "name": "Boardinghouse City Home",
+   "typ": "Pension",
+   "lat": 52.030595,
+   "lon": 8.528237,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.cityhome-bielefeld.de/",
+   "adresse": "Jöllenbecker Straße 36, 33613 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1603,
+     "fuss": {
+      "m": 2077,
+      "min": 28
+     },
+     "auto": {
+      "m": 2100,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n429133215",
+   "name": "Brenner-Hotel",
+   "typ": "Hotel",
+   "lat": 52.012444,
+   "lon": 8.565041,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.brenner-hotel.de/",
+   "adresse": "Otto-Brenner-Straße 135, 33607 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1730,
+     "fuss": {
+      "m": 2214,
+      "min": 27
+     },
+     "auto": {
+      "m": 2312,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5254839161",
+   "name": "Motelo Hostel",
+   "typ": "Hotel",
+   "lat": 52.009104,
+   "lon": 8.541827,
+   "sterne": null,
+   "marke": "Motelo Haus",
+   "website": "https://motelo-bielefeld.de/",
+   "adresse": "Detmolder Straße 108, 33604 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1942,
+     "fuss": {
+      "m": 2522,
+      "min": 34
+     },
+     "auto": {
+      "m": 2649,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2399756624",
+   "name": "Sunday Hotel Bielefeld  Johannisberg",
+   "typ": "Hotel",
+   "lat": 52.018875,
+   "lon": 8.518734,
+   "sterne": 4.0,
+   "marke": "Sunday",
+   "website": null,
+   "adresse": "Am Johannisberg 5, 33615 Bielefeld",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:52Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2293,
+     "fuss": {
+      "m": 2790,
+      "min": 37
+     },
+     "auto": {
+      "m": 4023,
+      "min": 8
+     }
+    }
+   ]
+  }
+ ]
+}

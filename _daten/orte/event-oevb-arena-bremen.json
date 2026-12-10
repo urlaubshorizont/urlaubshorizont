@@ -1,0 +1,1834 @@
+{
+ "anker": {
+  "id": "oevb-arena-bremen",
+  "nische": "event",
+  "name": "ÖVB-Arena",
+  "ort": "Bremen"
+ },
+ "punkte": [
+  {
+   "name": "ÖVB-Arena",
+   "osm": "nwr[\"name\"=\"ÖVB-Arena\"]",
+   "lat": 53.0867,
+   "lon": 8.8169,
+   "gefunden": true,
+   "lat_osm": 53.08668,
+   "lon_osm": 8.816936,
+   "ziele": [
+    [
+     53.08668,
+     8.816936
+    ]
+   ],
+   "osm_id": "w311484756",
+   "osm_name": "ÖVB-Arena",
+   "abweichung_m": 3
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T20:45Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-r4172054",
+   "name": "Maritim Hotel Bremen",
+   "typ": "Hotel",
+   "lat": 53.087705,
+   "lon": 8.816937,
+   "sterne": 4.0,
+   "marke": "Maritim",
+   "website": "https://www.maritim.de/de/hotels/deutschland/hotel-bremen",
+   "adresse": "Hollerallee 99, 28215 Bremen",
+   "zimmer": "259",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 114,
+     "fuss": {
+      "m": 111,
+      "min": 1
+     },
+     "auto": {
+      "m": 67,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n805111315",
+   "name": "Courtyard by Marriott",
+   "typ": "Hotel",
+   "lat": 53.083942,
+   "lon": 8.815976,
+   "sterne": null,
+   "marke": "Courtyard",
+   "website": "https://www.marriott.de/hotels/travel/brecy-courtyard-bremen",
+   "adresse": "Theodor-Heuss-Allee 2, 28215 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 311,
+     "fuss": {
+      "m": 442,
+      "min": 6
+     },
+     "auto": {
+      "m": 878,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1923234022",
+   "name": "Pension Am Bürgerpark",
+   "typ": "Pension",
+   "lat": 53.084267,
+   "lon": 8.820091,
+   "sterne": null,
+   "marke": null,
+   "website": "https://pension-am-buergerpark.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 341,
+     "fuss": {
+      "m": 471,
+      "min": 6
+     },
+     "auto": {
+      "m": 1011,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1923100425",
+   "name": "Arthotel Ana Residence",
+   "typ": "Hotel",
+   "lat": 53.082492,
+   "lon": 8.818556,
+   "sterne": null,
+   "marke": null,
+   "website": "https://great2stay.de/locations/arthotel-ana-residence/",
+   "adresse": "Hohenlohestraße 42, 28209 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 478,
+     "fuss": {
+      "m": 567,
+      "min": 8
+     },
+     "auto": {
+      "m": 946,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1923100418",
+   "name": "Monopol Boutique Hotel",
+   "typ": "Hotel",
+   "lat": 53.083305,
+   "lon": 8.820187,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 434,
+     "fuss": {
+      "m": 582,
+      "min": 8
+     },
+     "auto": {
+      "m": 1125,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w228088258",
+   "name": "Parkhotel",
+   "typ": "Hotel",
+   "lat": 53.088919,
+   "lon": 8.821617,
+   "sterne": 5.0,
+   "marke": null,
+   "website": "https://parkhotel-bremen.hommage-hotels.com/",
+   "adresse": "Bürgerpark-Parkhotel 1, 28209 Bremen",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 400,
+     "fuss": {
+      "m": 600,
+      "min": 7
+     },
+     "auto": {
+      "m": 702,
+      "min": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w119179831",
+   "name": "prizeotel",
+   "typ": "Hotel",
+   "lat": 53.085903,
+   "lon": 8.81224,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.prizeotel.com/",
+   "adresse": "Theodor-Heuss-Allee 12, 28215 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": "no",
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 325,
+     "fuss": {
+      "m": 607,
+      "min": 8
+     },
+     "auto": {
+      "m": 1307,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w26446377",
+   "name": "Flemings Hotel Bremen-Hauptbahnhof",
+   "typ": "Hotel",
+   "lat": 53.08227,
+   "lon": 8.814381,
+   "sterne": 4.0,
+   "marke": "InterCityHotel",
+   "website": "https://www.flemings-hotels.com",
+   "adresse": "Bahnhofsplatz 17-18, 28195 Bremen",
+   "zimmer": "152",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 519,
+     "fuss": {
+      "m": 720,
+      "min": 10
+     },
+     "auto": {
+      "m": 1471,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w334335590",
+   "name": "PLAZA Premium Columbus Bremen",
+   "typ": "Hotel",
+   "lat": 53.08224,
+   "lon": 8.811575,
+   "sterne": 3.0,
+   "marke": "PLAZA Premium",
+   "website": null,
+   "adresse": "Bahnhofsplatz 5;6;7, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 610,
+     "fuss": {
+      "m": 756,
+      "min": 10
+     },
+     "auto": {
+      "m": 1503,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w204869584",
+   "name": "Hotel Edel Weiss",
+   "typ": "Hotel",
+   "lat": 53.082434,
+   "lon": 8.811171,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.edelweiss-bremen.de/",
+   "adresse": "Bahnhofsplatz 8, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 609,
+     "fuss": {
+      "m": 791,
+      "min": 11
+     },
+     "auto": {
+      "m": 1535,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12947571393",
+   "name": "adagio apart hotel",
+   "typ": "Hotel",
+   "lat": 53.081202,
+   "lon": 8.812841,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 668,
+     "fuss": {
+      "m": 820,
+      "min": 11
+     },
+     "auto": {
+      "m": 1601,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6512234255",
+   "name": "ibis budget Bremen City Center",
+   "typ": "Hotel",
+   "lat": 53.081392,
+   "lon": 8.813477,
+   "sterne": null,
+   "marke": "Ibis Budget",
+   "website": "http://www.ibisbudget-bremen.com/",
+   "adresse": "Bahnhofsplatz 41b, 28195 Bremen",
+   "zimmer": "194",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 632,
+     "fuss": {
+      "m": 826,
+      "min": 11
+     },
+     "auto": {
+      "m": 1346,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10919512104",
+   "name": "DORMERO Hotel",
+   "typ": "Hotel",
+   "lat": 53.081019,
+   "lon": 8.812071,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.dormero.de/hotel-bremen/",
+   "adresse": "1",
+   "zimmer": "59",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 708,
+     "fuss": {
+      "m": 865,
+      "min": 11
+     },
+     "auto": {
+      "m": 1297,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w316151567",
+   "name": "Best Western Hotel zur Post",
+   "typ": "Hotel",
+   "lat": 53.082583,
+   "lon": 8.810578,
+   "sterne": 4.0,
+   "marke": "Best Western",
+   "website": "https://www.hotel-zurpost-bremen.de/",
+   "adresse": "Bahnhofsplatz 11, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 623,
+     "fuss": {
+      "m": 870,
+      "min": 12
+     },
+     "auto": {
+      "m": 1576,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2942062557",
+   "name": "B&B Hotels",
+   "typ": "Hotel",
+   "lat": 53.088156,
+   "lon": 8.808079,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": null,
+   "adresse": "Findorffstraße 28-32, 28215 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 614,
+     "fuss": {
+      "m": 967,
+      "min": 13
+     },
+     "auto": {
+      "m": 968,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9375662942",
+   "name": "Plenus Hotel",
+   "typ": "Hotel",
+   "lat": 53.080178,
+   "lon": 8.818691,
+   "sterne": null,
+   "marke": null,
+   "website": "https://plenus-hotel.com/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 732,
+     "fuss": {
+      "m": 975,
+      "min": 13
+     },
+     "auto": {
+      "m": 1791,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n567152636",
+   "name": "City-Hotel",
+   "typ": "Hotel",
+   "lat": 53.080903,
+   "lon": 8.815735,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.city-hotel-bremen.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 647,
+     "fuss": {
+      "m": 988,
+      "min": 13
+     },
+     "auto": {
+      "m": 1748,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9812029374",
+   "name": "Meininger",
+   "typ": "Hotel",
+   "lat": 53.083855,
+   "lon": 8.809172,
+   "sterne": null,
+   "marke": "Meininger",
+   "website": "https://www.meininger-hotels.com/de/hotels/bremen/hotel-bremen-hauptbahnhof/",
+   "adresse": "Rosa-Parks-Ring 1, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 606,
+     "fuss": {
+      "m": 988,
+      "min": 13
+     },
+     "auto": {
+      "m": 1862,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9014680249",
+   "name": "Dorint City-Hotel Bremen",
+   "typ": "Hotel",
+   "lat": 53.080107,
+   "lon": 8.809752,
+   "sterne": 4.0,
+   "marke": "Dorint",
+   "website": "https://hotel-bremen-city.dorint.com/de/",
+   "adresse": "Hillmannplatz 20, 28195 Bremen",
+   "zimmer": "230",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 874,
+     "fuss": {
+      "m": 1027,
+      "min": 14
+     },
+     "auto": {
+      "m": 1847,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w119157038",
+   "name": "Vienna House Easy",
+   "typ": "Hotel",
+   "lat": 53.082741,
+   "lon": 8.808596,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Bürgermeister-Smidt-Straße 16, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 709,
+     "fuss": {
+      "m": 1037,
+      "min": 14
+     },
+     "auto": {
+      "m": 1629,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6604443154",
+   "name": "Achat",
+   "typ": "Hotel",
+   "lat": 53.081139,
+   "lon": 8.808812,
+   "sterne": null,
+   "marke": null,
+   "website": "https://achat-hotels.com/hotel/bremen",
+   "adresse": "Birkenstraße 15, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 821,
+     "fuss": {
+      "m": 1060,
+      "min": 14
+     },
+     "auto": {
+      "m": 1648,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13536394244",
+   "name": "Garner Hotel Bremen City",
+   "typ": "Hotel",
+   "lat": 53.082493,
+   "lon": 8.808049,
+   "sterne": null,
+   "marke": "Garner Hotels",
+   "website": "https://www.ihg.com/garner-hotels/hotels/us/en/bremen/brebm/hoteldetail",
+   "adresse": "Bürgermeister-Smidt-Straße 24-30, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 754,
+     "fuss": {
+      "m": 1082,
+      "min": 14
+     },
+     "auto": {
+      "m": 1675,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n567152640",
+   "name": "Hotel Bremer Haus",
+   "typ": "Hotel",
+   "lat": 53.080289,
+   "lon": 8.816522,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-bremer-haus.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 711,
+     "fuss": {
+      "m": 1114,
+      "min": 15
+     },
+     "auto": {
+      "m": 1748,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n567152639",
+   "name": "Buthmann",
+   "typ": "Hotel",
+   "lat": 53.080358,
+   "lon": 8.816211,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-buthmann.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 705,
+     "fuss": {
+      "m": 1115,
+      "min": 15
+     },
+     "auto": {
+      "m": 1749,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3272752505",
+   "name": "Gasthaus Hotel Bremen",
+   "typ": "Pension",
+   "lat": 53.080306,
+   "lon": 8.816166,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.gasthaus-hotel-bremen.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 711,
+     "fuss": {
+      "m": 1122,
+      "min": 15
+     },
+     "auto": {
+      "m": 1756,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2135410452",
+   "name": "Backpacker Hostel Bremen",
+   "typ": "Hostel",
+   "lat": 53.0804,
+   "lon": 8.815695,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.bremer-backpacker-hostel.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 703,
+     "fuss": {
+      "m": 1193,
+      "min": 16
+     },
+     "auto": {
+      "m": 1827,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3237246310",
+   "name": "Arthotel Ana Liberty",
+   "typ": "Hotel",
+   "lat": 53.077971,
+   "lon": 8.816556,
+   "sterne": null,
+   "marke": null,
+   "website": "https://ana-hotels.com/",
+   "adresse": "Rembertistraße 11, 28203 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 969,
+     "fuss": {
+      "m": 1261,
+      "min": 17
+     },
+     "auto": {
+      "m": 1938,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n5218158321",
+   "name": "A&O Bremen Hauptbahnhof",
+   "typ": "Hostel",
+   "lat": 53.085547,
+   "lon": 8.804713,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.aohostels.com/de/bremen",
+   "adresse": "Friedrich-Rauers-Straße 20a, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 826,
+     "fuss": {
+      "m": 1330,
+      "min": 18
+     },
+     "auto": {
+      "m": 1330,
+      "min": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6338390986",
+   "name": "Centauren Boutique Hostel",
+   "typ": "Pension",
+   "lat": 53.078804,
+   "lon": 8.824705,
+   "sterne": null,
+   "marke": null,
+   "website": "http://centaurenboutiquehostel.com/",
+   "adresse": "Dobbenweg 12, 28203 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1018,
+     "fuss": {
+      "m": 1379,
+      "min": 18
+     },
+     "auto": {
+      "m": 1890,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3237246953",
+   "name": "ibis Bremen City",
+   "typ": "Hotel",
+   "lat": 53.077146,
+   "lon": 8.818194,
+   "sterne": 2.0,
+   "marke": "Ibis",
+   "website": "https://www.ibis-bremen-city.de/",
+   "adresse": "Rembertiring 51, 28203 Bremen",
+   "zimmer": "162",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1063,
+     "fuss": {
+      "m": 1432,
+      "min": 19
+     },
+     "auto": {
+      "m": 2055,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4790709232",
+   "name": "Hotel Domizil",
+   "typ": "Hotel",
+   "lat": 53.079374,
+   "lon": 8.833685,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.domizilhotel.de/",
+   "adresse": "Graf-Moltke-Straße 42, 28211 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1383,
+     "fuss": {
+      "m": 1464,
+      "min": 20
+     },
+     "auto": {
+      "m": 1530,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3237246305",
+   "name": "Hanseatic",
+   "typ": "Hotel",
+   "lat": 53.075277,
+   "lon": 8.811911,
+   "sterne": 2.0,
+   "marke": null,
+   "website": "https://www.hotel-hanseatic-bremen.de/",
+   "adresse": "Glockengang 4, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1312,
+     "fuss": {
+      "m": 1628,
+      "min": 21
+     },
+     "auto": {
+      "m": 3031,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10575247973",
+   "name": "Stayery",
+   "typ": "Hotel",
+   "lat": 53.080811,
+   "lon": 8.801152,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.stayery.de/bremen/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1240,
+     "fuss": {
+      "m": 1650,
+      "min": 22
+     },
+     "auto": {
+      "m": 2379,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n577861563",
+   "name": "Classico",
+   "typ": "Hotel",
+   "lat": 53.075069,
+   "lon": 8.806857,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-classico-bremen.de/",
+   "adresse": "Hinter dem Schütting 1a, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1456,
+     "fuss": {
+      "m": 1694,
+      "min": 23
+     },
+     "auto": {
+      "m": 3237,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12306607457",
+   "name": "Atlantic Grand Hotel",
+   "typ": "Hotel",
+   "lat": 53.075392,
+   "lon": 8.805056,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.atlantic-hotels.de/grand-hotel-bremen-innenstadt/",
+   "adresse": null,
+   "zimmer": "234",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1485,
+     "fuss": {
+      "m": 1735,
+      "min": 23
+     },
+     "auto": {
+      "m": 3068,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w316161648",
+   "name": "Radisson Blu Hotel",
+   "typ": "Hotel",
+   "lat": 53.074562,
+   "lon": 8.805673,
+   "sterne": null,
+   "marke": "Radisson Blu",
+   "website": "https://www.radissonblu.com/hotel-bremen",
+   "adresse": "Böttcherstraße 2, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1543,
+     "fuss": {
+      "m": 1753,
+      "min": 23
+     },
+     "auto": {
+      "m": 3163,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3222745772",
+   "name": "H+ Hotel Bremen",
+   "typ": "Hotel",
+   "lat": 53.074754,
+   "lon": 8.80647,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hplus-bremen.de/",
+   "adresse": "Wachtstraße 27-29, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1499,
+     "fuss": {
+      "m": 1758,
+      "min": 24
+     },
+     "auto": {
+      "m": 3231,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3185144507",
+   "name": "Motel One",
+   "typ": "Hotel",
+   "lat": 53.078942,
+   "lon": 8.799771,
+   "sterne": null,
+   "marke": "Motel One",
+   "website": "https://www.motel-one.com/",
+   "adresse": "Am Brill 8;10;12;14;16, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1433,
+     "fuss": {
+      "m": 1792,
+      "min": 23
+     },
+     "auto": {
+      "m": 2769,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n355020420",
+   "name": "Townside",
+   "typ": "Hostel",
+   "lat": 53.073975,
+   "lon": 8.822703,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.townside.de/",
+   "adresse": "Am Dobben 61-62, 28203 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1464,
+     "fuss": {
+      "m": 1856,
+      "min": 25
+     },
+     "auto": {
+      "m": 2471,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n567119336",
+   "name": "Nena",
+   "typ": "Hotel",
+   "lat": 53.078615,
+   "lon": 8.799083,
+   "sterne": null,
+   "marke": null,
+   "website": "https://nena-hotels.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1492,
+     "fuss": {
+      "m": 1859,
+      "min": 24
+     },
+     "auto": {
+      "m": 2599,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4946301563",
+   "name": "Alexander von Humboldt – Das Schiff",
+   "typ": "Hotel",
+   "lat": 53.074775,
+   "lon": 8.803255,
+   "sterne": null,
+   "marke": null,
+   "website": "https://alex-das-schiff.de/",
+   "adresse": "Schlachte 1a, 28195 Bremen",
+   "zimmer": "14",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1609,
+     "fuss": {
+      "m": 1901,
+      "min": 26
+     },
+     "auto": {
+      "m": 3078,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2131135472",
+   "name": "Altstadt Hostel Bremen",
+   "typ": "Hostel",
+   "lat": 53.082058,
+   "lon": 8.797694,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.altstadt-hostel-bremen.de",
+   "adresse": "28195",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1384,
+     "fuss": {
+      "m": 1914,
+      "min": 25
+     },
+     "auto": {
+      "m": 2527,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9655486650",
+   "name": "Kangarooms",
+   "typ": "Hotel",
+   "lat": 53.077745,
+   "lon": 8.80059,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.kangarooms.de/",
+   "adresse": "Schlachte 30a, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1476,
+     "fuss": {
+      "m": 1917,
+      "min": 26
+     },
+     "auto": {
+      "m": 3121,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6222351604",
+   "name": "Hotelschiff Perle",
+   "typ": "Hotel",
+   "lat": 53.076943,
+   "lon": 8.800639,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelschiff-perle-bremen.de/",
+   "adresse": "Schlachte 103a, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1535,
+     "fuss": {
+      "m": 1918,
+      "min": 26
+     },
+     "auto": {
+      "m": 3068,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10800142695",
+   "name": "Aventura",
+   "typ": "Hotel",
+   "lat": 53.078045,
+   "lon": 8.798537,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.aventura-online.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1560,
+     "fuss": {
+      "m": 1944,
+      "min": 25
+     },
+     "auto": {
+      "m": 2663,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n250559025",
+   "name": "B&B Hotel Bremen-Altstadt",
+   "typ": "Hotel",
+   "lat": 53.080824,
+   "lon": 8.797388,
+   "sterne": 2.0,
+   "marke": "B&B Hotels",
+   "website": "https://hotelbb.com",
+   "adresse": "Faulenstraße 45, 28195 Bremen",
+   "zimmer": "120",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1459,
+     "fuss": {
+      "m": 2018,
+      "min": 26
+     },
+     "auto": {
+      "m": 2248,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3048277947",
+   "name": "Hochzeitshaus",
+   "typ": "Hotel",
+   "lat": 53.072676,
+   "lon": 8.809866,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hochzeitshaus-bremen.de/",
+   "adresse": "Wüstestätte 5, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1627,
+     "fuss": {
+      "m": 2058,
+      "min": 28
+     },
+     "auto": {
+      "m": 3543,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w34719773",
+   "name": "Jugendherberge Bremen",
+   "typ": "Hostel",
+   "lat": 53.079461,
+   "lon": 8.796954,
+   "sterne": null,
+   "marke": "Deutsches Jugendherbergswerk",
+   "website": "https://www.jugendherberge.de/jugendherbergen/bremen-578/portraet/",
+   "adresse": "Kalkstraße 6, 28195 Bremen",
+   "zimmer": "56",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1557,
+     "fuss": {
+      "m": 2065,
+      "min": 27
+     },
+     "auto": {
+      "m": 2692,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w302547914",
+   "name": "Jugendherbergsschiff \"Die Weser\"",
+   "typ": "Hostel",
+   "lat": 53.079237,
+   "lon": 8.79567,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.jugendherberge.de/jugendherbergen/bremen/portraet/schiff/",
+   "adresse": "Schlachte Anleger 8, 28195 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1644,
+     "fuss": {
+      "m": 2168,
+      "min": 28
+     },
+     "auto": {
+      "m": 2507,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3048649067",
+   "name": "Villa Linnenschmidt",
+   "typ": "Hotel",
+   "lat": 53.083729,
+   "lon": 8.844578,
+   "sterne": null,
+   "marke": null,
+   "website": "https://villa-linnenschmidt.de/",
+   "adresse": "Schwachhauser Heerstraße 157, 28211 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1875,
+     "fuss": {
+      "m": 2293,
+      "min": 31
+     },
+     "auto": {
+      "m": 2734,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n561157496",
+   "name": "Turmhotel Weserblick",
+   "typ": "Hotel",
+   "lat": 53.069065,
+   "lon": 8.824033,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.turmhotel-weserblick-bremen.de/",
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2015,
+     "fuss": {
+      "m": 2431,
+      "min": 32
+     },
+     "auto": {
+      "m": 3531,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n6451706615",
+   "name": "Pension Isabel I",
+   "typ": "Hostel",
+   "lat": 53.072601,
+   "lon": 8.797499,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Süderstraße 12-16",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2034,
+     "fuss": {
+      "m": 2496,
+      "min": 33
+     },
+     "auto": {
+      "m": 3945,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n251058182",
+   "name": "Westfalia",
+   "typ": "Hotel",
+   "lat": 53.074626,
+   "lon": 8.794759,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotel-westfalia.de/",
+   "adresse": "Langemarckstraße 38; 40; 42, 28199 Bremen",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1998,
+     "fuss": {
+      "m": 2508,
+      "min": 34
+     },
+     "auto": {
+      "m": 2929,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w180728115",
+   "name": "Steigenberger Hotel Bremen",
+   "typ": "Hotel",
+   "lat": 53.081784,
+   "lon": 8.788763,
+   "sterne": null,
+   "marke": null,
+   "website": "https://hrewards.com/de/steigenberger-hotel-bremen",
+   "adresse": "Am Weser-Terminal 6, 28217 Bremen",
+   "zimmer": "137",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1959,
+     "fuss": {
+      "m": 2702,
+      "min": 36
+     },
+     "auto": {
+      "m": 2647,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2291232737",
+   "name": "Pension Weidmann",
+   "typ": "Pension",
+   "lat": 53.071354,
+   "lon": 8.835918,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.pension-weidmann.de/",
+   "adresse": "Am Schwarzen Meer 35, 28205 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2124,
+     "fuss": {
+      "m": 2954,
+      "min": 39
+     },
+     "auto": {
+      "m": 2877,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n2680846029",
+   "name": "Alte Neustadt",
+   "typ": "Hotel",
+   "lat": 53.074155,
+   "lon": 8.791405,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.alte-neustadt.de/",
+   "adresse": "Große Johannisstraße 228-230, 28199 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2202,
+     "fuss": {
+      "m": 2883,
+      "min": 39
+     },
+     "auto": {
+      "m": 3531,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w643138361",
+   "name": "Klabauterbett",
+   "typ": "Pension",
+   "lat": 53.08035,
+   "lon": 8.787031,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.klabauterbett.de/",
+   "adresse": "Auf dem Dreieck 5a, 28197 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2118,
+     "fuss": {
+      "m": 3023,
+      "min": 38
+     },
+     "auto": {
+      "m": 4745,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w815943265",
+   "name": "Moxy",
+   "typ": "Hotel",
+   "lat": 53.085243,
+   "lon": 8.781982,
+   "sterne": null,
+   "marke": "Moxy",
+   "website": "https://www.marriott.de/hotels/travel/breox-moxy-bremen/",
+   "adresse": "An der Reeperbahn 14, 28217 Bremen",
+   "zimmer": "128",
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2340,
+     "fuss": {
+      "m": 3128,
+      "min": 42
+     },
+     "auto": {
+      "m": 3477,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n292951813",
+   "name": "Hotel Haus Bremen",
+   "typ": "Hotel",
+   "lat": 53.070174,
+   "lon": 8.841863,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.hotel-haus-bremen-garni.de/",
+   "adresse": "Verdener Straße 47, 28205 Bremen",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2478,
+     "fuss": {
+      "m": 3250,
+      "min": 43
+     },
+     "auto": {
+      "m": 3156,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9686020246",
+   "name": "B & B Hotel Bremen-Überseestadt",
+   "typ": "Hotel",
+   "lat": 53.086624,
+   "lon": 8.782644,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": null,
+   "adresse": "Hansator 15, 28217 Bremen",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T20:45Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2290,
+     "fuss": {
+      "m": 3298,
+      "min": 43
+     },
+     "auto": {
+      "m": 3212,
+      "min": 5
+     }
+    }
+   ]
+  }
+ ]
+}

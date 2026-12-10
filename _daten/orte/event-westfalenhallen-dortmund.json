@@ -1,0 +1,1028 @@
+{
+ "anker": {
+  "id": "westfalenhallen-dortmund",
+  "nische": "event",
+  "name": "Westfalenhallen",
+  "ort": "Dortmund"
+ },
+ "punkte": [
+  {
+   "name": "Westfalenhallen",
+   "osm": "nwr[\"name\"~\"^Westfalenhalle\"][\"building\"]",
+   "lat": 51.495,
+   "lon": 7.457,
+   "gefunden": true,
+   "lat_osm": 51.49652,
+   "lon_osm": 7.456944,
+   "ziele": [
+    [
+     51.496503,
+     7.457964
+    ],
+    [
+     51.496577,
+     7.457952
+    ]
+   ],
+   "osm_id": "w23920094",
+   "osm_name": "Westfalenhalle",
+   "abweichung_m": 169
+  }
+ ],
+ "radius_m": 2500,
+ "verkehr": "fuss",
+ "abruf": "2026-12-10T19:14Z",
+ "quelle": "OpenStreetMap (ODbL), Routing: routing.openstreetmap.de",
+ "hotels": [
+  {
+   "id": "osm-w56235009",
+   "name": "Mercure Hotel Dortmund Messe & Kongress",
+   "typ": "Hotel",
+   "lat": 51.495538,
+   "lon": 7.455742,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": "http://www.mercure.com/de/hotel-9169-mercure-hotel-dortmund-messe-kongress/index.shtml",
+   "adresse": "Strobelallee 41, 44139 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 188,
+     "fuss": {
+      "m": 369,
+      "min": 5
+     },
+     "auto": {
+      "m": 1434,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11070299648",
+   "name": "Gildenhof",
+   "typ": "Hotel",
+   "lat": 51.499587,
+   "lon": 7.458728,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Hohe Straße 139, 44139 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 339,
+     "fuss": {
+      "m": 401,
+      "min": 5
+     },
+     "auto": {
+      "m": 2136,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n369741067",
+   "name": "Ringhotel Drees",
+   "typ": "Hotel",
+   "lat": 51.501624,
+   "lon": 7.458432,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.riepe.com/dortmund",
+   "adresse": "Hohe Straße 107, 44139 Dortmund",
+   "zimmer": "136",
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 562,
+     "fuss": {
+      "m": 662,
+      "min": 8
+     },
+     "auto": {
+      "m": 1818,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w26706071",
+   "name": "Dorint Hotel Dortmund An den Westfalenhallen",
+   "typ": "Hotel",
+   "lat": 51.498599,
+   "lon": 7.452368,
+   "sterne": null,
+   "marke": "Dorint",
+   "website": "https://hotel-dortmund.dorint.com/",
+   "adresse": "Lindemannstraße 88, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 447,
+     "fuss": {
+      "m": 692,
+      "min": 9
+     },
+     "auto": {
+      "m": 1726,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n3895818990",
+   "name": "Steigenberger Hotel Dortmund",
+   "typ": "Hotel",
+   "lat": 51.499164,
+   "lon": 7.45146,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "http://www.steigenberger.com/Dortmund",
+   "adresse": "Berswordtstraße 2, 44139 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 534,
+     "fuss": {
+      "m": 764,
+      "min": 10
+     },
+     "auto": {
+      "m": 1675,
+      "min": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w48117925",
+   "name": "Radisson Blu Hotel Dortmund",
+   "typ": "Hotel",
+   "lat": 51.494081,
+   "lon": 7.469016,
+   "sterne": null,
+   "marke": "Radisson Blu",
+   "website": "http://www.radissonblu.de/hotel-dortmund",
+   "adresse": "An der Buschmühle 1, 44139 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 811,
+     "fuss": {
+      "m": 1237,
+      "min": 16
+     },
+     "auto": {
+      "m": 1295,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w56122890",
+   "name": "B&B Hotel Dortmund Messe",
+   "typ": "Hotel",
+   "lat": 51.494694,
+   "lon": 7.444328,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": "http://www.hotelbb.de/de/dortmund-messe",
+   "adresse": "Wittekindstraße 106, 44139 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 965,
+     "fuss": {
+      "m": 1302,
+      "min": 17
+     },
+     "auto": {
+      "m": 1357,
+      "min": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n850624416",
+   "name": "Hotel Fürst Garden",
+   "typ": "Hotel",
+   "lat": 51.509092,
+   "lon": 7.454115,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.hotelfuerstgarden.de/",
+   "adresse": "Beurhausstraße 57, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1417,
+     "fuss": {
+      "m": 1740,
+      "min": 22
+     },
+     "auto": {
+      "m": 2765,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12147033198",
+   "name": "prizeotel Dortmund-City",
+   "typ": "Hotel",
+   "lat": 51.512315,
+   "lon": 7.46074,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.radissonhotels.com/en-us/hotels/prizeotel-dortmund-city",
+   "adresse": "Hövelstraße 8, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1761,
+     "fuss": {
+      "m": 2010,
+      "min": 26
+     },
+     "auto": {
+      "m": 3152,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n11389461588",
+   "name": "Jugendgästehaus Adolph Kolping",
+   "typ": "Hostel",
+   "lat": 51.51271,
+   "lon": 7.462505,
+   "sterne": null,
+   "marke": null,
+   "website": "http://www.djh-wl.de/jh/dortmund",
+   "adresse": "Silberstraße 24-26, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "limited",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1821,
+     "fuss": {
+      "m": 2036,
+      "min": 26
+     },
+     "auto": {
+      "m": 3132,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4464434892",
+   "name": "Ibis Dortmund City",
+   "typ": "Hotel",
+   "lat": 51.503993,
+   "lon": 7.476814,
+   "sterne": null,
+   "marke": "Ibis",
+   "website": null,
+   "adresse": "Märkische Straße 73, 44141",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1544,
+     "fuss": {
+      "m": 2072,
+      "min": 27
+     },
+     "auto": {
+      "m": 2960,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13794105457",
+   "name": "Coffee Fellows Hotel",
+   "typ": "Hotel",
+   "lat": 51.513774,
+   "lon": 7.4634,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1949,
+     "fuss": {
+      "m": 2168,
+      "min": 28
+     },
+     "auto": {
+      "m": 3432,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n9025743512",
+   "name": "Mercure Hotel Dortmund Centrum",
+   "typ": "Hotel",
+   "lat": 51.51219,
+   "lon": 7.467807,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": null,
+   "adresse": "Olpe 2, 44135 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1865,
+     "fuss": {
+      "m": 2182,
+      "min": 28
+     },
+     "auto": {
+      "m": 2770,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n850622442",
+   "name": "Cityhotel Dortmund",
+   "typ": "Hotel",
+   "lat": 51.513412,
+   "lon": 7.457669,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": "Grafenhof 6, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1872,
+     "fuss": {
+      "m": 2222,
+      "min": 29
+     },
+     "auto": {
+      "m": 3335,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n1942814568",
+   "name": "Hotel Unique Novum",
+   "typ": "Hotel",
+   "lat": 51.513512,
+   "lon": 7.455188,
+   "sterne": 4.0,
+   "marke": null,
+   "website": "https://www.novum-hotels.com/hotel-unique-dortmund",
+   "adresse": "Hoher Wall 38, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1893,
+     "fuss": {
+      "m": 2242,
+      "min": 29
+     },
+     "auto": {
+      "m": 3648,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w61973688",
+   "name": "Boutique 102 Dortmund City",
+   "typ": "Hotel",
+   "lat": 51.514449,
+   "lon": 7.457709,
+   "sterne": null,
+   "marke": "Boutique Hotels",
+   "website": "https://www.boutique-designhotels.com/de/standorte/dortmund/hotel-boutique-102-dortmund-city.html",
+   "adresse": "Kampstraße 102, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1987,
+     "fuss": {
+      "m": 2359,
+      "min": 31
+     },
+     "auto": {
+      "m": 3804,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10638430625",
+   "name": "Moxy",
+   "typ": "Hotel",
+   "lat": 51.513905,
+   "lon": 7.453078,
+   "sterne": null,
+   "marke": "Moxy",
+   "website": null,
+   "adresse": "Annelise-Kretschmer-Straße 1, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 1956,
+     "fuss": {
+      "m": 2420,
+      "min": 26
+     },
+     "auto": {
+      "m": 3636,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4753511567",
+   "name": "Mercure Hotel Dortmund City",
+   "typ": "Hotel",
+   "lat": 51.51549,
+   "lon": 7.463005,
+   "sterne": null,
+   "marke": "Mercure",
+   "website": null,
+   "adresse": "Kampstraße 35-37, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2132,
+     "fuss": {
+      "m": 2430,
+      "min": 32
+     },
+     "auto": {
+      "m": 4440,
+      "min": 9
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w55482872",
+   "name": "The Grey Hotel",
+   "typ": "Hotel",
+   "lat": 51.515692,
+   "lon": 7.458346,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.thegrey-hotel.de/",
+   "adresse": "Schmiedingstraße 11-13, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2126,
+     "fuss": {
+      "m": 2498,
+      "min": 33
+     },
+     "auto": {
+      "m": 3808,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n4795325319",
+   "name": "Hotel Carlton",
+   "typ": "Hotel",
+   "lat": 51.516821,
+   "lon": 7.46444,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2295,
+     "fuss": {
+      "m": 2528,
+      "min": 33
+     },
+     "auto": {
+      "m": 4227,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n685507254",
+   "name": "Hotel Neuhaus",
+   "typ": "Hotel",
+   "lat": 51.512491,
+   "lon": 7.473149,
+   "sterne": 3.0,
+   "marke": null,
+   "website": "https://www.dasneuhaus.de/",
+   "adresse": "Agnes-Neuhaus-Straße 5, 44135 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2059,
+     "fuss": {
+      "m": 2528,
+      "min": 33
+     },
+     "auto": {
+      "m": 2993,
+      "min": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n10173617349",
+   "name": "IntercityHotel Dortmund",
+   "typ": "Hotel",
+   "lat": 51.515907,
+   "lon": 7.460178,
+   "sterne": null,
+   "marke": "IntercityHotel",
+   "website": "https://www.intercityhotel.com",
+   "adresse": "Katharinenstraße 9, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2155,
+     "fuss": {
+      "m": 2571,
+      "min": 34
+     },
+     "auto": {
+      "m": 4295,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12409871293",
+   "name": "Livinn",
+   "typ": "Hotel",
+   "lat": 51.516074,
+   "lon": 7.458628,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.livinn.info/",
+   "adresse": "Königswall 24, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2168,
+     "fuss": {
+      "m": 2573,
+      "min": 34
+     },
+     "auto": {
+      "m": 3877,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w55603451",
+   "name": "NH Dortmund",
+   "typ": "Hotel",
+   "lat": 51.517679,
+   "lon": 7.46286,
+   "sterne": 4.0,
+   "marke": "NH",
+   "website": "https://www.nh-hotels.com/de/hotel/nh-dortmund",
+   "adresse": "Königswall 1, 44137 Dortmund",
+   "zimmer": "190",
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2371,
+     "fuss": {
+      "m": 2609,
+      "min": 34
+     },
+     "auto": {
+      "m": 4200,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12056303627",
+   "name": "NP Hotel Königshof",
+   "typ": "Hotel",
+   "lat": 51.517489,
+   "lon": 7.46416,
+   "sterne": null,
+   "marke": null,
+   "website": "https://koenigshof-dortmund.de/",
+   "adresse": "Königswall 4-6, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2365,
+     "fuss": {
+      "m": 2633,
+      "min": 34
+     },
+     "auto": {
+      "m": 3962,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n12056295524",
+   "name": "A&O Hostel",
+   "typ": "Hostel",
+   "lat": 51.517531,
+   "lon": 7.464462,
+   "sterne": null,
+   "marke": "A&O",
+   "website": "https://www.aohostels.com/de/dortmund/",
+   "adresse": "Königswall 2, 44137 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2373,
+     "fuss": {
+      "m": 2655,
+      "min": 35
+     },
+     "auto": {
+      "m": 3939,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n13511077728",
+   "name": "City Pension",
+   "typ": "Pension",
+   "lat": 51.515607,
+   "lon": 7.469334,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2258,
+     "fuss": {
+      "m": 2703,
+      "min": 35
+     },
+     "auto": {
+      "m": 3711,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w772744423",
+   "name": "Leonardo Hotel Dortmund",
+   "typ": "Hotel",
+   "lat": 51.517973,
+   "lon": 7.466813,
+   "sterne": null,
+   "marke": "Leonardo Boutique",
+   "website": "https://www.leonardo-hotels.de/dortmund/leonardo-hotel-dortmund",
+   "adresse": "Burgwall 11-13, 44135 Dortmund",
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2457,
+     "fuss": {
+      "m": 2763,
+      "min": 36
+     },
+     "auto": {
+      "m": 3976,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n850626889",
+   "name": "Esplanade",
+   "typ": "Hotel",
+   "lat": 51.517571,
+   "lon": 7.468881,
+   "sterne": null,
+   "marke": null,
+   "website": "https://www.esplanade-dortmund.de",
+   "adresse": "Burgwall 3, 44135 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2454,
+     "fuss": {
+      "m": 2780,
+      "min": 36
+     },
+     "auto": {
+      "m": 3672,
+      "min": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w577202725",
+   "name": "B&B Hotel Dortmund-City",
+   "typ": "Hotel",
+   "lat": 51.517672,
+   "lon": 7.468183,
+   "sterne": null,
+   "marke": "B&B Hotels",
+   "website": null,
+   "adresse": "Burgwall 5, 44135 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2450,
+     "fuss": {
+      "m": 2810,
+      "min": 36
+     },
+     "auto": {
+      "m": 4210,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n410579502",
+   "name": "La Villa am Kaiserbrunnen",
+   "typ": "Hotel",
+   "lat": 51.512788,
+   "lon": 7.480394,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": null,
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2379,
+     "fuss": {
+      "m": 3055,
+      "min": 40
+     },
+     "auto": {
+      "m": 3754,
+      "min": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-w24695996",
+   "name": "Courtyard by Marriott",
+   "typ": "Hotel",
+   "lat": 51.495436,
+   "lon": 7.425273,
+   "sterne": null,
+   "marke": "Courtyard",
+   "website": null,
+   "adresse": "Emil-Figge-Straße 41, 44227 Dortmund",
+   "zimmer": null,
+   "rollstuhl": "yes",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2266,
+     "fuss": {
+      "m": 3433,
+      "min": 45
+     },
+     "auto": {
+      "m": 3085,
+      "min": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "osm-n410579501",
+   "name": "Union",
+   "typ": "Hotel",
+   "lat": 51.512789,
+   "lon": 7.4813,
+   "sterne": null,
+   "marke": null,
+   "website": null,
+   "adresse": null,
+   "zimmer": null,
+   "rollstuhl": "no",
+   "hunde": null,
+   "quelle": "OpenStreetMap",
+   "abruf": "2026-12-10T19:14Z",
+   "programme": [],
+   "wege": [
+    {
+     "luftlinie_m": 2421,
+     "fuss": {
+      "m": 3118,
+      "min": 41
+     },
+     "auto": {
+      "m": 3692,
+      "min": 8
+     }
+    }
+   ]
+  }
+ ]
+}
